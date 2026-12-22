@@ -1767,6 +1767,213 @@
    ]
   },
   {
+   "id": "S-0029",
+   "title": "Fifteen video repos",
+   "credit": "List shared by @aiagently, makers named in each item",
+   "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+   "type": "GitHub repos",
+   "version": "checked 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "yt-dlp/yt-dlp",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "openai/whisper",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "kajisho5/ffmpeg-skill (69925be)",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "ychoi-kr/claude-ffmpeg-skill (b88cb5c)",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "kurbaitaev/ghost-editor (daff16f)",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "AgriciDaniel/claude-shorts (a369fad)",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "CloudAI-X/threejs-skills (208aaaf)",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "impertio-studio/threejs-claude-skill-package",
+     "status": "dead",
+     "why_not_used": "The repo no longer exists"
+    },
+    {
+     "item": "iart-ai/motion-skills (eaa7341)",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "Barty-Bart/motion-graphics (3d83d98)",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "mattypark/Motion-graphics-skill (5db5896): no licence, link only",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "LPengYang/MotionClone: no licence, link only",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "Bujiazi/MotionClone: forwards to LPengYang/MotionClone",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "heygen-com/hyperframes",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "zhuyansen/awesome-claude-video-skills (01e5da6)",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0030",
+   "title": "huashu-motion, launch films from a coding agent",
+   "credit": "alchaincyf (MIT). Shared by @byallenthomas and @the_growth_engine_net",
+   "url": "https://github.com/alchaincyf/huashu-motion",
+   "type": "GitHub repo",
+   "version": "0.6.1, commit eae3d7f",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Three questions for every film",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/SKILL.md",
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "Material, directions and stills before building",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "The om command and its studio",
+     "status": "unverified",
+     "why_not_used": "We read the guide and have not run it"
+    },
+    {
+     "item": "Music library",
+     "status": "unverified",
+     "why_not_used": "Kept for the sound skill"
+    }
+   ]
+  },
+  {
+   "id": "S-0031",
+   "title": "Motion Graphics MAX",
+   "credit": "damianodesu",
+   "url": "https://damianodesu.gumroad.com/l/max",
+   "type": "Web page",
+   "version": "public page, read 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Working order from the public page",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "Checks from the public page",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "The skill itself, 68 looks and 195 sounds",
+     "status": "paid",
+     "why_not_used": "Costs $99. Not bought"
+    }
+   ]
+  },
+  {
+   "id": "S-0032",
+   "title": "Sandcastles collections of short videos",
+   "credit": "Sandcastles",
+   "url": "https://sandcastles.ai/collections",
+   "type": "Web page",
+   "version": "public page, read 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Collection types and visible names",
+     "status": "verified",
+     "used_in": [
+      "docs/video-tools.md"
+     ]
+    },
+    {
+     "item": "Full collections and videos",
+     "status": "needs-login",
+     "why_not_used": "Needs an account"
+    }
+   ]
+  },
+  {
    "id": "S-0034",
    "title": "How Apple, Atlassian and Slack style product films move",
    "credit": "Makers named in each item",

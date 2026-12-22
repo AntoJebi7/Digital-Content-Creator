@@ -95,6 +95,8 @@ Every preview below was made by this repo from its own sample apps. No After Eff
 | Thumbnail, post, poster and carousel that match | 12 business types: restaurant, cafe, hotel, real estate, gym, salon, clinic, shop, school, event, garage, software | [social design](skills/social-design/SKILL.md) |
 | Work that does not look AI-made | Anti-Slop Check | [anti-slop](skills/anti-slop/SKILL.md) |
 
+**Need something else?** [Video tools](docs/video-tools.md) lists 14 checked repos by job, with links and licences.
+
 ## Built with
 
 <table>

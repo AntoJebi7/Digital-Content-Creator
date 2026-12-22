@@ -122,6 +122,8 @@ Captions, zooms and the pointer come from the recording plan. A plain video from
 
 ## Check before showing anyone
 
+First ask three things. Could this film belong to another product? Does it have a hook, a burst, a stop, a peak and a landing? Is any part just a slide? (From [huashu-motion](https://github.com/alchaincyf/huashu-motion).)
+
 - First frame is a real picture. No empty frame anywhere.
 - Every word can be read on a phone. Nothing important is under app buttons at the bottom of a 9:16 video.
 - The pointer lands on the thing it clicks.
