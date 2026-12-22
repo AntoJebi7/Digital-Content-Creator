@@ -1,0 +1,55 @@
+---
+name: sound-and-assets
+description: Finds and adds sound effects, music, stock video, photos, icons and fonts that are free to use in paid work, with a licence record for each file. Includes 36 built-in sounds, a search that only returns sounds needing no credit, a guide for which sound fits which motion and a mixer that places effects, lowers music under a voice and sets the loudness. Use when a video needs sound, music, a whoosh, a click or background footage, when paid voice or sound credits run out, or when the user asks where to get free assets.
+---
+
+# Sound and assets
+
+Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md): brand, text, sizes, safe areas and checks.
+
+Sound is half of how finished a video feels. A wrong licence can get the video blocked. This skill handles both.
+
+## Ask once
+
+If the user has not said it, ask with the other questions: music or no music, a voice or no voice, captions or no captions.
+
+## Steps
+
+1. **Plan on the timeline.** List each motion that deserves a sound, with its second. Use [sound-map.md](references/sound-map.md). Fewer is better: one sound for the main motion of a scene, silence for small ones.
+2. **Find.** The built-in library first, then online.
+
+   ```bash
+   python scripts/find_sound.py --list
+   python scripts/find_sound.py whoosh
+   python scripts/find_sound.py whoosh --get 2 --out audio/
+   ```
+
+   Results are CC0 only. Each download is written to `audio/licences.csv`. Listen before using it: the title is written by a stranger and may be wrong.
+3. **Mix.**
+
+   ```bash
+   python scripts/add_sound.py video.mp4 cues.json with-sound.mp4
+   ```
+
+   [cues.json](examples/cues.json) lists the effects, the music and the voice. The picture is copied untouched. Music drops while someone speaks. The result sits near -14 LUFS, which suits YouTube and social media.
+4. **Listen twice.** Once with headphones and once on a phone speaker. A sound that you notice as a sound is too loud.
+
+## Which sound source
+
+| Need | First | Then |
+|---|---|---|
+| Effects and simple music for a drawn film | The film's own sound kit in [sound.js](../video-studio/kit/sound.js) | The library here |
+| Effects for real footage | The library here | `find_sound.py` online, then the sites in [sources.md](references/sources.md) |
+| Music with real instruments | [sources.md](references/sources.md) | The four music beds here |
+| Voice | [sources.md](references/sources.md#voice) | The user's own recording, or captions with music |
+| Footage, photos, icons, fonts | [sources.md](references/sources.md#pictures-and-footage) | Draw it in code |
+
+Before a paid voice or sound tool starts, compare its remaining credits with what the whole script needs. If it is not enough, switch before starting, so the voice never changes halfway. Tell the user which source was used.
+
+## Never
+
+- Songs from the charts, film clips or sounds taken from another creator's video.
+- "Free" without a licence page. No licence means all rights reserved.
+- Non-commercial licences (NC) in work for a client.
+- A file that needs credit, unless the credit is really shown where the licence asks for it.
+- Sounds in a tool's own library used outside that tool. TikTok and Instagram music is for posts made there, and business accounts get a smaller choice.

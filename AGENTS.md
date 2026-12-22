@@ -1,3 +1,33 @@
 # Agents
 
-Read [CLAUDE.md](CLAUDE.md) first. It holds the rules for any AI tool working in this repo.
+These rules are for any AI tool: Claude, Codex, Cursor, Copilot, Gemini, Windsurf or another.
+
+1. Read [CLAUDE.md](CLAUDE.md) first. The name says Claude, but the rules are for every tool.
+2. Pick the skill that fits the job. Each one is a plain text guide in `skills/<name>/SKILL.md`. If your tool cannot load skills, open the file and follow its steps.
+3. Paths in the guides start at this folder or at the skill's own folder. Client files stay in the user's project, never in this repo.
+
+| Skill | Use it for |
+|---|---|
+| [animate](skills/animate/SKILL.md) | Makes short animated videos in code as one canvas file with its own music and sound, rendered to MP4 in any size. |
+| [anti-slop](skills/anti-slop/SKILL.md) | Keeps videos, logos and graphics from looking AI-made. |
+| [app-screens](skills/app-screens/SKILL.md) | Builds accurate moving screens of popular apps, websites and software when the user has no screenshots or recordings, on iPhone, Android, tablet, Windows, Mac or in a browser. |
+| [brand-from-link](skills/brand-from-link/SKILL.md) | Collects a brand's real logo, colours, fonts, words and pictures from a website, social page, map listing, document or folder before any video, promo, poster or post is made. |
+| [brand-identity](skills/brand-identity/SKILL.md) | Brand identity sets from one brief - logo, typography and colour palette built together, measured (contrast, colour blindness, glyph coverage, font licences, small-size logo renders) and compared side by side as identity cards, shown on the user's own site, then a brand guidelines kit (PDF, logo files, tokens) for the chosen set. |
+| [logo-design](skills/logo-design/SKILL.md) | Professional logo and brand-mark design, from brief to production files. |
+| [poster-generator](skills/poster-generator/SKILL.md) | Generates designer-grade posters, campaign key visuals, festival/holiday posters (Christmas, New Year, Spring Festival, Valentine's Day), event flyers, recruitment posters, and product visuals using pure Text-Only de-themed visual grammar cards (gene-vs-variable separation) with any image-generation capability available to the host agent, plus smart reference-image routing (img2img for product/portrait/style refs; slot reservation + precision post-compositing for QR codes and strict brand logos). |
+| [promo-video](skills/promo-video/SKILL.md) | Turns screen recordings, screenshots, clips or plain facts into a finished promo or product demo video with planned camera moves, angles, captions, sound and brand colours in any size. |
+| [screen-capture](skills/screen-capture/SKILL.md) | Records videos and takes screenshots of websites, web apps, signed-in dashboards and desktop windows such as WhatsApp, then sorts every file into a clean project folder with private data hidden. |
+| [screenshot-styles](skills/screenshot-styles/SKILL.md) | Presents and explains a screenshot in eight designed styles, as a picture or a short moving clip, instead of posting it plain. |
+| [social-design](skills/social-design/SKILL.md) | Design thumbnails, social posts, posters and swipe carousels for any business, as one matching set built from its colours, font and one strong picture. |
+| [sound-and-assets](skills/sound-and-assets/SKILL.md) | Finds and adds sound effects, music, stock video, photos, icons and fonts that are free to use in paid work, with a licence record for each file. |
+| [video-studio](skills/video-studio/SKILL.md) | Creates logo concept boards, animated logo intro videos, animated explainer videos and template-based promo videos (real footage, data cards, line icons and a voiceover), each in a choice of named styles, with synced sound and MP4 output. |
+| [video-use](skills/video-use/SKILL.md) | Edit real footage by conversation. |
+
+
+## If something is missing
+
+- **No skill support:** read the files directly. Everything is plain text and scripts.
+- **No terminal:** give the user the plan, the words and the finished job file, then say which command to run.
+- **No Chrome or Playwright:** the films, posters and app screens cannot be rendered. Say so. Do not replace them with a guess.
+- **No paid voice, search or scraping tool:** use the free route each guide names.
+- **Cannot see pictures:** run the fit check and ask the user to look at the stills before the full render.

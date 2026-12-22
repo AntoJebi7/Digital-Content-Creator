@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="200 styles: 16 promo videos and edits, 10 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 10 categories, 13 skills, 12 business types, 121 moving previews, 29 credited sources, 252 linked resources, 22 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="200 styles: 16 promo videos and edits, 10 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 10 categories, 14 skills, 12 business types, 121 moving previews, 30 credited sources, 267 linked resources, 22 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -231,9 +231,16 @@ Hotel systems, sales, billing, support, stock and reports. Most screens have two
 | Real footage cut clean with captions | Clean Footage Cut | [video use](skills/video-use/SKILL.md) |
 | Posters and flyers | 30 styles, from Editorial Hero Photo to Torn Horizons, plus 40 for holidays | [poster generator](skills/poster-generator/SKILL.md) |
 | Thumbnail, post, poster and carousel that match | 12 business types: restaurant, cafe, hotel, real estate, gym, salon, clinic, shop, school, event, garage, software | [social design](skills/social-design/SKILL.md) |
+| Sound effects, music, footage and other free assets | 36 built-in sounds, a search for sounds that need no credit and a mixer | [sound and assets](skills/sound-and-assets/SKILL.md) |
 | Work that does not look AI-made | Anti-Slop Check | [anti-slop](skills/anti-slop/SKILL.md) |
 
 **Need something else?** [Video tools](docs/video-tools.md) lists 14 checked repos by job, with links and licences.
+
+### Sound and free assets
+
+36 built-in sounds, a guide for which sound fits which motion and a list of safe places for music, footage, icons and voices. Every download keeps its licence record.
+
+<img src="showcase/sound-library.jpg" width="100%" alt="The 36 built-in sounds drawn as waves: effects, places and music">
 
 ## Built with
 
@@ -275,14 +282,20 @@ Names and logos belong to their owners. They are shown only to say what this rep
 
 ## Install
 
-**Claude Code (terminal):**
+| Where | How |
+|---|---|
+| **Claude Code**, in the terminal or the Code part of the desktop app | The two commands below |
+| **Claude in the browser or the desktop app** | Run `python scripts/build-zip.py`, then add the zip in Claude under Customize, Plugins, Add, Upload plugin |
+| **Codex, Cursor, Copilot, Gemini, Windsurf or another agent** | Clone this repo, open your project and say: *"Read AGENTS.md in [folder] and follow it."* |
 
 ```text
 /plugin marketplace add AntoJebi7/Digital-Content-Creator
 /plugin install digital-content-creator@digital-content-creator
 ```
 
-**Claude in the browser or the desktop app:** download this repo as a zip (green Code button, Download ZIP), then add it in Claude under Customize, Plugins, Add, Upload plugin.
+To update later, in a terminal: `claude plugin marketplace update digital-content-creator`, then `claude plugin update digital-content-creator@digital-content-creator`.
+
+The terminal is best for long videos and screen recording. The browser version cannot reach your computer and has shorter time limits, so use it for short films, posters and logos. Tested so far: Claude Code on Windows 11.
 
 Then just ask, for example: *"Turn this logo into a 6 second intro in the Panel Cut style, with sound."*
 

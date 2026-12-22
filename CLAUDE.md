@@ -39,6 +39,9 @@ When the user gives a website, social page, business name or files, run [brand-f
 3. After the render, check it: picture size, length, sound present, no blank or broken frames and a clean fit check.
 4. Long renders are saved in parts, so a stopped render continues where it left off.
 
+## Sound and free assets
+Use [sound-and-assets](skills/sound-and-assets/SKILL.md) for effects, music, footage and voices. Only files whose licence allows paid work, with the licence record kept. Compare paid credits with the whole script before starting and switch to the free route if they do not cover it.
+
 ## Adding a source
 0. Store it before reading it. Every image, link, file or page the user shares goes into `sources/private/S-NNNN-name/` at once, with a line in `sources/private/INBOX.md`. Work from that stored copy. When the source is finished and its push to GitHub is confirmed, delete the stored copy and mark the line done. Keep the copy while any item is still unread or unpushed. Remove tracking codes and email addresses from links before opening or publishing them.
 1. Finish one source completely before starting the next: read all of it, list every item in `sources/index.json` with a status, build what it teaches, render previews, then push.

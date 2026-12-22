@@ -2435,6 +2435,86 @@
      "why_not_used": "The PDF text does not say which number belongs to which side, so they are not used"
     }
    ]
+  },
+  {
+   "id": "S-0041",
+   "title": "Free sound, music and footage libraries",
+   "credit": "Constructive, Freesound, Openverse, Pixabay, Mixkit and others",
+   "url": "https://github.com/constructive-io/media-engine-library-foley",
+   "type": "Libraries and licence pages",
+   "version": "read 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "foley at 34efd00, 36 sounds, CC0",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/library/README.md"
+     ]
+    },
+    {
+     "item": "Openverse audio search, CC0 filter",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/scripts/find_sound.py"
+     ]
+    },
+    {
+     "item": "Freesound licences: CC0, Attribution, Attribution Noncommercial",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/sources.md"
+     ]
+    },
+    {
+     "item": "Pixabay content licence",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/sources.md"
+     ]
+    },
+    {
+     "item": "Mixkit stock music free licence",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/sources.md"
+     ]
+    },
+    {
+     "item": "YouTube Audio Library help page",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/sources.md"
+     ]
+    },
+    {
+     "item": "Pexels licence help page",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/sources.md"
+     ]
+    },
+    {
+     "item": "huashu-motion music licence",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/sources.md"
+     ]
+    },
+    {
+     "item": "Bombo Library at 1a0022f",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/sources.md"
+     ]
+    },
+    {
+     "item": "Kenney audio packs",
+     "status": "unverified",
+     "why_not_used": "Its pages refuse automated reading. Search results show CC0 on the pack pages, so the guide asks to look at the page first"
+    }
+   ]
   }
  ]
 }
