@@ -1,0 +1,67 @@
+{
+ "app": "whatsapp",
+ "headline": "An offer that *ends soon*",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "me",
+    "text": "Thank you for dinner last night!",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "them",
+    "text": "Thank you for coming, Maya.",
+    "before": true,
+    "time": "9:37"
+   },
+   {
+    "from": "them",
+    "header": {
+     "kind": "image",
+     "look": 1
+    },
+    "offer": {
+     "text": "25% off lunch",
+     "seconds": 3604,
+     "code": "LUNCH25"
+    },
+    "text": "Maya, lunch is 25% off for the next hour. Show this code when you pay.",
+    "buttons": [
+     {
+      "type": "copy",
+      "text": "Copy code"
+     },
+     {
+      "type": "url",
+      "text": "Order now"
+     }
+    ],
+    "hold": 1.2
+   },
+   {
+    "do": "copy",
+    "wait": 3
+   },
+   {
+    "do": "link",
+    "title": "Olive & Rye",
+    "address": "oliveandrye.example",
+    "heading": "Lunch, 25% off",
+    "text": "Your code LUNCH25 is ready. Pick a plate and a time.",
+    "action": "Start your order"
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

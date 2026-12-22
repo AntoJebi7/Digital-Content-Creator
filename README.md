@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="148 styles: 13 promo videos and edits, 10 screens and recordings, 21 app screens, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 8 categories, 13 skills, 12 business types, 69 moving previews, 25 credited sources, 215 linked resources, 21 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="163 styles: 13 promo videos and edits, 10 screens and recordings, 21 app screens, 15 whatsapp messages, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 9 categories, 13 skills, 12 business types, 84 moving previews, 26 credited sources, 229 linked resources, 21 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -88,6 +88,25 @@ No screenshots? Name the app. The screen is drawn from how the app looks today a
 </table>
 
 Telegram, Instagram messages, Messenger, Gmail, LinkedIn, X, Slack, Microsoft Teams, Threads and Slack on a computer are in the [gallery](GALLERY.md#popular-app-screens). Written guides for 200 apps help with the rest. Screens use made-up names. Each app belongs to its owner.
+
+### WhatsApp for a business
+
+Every kind of WhatsApp business message: templates, buttons, lists, carousels, offers, codes, orders and Flows. The camera moves in while someone types and follows each tap. A message that WhatsApp would refuse is refused here too.
+
+<table>
+<tr>
+<td width="33%"><img src="showcase/wa-flow-booking-live.webp" alt="Booking Flow"><br><b>Booking Flow.</b> A form inside the chat.</td>
+<td width="33%"><img src="showcase/wa-carousel-live.webp" alt="Card carousel"><br><b>Card carousel.</b> Swipe and choose.</td>
+<td width="33%"><img src="showcase/wa-limited-offer-live.webp" alt="Limited-time offer"><br><b>Limited-time offer.</b> A live countdown.</td>
+</tr>
+<tr>
+<td width="33%"><img src="showcase/wa-products-live.webp" alt="Products"><br><b>Products.</b> From chat to order.</td>
+<td width="33%"><img src="showcase/wa-list-live.webp" alt="List menu"><br><b>List menu.</b> Pick a time.</td>
+<td width="33%"><img src="showcase/wa-utility-live.webp" alt="Updates"><br><b>Updates.</b> A booking with a PDF.</td>
+</tr>
+</table>
+
+All 15 types are in the [gallery](GALLERY.md) and the [guide](skills/app-screens/references/whatsapp-business.md).
 
 ## What else it can do
 

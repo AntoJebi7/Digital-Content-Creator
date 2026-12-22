@@ -1,0 +1,67 @@
+{
+ "app": "whatsapp",
+ "headline": "From chat to *order*",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "me",
+    "text": "Thank you for dinner last night!",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "them",
+    "text": "Thank you for coming, Maya.",
+    "before": true,
+    "time": "9:37"
+   },
+   {
+    "from": "them",
+    "text": "Our pantry is open. Everything is made in our kitchen.",
+    "cards": [
+     {
+      "title": "Chili oil",
+      "price": "$9.00",
+      "look": 0,
+      "about": "Baked every morning in our own kitchen. Keeps well for three days."
+     },
+     {
+      "title": "Sourdough loaf",
+      "price": "$7.50",
+      "look": 1,
+      "about": "Baked every morning in our own kitchen. Keeps well for three days."
+     },
+     {
+      "title": "Granola jar",
+      "price": "$11.00",
+      "look": 2,
+      "about": "Baked every morning in our own kitchen. Keeps well for three days."
+     }
+    ],
+    "hold": 0.9
+   },
+   {
+    "do": "swipe",
+    "to": 1
+   },
+   {
+    "do": "order"
+   },
+   {
+    "from": "them",
+    "text": "We have your order. Pick it up any time after 4 pm."
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

@@ -1,0 +1,63 @@
+{
+ "app": "whatsapp",
+ "headline": "More choices, *one* message",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "me",
+    "text": "Can I order for pick up?",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "them",
+    "text": "Yes. We will write when it is ready.",
+    "before": true,
+    "time": "9:37"
+   },
+   {
+    "from": "them",
+    "header": "Your order is ready",
+    "text": "Hi Maya, order 2041 is ready to pick up. What would you like to do?",
+    "buttons": [
+     {
+      "type": "url",
+      "text": "See my order"
+     },
+     {
+      "type": "phone",
+      "text": "Call us"
+     },
+     {
+      "type": "reply",
+      "text": "Pick up later"
+     },
+     {
+      "type": "reply",
+      "text": "Send it to me"
+     }
+    ],
+    "hold": 1
+   },
+   {
+    "do": "options",
+    "pick": "Pick up later"
+   },
+   {
+    "from": "them",
+    "text": "No problem. We will keep it until 9 pm."
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

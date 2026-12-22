@@ -1,0 +1,58 @@
+{
+ "app": "whatsapp",
+ "headline": "One tap copies the *code*",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "me",
+    "text": "Thank you for dinner last night!",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "them",
+    "text": "Thank you for coming, Maya.",
+    "before": true,
+    "time": "9:37"
+   },
+   {
+    "from": "them",
+    "text": "Thank you for your first visit, Maya!\n\nUse code *WELCOME10* to get 10% off your next meal.",
+    "footer": "Valid until 31 January",
+    "buttons": [
+     {
+      "type": "reply",
+      "text": "Book a table"
+     },
+     {
+      "type": "copy",
+      "text": "Copy code"
+     }
+    ],
+    "hold": 1
+   },
+   {
+    "do": "copy"
+   },
+   {
+    "from": "me",
+    "text": "Thank you! See you on Friday"
+   },
+   {
+    "from": "them",
+    "text": "See you on Friday, Maya!"
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

@@ -1,0 +1,99 @@
+{
+ "app": "whatsapp",
+ "headline": "Feedback without a *web form*",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "me",
+    "text": "Thank you for dinner last night!",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "them",
+    "text": "Thank you for coming, Maya.",
+    "before": true,
+    "time": "9:37"
+   },
+   {
+    "from": "them",
+    "text": "How was your dinner last night, Maya? It takes 30 seconds.",
+    "buttons": [
+     {
+      "type": "flow",
+      "text": "Give feedback"
+     }
+    ],
+    "hold": 0.6
+   },
+   {
+    "do": "flow",
+    "screens": [
+     {
+      "title": "What did you order?",
+      "parts": [
+       {
+        "kind": "subheading",
+        "text": "Pick one plate"
+       },
+       {
+        "kind": "menu",
+        "options": [
+         [
+          "Roast squash",
+          "With sage"
+         ],
+         [
+          "Bean stew",
+          "With toast"
+         ],
+         [
+          "Lemon cake",
+          "With cream"
+         ]
+        ],
+        "pick": "Bean stew"
+       }
+      ]
+     },
+     {
+      "title": "Your feedback",
+      "next": "Send",
+      "parts": [
+       {
+        "kind": "radio",
+        "label": "How was it?",
+        "options": [
+         "Loved it",
+         "It was good",
+         "Not for me"
+        ],
+        "pick": "Loved it"
+       },
+       {
+        "kind": "upload",
+        "label": "Add a photo",
+        "look": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "from": "them",
+    "text": "Thank you, Maya! Your next coffee is on us."
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

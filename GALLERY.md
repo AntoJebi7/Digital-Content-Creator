@@ -3,7 +3,7 @@
 Every style this skill can make: what it looks like in motion, the prompt to use and who the idea came from.
 This repo rendered the pictures unless the credit line says otherwise. Click a picture to see it large. Open *Copy the prompt*, press the copy button and replace the words in [brackets].
 
-**Jump to:** [Promo videos](#promo-videos) · [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Screen recording and screenshots](#screen-recording-and-screenshots) · [Screenshots, presented](#screenshots-presented) · [Popular app screens](#popular-app-screens) · [Animated explainers](#animated-explainers) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
+**Jump to:** [Promo videos](#promo-videos) · [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Screen recording and screenshots](#screen-recording-and-screenshots) · [Screenshots, presented](#screenshots-presented) · [Popular app screens](#popular-app-screens) · [WhatsApp business messages and Flows](#whatsapp-business-messages-and-flows) · [Animated explainers](#animated-explainers) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
 
 ## Promo videos
 
@@ -993,6 +993,347 @@ Headline: [headline]. Size [ratio].
 ```
 
 <b>Good for:</b> team tools, work software.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+</tr>
+</table>
+
+## WhatsApp business messages and Flows
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-template-image-live.webp"><img src="showcase/wa-template-image-live.webp" width="100%" alt="Marketing Message with a Picture"></a>
+
+**Marketing Message with a Picture**<br>A picture, a short text and three buttons. The customer taps one.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a WhatsApp marketing message
+from [business] with my picture
+[file], the text [text] and the
+buttons [buttons]. The customer taps
+[button]. Move the camera in for
+typing and taps. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> offers, new menus, launches.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-template-video-live.webp"><img src="showcase/wa-template-video-live.webp" width="100%" alt="Marketing Message with a Video"></a>
+
+**Marketing Message with a Video**<br>A video with a play button above the text.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a WhatsApp message from
+[business] with a video of
+[subject], the text [text] and the
+buttons [buttons]. Move the camera
+in for typing and taps. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> demos, recipes, tours.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-limited-offer-live.webp"><img src="showcase/wa-limited-offer-live.webp" width="100%" alt="Limited-Time Offer"></a>
+
+**Limited-Time Offer**<br>A live countdown that turns red, then the code is copied and the shop opens.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a WhatsApp limited-time offer
+from [business]: [offer], code
+[code], [time] left. The customer
+copies the code and opens [link].
+Move the camera in for typing and
+taps. Headline: [headline]. Size
+[ratio].
+```
+
+<b>Good for:</b> sales, restaurants, online shops.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-coupon-live.webp"><img src="showcase/wa-coupon-live.webp" width="100%" alt="Coupon Code"></a>
+
+**Coupon Code**<br>One tap and the code is copied.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a WhatsApp coupon from
+[business] with the code [code] for
+[offer]. Move the camera in for
+typing and taps. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> welcome offers, loyalty.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-carousel-live.webp"><img src="showcase/wa-carousel-live.webp" width="100%" alt="Card Carousel"></a>
+
+**Card Carousel**<br>Cards slide sideways and one is chosen.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a WhatsApp carousel from
+[business] with these cards:
+[cards]. The customer swipes and
+taps [button]. Move the camera in
+for typing and taps. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> menus, rooms, collections.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-products-live.webp"><img src="showcase/wa-products-live.webp" width="100%" alt="Product Carousel to Order"></a>
+
+**Product Carousel to Order**<br>Swipe, open a product, add it and place the order.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a WhatsApp product carousel
+from [business] with these products
+and prices: [products]. The customer
+orders [product]. Move the camera in
+for typing and taps. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> shops, bakeries, food.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-utility-live.webp"><img src="showcase/wa-utility-live.webp" width="100%" alt="Booking or Order Update"></a>
+
+**Booking or Order Update**<br>A PDF, the details and buttons to change it.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a WhatsApp update from
+[business] about [booking or order]
+with the document [name] and the
+buttons [buttons]. Move the camera
+in for typing and taps. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> bookings, deliveries, clinics.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-location-header-live.webp"><img src="showcase/wa-location-header-live.webp" width="100%" alt="Message with a Map"></a>
+
+**Message with a Map**<br>A map, the address and two quick answers.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a WhatsApp message from
+[business] with a map of [address]
+and the buttons [buttons]. Move the
+camera in for typing and taps.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> events, restaurants, deliveries.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-code-live.webp"><img src="showcase/wa-code-live.webp" width="100%" alt="Verification Code"></a>
+
+**Verification Code**<br>The code arrives and is copied in one tap.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a WhatsApp verification code
+from [business]. The user copies it.
+Move the camera in for typing and
+taps. Headline: [headline]. Size
+[ratio].
+```
+
+<b>Good for:</b> apps, banks, sign in.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-options-live.webp"><img src="showcase/wa-options-live.webp" width="100%" alt="Many Buttons in One Message"></a>
+
+**Many Buttons in One Message**<br>See all options opens a panel with every choice.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a WhatsApp message from
+[business] with these choices:
+[choices]. The customer opens all
+options and picks [choice]. Move the
+camera in for typing and taps.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> support, orders.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-list-live.webp"><img src="showcase/wa-list-live.webp" width="100%" alt="List Menu"></a>
+
+**List Menu**<br>A menu rises and the choice comes back as a reply.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a WhatsApp list from [business]
+with these rows: [rows]. The
+customer picks [row]. Move the
+camera in for typing and taps.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> time slots, menus, support topics.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-call-permission-live.webp"><img src="showcase/wa-call-permission-live.webp" width="100%" alt="Call Request"></a>
+
+**Call Request**<br>The business asks first. The customer decides.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show [business] asking for
+permission to call on WhatsApp. The
+customer picks [choice]. Move the
+camera in for typing and taps.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> sales teams, consulting.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-location-request-live.webp"><img src="showcase/wa-location-request-live.webp" width="100%" alt="Location Request"></a>
+
+**Location Request**<br>The customer shares a place on the map.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show [business] asking for a
+location on WhatsApp. The customer
+sends [place]. Move the camera in
+for typing and taps. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> deliveries, home services, taxis.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-flow-booking-live.webp"><img src="showcase/wa-flow-booking-live.webp" width="100%" alt="Booking Flow"></a>
+
+**Booking Flow**<br>A calendar, a time, a name and a summary, all inside the chat.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a WhatsApp Flow for [business]
+that books [what]: [day], [time],
+[name], [notes]. End with the
+confirmation. Move the camera in for
+typing and taps. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> hotels, restaurants, clinics, salons.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/wa-flow-feedback-live.webp"><img src="showcase/wa-flow-feedback-live.webp" width="100%" alt="Feedback Flow"></a>
+
+**Feedback Flow**<br>A menu, a rating and a photo in 30 seconds.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a WhatsApp Flow for [business]
+that asks about [subject] with these
+answers: [answers]. The customer
+adds a photo. Move the camera in for
+typing and taps. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> restaurants, shops, support.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
 
 </details>
 

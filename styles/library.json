@@ -2687,6 +2687,349 @@
    ],
    "prompt": "Show the Slack computer app for [team] in the channel [channel]. The team [story]. End with a reaction. Check how the app looks today first. Headline: [headline]. Size [ratio].",
    "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "wa-template-image",
+   "name": "Marketing Message with a Picture",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "A picture, a short text and three buttons. The customer taps one.",
+   "suits": [
+    "offers",
+    "new menus",
+    "launches"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a WhatsApp marketing message from [business] with my picture [file], the text [text] and the buttons [buttons]. The customer taps [button]. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-template-video",
+   "name": "Marketing Message with a Video",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "A video with a play button above the text.",
+   "suits": [
+    "demos",
+    "recipes",
+    "tours"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a WhatsApp message from [business] with a video of [subject], the text [text] and the buttons [buttons]. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-limited-offer",
+   "name": "Limited-Time Offer",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "A live countdown that turns red, then the code is copied and the shop opens.",
+   "suits": [
+    "sales",
+    "restaurants",
+    "online shops"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a WhatsApp limited-time offer from [business]: [offer], code [code], [time] left. The customer copies the code and opens [link]. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-coupon",
+   "name": "Coupon Code",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "One tap and the code is copied.",
+   "suits": [
+    "welcome offers",
+    "loyalty"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a WhatsApp coupon from [business] with the code [code] for [offer]. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-carousel",
+   "name": "Card Carousel",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "Cards slide sideways and one is chosen.",
+   "suits": [
+    "menus",
+    "rooms",
+    "collections"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a WhatsApp carousel from [business] with these cards: [cards]. The customer swipes and taps [button]. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-products",
+   "name": "Product Carousel to Order",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "Swipe, open a product, add it and place the order.",
+   "suits": [
+    "shops",
+    "bakeries",
+    "food"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a WhatsApp product carousel from [business] with these products and prices: [products]. The customer orders [product]. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-utility",
+   "name": "Booking or Order Update",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "A PDF, the details and buttons to change it.",
+   "suits": [
+    "bookings",
+    "deliveries",
+    "clinics"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a WhatsApp update from [business] about [booking or order] with the document [name] and the buttons [buttons]. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-location-header",
+   "name": "Message with a Map",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "A map, the address and two quick answers.",
+   "suits": [
+    "events",
+    "restaurants",
+    "deliveries"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a WhatsApp message from [business] with a map of [address] and the buttons [buttons]. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-code",
+   "name": "Verification Code",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "The code arrives and is copied in one tap.",
+   "suits": [
+    "apps",
+    "banks",
+    "sign in"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a WhatsApp verification code from [business]. The user copies it. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-options",
+   "name": "Many Buttons in One Message",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "See all options opens a panel with every choice.",
+   "suits": [
+    "support",
+    "orders"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a WhatsApp message from [business] with these choices: [choices]. The customer opens all options and picks [choice]. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-list",
+   "name": "List Menu",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "A menu rises and the choice comes back as a reply.",
+   "suits": [
+    "time slots",
+    "menus",
+    "support topics"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a WhatsApp list from [business] with these rows: [rows]. The customer picks [row]. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-call-permission",
+   "name": "Call Request",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "The business asks first. The customer decides.",
+   "suits": [
+    "sales teams",
+    "consulting"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show [business] asking for permission to call on WhatsApp. The customer picks [choice]. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-location-request",
+   "name": "Location Request",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "The customer shares a place on the map.",
+   "suits": [
+    "deliveries",
+    "home services",
+    "taxis"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show [business] asking for a location on WhatsApp. The customer sends [place]. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-flow-booking",
+   "name": "Booking Flow",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "A calendar, a time, a name and a summary, all inside the chat.",
+   "suits": [
+    "hotels",
+    "restaurants",
+    "clinics",
+    "salons"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a WhatsApp Flow for [business] that books [what]: [day], [time], [name], [notes]. End with the confirmation. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "wa-flow-feedback",
+   "name": "Feedback Flow",
+   "kind": "wa-message",
+   "skill": "app-screens",
+   "source": "S-0037",
+   "ready": true,
+   "look": "A menu, a rating and a photo in 30 seconds.",
+   "suits": [
+    "restaurants",
+    "shops",
+    "support"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a WhatsApp Flow for [business] that asks about [subject] with these answers: [answers]. The customer adds a photo. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
   }
  ]
 }

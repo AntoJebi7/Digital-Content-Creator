@@ -1,0 +1,50 @@
+{
+ "app": "whatsapp",
+ "headline": "They share it, you *deliver*",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "me",
+    "text": "Do you deliver?",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "them",
+    "text": "We do, within 5 miles.",
+    "before": true,
+    "time": "9:37"
+   },
+   {
+    "from": "them",
+    "text": "Where should we bring your order? You can type the address or share your location.",
+    "buttons": [
+     {
+      "type": "location",
+      "text": "Send location"
+     }
+    ],
+    "hold": 0.8
+   },
+   {
+    "do": "location",
+    "place": "22 Mill Lane"
+   },
+   {
+    "from": "them",
+    "text": "Got it. Your order will be there in 35 minutes."
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

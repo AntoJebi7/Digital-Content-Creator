@@ -1,0 +1,62 @@
+{
+ "app": "whatsapp",
+ "headline": "Offers that people can *answer*",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "me",
+    "text": "Thank you for dinner last night!",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "them",
+    "text": "Thank you for coming, Maya.",
+    "before": true,
+    "time": "9:37"
+   },
+   {
+    "from": "them",
+    "header": {
+     "kind": "image"
+    },
+    "text": "Hi Maya, our autumn menu starts today. Come and try the *roast squash plate* first.",
+    "footer": "Reply STOP to opt out",
+    "buttons": [
+     {
+      "type": "url",
+      "text": "See the menu"
+     },
+     {
+      "type": "phone",
+      "text": "Call us"
+     },
+     {
+      "type": "reply",
+      "text": "Book a table"
+     }
+    ],
+    "hold": 1.5
+   },
+   {
+    "do": "reply",
+    "button": "Book a table"
+   },
+   {
+    "from": "them",
+    "text": "Lovely. For how many people?"
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

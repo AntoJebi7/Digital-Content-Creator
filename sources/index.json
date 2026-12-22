@@ -2212,6 +2212,86 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0037",
+   "title": "WhatsApp business messages and Flows",
+   "credit": "Meta",
+   "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components",
+   "type": "Official guide",
+   "version": "read 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Template parts: header, text, footer and buttons, with limits",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/whatsapp-business.md",
+      "skills/app-screens/scripts/whatsapp-limits.mjs"
+     ]
+    },
+    {
+     "item": "Media card and product card carousels",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/whatsapp-business.md",
+      "skills/app-screens/kit/business-chat.js"
+     ]
+    },
+    {
+     "item": "Limited-time offer and coupon codes",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/whatsapp-business.md",
+      "skills/app-screens/kit/business-chat.js"
+     ]
+    },
+    {
+     "item": "Call permission request and its choices",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/whatsapp-business.md",
+      "skills/app-screens/kit/business-chat.js"
+     ]
+    },
+    {
+     "item": "Utility and authentication templates",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/whatsapp-business.md",
+      "skills/app-screens/kit/business-chat.js"
+     ]
+    },
+    {
+     "item": "List, reply button, link and location request messages",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/whatsapp-business.md",
+      "skills/app-screens/kit/business-chat.js"
+     ]
+    },
+    {
+     "item": "Flow components and Flow messages",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/whatsapp-business.md",
+      "skills/app-screens/kit/business-chat.js"
+     ]
+    },
+    {
+     "item": "Meta's example pictures, looked at and not published",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/whatsapp-business.md"
+     ]
+    },
+    {
+     "item": "Close-up picture of the call preference panel and the finished Flow bubble",
+     "status": "unverified",
+     "why_not_used": "Not found in the guides. Drawn from the written rules and marked as not exact"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,96 @@
+{
+ "app": "whatsapp",
+ "headline": "Swipe, look and *choose*",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "me",
+    "text": "Thank you for dinner last night!",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "them",
+    "text": "Thank you for coming, Maya.",
+    "before": true,
+    "time": "9:37"
+   },
+   {
+    "from": "them",
+    "text": "New on the menu this week. Swipe to see all three.",
+    "cards": [
+     {
+      "text": "Roast squash with sage and brown butter.",
+      "look": 0,
+      "buttons": [
+       {
+        "type": "reply",
+        "text": "Save me one"
+       },
+       {
+        "type": "url",
+        "text": "See details"
+       }
+      ]
+     },
+     {
+      "text": "Tomato and white bean stew with toast.",
+      "look": 1,
+      "buttons": [
+       {
+        "type": "reply",
+        "text": "Save me one"
+       },
+       {
+        "type": "url",
+        "text": "See details"
+       }
+      ]
+     },
+     {
+      "text": "Lemon cake with olive oil cream.",
+      "look": 2,
+      "buttons": [
+       {
+        "type": "reply",
+        "text": "Save me one"
+       },
+       {
+        "type": "url",
+        "text": "See details"
+       }
+      ]
+     }
+    ],
+    "hold": 1
+   },
+   {
+    "do": "swipe",
+    "to": 1
+   },
+   {
+    "do": "swipe",
+    "to": 2
+   },
+   {
+    "do": "reply",
+    "button": "Save me one"
+   },
+   {
+    "from": "them",
+    "text": "Done. One lemon cake is saved for you."
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

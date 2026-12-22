@@ -1,0 +1,145 @@
+{
+ "app": "whatsapp",
+ "headline": "A full booking, *inside* the chat",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "me",
+    "text": "Thank you for dinner last night!",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "them",
+    "text": "Thank you for coming, Maya.",
+    "before": true,
+    "time": "9:37"
+   },
+   {
+    "from": "them",
+    "header": {
+     "kind": "image",
+     "look": 4
+    },
+    "text": "Book your table in under a minute.",
+    "footer": "Olive & Rye",
+    "buttons": [
+     {
+      "type": "flow",
+      "text": "Book a table"
+     }
+    ],
+    "hold": 0.6
+   },
+   {
+    "do": "flow",
+    "screens": [
+     {
+      "title": "Book a table",
+      "next": "Continue",
+      "parts": [
+       {
+        "kind": "calendar",
+        "label": "Choose a day",
+        "month": "2027-01",
+        "pick": 15,
+        "full": [
+         4,
+         11,
+         18,
+         25
+        ]
+       },
+       {
+        "kind": "dropdown",
+        "label": "Time",
+        "options": [
+         "6:30 pm",
+         "7:30 pm",
+         "8:15 pm"
+        ],
+        "pick": "7:30 pm"
+       }
+      ]
+     },
+     {
+      "title": "Your details",
+      "next": "Continue",
+      "parts": [
+       {
+        "kind": "text",
+        "label": "Full name",
+        "value": "Maya Hart"
+       },
+       {
+        "kind": "chips",
+        "label": "Anything to know?",
+        "options": [
+         "Vegetarian",
+         "No nuts",
+         "High chair",
+         "Birthday"
+        ],
+        "pick": [
+         "No nuts",
+         "Birthday"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Check and confirm",
+      "next": "Confirm booking",
+      "parts": [
+       {
+        "kind": "heading",
+        "text": "Almost done"
+       },
+       {
+        "kind": "summary",
+        "rows": [
+         [
+          "Day",
+          "Fri 15 Jan"
+         ],
+         [
+          "Time",
+          "7:30 pm"
+         ],
+         [
+          "Name",
+          "Maya Hart"
+         ],
+         [
+          "Notes",
+          "No nuts, birthday"
+         ]
+        ]
+       },
+       {
+        "kind": "optin",
+        "text": "Send me updates about this booking.",
+        "link": "Read more"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "from": "them",
+    "text": "Your table is booked for Friday 15 January at 7:30 pm. See you then, Maya!"
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

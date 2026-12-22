@@ -1,0 +1,78 @@
+{
+ "app": "whatsapp",
+ "headline": "A menu *inside* the chat",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "them",
+    "text": "Thank you for your visit last week, Maya!",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "me",
+    "text": "Hi, can I book a table?"
+   },
+   {
+    "from": "them",
+    "header": "Pick a time",
+    "text": "These tables are free tonight. Which one suits you?",
+    "footer": "Olive & Rye",
+    "buttons": [
+     {
+      "type": "list",
+      "text": "See times"
+     }
+    ],
+    "sections": [
+     {
+      "title": "Early",
+      "rows": [
+       [
+        "6:00 pm",
+        "By the window"
+       ],
+       [
+        "6:30 pm",
+        "Main room"
+       ]
+      ]
+     },
+     {
+      "title": "Late",
+      "rows": [
+       [
+        "8:15 pm",
+        "By the window"
+       ],
+       [
+        "9:00 pm",
+        "Garden table"
+       ]
+      ]
+     }
+    ],
+    "hold": 0.8
+   },
+   {
+    "do": "list",
+    "pick": "8:15 pm"
+   },
+   {
+    "from": "them",
+    "text": "Booked. Table for 2 at 8:15 pm, by the window."
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

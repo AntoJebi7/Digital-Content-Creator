@@ -1,0 +1,63 @@
+{
+ "app": "whatsapp",
+ "headline": "Updates they *want* to get",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "me",
+    "text": "Table for 4 on Friday at 7:30 please",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "them",
+    "text": "One moment, we are checking.",
+    "before": true,
+    "time": "9:37"
+   },
+   {
+    "from": "them",
+    "header": {
+     "kind": "document",
+     "name": "Booking OR-2041.pdf"
+    },
+    "text": "*You are all set.*\n\nYour table for 4 is booked for Friday at 7:30 pm.",
+    "footer": "Olive & Rye",
+    "buttons": [
+     {
+      "type": "url",
+      "text": "Change booking"
+     },
+     {
+      "type": "phone",
+      "text": "Call us"
+     },
+     {
+      "type": "reply",
+      "text": "Cancel booking"
+     }
+    ],
+    "hold": 1.6
+   },
+   {
+    "from": "me",
+    "text": "Can we have a high chair?"
+   },
+   {
+    "from": "them",
+    "text": "Of course. We added a high chair for you."
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

@@ -1,6 +1,6 @@
 ---
 name: app-screens
-description: Builds accurate moving screens of popular apps, websites and desktop apps when the user has no screenshots or recordings. Covers WhatsApp, Instagram, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Microsoft Teams, Airbnb, Google Calendar and Threads, plus a browser window for any website, with reference guides for 200 apps. Use when a video needs a chat, post, email, map, ride, song or any known app on screen, or when the user names an app and gives no pictures of it.
+description: Builds accurate moving screens of popular apps, websites and desktop apps when the user has no screenshots or recordings. Covers WhatsApp with every business template, carousel, offer and Flow, plus Instagram, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Microsoft Teams, Airbnb, Google Calendar and Threads, a browser window for any website, zooming camera moves, with reference guides for 200 apps. Use when a video needs a chat, post, email, map, ride, song or any known app on screen, or when the user names an app and gives no pictures of it.
 ---
 
 # App screens
@@ -29,6 +29,7 @@ A copied screen fails in two ways. It looks slightly wrong, or it behaves wrongl
 |---|---|
 | `--format 9:16` | Any ratio or exact size up to 4 to 1 |
 | `--dark` | The app's dark look: WhatsApp, Telegram, Instagram, Instagram messages, Messenger and ChatGPT. X is dark unless the job says `"dark": false` |
+| `--camera` | Moves in while someone types, follows taps and pulls back at the end. The same as `"camera": "auto"` in the job |
 | `--bare` | Only the screen, to place inside another film |
 | `--stills 1,3` | Pictures at those seconds |
 
@@ -66,6 +67,10 @@ Compared by eye with the store pictures of these versions on 2026-12-22.
 Known differences: text is set in Inter, because the apps' own fonts are not free to share. Icons are from Lucide and close, not identical. Names such as Instagram are typed, not drawn as the logo.
 
 Messages with `"before": true` are already on screen when the film starts. Give your own pictures in `content.photos`: `main` for the post, or a person's name for their face.
+
+## WhatsApp for a business
+
+Templates, buttons, lists, carousels, offers, codes, orders and Flows all run inside `whatsapp`. Read [whatsapp-business.md](references/whatsapp-business.md), then copy one of the 15 `wa-` files in [examples](examples). The script stops if a message breaks a limit that WhatsApp has.
 
 ## An app that is not in the list
 

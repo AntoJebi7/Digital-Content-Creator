@@ -1,0 +1,45 @@
+{
+ "app": "whatsapp",
+ "headline": "Ask *before* you call",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "me",
+    "text": "I am planning a party for 20 people",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "them",
+    "text": "How nice! We would love to help.",
+    "before": true,
+    "time": "9:37"
+   },
+   {
+    "from": "them",
+    "text": "Hi Maya, we would like to plan your party menu with you. Can we call you today?",
+    "call": true,
+    "hold": 1.4
+   },
+   {
+    "do": "call",
+    "pick": "Allow for 7 days"
+   },
+   {
+    "from": "them",
+    "text": "Thank you. We will call you at 4 pm."
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

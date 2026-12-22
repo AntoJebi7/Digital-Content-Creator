@@ -1,0 +1,59 @@
+{
+ "app": "whatsapp",
+ "headline": "Show them *where* to go",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "me",
+    "text": "We are 4 people tonight",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "them",
+    "text": "Perfect, see you soon.",
+    "before": true,
+    "time": "9:37"
+   },
+   {
+    "from": "them",
+    "header": {
+     "kind": "location",
+     "name": "Olive & Rye",
+     "address": "14 Harbor Street"
+    },
+    "text": "Your table is ready in 20 minutes. Parking is behind the building.",
+    "buttons": [
+     {
+      "type": "reply",
+      "text": "On my way"
+     },
+     {
+      "type": "reply",
+      "text": "Running late"
+     }
+    ],
+    "hold": 1.3
+   },
+   {
+    "do": "reply",
+    "button": "On my way"
+   },
+   {
+    "from": "them",
+    "text": "Great. We will keep your table."
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

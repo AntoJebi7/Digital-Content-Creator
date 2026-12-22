@@ -1,0 +1,59 @@
+{
+ "app": "whatsapp",
+ "headline": "Show it in a *short video*",
+ "content": {
+  "name": "Olive & Rye",
+  "lock": false,
+  "time": "9:41",
+  "messages": [
+   {
+    "from": "me",
+    "text": "Thank you for dinner last night!",
+    "before": true,
+    "time": "9:36"
+   },
+   {
+    "from": "them",
+    "text": "Thank you for coming, Maya.",
+    "before": true,
+    "time": "9:37"
+   },
+   {
+    "from": "them",
+    "header": {
+     "kind": "video",
+     "length": "0:18"
+    },
+    "text": "See how we make our Sunday bread, from flour to table.",
+    "footer": "Olive & Rye",
+    "buttons": [
+     {
+      "type": "url",
+      "text": "Order a loaf"
+     },
+     {
+      "type": "reply",
+      "text": "Tell me more"
+     }
+    ],
+    "hold": 2
+   },
+   {
+    "do": "reply",
+    "button": "Tell me more"
+   },
+   {
+    "from": "them",
+    "text": "We bake 40 loaves every Sunday. Order by Friday to get yours."
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}
