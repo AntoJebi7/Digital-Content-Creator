@@ -34,7 +34,8 @@ def main():
     files = [p for p in base.rglob("*") if p.suffix in ext and not SKIP & set(p.relative_to(base).parts)] if base.is_dir() else [base]
     rule = ROOT / "docs" / "brand-and-type.md"
     # lists of every known font; the brand skill refuses to pick the curvy ones (precheck.py: type.curvy)
-    catalogues = {ROOT / "skills" / "brand-identity" / "assets" / "fonts" / "catalog.json"}
+    catalogues = {ROOT / "skills" / "brand-identity" / "assets" / "fonts" / "catalog.json",
+                  ROOT / "skills" / "anti-slop" / "examples" / "early-loaf-ad" / "before.html"}  # bad on purpose
     readable = {ROOT / "README.md", ROOT / "GALLERY.md", ROOT / "styles" / "library.json"}
     for p in files:
         name = p.relative_to(base) if base.is_dir() else p.name

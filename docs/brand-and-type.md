@@ -63,10 +63,12 @@ Remove these unless the brief gives a reason for them.
 | Fake app screens | Real screenshots |
 | Stock voice reading long sentences | A script written to be spoken |
 
+The full list with fixes is in the [anti-slop](../skills/anti-slop/SKILL.md) skill.
+
 Before building, name the first idea that comes to mind. If any other business could use it, choose something from this client's own world instead.
 
 ## 5. Check before showing anyone
-1. Run `python scripts/check-text.py <project folder>`.
+1. Run `python scripts/check-text.py <project folder>`, then `python skills/anti-slop/scripts/check_look.py <project folder or video>`.
 2. Look at the stills next to the client's website. They must look like the same company.
 3. Cover the logo. If you cannot tell who the video is for, it is not finished.
 

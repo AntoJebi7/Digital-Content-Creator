@@ -592,6 +592,29 @@
     "CSS"
    ],
    "prompt": "Build a brand for [business name]. We sell [what] to [whom]. It should feel [three words] and never [two words]. We are compared with [names]. Our website is [link]. Show me three directions with a recommendation. After I choose, make the guidelines and use them in every video."
+  },
+  {
+   "id": "anti-slop",
+   "name": "Anti-Slop Check",
+   "kind": "edit-style",
+   "skill": "anti-slop",
+   "source": "S-0016",
+   "ready": true,
+   "look": "The same advert before and after. A plan that finds something only this business could use, then a checker that reads the code, the captions and the finished video.",
+   "suits": [
+    "any video",
+    "any logo or graphic",
+    "a video that looks AI-made",
+    "final check"
+   ],
+   "not_for": [],
+   "formats": [
+    "9:16",
+    "16:9",
+    "1:1"
+   ],
+   "prompt": "This [video or graphic] looks AI-made. Find every sign of it, tell me what you would change and why, then rebuild it around something only [business name] has. Keep our colours [colours] and font [font].",
+   "credit_note": "Own guide and checker. Studied: unslop by Damir Sokolovsky (CC BY 4.0), antialgorithm by mankidev, unslop-ui by Felipe Basurto, unslop-anything by Erkam Yaman and Hallmark (all MIT)."
   }
  ]
 }

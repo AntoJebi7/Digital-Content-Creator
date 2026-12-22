@@ -33,6 +33,9 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 <tr>
 <td colspan="3"><img src="showcase/brand-system-2.jpg" alt="Brand guidelines pages for a made-up bakery"><br><b>Full Brand System.</b> Logo, fonts and colours built together, with a guidelines PDF.</td>
 </tr>
+<tr>
+<td colspan="3"><img src="showcase/anti-slop-1.jpg" alt="The same bakery advert before and after the anti-slop guide"><br><b>Anti-Slop Check.</b> The same advert before and after.</td>
+</tr>
 </table>
 
 | You want | Styles | Guide |
@@ -45,6 +48,7 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 | A full logo identity, tested and shown in use | Full Logo Identity | [logo design](skills/logo-design/SKILL.md) |
 | Logo, fonts and colours as one brand | Full Brand System | [brand identity](skills/brand-identity/SKILL.md) |
 | Real footage cut clean with captions | Clean Footage Cut | [video use](skills/video-use/SKILL.md) |
+| Work that does not look AI-made | Anti-Slop Check | [anti-slop](skills/anti-slop/SKILL.md) |
 
 ## Install
 

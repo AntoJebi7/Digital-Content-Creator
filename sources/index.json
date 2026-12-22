@@ -1041,6 +1041,234 @@
      "why_not_used": "We made and rendered our own example instead."
     }
    ]
+  },
+  {
+   "id": "S-0016",
+   "title": "unslop",
+   "credit": "Damir Sokolovsky (@heydamir), unslop, CC BY 4.0",
+   "url": "https://github.com/heydamir/unslop",
+   "type": "GitHub repo",
+   "version": "commit 7b01aa9",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Main guide: audit, direction, nine passes",
+     "status": "verified",
+     "used_in": [
+      "skills/anti-slop/SKILL.md"
+     ]
+    },
+    {
+     "item": "Signs of slop",
+     "status": "verified",
+     "used_in": [
+      "skills/anti-slop/references/tells.md",
+      "skills/anti-slop/scripts/check_look.py"
+     ]
+    },
+    {
+     "item": "Visuals that belong to the product",
+     "status": "verified",
+     "used_in": [
+      "skills/anti-slop/references/tells.md"
+     ]
+    },
+    {
+     "item": "Effects: glyphs, halftone, dithering, duotone",
+     "status": "verified",
+     "why_not_used": "Read. Kept for the motion styles still to be built."
+    },
+    {
+     "item": "Story video: a screen fixing itself step by step",
+     "status": "verified",
+     "why_not_used": "Read. Kept as an idea for a before and after video style."
+    },
+    {
+     "item": "Reference pictures",
+     "status": "verified",
+     "why_not_used": "Belong to the author. Linked, not copied."
+    },
+    {
+     "item": "Exact website values (tokens)",
+     "status": "unverified",
+     "why_not_used": "Listed but not read in full. It covers websites or phone apps, not video."
+    },
+    {
+     "item": "Right to left and Chinese, Japanese, Korean rules",
+     "status": "unverified",
+     "why_not_used": "Not read in full yet. Needed when captions in those scripts are added."
+    },
+    {
+     "item": "Snapshot and story scripts",
+     "status": "unverified",
+     "why_not_used": "Listed but not read in full. It covers websites or phone apps, not video."
+    }
+   ]
+  },
+  {
+   "id": "S-0017",
+   "title": "antialgorithm",
+   "credit": "mankidev, antialgorithm (MIT)",
+   "url": "https://github.com/mankidev/antialgorithm",
+   "type": "GitHub repo",
+   "version": "commit c40b602",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Main guide: name the default first",
+     "status": "verified",
+     "used_in": [
+      "skills/anti-slop/SKILL.md"
+     ]
+    },
+    {
+     "item": "Visual guide: marks of one real method",
+     "status": "verified",
+     "used_in": [
+      "skills/anti-slop/references/tells.md"
+     ]
+    },
+    {
+     "item": "Idea seeds and move history (seed, moves, history)",
+     "status": "verified",
+     "why_not_used": "Read. Will feed the style picker."
+    },
+    {
+     "item": "Rough lines and check scripts for SVG",
+     "status": "unverified",
+     "why_not_used": "Function list read. They work on single drawings, not on video."
+    }
+   ]
+  },
+  {
+   "id": "S-0018",
+   "title": "unslop-ui",
+   "credit": "Felipe Basurto, unslop-ui (MIT)",
+   "url": "https://github.com/felipebasurto/unslop-ui",
+   "type": "GitHub repo",
+   "version": "commit b3338b7",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Rules U1 to U25",
+     "status": "verified",
+     "used_in": [
+      "skills/anti-slop/references/tells.md",
+      "skills/anti-slop/scripts/check_look.py"
+     ]
+    },
+    {
+     "item": "Writing rules",
+     "status": "verified",
+     "used_in": [
+      "skills/anti-slop/references/tells.md"
+     ]
+    },
+    {
+     "item": "Surface rules: gradients, weight, movement, edges",
+     "status": "verified",
+     "used_in": [
+      "skills/anti-slop/references/tells.md",
+      "skills/anti-slop/scripts/check_look.py"
+     ]
+    },
+    {
+     "item": "Taste file: the owner decides what stays",
+     "status": "verified",
+     "used_in": [
+      "skills/anti-slop/scripts/check_look.py"
+     ]
+    },
+    {
+     "item": "Before and after examples",
+     "status": "unverified",
+     "why_not_used": "Listed but not read in full. It covers websites or phone apps, not video."
+    }
+   ]
+  },
+  {
+   "id": "S-0019",
+   "title": "unslop-anything",
+   "credit": "Erkam Yaman, unslop-anything (MIT)",
+   "url": "https://github.com/erkamyaman/unslop-anything",
+   "type": "GitHub repo",
+   "version": "commit 59542e4",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Tells, with the old and the new default",
+     "status": "verified",
+     "used_in": [
+      "skills/anti-slop/references/tells.md",
+      "skills/anti-slop/scripts/check_look.py"
+     ]
+    },
+    {
+     "item": "Treatment: how much to change and waivers",
+     "status": "verified",
+     "used_in": [
+      "skills/anti-slop/SKILL.md",
+      "skills/anti-slop/scripts/check_look.py"
+     ]
+    },
+    {
+     "item": "Detector, page probe and recorder scripts",
+     "status": "unverified",
+     "why_not_used": "Not read in full. They read app and website code. Ours reads video as well."
+    },
+    {
+     "item": "iOS, Android, web, stack, chart and report guides",
+     "status": "unverified",
+     "why_not_used": "Listed but not read in full. It covers websites or phone apps, not video."
+    }
+   ]
+  },
+  {
+   "id": "S-0020",
+   "title": "Hallmark",
+   "credit": "Hallmark contributors, Hallmark (MIT)",
+   "url": "https://github.com/Nutlope/hallmark",
+   "type": "GitHub repo",
+   "version": "commit 04977e1",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Main guide: the floor, material first, swap test",
+     "status": "verified",
+     "used_in": [
+      "skills/anti-slop/SKILL.md"
+     ]
+    },
+    {
+     "item": "Gates: must fix, may keep with a reason",
+     "status": "verified",
+     "used_in": [
+      "skills/anti-slop/SKILL.md",
+      "skills/anti-slop/references/tells.md",
+      "skills/anti-slop/scripts/check_look.py"
+     ]
+    },
+    {
+     "item": "Page layouts, themes, navigation and responsive guides",
+     "status": "unverified",
+     "why_not_used": "Listed but not read in full. It covers websites or phone apps, not video."
+    },
+    {
+     "item": "Texture, imagery, fonts and small-movement guides",
+     "status": "unverified",
+     "why_not_used": "Not read in full yet. To be read with the motion and type sources."
+    },
+    {
+     "item": "Lint and capture scripts",
+     "status": "unverified",
+     "why_not_used": "Not read in full. They check web pages in a browser."
+    }
+   ]
   }
  ]
 }

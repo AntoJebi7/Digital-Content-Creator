@@ -19,6 +19,20 @@ Edit the clips in [folder] into a [length] video for [platform]. Remove pauses, 
 
 **Credit:** [Browser Use, video-use (MIT)](https://github.com/browser-use/video-use) (S-0009)
 
+### Anti-Slop Check
+
+<img src="showcase/anti-slop-1.jpg" width="48%" alt="Anti-Slop Check preview 1"> <img src="showcase/anti-slop-2.jpg" width="48%" alt="Anti-Slop Check preview 2">
+
+The same advert before and after. A plan that finds something only this business could use, then a checker that reads the code, the captions and the finished video.
+
+**Good for:** any video, any logo or graphic, a video that looks AI-made, final check. **Sizes:** 9:16, 16:9, 1:1.
+
+```text
+This [video or graphic] looks AI-made. Find every sign of it, tell me what you would change and why, then rebuild it around something only [business name] has. Keep our colours [colours] and font [font].
+```
+
+**Credit:** [Damir Sokolovsky (@heydamir), unslop, CC BY 4.0](https://github.com/heydamir/unslop) (S-0016). Own guide and checker. Studied: unslop by Damir Sokolovsky (CC BY 4.0), antialgorithm by mankidev, unslop-ui by Felipe Basurto, unslop-anything by Erkam Yaman and Hallmark (all MIT).
+
 ## Animated explainers
 
 ### Cosmo Pop

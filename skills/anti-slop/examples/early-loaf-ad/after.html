@@ -1,0 +1,46 @@
+<!doctype html><meta charset="utf-8"><title>Early Loaf, 8.5 seconds</title>
+<style>
+@font-face{font-family:Familjen;font-weight:400;src:url(fonts/familjen-grotesk-latin-400-normal.woff2)}
+@font-face{font-family:Familjen;font-weight:700;src:url(fonts/familjen-grotesk-latin-700-normal.woff2)}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Familjen}
+.layer{position:absolute;inset:0;background:var(--ground);color:var(--ink)}
+#night{--ground:#0f4c43;--ink:#fff;--loaf:#fff}
+#day{--ground:#ffc53d;--ink:#12312b;--loaf:#0f4c43}
+.time{position:absolute;left:84px;top:270px;font:700 330px/1 Familjen;letter-spacing:-12px;font-variant-numeric:tabular-nums}
+.line{position:absolute;left:90px;top:620px;width:900px;font:700 82px/1.08 Familjen;letter-spacing:-1px}
+svg{position:absolute;inset:0}
+.name{position:absolute;left:84px;top:290px;font:700 192px/1 Familjen;letter-spacing:-5px;white-space:nowrap}
+.promise{position:absolute;left:90px;top:520px;font:700 82px/1.08 Familjen;letter-spacing:-1px}
+.how{position:absolute;left:90px;top:626px;font:400 62px/1.2 Familjen}
+</style>
+<div id="night" class="layer"></div><div id="day" class="layer"></div>
+<script>
+// One idea: the loaf is a clock. Its missing slice is the hour hand and the day rises behind it until seven.
+const DURATION = 8.5, SEVEN = 3.6;
+const html = `<div class="time"></div><div class="line a">The dough has been resting since three.</div><div class="line b">The first loaves leave the oven at seven.</div>
+<svg viewBox="0 0 1080 1920"><path fill="var(--loaf)"/></svg><div class="name">Early Loaf</div><div class="promise">Bread by seven</div><div class="how">Order for tomorrow</div>`;
+const layers = [night, day].map(l => { l.innerHTML = html; return q => l.querySelector(q); });
+const clamp = x => Math.max(0, Math.min(1, x)), at = (t, a, b) => clamp((t - a) / (b - a));
+const out = x => 1 - (1 - x) ** 4, both = x => x < .5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2, mix = (a, b, k) => a + (b - a) * k;
+function loaf(cx, cy, r, deg) {            // a disc with a 34 degree slice missing at the given clock angle
+  const p = d => [cx + r * Math.sin(d * Math.PI / 180), cy - r * Math.cos(d * Math.PI / 180)].join(' ');
+  const c = d => [cx + r * .12 * Math.sin(d * Math.PI / 180), cy - r * .12 * Math.cos(d * Math.PI / 180)].join(' ');
+  return `M${c(deg)}L${p(deg + 17)}A${r} ${r} 0 1 1 ${p(deg - 17)}Z`;
+}
+function renderFrame(t) {
+  const h = 5 + 2 * both(at(t, .7, SEVEN)), m = Math.round(h * 60 / 5) * 5, end = both(at(t, 5.6, 6.35));
+  const horizon = mix(1920, 0, both(at(t, .9, SEVEN + .05)));
+  day.style.clipPath = `inset(${horizon}px 0 0 0)`;
+  const say = (el, i, o) => { el.style.opacity = i * (1 - o); el.style.transform = `translateY(${(1 - out(i)) * 26}px)`; };
+  for (const q of layers) {
+    q('.time').textContent = `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`;
+    q('.time').style.opacity = 1 - at(t, 5.5, 5.75);
+    say(q('.a'), 1, at(t, 2.9, 3.1)); say(q('.b'), at(t, SEVEN, SEVEN + .35), at(t, 5.5, 5.75));
+    q('path').setAttribute('d', loaf(540, mix(1240, 1270, end), mix(370, 450, end), h * 30));
+    q('.name').style.clipPath = `inset(-20px ${100 - 102 * out(at(t, 6.0, 6.6))}% -40px -10px)`;
+    say(q('.promise'), at(t, 6.5, 6.85), 0); say(q('.how'), at(t, 6.75, 7.1), 0);
+  }
+}
+renderFrame(0);
+</script>
