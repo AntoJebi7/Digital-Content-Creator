@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="123 styles: 7 promo videos, 1 brand packs, 2 full video edits, 1 screen recording, 8 screenshot designs, 10 animated explainers, 4 logo intros, 8 logo concepts, 30 posters, 12 matching social sets, 40 holiday posters. 11 categories, 12 skills, 12 business types, 44 moving previews, 24 credited sources"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="127 styles: 11 promo videos, 1 brand packs, 2 full video edits, 1 screen recording, 8 screenshot designs, 10 animated explainers, 4 logo intros, 8 logo concepts, 30 posters, 12 matching social sets, 40 holiday posters. 11 categories, 12 skills, 12 business types, 48 moving previews, 24 credited sources"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -26,6 +26,11 @@ Every preview below was made by this repo from its own sample apps. No After Eff
 <td width="33%"><img src="showcase/promo-flow-live.webp" alt="One Shape promo"><br><b>One Shape.</b> Typed words become the answer.</td>
 <td width="33%"><img src="showcase/promo-board-live.webp" alt="White Board promo"><br><b>White Board.</b> The camera follows the work.</td>
 <td width="33%"><img src="showcase/promo-chat-live.webp" alt="White Chat promo"><br><b>White Chat.</b> A conversation becomes a result.</td>
+</tr>
+<tr>
+<td width="33%"><img src="showcase/promo-angle-live.webp" alt="Tilted Screen promo"><br><b>Tilted Screen.</b> A real recording, turned in space.</td>
+<td width="33%"><img src="showcase/promo-window-live.webp" alt="Clean Window promo"><br><b>Clean Window.</b> A real recording, step by step.</td>
+<td width="33%"><img src="showcase/promo-dive-live.webp" alt="Through the Title promo"><br><b>Through the Title.</b> Into the app through the letters.</td>
 </tr>
 </table>
 
@@ -103,7 +108,7 @@ Five more are in the [gallery](GALLERY.md#screenshots-presented).
 
 | You want | Styles | Guide |
 |---|---|---|
-| Product promo from recordings, screenshots or a link | White Keynote, White Tiles, White Board, White Chat, One Shape, White Laptop | [promo video](skills/promo-video/SKILL.md) |
+| Product promo from recordings, screenshots or a link | White Keynote, White Tiles, White Board, White Chat, One Shape, White Laptop, Clean Window, Tilted Screen, Big Words, Through the Title | [promo video](skills/promo-video/SKILL.md) |
 | Animated explainer | Cosmo Pop, Sketchbook Bloom, Lantern Shadows | [explainer](skills/video-studio/references/explainer.md) |
 | Short explainer or story, tall or wide | Cut Paper, Ink Crosshatch, Riso Print, Pencil Sketchbook, Math Board, Pixel Game, Isometric Line | [animate](skills/animate/SKILL.md) |
 | Promo with footage, voice and captions | Brightline | [promo video](skills/video-studio/references/promo-video.md) |

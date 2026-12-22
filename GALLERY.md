@@ -169,6 +169,92 @@ logo and [link]. Size [ratio].
 </details>
 
 </td>
+<td width="33%" valign="top">
+
+<a href="showcase/promo-window-live.webp"><img src="showcase/promo-window-live.webp" width="100%" alt="Clean Window"></a>
+
+**Clean Window**<br>A real recording in a clean frame, the camera gliding to each action.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Record [task] in [website or app],
+then edit it in the Clean Window
+look on white. Move to each click
+before it happens and add one short
+line under each step. Size [ratio].
+```
+
+<b>Good for:</b> apps, websites, software, tutorials, help pages.<br><b>Sizes:</b> any size, 16:9, 9:16, 1:1.<br><b>Credit:</b> <a href="https://github.com/topics/claude-skills">Makers named in each item</a> (S-0028). Our own editor and sample app.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/promo-angle-live.webp"><img src="showcase/promo-angle-live.webp" width="100%" alt="Tilted Screen"></a>
+
+**Tilted Screen**<br>A real recording lies tilted in space, turns slowly and softens at the far edge.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Record [task] in [website or app],
+then edit it in the Tilted Screen
+look on white. Turn slowly, go close
+on each action and keep the words
+easy to read. Size [ratio].
+```
+
+<b>Good for:</b> apps, websites, software, launches.<br><b>Sizes:</b> any size, 16:9, 9:16, 1:1.<br><b>Credit:</b> <a href="https://github.com/topics/claude-skills">Makers named in each item</a> (S-0028). Our own editor and sample app.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/promo-dive-live.webp"><img src="showcase/promo-dive-live.webp" width="100%" alt="Through the Title"></a>
+
+**Through the Title**<br>The recording is seen inside the letters of the title, then the camera flies through them.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Open with the title [title] and show
+my recording inside its letters,
+then fly through into the app and
+show [task]. White background. Size
+[ratio].
+```
+
+<b>Good for:</b> apps, websites, software, openings, teasers.<br><b>Sizes:</b> any size, 16:9, 9:16, 1:1.<br><b>Credit:</b> <a href="https://github.com/topics/claude-skills">Makers named in each item</a> (S-0028). Our own editor and sample app.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/promo-split-live.webp"><img src="showcase/promo-split-live.webp" width="100%" alt="Big Words"></a>
+
+**Big Words**<br>Very large words on one side, the recording running off the other. Shown here in a brand colour.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Edit my recording in the Big Words
+look with [brand colour] as the
+ground. One benefit per shot in five
+words or fewer: [benefits]. Size
+[ratio].
+```
+
+<b>Good for:</b> apps, websites, software, ads, sound-off feeds.<br><b>Sizes:</b> any size, 16:9, 9:16, 1:1.<br><b>Credit:</b> <a href="https://github.com/topics/claude-skills">Makers named in each item</a> (S-0028). Our own editor and sample app.
+
+</details>
+
+</td>
 </tr>
 </table>
 
