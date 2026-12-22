@@ -304,3 +304,17 @@ Design a logo concept for [brand] in the Hidden Shape style, hiding a [shape] in
 ```
 
 **Credit:** AntoJebi7, video-studio (S-0001)
+
+### Full Logo Identity
+
+<img src="showcase/logo-identity-1.jpg" width="48%" alt="Full Logo Identity preview 1"> <img src="showcase/logo-identity-2.jpg" width="48%" alt="Full Logo Identity preview 2">
+
+Three black-and-white ideas tested down to 16 pixels, then the chosen one on packaging, signs, an app icon, a website and cards.
+
+**Good for:** new brand, rebrand, startup, shop, service, app. **Sizes:** SVG, PNG, HTML.
+
+```text
+Design a logo for [business name], which sells [what] to [whom]. It should feel [three words]. Our rivals are [names]. Show me three different ideas in black first with a recommendation. After I choose, make the full kit with colours, app icon and a one-page guide.
+```
+
+**Credit:** [kaankiziltug, logo-design-skill (MIT)](https://github.com/kaankiziltug/logo-design-skill) (S-0014)

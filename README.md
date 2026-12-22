@@ -24,6 +24,9 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 <td align="center"><img src="showcase/riso-print-1.jpg" width="60%" alt="Riso Print explainer"><br><b>Riso Print.</b> Three-ink print look.</td>
 <td align="center"><img src="showcase/math-board-2.jpg" width="60%" alt="Math Board explainer"><br><b>Math Board.</b> Formulas that move.</td>
 </tr>
+<tr>
+<td colspan="3"><img src="showcase/logo-identity-2.jpg" alt="Logo shown on packaging, a sign, an app icon, a website, a shirt and cards"><br><b>Full Logo Identity.</b> From three ideas to a logo shown in use.</td>
+</tr>
 </table>
 
 | You want | Styles | Guide |
@@ -33,6 +36,7 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 | Promo with footage, voice and captions | Brightline | [promo video](skills/video-studio/references/promo-video.md) |
 | Logo intro with sound | Draftline, Neon Pulse, Pop Burst, Gold Reveal | [logo intro](skills/video-studio/references/logo-intro.md) |
 | Logo ideas | Fineline, Solid Geometry, Letter Mark, Crest, Pure Type, Hidden Shape | [logo concepts](skills/video-studio/references/logo-concepts.md) |
+| A full logo identity, tested and shown in use | Full Logo Identity | [logo design](skills/logo-design/SKILL.md) |
 
 ## Install
 

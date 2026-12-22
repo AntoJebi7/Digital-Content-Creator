@@ -422,6 +422,229 @@
      "why_not_used": "This repo has its own plugin files."
     }
    ]
+  },
+  {
+   "id": "S-0014",
+   "title": "logo-design-skill",
+   "credit": "kaankiziltug, logo-design-skill (MIT)",
+   "url": "https://github.com/kaankiziltug/logo-design-skill",
+   "type": "GitHub repo",
+   "version": "commit 9e92d67",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Main guide: brief to finished files",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/SKILL.md"
+     ]
+    },
+    {
+     "item": "Guide: color",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/color.md"
+     ]
+    },
+    {
+     "item": "Guide: critique",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/critique.md"
+     ]
+    },
+    {
+     "item": "Guide: discovery brief",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/discovery-brief.md"
+     ]
+    },
+    {
+     "item": "Guide: identity system",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/identity-system.md"
+     ]
+    },
+    {
+     "item": "Guide: library guide",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/library-guide.md"
+     ]
+    },
+    {
+     "item": "Guide: mark types",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/mark-types.md"
+     ]
+    },
+    {
+     "item": "Guide: presentation delivery",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/presentation-delivery.md"
+     ]
+    },
+    {
+     "item": "Guide: principles",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/principles.md"
+     ]
+    },
+    {
+     "item": "Guide: process",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/process.md"
+     ]
+    },
+    {
+     "item": "Guide: redesign",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/redesign.md"
+     ]
+    },
+    {
+     "item": "Guide: svg construction",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/svg-construction.md"
+     ]
+    },
+    {
+     "item": "Guide: testing checklist",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/testing-checklist.md"
+     ]
+    },
+    {
+     "item": "Guide: typography",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/typography.md"
+     ]
+    },
+    {
+     "item": "Guide: visual techniques",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/references/visual-techniques.md"
+     ]
+    },
+    {
+     "item": "Tool: build_catalog.py",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/scripts/build_catalog.py"
+     ]
+    },
+    {
+     "item": "Tool: concept_sheet.py",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/scripts/concept_sheet.py"
+     ]
+    },
+    {
+     "item": "Tool: export_variants.py",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/scripts/export_variants.py"
+     ]
+    },
+    {
+     "item": "Tool: presentation_board.py",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/scripts/presentation_board.py"
+     ]
+    },
+    {
+     "item": "Tool: preview_sheet.py",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/scripts/preview_sheet.py"
+     ]
+    },
+    {
+     "item": "Tool: render_png.py",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/scripts/render_png.py"
+     ]
+    },
+    {
+     "item": "Tool: search_library.py",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/scripts/search_library.py"
+     ]
+    },
+    {
+     "item": "Tool: svg_audit.py",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/scripts/svg_audit.py"
+     ]
+    },
+    {
+     "item": "Tool: svglib.py",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/scripts/svglib.py"
+     ]
+    },
+    {
+     "item": "Template: brand guidelines",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/templates/brand-guidelines-template.md"
+     ]
+    },
+    {
+     "item": "Template: client presentation",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/templates/presentation-spec.example.json"
+     ]
+    },
+    {
+     "item": "Catalog of 1,400+ logos by type and industry",
+     "status": "verified",
+     "used_in": [
+      "skills/logo-design/assets/library/catalog.json",
+      "skills/logo-design/assets/library/classifications.json",
+      "skills/logo-design/assets/library/stats.json"
+     ]
+    },
+    {
+     "item": "1,432 company logo files",
+     "status": "verified",
+     "why_not_used": "Other companies' trademarks, not covered by the licence. scripts/get_library.py copies them to your own computer."
+    },
+    {
+     "item": "README example pictures",
+     "status": "verified",
+     "why_not_used": "We made and rendered our own example instead."
+    },
+    {
+     "item": "Website and release zip files",
+     "status": "unverified",
+     "why_not_used": "Not opened. The repo itself was read."
+    },
+    {
+     "item": "Tests and packaging tools",
+     "status": "verified",
+     "why_not_used": "Only needed to maintain the original repo."
+    }
+   ]
   }
  ]
 }

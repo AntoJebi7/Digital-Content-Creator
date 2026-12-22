@@ -519,6 +519,30 @@
     "16:9"
    ],
    "prompt": "Show how [product] works in 20 seconds in the Isometric Line style. Draw the real parts, open them layer by layer and mark the one part that matters in [brand colour]."
+  },
+  {
+   "id": "logo-identity",
+   "name": "Full Logo Identity",
+   "kind": "logo-concept",
+   "skill": "logo-design",
+   "source": "S-0014",
+   "ready": true,
+   "look": "Three black-and-white ideas tested down to 16 pixels, then the chosen one on packaging, signs, an app icon, a website and cards.",
+   "suits": [
+    "new brand",
+    "rebrand",
+    "startup",
+    "shop",
+    "service",
+    "app"
+   ],
+   "not_for": [],
+   "formats": [
+    "SVG",
+    "PNG",
+    "HTML"
+   ],
+   "prompt": "Design a logo for [business name], which sells [what] to [whom]. It should feel [three words]. Our rivals are [names]. Show me three different ideas in black first with a recommendation. After I choose, make the full kit with colours, app icon and a one-page guide."
   }
  ]
 }

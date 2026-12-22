@@ -13,3 +13,6 @@ sources/private/
 # Working files and renders
 work/
 dist/
+
+# Other companies' logos: study copies only
+skills/logo-design/assets/library/svg/
