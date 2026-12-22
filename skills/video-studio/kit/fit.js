@@ -3,7 +3,7 @@
 // Put data-fit="off" on something that is cut or layered on purpose. data-fit="screen" marks an app screen, where lists may scroll out.
 // Parts of a tall video that an app covers with its own buttons and text, as shares of the frame: top, right, bottom, left.
 // `low` is a wider button column on the right that starts lower down. Sources are in references/safe-areas.md.
-window.SAFE = { reels: { t: .14, r: .06, b: .35, l: .06 }, stories: { t: .14, r: .06, b: .2, l: .06 }, shorts: { t: .15, r: .178, b: .35, l: .045 }, tiktok: { t: .125, r: .111, b: .344, l: .111, low: [.4375, .278] }, all: { t: .15, r: .178, b: .35, l: .111, low: [.4375, .278] } };
+window.SAFE = { reels: { t: .14, r: .06, b: .35, l: .06 }, stories: { t: .14, r: .06, b: .2, l: .06 }, shorts: { t: .15, r: .178, b: .35, l: .045 }, tiktok: { t: .125, r: .111, b: .344, l: .111, low: [.4375, .278] }, feeds: { t: .15, r: .178, b: .35, l: .06 }, all: { t: .15, r: .178, b: .35, l: .111, low: [.4375, .278] } };
 window.FIT = (W, H, { seams = [], margin = .026, where = '', corner = false } = {}) => {
   const Z = window.SAFE[where];
   const out = [], short = Math.min(W, H), add = (kind, what, r) => out.push({ kind, what: String(what).replace(/\s+/g, ' ').trim().slice(0, 60), x: Math.round(r.l), y: Math.round(r.t) });

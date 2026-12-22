@@ -29,7 +29,12 @@ Ask whether the product runs on iPhone, Android, tablet, Windows, Mac or the web
 When the user gives a website, social page, business name or files, run [brand-from-link](skills/brand-from-link/SKILL.md) first. Use the real logo, colours, fonts and facts it finds. It works without Firecrawl or Apify.
 
 ## Making a video
-1. Settle length, size, voice and style before building. Ask once, not in pieces.
+1. Settle these before building. Ask once, in one short message, and skip whatever the user already said:
+   - **Captions:** with or without words on screen that follow the speech? If with, which style and language?
+   - **Where it will be shown:** Reels, Stories, Shorts, TikTok, YouTube, a website or an advert. This sets the size and safe area.
+   - **Length, voice and style.**
+   - **Post text:** for social media, do they also want the text and hashtags to post with it?
+   If they do not answer the caption question, make spoken videos with captions, because many people watch without sound, and say they can be left out. Always keep a version without captions so changing this is quick.
 2. Render still frames first and look at them. Render the full video only when the stills are right.
 3. After the render, check it: picture size, length, sound present, no blank or broken frames and a clean fit check.
 4. Long renders are saved in parts, so a stopped render continues where it left off.

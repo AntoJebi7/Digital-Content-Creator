@@ -96,7 +96,7 @@ async function stills() {
 
 // Looks at a moment twice, a blink apart, and keeps only what stands still. Things on their way in or out are not mistakes.
 async function fit(page, times) {
-  const tall = SIZE.w / SIZE.h < .6, where = flag('for', tall ? 'all' : 'none'); if (!['none', 'reels', 'stories', 'shorts', 'tiktok', 'all'].includes(where)) { console.error('--for is reels, stories, shorts, tiktok, all or none'); process.exit(2); }
+  const tall = SIZE.w / SIZE.h < .6, where = flag('for', tall ? 'all' : 'none'); if (!['none', 'reels', 'stories', 'shorts', 'tiktok', 'feeds', 'all'].includes(where)) { console.error('--for is reels, stories, shorts, tiktok, feeds, all or none'); process.exit(2); }
   await page.addScriptTag({ path: path.join(path.dirname(fileURLToPath(import.meta.url)), 'fit.js') });
   const found = await page.evaluate(([times, s, where]) => { const all = new Map(), at = (t) => { window.seek(t); return window.FIT(s.w, s.h, { where }); }, key = (q) => q.kind + '|' + q.what; for (const t of times) { const b = new Map(at(t + .12).map((q) => [key(q), q])); for (const q of at(t)) { const p = b.get(key(q)); if (p && Math.abs(p.x - q.x) < 2 && Math.abs(p.y - q.y) < 2) { const k = q.kind + '|' + q.what.slice(0, 12); if (all.has(k)) all.get(k).n++; else all.set(k, { ...q, t, n: 1 }); } } } return [...all.values()]; }, [times, SIZE, where]);
   if (!found.length) console.log(`fit ok: nothing cut off, nothing overlapping${where === 'none' ? '' : `, clear of the app buttons (${where})`}`); else { console.log(`FIT: ${found.length} to fix. Mark a wanted one with data-fit="off"`); found.slice(0, 25).forEach((q) => console.log(`  ${q.t.toFixed(1)} s  ${q.kind}: "${q.what}" at ${q.x},${q.y}`)); }

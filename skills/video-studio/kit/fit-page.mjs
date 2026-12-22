@@ -8,7 +8,7 @@
 import { execSync } from 'node:child_process'; import { createRequire } from 'node:module';
 import path from 'node:path'; import { pathToFileURL, fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url)), a = process.argv.slice(2), opt = (n) => { const i = a.indexOf('--' + n); return i < 0 ? null : a[i + 1]; }, m = /^(\d+)x(\d+)$/.exec(a[1] || '');
-const where = opt('for') || ''; if (!a[0] || !m || (where && !['reels', 'stories', 'shorts', 'tiktok', 'all'].includes(where))) { console.error('usage: node fit-page.mjs design.html 1080x1350 [--slides 4] [--for reels|stories|shorts|tiktok|all] [--thumb]'); process.exit(2); }
+const where = opt('for') || ''; if (!a[0] || !m || (where && !['reels', 'stories', 'shorts', 'tiktok', 'feeds', 'all'].includes(where))) { console.error('usage: node fit-page.mjs design.html 1080x1350 [--slides 4] [--for reels|stories|shorts|tiktok|all] [--thumb]'); process.exit(2); }
 const roots = [process.cwd(), here]; try { const g = execSync('npm root -g', { encoding: 'utf8' }).trim(); roots.push(g, path.join(g, '@playwright', 'cli', 'node_modules')); } catch {}
 let pw; for (const n of ['playwright', 'playwright-core']) for (const r of roots) if (!pw) try { pw = createRequire(path.join(r, 'x.js'))(n); } catch {}
 if (!pw) { console.error('Playwright not found. Install it:  npm i -g playwright'); process.exit(3); }

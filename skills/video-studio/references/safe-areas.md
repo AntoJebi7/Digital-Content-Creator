@@ -34,7 +34,7 @@ Something cut on purpose, such as a giant word running off the page, gets `data-
 | TikTok | 240 | 660 | 120 | 120, and 300 from 840 down | TikTok's in-feed template, as measured by [Novoads](https://novoads.ai/en/blog/tiktok-safe-zone) |
 | **All four** | 288 | 672 | 120 | 192, and 300 from 840 down | The strictest of the above |
 
-Checked on December 22, 2026. The numbers are for adverts, which cover the most. Ordinary posts are covered less, so these are safe for both. A longer caption covers more on TikTok. Tall videos are checked against all four unless `--for` names one.
+Checked on December 22, 2026. The numbers are for adverts, which cover the most. Ordinary posts are covered less, so these are safe for both. A longer caption covers more on TikTok. Tall videos are checked against all four unless `--for` names one. `feeds` means Reels, Stories and Shorts together. The white promo films use `feeds` and lay the whole film out inside it, because TikTok's button column would make everything smaller. For TikTok render once more with `--for tiktok`.
 
 Only words, logos, prices, buttons and faces must stay inside. Backgrounds and the lower part of a phone may run under the buttons.
 

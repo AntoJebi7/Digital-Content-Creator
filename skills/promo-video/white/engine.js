@@ -1,6 +1,8 @@
 // White studio engine. Every frame is worked out from the time alone, so any frame can be drawn in any order.
-const W = JOB.size[0], H = JOB.size[1], U = Math.min(W, H) / 1080, WIDE = W / H > 1.2, TALL = H / W > 1.2, B = JOB.brand;
-const stage = document.getElementById('stage'), cues = [];
+// In tall videos the film is laid out inside the part no app covers. BX and BY are where that part starts. LOW is how far the frame goes on below it.
+const [BX, BY, W, H] = JOB.box || [0, 0, ...JOB.size], LOW = JOB.size[1] - BY - H, U = Math.min(W, H) / 1080, SNUG = H / U < 1700, WIDE = W / H > 1.2, TALL = H / W > 1.15, B = JOB.brand;
+const stage = document.createElement('div'), cues = [];
+stage.style.cssText = `position:absolute;left:${BX}px;top:${BY}px;width:${W}px;height:${H}px`; document.getElementById('stage').appendChild(stage);
 const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), mix = (a, b, k) => a + (b - a) * k, seg = (t, a, b) => cl((t - a) / (b - a));
 // A spring from 0 to 1. `d` is how long it feels, `b` is bounce from 0 to 0.4.
 function spr(t, d = .6, b = 0) {
@@ -32,7 +34,7 @@ function logo(size, parent = stage) {
   return e;
 }
 const tick = (s, c) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M5 12.8l4.6 4.6L19.5 7"/></svg>`;
-function pointer(name, color) { const e = el('transform-origin:0 0;filter:drop-shadow(0 4px 8px rgba(20,20,40,.22))', stage, `<svg width="${46 * U}" height="${46 * U}" viewBox="0 0 24 24"><path d="M3 2.5l17.2 8.3-7.4 2.2-3.2 7.2z" fill="${color}" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>${name ? `<span style="position:absolute;left:${34 * U}px;top:${40 * U}px;background:${color};color:#fff;font-weight:600;font-size:${22 * U}px;padding:${7 * U}px ${14 * U}px;border-radius:${8 * U}px;white-space:nowrap">${esc(name)}</span>` : ''}`); e.style.zIndex = 90; return (x, y, a = 1, down = 0) => { e.style.opacity = a; e.style.transform = `translate(${x}px,${y}px) scale(${1 - .14 * down})`; }; }
+function pointer(name, color) { const e = el('transform-origin:0 0;filter:drop-shadow(0 4px 8px rgba(20,20,40,.22))', stage, `<svg width="${46 * U}" height="${46 * U}" viewBox="0 0 24 24"><path d="M3 2.5l17.2 8.3-7.4 2.2-3.2 7.2z" fill="${color}" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>${name ? `<span style="position:absolute;left:${34 * U}px;top:${40 * U}px;background:${color};color:#fff;font-weight:600;font-size:${22 * U}px;padding:${7 * U}px ${14 * U}px;border-radius:${8 * U}px;white-space:nowrap">${esc(name)}</span>` : ''}`); e.style.zIndex = 90; e.dataset.fit = 'off'; return (x, y, a = 1, down = 0) => { e.style.opacity = a; e.style.transform = `translate(${x}px,${y}px) scale(${1 - .14 * down})`; }; }
 // Part of a real screenshot, shown at any size.
 function piece(i, box, w, parent = stage, extra = '') { const s = JOB.screens[i], b = box || [0, 0, s.w, s.h], k = w / b[2]; return el(`${CARD}overflow:hidden;width:${w}px;height:${b[3] * k}px;${extra}`, parent, `<img src="${s.src}" style="position:absolute;width:${s.w * k}px;left:${-b[0] * k}px;top:${-b[1] * k}px;max-width:none">`); }
 const hit = (t, name, o) => cues.push([t, name, o || {}]);
