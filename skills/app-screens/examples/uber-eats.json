@@ -1,0 +1,19 @@
+{
+  "app": "uber-eats",
+  "headline": "Lunch, *on the move*",
+  "content": {
+    "arrives": "12:15 - 12:30 PM",
+    "courier": {
+      "name": "Elio",
+      "plate": "7KLR042",
+      "car": "White hatchback"
+    }
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

@@ -1,0 +1,64 @@
+{
+  "app": "gmail-web",
+  "headline": "Answered *before lunch*",
+  "content": {
+    "me": "Mira Holt",
+    "open": 0,
+    "reply": "Hi Nora, the long table is yours on Friday at seven. I will send the menu today.",
+    "mails": [
+      {
+        "name": "Nora Finch",
+        "subject": "Table for Friday",
+        "text": "Hello, we are twelve people and would love",
+        "body": "Hello,\n\nWe are twelve people and would love the long table on Friday evening. Two of us do not eat meat.\n\nIs that possible?\n\nNora",
+        "time": "9:41 AM",
+        "unread": true
+      },
+      {
+        "name": "Fennel Home",
+        "subject": "Your lamps are on the way",
+        "text": "Delivery is planned for Thursday",
+        "time": "9:12 AM",
+        "unread": true
+      },
+      {
+        "name": "Tomas Vale",
+        "subject": "Spring menu, second draft",
+        "text": "I moved the soup to the top",
+        "time": "8:55 AM"
+      },
+      {
+        "name": "Juno Kim",
+        "subject": "Flowers",
+        "text": "They arrive at four on Friday",
+        "time": "8:30 AM"
+      },
+      {
+        "name": "Elio Park",
+        "subject": "Photos from Saturday",
+        "text": "The best ones are in the folder",
+        "time": "Dec 21"
+      },
+      {
+        "name": "Port Alder Market",
+        "subject": "Your stall in January",
+        "text": "Please choose a place on the map",
+        "time": "Dec 20"
+      },
+      {
+        "name": "Marlow Street",
+        "subject": "Thank you",
+        "text": "We loved the evening",
+        "time": "Dec 19"
+      }
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false,
+  "camera": "auto"
+}

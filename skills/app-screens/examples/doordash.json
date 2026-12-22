@@ -1,0 +1,34 @@
+{
+  "app": "doordash",
+  "headline": "Two taps *to dinner*",
+  "content": {
+    "shop": "Olive & Rye",
+    "menu": [
+      {
+        "name": "Tomato soup",
+        "about": "Roasted tomatoes, basil and soft egg",
+        "price": 9.5,
+        "pic": "soup"
+      },
+      {
+        "name": "Sunday loaf",
+        "about": "Baked at six every morning",
+        "price": 6.25,
+        "pic": "bread"
+      },
+      {
+        "name": "House coffee",
+        "about": "Filter, always fresh",
+        "price": 3.75,
+        "pic": "mug"
+      }
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

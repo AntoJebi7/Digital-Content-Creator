@@ -81,6 +81,34 @@ A viewer who uses an app every day notices wrong behaviour before a wrong colour
 | Google Calendar | A new time is an outline first and solid after Save. Events at the same time stand side by side |
 | Threads | Poll results stay hidden until you vote. The shares add up to 100 |
 
+## Batch three in short
+
+| App | What must be right |
+|---|---|
+| Netflix | The plus becomes a tick. The title is then first in My List |
+| Notion | A ticked task turns grey with a line through it. Return starts the next one |
+| Trello | The card tilts while held, the others close the gap and make room |
+| Uber Eats | The car stays on the road. The steps only move forward |
+| DoorDash | The total equals the dishes in the basket |
+| Facebook | A tap is a Like. A long press opens the seven reactions |
+| Amazon | A short note says Added to cart and the number on the cart goes up |
+| Booking.com | The price is for all nights. Saving turns the heart red |
+| PayPal | Amount, then review, then sent. The name and amount stay the same |
+| Discord | Someone is typing before each message. A second message by the same person has no new name |
+| Apple Music | The sung line is bright and sharp. The next ones are dim and soft |
+| Snapchat | A red square is a picture, blue is a chat. Filled is new, an outline is opened |
+| Pinterest | The pin grows from its own place. Save turns black and says Saved |
+| Reddit | The arrow turns orange and the votes go up by one |
+| WhatsApp on a computer | Enter sends. The chat jumps to the top of the list and the line under the name says typing |
+| Gmail on a computer | Bold is unread. After Send a dark note at the bottom left offers Undo |
+
+## Android is not an iPhone with another frame
+
+- The back arrow has a shaft. The share icon is three joined dots.
+- The time is on the left and one camera hole sits in the middle.
+- Text is Roboto. The keyboard has flat keys and an arrow in place of the word return.
+- The home bar is thinner. The person swipes from the side to go back.
+
 ## Websites and desktop apps
 
 - A page needs its address bar with the right address. Do not show another company's address on a page it did not make.

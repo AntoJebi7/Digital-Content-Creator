@@ -91,7 +91,7 @@ Each row is the sign and what to do instead. **Bold** rows are always wrong for 
 | Sign | Instead |
 |---|---|
 | Every word in a new colour with a pop | One style. At most one marked word in a line |
-| Captions over the mouth or under the app's buttons | Inside the safe area and away from the face |
+| Captions over the mouth or under the app's buttons | Inside the [safe area](../../video-studio/references/safe-areas.md) and away from the face |
 | Too fast to read | Under 20 letters a second and two lines at most |
 | Words on screen that differ from the voice | The exact words, spelled correctly |
 

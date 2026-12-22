@@ -1,0 +1,36 @@
+{
+  "app": "booking-com",
+  "headline": "Found, compared, *saved*",
+  "content": {
+    "place": "Port Alder",
+    "dates": "Fri, Jan 15 - Sun, Jan 17",
+    "stays": [
+      {
+        "name": "Harbour House",
+        "score": 8.9,
+        "where": "200 m from the beach",
+        "price": "$284"
+      },
+      {
+        "name": "The Fern Rooms",
+        "score": 9.1,
+        "where": "In the old town",
+        "price": "$310"
+      },
+      {
+        "name": "Hillside Lodge",
+        "score": 8.4,
+        "where": "1.2 km from centre",
+        "price": "$236",
+        "stars": 3
+      }
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

@@ -1,0 +1,25 @@
+{
+  "app": "apple-music",
+  "headline": "Every word, *right on time*",
+  "look": {
+    "tone": "#8A4A33"
+  },
+  "content": {
+    "title": "Slow Tomatoes",
+    "artist": "The Long Table",
+    "lyrics": [
+      "Open the window",
+      "Let the morning in",
+      "Bread on the counter",
+      "Flour on your chin",
+      "Nobody's hurrying"
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

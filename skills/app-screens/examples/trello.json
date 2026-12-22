@@ -1,0 +1,48 @@
+{
+  "app": "trello",
+  "headline": "One card closer *to opening*",
+  "content": {
+    "board": "Spring menu",
+    "move": 0,
+    "lists": [
+      {
+        "name": "This week",
+        "cards": [
+          {
+            "text": "Taste the new lasagne",
+            "due": "Jan 8",
+            "files": 2
+          },
+          {
+            "text": "Photograph the salads"
+          },
+          {
+            "text": "Print the menu cards",
+            "due": "Jan 12"
+          }
+        ]
+      },
+      {
+        "name": "Done",
+        "cards": [
+          {
+            "text": "Choose the wine list",
+            "done": true,
+            "files": 3
+          },
+          {
+            "text": "Order new plates",
+            "done": true
+          }
+        ]
+      }
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

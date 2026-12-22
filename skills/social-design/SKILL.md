@@ -45,6 +45,8 @@ node kit/render.mjs my-brief.json out/            # all four pieces
 node kit/render.mjs my-brief.json out/ --only thumb,post
 ```
 
+Each picture is measured as it is made. A line starting with `FIT` means words are cut, overlap, cross two slides or sit under the time label of a thumbnail. Fix it before showing anything. See [safe-areas.md](../video-studio/references/safe-areas.md).
+
 - `art` is one of the drawn pictures: tin, cup, arch, house, plate, hair, tooth, pots, maths, record, wheel, month. `photo` uses the client's own picture instead: give its path.
 - `p` holds the colours: `bg` ground, `ink` text, `a`, `b`, `c` for the picture and `paper` for the lightest tone.
 - `font` is a family from `fonts/` and its weight. Add a client font to `fonts/` with its licence.

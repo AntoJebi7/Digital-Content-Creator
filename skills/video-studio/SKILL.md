@@ -85,6 +85,8 @@ $PY -c "import skia, uharfbuzz, fontTools, svg.path, scipy, potrace" 2>/dev/null
 ffmpeg -version | head -1; node --version
 (npm ls -g playwright || npm ls -g puppeteer) >/dev/null 2>&1 || npm i -g playwright
 ```
+Every still and film ends with a fit check for cut-off, overlapping or covered words. Fix what it lists. See [safe-areas.md](references/safe-areas.md).
+
 Chrome or Chromium must exist for explainer renders (`kit/render.mjs` looks in the usual places and `$CHROME_PATH`).
 
 ## Adding a style later

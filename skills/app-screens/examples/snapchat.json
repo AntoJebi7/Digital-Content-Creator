@@ -1,0 +1,49 @@
+{
+  "app": "snapchat",
+  "headline": "Seen once, *then gone*",
+  "content": {
+    "words": "first loaf of the day",
+    "friends": [
+      {
+        "name": "Nora",
+        "snap": true,
+        "when": "Just now"
+      },
+      {
+        "name": "Tomas",
+        "note": "Opened",
+        "when": "12m"
+      },
+      {
+        "name": "Elio",
+        "note": "Received",
+        "kind": "chat",
+        "when": "1h"
+      },
+      {
+        "name": "Friday dinner",
+        "note": "Opened",
+        "when": "2h"
+      },
+      {
+        "name": "Juno",
+        "note": "Received",
+        "when": "5h"
+      },
+      {
+        "name": "Bakers",
+        "note": "Received",
+        "kind": "chat",
+        "when": "1d"
+      }
+    ],
+    "pic": "bread"
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

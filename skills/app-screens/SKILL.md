@@ -1,6 +1,6 @@
 ---
 name: app-screens
-description: Builds accurate moving screens of popular apps, websites and desktop apps when the user has no screenshots or recordings. Covers WhatsApp with every business template, carousel, offer and Flow, plus Instagram, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Microsoft Teams, Airbnb, Google Calendar and Threads, a browser window for any website, zooming camera moves for the user's own screenshots or recordings, and business software in old and modern looks: booking engines, hotel front desk, channel managers, CRM, billing, point of sale, help desk, stock, reports. Reference guides for 200 apps. Use when a video needs a chat, post, email, map, ride, song or any known app on screen, or when the user names an app and gives no pictures of it.
+description: Builds accurate moving screens of popular apps, websites and software when the user has no screenshots or recordings, on iPhone, Android, tablet, Windows, Mac or in a browser. Covers WhatsApp with business templates, carousels and Flows, Instagram, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Teams, Airbnb, Google Calendar, Threads, Netflix, Notion, Trello, Uber Eats, DoorDash, Facebook, Amazon, Booking.com, PayPal, Discord, Apple Music, Snapchat, Pinterest and Reddit, any website, camera moves for the user's own screenshots or recordings, and business software in old and modern looks such as booking engines, hotel front desk, CRM, billing, point of sale, help desk and stock. Guides for 200 apps. Use when a video needs a chat, post, email, map or any known app or software on screen, or when the user names an app and gives no pictures of it.
 ---
 
 # App screens
@@ -58,11 +58,45 @@ Compared by eye with the store pictures of these versions on 2026-12-22.
 | `airbnb` | 26.51.1 | `places` |
 | `google-calendar` | 26.48.0 | `event` |
 | `threads` | 460.0 | `user`, `text`, `poll` |
+| `netflix` | 26.10.0 | `title` |
+| `notion` | 1.7.361 | `title`, `tasks` |
+| `trello` | 2026.25 | `board`, `lists` |
+| `uber-eats` | 6.353.10002 | `arrives`, `courier` |
+| `doordash` | 8.50.0 | `shop`, `menu` |
+| `facebook` | 591.0.0 | `page`, `text` |
+| `amazon-shopping` | 27.21.2 | `title`, `brand`, `price` |
+| `booking-com` | 72.3 | `place`, `dates`, `stays` |
+| `paypal` | 10.11.4 | `amount`, `to` |
+| `discord` | 359.1 | `channel`, `messages` |
+| `apple-music` | 3.19 | `title`, `artist`, `lyrics` |
+| `snapchat` | 14.37.0.55 | `friends` |
+| `pinterest` | 14.47 | `title`, `from` |
+| `reddit` | 2026.50.0 | `community`, `user`, `title`, `answers` |
 
 | Computer screen | Needs in `content` | Note |
 |---|---|---|
 | `browser` | `address` | A plain browser window for any website. Put a tall picture of the real page in `photos.main` |
 | `slack-desktop` | `workspace`, `channel`, `messages` | **Not** compared with the real computer app yet. Open Slack and compare before client work |
+| `whatsapp-web` | `name`, `messages` | **Not** compared with the live site, because it needs a login. Open it and compare before client work |
+| `gmail-web` | `mails`, `reply` | **Not** compared with the live site, because it needs a login. Open it and compare before client work |
+
+## iPhone, Android, tablet, Windows, Mac
+
+Ask which one the customers use. Set `"device"` or `"os"` in the job, or add it to the command.
+
+| Screen | How | What changes |
+|---|---|---|
+| iPhone | Nothing to set | |
+| Android | `--device android` | Frame, camera hole, status bar, Roboto, keyboard, back arrow and share icon |
+| Tablet | `--device tablet` with `my-screen` | Needs a real picture or recording from a tablet |
+| Mac or a website | Nothing to set for computer screens | |
+| Windows | `--os windows` | Window buttons on the right |
+
+The app screens were checked against iPhone store pictures. Some apps arrange their Android version differently, such as the place of a button. Compare with the Google Play pictures before client work. Never show a system the product does not run on.
+
+## Nothing cut off
+
+Every render ends with a fit check: words cut by an edge, words on words and, in tall videos, words under the buttons of Reels, Stories, Shorts and TikTok. Fix what it lists. In a tall video the headline and note already sit inside the safe area. `--for reels` checks one app only. Numbers and sources are in [safe-areas.md](../video-studio/references/safe-areas.md).
 
 Known differences: text is set in Inter, because the apps' own fonts are not free to share. Icons are from Lucide and close, not identical. Names such as Instagram are typed, not drawn as the logo.
 
@@ -85,7 +119,7 @@ These screens are our own designs. For a named product, look at its real screen 
 ## An app that is not in the list
 
 1. Run `reference.mjs` for it. `node scripts/reference.mjs --list` shows the 200 apps with a written guide.
-2. Pick the closest screen in [kit/apps.js](kit/apps.js), [kit/more.js](kit/more.js) or [kit/chats.js](kit/chats.js) as a base. Chats only need a new colour table.
+2. Pick the closest screen in [kit/apps.js](kit/apps.js), [kit/more.js](kit/more.js), [kit/more-apps.js](kit/more-apps.js) or [kit/chats.js](kit/chats.js) as a base. Chats only need a new colour table.
 3. Take colours from the store picture itself, not from the guide. The guide for WhatsApp still had an older green.
 4. Add its rules to [app-rules.md](references/app-rules.md), an example file and a line in the table above.
 

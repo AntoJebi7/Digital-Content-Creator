@@ -41,7 +41,7 @@ const ART = {
       <rect x="126" y="690" width="16" height="130" fill="${p.ink}"/>${[[134, 600, 110], [70, 680, 70], [205, 676, 78]].map(([x, y, r]) => ring(r, p.ink, x, y)).join('')}${ring(18, p.a, 100, 590)}${ring(18, p.a, 180, 650)}${ring(18, p.a, 128, 690)}`,
   // weight plate end-on
   plate: (p) => `${ring(480, p.a)}${ring(452, p.ink)}${ring(440, p.a)}<path id="pt" d="M500 160 A340 340 0 1 1 499 160" fill="none"/>
-      <text font-size="150" font-weight="900" fill="${p.paper}" letter-spacing="6"><textPath href="#pt" startOffset="0">20 KG</textPath></text><text font-size="150" font-weight="900" fill="${p.paper}" letter-spacing="6"><textPath href="#pt" startOffset="50%">20 KG</textPath></text>
+      <text font-size="150" font-weight="900" fill="${p.paper}" letter-spacing="6"><textPath data-fit="off" href="#pt" startOffset="0">20 KG</textPath></text><text font-size="150" font-weight="900" fill="${p.paper}" letter-spacing="6"><textPath data-fit="off" href="#pt" startOffset="50%">20 KG</textPath></text>
       ${ring(270, p.ink)}${ring(256, p.b)}${rep(6, (i) => `<g transform="rotate(${i * 60} 500 500)"><rect x="470" y="272" width="60" height="96" rx="30" fill="${p.ink}"/></g>`)}
       ${ring(108, p.paper)}${ring(78, p.ink)}${ring(56, p.c)}<path d="M500 444 A56 56 0 0 1 500 556Z" fill="${p.paper}" opacity=".5"/>`,
   // combed hair

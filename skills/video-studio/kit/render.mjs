@@ -5,6 +5,10 @@
 //       Frames are rendered in 5 second parts kept in OUT.parts/. Run the same command again after a stop
 //       and finished parts are reused. A changed page or frame rate starts clean. --part 5 sets the part length.
 //   node render.mjs explainer.html --stills 1.2,4.5,9.8 [--outdir stills]      # full-size key frames to check first
+//   node render.mjs explainer.html --fit                                      # only look for cut-off or overlapping text
+//       Stills and videos run the same check at the end. --no-fit skips it.
+//       Tall videos are also checked against the parts that Reels, Stories, Shorts and TikTok cover with buttons.
+//       --for reels|stories|shorts|tiktok picks one app, --for none turns this part off.
 //   node render.mjs storyboard.html --page storyboard.png                      # full-page screenshot of any page
 //
 // Needs Node, ffmpeg, Chrome/Chromium and playwright (or puppeteer). Fonts come embedded in the HTML,
@@ -19,7 +23,7 @@ import { pathToFileURL, fileURLToPath } from 'node:url';
 const argv = process.argv.slice(2);
 const flag = (n, d) => { const i = argv.indexOf('--' + n); return i < 0 ? d : argv[i + 1]; };
 const has = (n) => argv.includes('--' + n);
-const VALUED = ['--fps', '--start', '--end', '--stills', '--outdir', '--page', '--part'];
+const VALUED = ['--fps', '--start', '--end', '--stills', '--outdir', '--page', '--part', '--for'];
 const pos = argv.filter((a, i) => !a.startsWith('--') && !(i > 0 && VALUED.includes(argv[i - 1])));
 const [htmlPath, outPath] = pos;
 if (!htmlPath) { console.error('usage: node render.mjs file.html out.mp4 | --stills t1,t2'); process.exit(2); }
@@ -86,8 +90,19 @@ async function stills() {
     const f = path.join(outdir, `frame_${t.toFixed(2).padStart(6, '0')}.jpg`);
     fs.writeFileSync(f, await shot(page)); console.log(f);
   }
+  if (!has('no-fit')) await fit(page, times);
   await browser.close();
 }
+
+// Looks at a moment twice, a blink apart, and keeps only what stands still. Things on their way in or out are not mistakes.
+async function fit(page, times) {
+  const tall = SIZE.w / SIZE.h < .6, where = flag('for', tall ? 'all' : 'none'); if (!['none', 'reels', 'stories', 'shorts', 'tiktok', 'all'].includes(where)) { console.error('--for is reels, stories, shorts, tiktok, all or none'); process.exit(2); }
+  await page.addScriptTag({ path: path.join(path.dirname(fileURLToPath(import.meta.url)), 'fit.js') });
+  const found = await page.evaluate(([times, s, where]) => { const all = new Map(), at = (t) => { window.seek(t); return window.FIT(s.w, s.h, { where }); }, key = (q) => q.kind + '|' + q.what; for (const t of times) { const b = new Map(at(t + .12).map((q) => [key(q), q])); for (const q of at(t)) { const p = b.get(key(q)); if (p && Math.abs(p.x - q.x) < 2 && Math.abs(p.y - q.y) < 2) { const k = q.kind + '|' + q.what.slice(0, 12); if (all.has(k)) all.get(k).n++; else all.set(k, { ...q, t, n: 1 }); } } } return [...all.values()]; }, [times, SIZE, where]);
+  if (!found.length) console.log(`fit ok: nothing cut off, nothing overlapping${where === 'none' ? '' : `, clear of the app buttons (${where})`}`); else { console.log(`FIT: ${found.length} to fix. Mark a wanted one with data-fit="off"`); found.slice(0, 25).forEach((q) => console.log(`  ${q.t.toFixed(1)} s  ${q.kind}: "${q.what}" at ${q.x},${q.y}`)); }
+  return found.length;
+}
+const moments = (D, step = .5) => Array.from({ length: Math.max(1, Math.floor((D - .2) / step)) }, (_, i) => +(i * step + .3).toFixed(2)).filter((t) => t < D - .12).filter((_, i, a) => a.length < 160 || i % Math.ceil(a.length / 160) === 0);
 
 function wav16(int16, sr) {
   const data = Buffer.from(int16.buffer, int16.byteOffset, int16.byteLength), h = Buffer.alloc(44);
@@ -136,7 +151,7 @@ async function video() {
   execSync(`ffmpeg -y -loglevel error -f concat -safe 0 -i "${list}" -c copy -movflags +faststart "${tmpV}"`);
   console.log(`\r${n} frames, ${made} rendered now, ${n - made} reused, ${((Date.now() - t0) / 1000).toFixed(1)} s`);
 
-  if (has('no-audio')) { fs.renameSync(tmpV, outPath); fs.rmSync(partDir, { recursive: true }); await browser.close(); console.log('wrote', outPath); return; }
+  if (has('no-audio')) { if (!has('no-fit')) await fit(page, moments(D)); fs.renameSync(tmpV, outPath); fs.rmSync(partDir, { recursive: true }); await browser.close(); console.log('wrote', outPath); return; }
   const a = await page.evaluate(async (DD) => {
     const r = await SOUND.renderOffline(window.scoreSound, DD, 48000, { voiceover: false });
     const g = r.peak > 0.98 ? 0.98 / r.peak : 1, out = new Int16Array(r.inter.length);
@@ -145,6 +160,7 @@ async function video() {
     for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000));
     return { b64: btoa(s), sr: r.sr, peak: r.peak };
   }, D);
+  if (!has('no-fit')) await fit(page, moments(D));
   await browser.close();
   const raw = Buffer.from(a.b64, 'base64');
   const wavPath = outPath.replace(/\.mp4$/i, '') + '.wav';
@@ -162,4 +178,6 @@ async function fullPage() {
   await browser.close(); console.log('wrote', flag('page'));
 }
 
-(has('page') ? fullPage() : has('stills') ? stills() : video()).catch((e) => { console.error(e); process.exit(1); });
+async function onlyFit() { const { browser, page } = await openPage(), n = await fit(page, moments(await page.evaluate(() => window.DURATION || 1))); await browser.close(); if (n) process.exitCode = 1; }
+
+(has('fit') ? onlyFit() : has('page') ? fullPage() : has('stills') ? stills() : video()).catch((e) => { console.error(e); process.exit(1); });

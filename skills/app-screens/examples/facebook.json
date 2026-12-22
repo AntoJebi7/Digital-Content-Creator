@@ -1,0 +1,17 @@
+{
+  "app": "facebook",
+  "headline": "More than *a like*",
+  "content": {
+    "page": "Olive & Rye",
+    "text": "The first loaves are out. We bake until they are gone, so come early on Saturday.",
+    "likes": 128,
+    "comments": 24
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

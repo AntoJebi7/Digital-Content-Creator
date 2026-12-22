@@ -1,0 +1,16 @@
+{
+  "app": "paypal",
+  "headline": "Dinner, *settled*",
+  "content": {
+    "amount": 50,
+    "to": "Nora",
+    "for": "For Friday dinner"
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

@@ -2386,6 +2386,55 @@
      "why_not_used": "Not opened one by one. The guide says to look at the real product before drawing it"
     }
    ]
+  },
+  {
+   "id": "S-0040",
+   "title": "Safe areas for tall videos",
+   "credit": "Meta, Google, TikTok, Novoads",
+   "url": "https://services.google.com/fh/files/misc/universalsafezones-youtube.pdf",
+   "type": "Official guides",
+   "version": "read 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Meta ads guide: Instagram Reels, 14% top, 35% bottom, 6% sides",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/references/safe-areas.md",
+      "skills/video-studio/kit/fit.js"
+     ]
+    },
+    {
+     "item": "Google: Universal Video Ad Safe Zones, tall video",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/references/safe-areas.md",
+      "skills/video-studio/kit/fit.js"
+     ]
+    },
+    {
+     "item": "Novoads: TikTok in-feed template measured at 1080 x 1920",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/references/safe-areas.md",
+      "skills/video-studio/kit/fit.js"
+     ]
+    },
+    {
+     "item": "Meta: Stories, 14% top and 20% bottom",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/references/safe-areas.md",
+      "skills/video-studio/kit/fit.js"
+     ]
+    },
+    {
+     "item": "Google: square and wide video zones",
+     "status": "unverified",
+     "why_not_used": "The PDF text does not say which number belongs to which side, so they are not used"
+    }
+   ]
   }
  ]
 }

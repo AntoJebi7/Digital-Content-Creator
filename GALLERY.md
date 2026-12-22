@@ -1064,6 +1064,413 @@ Headline: [headline]. Size [ratio].
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/app-netflix-live.webp"><img src="showcase/app-netflix-live.webp" width="100%" alt="Netflix Home"></a>
+
+**Netflix Home**<br>A title is added and shows up in My List.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show Netflix with my title [title]
+and poster [file]. Someone adds it
+to My List and opens the list. Check
+how the app looks today first.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> film, series, streaming.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/app-notion-live.webp"><img src="showcase/app-notion-live.webp" width="100%" alt="Notion Page"></a>
+
+**Notion Page**<br>A task is ticked and a new one is typed.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a Notion page called [title]
+with these tasks: [tasks]. Tick
+[task] and add [new task]. Check how
+the app looks today first. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> planning, teams, templates.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/app-trello-live.webp"><img src="showcase/app-trello-live.webp" width="100%" alt="Trello Board"></a>
+
+**Trello Board**<br>A card is lifted and dropped in Done.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a Trello board called [board]
+with these lists and cards: [lists].
+Move [card] to [list]. Check how the
+app looks today first. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> project tools, teams, agencies.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/app-uber-eats-live.webp"><img src="showcase/app-uber-eats-live.webp" width="100%" alt="Uber Eats Tracking"></a>
+
+**Uber Eats Tracking**<br>The courier follows the road on the map.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show an Uber Eats order on its way.
+Courier [name], plate [plate],
+arriving [time]. Check how the app
+looks today first. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> food delivery, restaurants.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/app-doordash-live.webp"><img src="showcase/app-doordash-live.webp" width="100%" alt="DoorDash Menu"></a>
+
+**DoorDash Menu**<br>Two dishes go in and the basket adds up.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show my restaurant [name] on
+DoorDash with these dishes and
+prices: [menu]. Someone adds
+[dishes]. Check how the app looks
+today first. Headline: [headline].
+Size [ratio].
+```
+
+<b>Good for:</b> restaurants, cafés.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/app-facebook-live.webp"><img src="showcase/app-facebook-live.webp" width="100%" alt="Facebook Post"></a>
+
+**Facebook Post**<br>A long press opens the reactions and Love is chosen.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a Facebook post from [page]
+saying [text] with my picture
+[file]. Someone reacts with Love.
+Check how the app looks today first.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> local business, communities, events.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/app-amazon-shopping-live.webp"><img src="showcase/app-amazon-shopping-live.webp" width="100%" alt="Amazon Product"></a>
+
+**Amazon Product**<br>Add to cart, a short note and the number goes up.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show my product [title] by [brand]
+on Amazon at [price] with my picture
+[file]. Someone adds it to the cart.
+Check how the app looks today first.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> products, online shops.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/app-booking-com-live.webp"><img src="showcase/app-booking-com-live.webp" width="100%" alt="Booking.com Search"></a>
+
+**Booking.com Search**<br>A search opens the results and one stay is saved.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a Booking.com search for
+[place] on [dates] with these stays:
+[stays]. Save [stay]. Check how the
+app looks today first. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> travel, places to stay.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/app-paypal-live.webp"><img src="showcase/app-paypal-live.webp" width="100%" alt="PayPal Payment"></a>
+
+**PayPal Payment**<br>The amount is typed, reviewed and sent.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show someone sending [amount] to
+[name] for [reason] with PayPal.
+Check how the app looks today first.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> money apps, splitting a bill.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/app-discord-live.webp"><img src="showcase/app-discord-live.webp" width="100%" alt="Discord Channel"></a>
+
+**Discord Channel**<br>Friends type, answer and react.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show the Discord channel [channel]
+with these messages: [messages].
+Someone adds [reaction]. Check how
+the app looks today first. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> communities, games, clubs.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/app-apple-music-live.webp"><img src="showcase/app-apple-music-live.webp" width="100%" alt="Apple Music Lyrics"></a>
+
+**Apple Music Lyrics**<br>Each line lights up on time.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show my song [title] by [artist] in
+Apple Music with my own words:
+[lyrics]. Check how the app looks
+today first. Headline: [headline].
+Size [ratio].
+```
+
+<b>Good for:</b> music, artists, releases.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/app-snapchat-live.webp"><img src="showcase/app-snapchat-live.webp" width="100%" alt="Snapchat Snap"></a>
+
+**Snapchat Snap**<br>A snap opens full screen and is gone.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a snap from [name] with my
+picture [file] and the words
+[words]. It opens and closes. Check
+how the app looks today first.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> young brands, events.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/app-pinterest-live.webp"><img src="showcase/app-pinterest-live.webp" width="100%" alt="Pinterest Pin"></a>
+
+**Pinterest Pin**<br>A pin grows from the wall and is saved.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a Pinterest wall with my
+pictures [files]. Someone opens
+[title] and saves it. Check how the
+app looks today first. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> interiors, food, fashion.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/app-reddit-live.webp"><img src="showcase/app-reddit-live.webp" width="100%" alt="Reddit Thread"></a>
+
+**Reddit Thread**<br>One vote up and a new answer.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a Reddit post called [title] in
+[community] with these answers:
+[answers]. Someone votes it up.
+Check how the app looks today first.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> communities, questions, launches.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/app-whatsapp-web-live.webp"><img src="showcase/app-whatsapp-web-live.webp" width="100%" alt="WhatsApp on a Computer"></a>
+
+**WhatsApp on a Computer**<br>Typed on a keyboard, ticks turn blue.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show WhatsApp Web with a chat
+between [business] and [customer]
+about [topic]. End with a reply.
+Check how the app looks today first.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> customer service, sales teams, bookings.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/app-gmail-web-live.webp"><img src="showcase/app-gmail-web-live.webp" width="100%" alt="Gmail on a Computer"></a>
+
+**Gmail on a Computer**<br>A letter opens, a reply is typed and sent.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show Gmail on a computer. Open the
+letter [subject] from [name] and
+reply [reply]. Check how the app
+looks today first. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> office work, newsletters, software.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own drawing with made-up names. The app and its name belong to their owner.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/screen-android-live.webp"><img src="showcase/screen-android-live.webp" width="100%" alt="Android Phone"></a>
+
+**Android Phone**<br>Camera hole, Android bars, keyboard and arrows.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show [app] on an Android phone, not
+an iPhone. The story: [story].
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> Android apps, chats, any phone demo.<br><b>Sizes:</b> any size.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own frames and sample screens.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/screen-windows-live.webp"><img src="showcase/screen-windows-live.webp" width="100%" alt="Windows Computer"></a>
+
+**Windows Computer**<br>Window buttons on the right, as on Windows.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show [software] in a Windows window.
+The story: [story]. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> Windows software, tills, office tools.<br><b>Sizes:</b> any size.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own frames and sample screens.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/screen-tablet-live.webp"><img src="showcase/screen-tablet-live.webp" width="100%" alt="Tablet"></a>
+
+**Tablet**<br>A real tablet picture in a tablet frame, with close-ups.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show my tablet screenshot [file] in
+a tablet. Move in on [place].
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> tablet apps, menus, tills.<br><b>Sizes:</b> any size.<br><b>Credit:</b> <a href="https://github.com/Meliwat/awesome-ios-design-md">Makers named in each item</a> (S-0036). Our own frames and sample screens.
+
+</details>
+
+</td>
+</tr>
 </table>
 
 ## WhatsApp business messages and Flows

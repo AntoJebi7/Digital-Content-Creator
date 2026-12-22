@@ -3437,6 +3437,434 @@
    ],
    "prompt": "Use my recording [file] from [start] to [end]. Move in on each tap and while I type. Cover [private details]. Headline: [headline]. Size [ratio].",
    "credit_note": "Our own code and sample screens. Timings compared with the credited guides"
+  },
+  {
+   "id": "app-netflix",
+   "name": "Netflix Home",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A title is added and shows up in My List.",
+   "suits": [
+    "film",
+    "series",
+    "streaming"
+   ],
+   "not_for": [
+    "titles you do not own"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show Netflix with my title [title] and poster [file]. Someone adds it to My List and opens the list. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-notion",
+   "name": "Notion Page",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A task is ticked and a new one is typed.",
+   "suits": [
+    "planning",
+    "teams",
+    "templates"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a Notion page called [title] with these tasks: [tasks]. Tick [task] and add [new task]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-trello",
+   "name": "Trello Board",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A card is lifted and dropped in Done.",
+   "suits": [
+    "project tools",
+    "teams",
+    "agencies"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a Trello board called [board] with these lists and cards: [lists]. Move [card] to [list]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-uber-eats",
+   "name": "Uber Eats Tracking",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "The courier follows the road on the map.",
+   "suits": [
+    "food delivery",
+    "restaurants"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show an Uber Eats order on its way. Courier [name], plate [plate], arriving [time]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-doordash",
+   "name": "DoorDash Menu",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "Two dishes go in and the basket adds up.",
+   "suits": [
+    "restaurants",
+    "cafés"
+   ],
+   "not_for": [
+    "prices that are not real"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show my restaurant [name] on DoorDash with these dishes and prices: [menu]. Someone adds [dishes]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-facebook",
+   "name": "Facebook Post",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A long press opens the reactions and Love is chosen.",
+   "suits": [
+    "local business",
+    "communities",
+    "events"
+   ],
+   "not_for": [
+    "reported results that are not real"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a Facebook post from [page] saying [text] with my picture [file]. Someone reacts with Love. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-amazon-shopping",
+   "name": "Amazon Product",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "Add to cart, a short note and the number goes up.",
+   "suits": [
+    "products",
+    "online shops"
+   ],
+   "not_for": [
+    "ratings or reviews that are not real"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show my product [title] by [brand] on Amazon at [price] with my picture [file]. Someone adds it to the cart. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-booking-com",
+   "name": "Booking.com Search",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A search opens the results and one stay is saved.",
+   "suits": [
+    "travel",
+    "places to stay"
+   ],
+   "not_for": [
+    "prices or scores that are not real"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a Booking.com search for [place] on [dates] with these stays: [stays]. Save [stay]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-paypal",
+   "name": "PayPal Payment",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "The amount is typed, reviewed and sent.",
+   "suits": [
+    "money apps",
+    "splitting a bill"
+   ],
+   "not_for": [
+    "proof of a payment"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show someone sending [amount] to [name] for [reason] with PayPal. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-discord",
+   "name": "Discord Channel",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "Friends type, answer and react.",
+   "suits": [
+    "communities",
+    "games",
+    "clubs"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show the Discord channel [channel] with these messages: [messages]. Someone adds [reaction]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-apple-music",
+   "name": "Apple Music Lyrics",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "Each line lights up on time.",
+   "suits": [
+    "music",
+    "artists",
+    "releases"
+   ],
+   "not_for": [
+    "lyrics you do not own"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show my song [title] by [artist] in Apple Music with my own words: [lyrics]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-snapchat",
+   "name": "Snapchat Snap",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A snap opens full screen and is gone.",
+   "suits": [
+    "young brands",
+    "events"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a snap from [name] with my picture [file] and the words [words]. It opens and closes. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-pinterest",
+   "name": "Pinterest Pin",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A pin grows from the wall and is saved.",
+   "suits": [
+    "interiors",
+    "food",
+    "fashion"
+   ],
+   "not_for": [
+    "pictures you do not own"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a Pinterest wall with my pictures [files]. Someone opens [title] and saves it. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-reddit",
+   "name": "Reddit Thread",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "One vote up and a new answer.",
+   "suits": [
+    "communities",
+    "questions",
+    "launches"
+   ],
+   "not_for": [
+    "invented reviews of a product"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a Reddit post called [title] in [community] with these answers: [answers]. Someone votes it up. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-whatsapp-web",
+   "name": "WhatsApp on a Computer",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "Typed on a keyboard, ticks turn blue.",
+   "suits": [
+    "customer service",
+    "sales teams",
+    "bookings"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show WhatsApp Web with a chat between [business] and [customer] about [topic]. End with a reply. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-gmail-web",
+   "name": "Gmail on a Computer",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A letter opens, a reply is typed and sent.",
+   "suits": [
+    "office work",
+    "newsletters",
+    "software"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show Gmail on a computer. Open the letter [subject] from [name] and reply [reply]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "screen-android",
+   "name": "Android Phone",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "Camera hole, Android bars, keyboard and arrows.",
+   "suits": [
+    "Android apps",
+    "chats",
+    "any phone demo"
+   ],
+   "not_for": [
+    "a system the product does not run on"
+   ],
+   "formats": [
+    "any size"
+   ],
+   "prompt": "Show [app] on an Android phone, not an iPhone. The story: [story]. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own frames and sample screens"
+  },
+  {
+   "id": "screen-windows",
+   "name": "Windows Computer",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "Window buttons on the right, as on Windows.",
+   "suits": [
+    "Windows software",
+    "tills",
+    "office tools"
+   ],
+   "not_for": [
+    "a system the product does not run on"
+   ],
+   "formats": [
+    "any size"
+   ],
+   "prompt": "Show [software] in a Windows window. The story: [story]. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own frames and sample screens"
+  },
+  {
+   "id": "screen-tablet",
+   "name": "Tablet",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A real tablet picture in a tablet frame, with close-ups.",
+   "suits": [
+    "tablet apps",
+    "menus",
+    "tills"
+   ],
+   "not_for": [
+    "a system the product does not run on"
+   ],
+   "formats": [
+    "any size"
+   ],
+   "prompt": "Show my tablet screenshot [file] in a tablet. Move in on [place]. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own frames and sample screens"
   }
  ]
 }

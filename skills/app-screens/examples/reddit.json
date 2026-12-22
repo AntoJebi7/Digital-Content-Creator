@@ -1,0 +1,30 @@
+{
+  "app": "reddit",
+  "headline": "Good answers *rise*",
+  "content": {
+    "community": "HomeBaking",
+    "user": "slow_flour",
+    "title": "First loaf that did not turn into a brick",
+    "votes": 326,
+    "comments": 41,
+    "answers": [
+      {
+        "by": "crumb_club",
+        "text": "Look at that crust. How long did you let it rest?",
+        "votes": 58
+      },
+      {
+        "by": "oven_light",
+        "text": "This is the sign I needed to start again."
+      }
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false,
+  "camera": "auto"
+}

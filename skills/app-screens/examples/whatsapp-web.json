@@ -1,0 +1,68 @@
+{
+  "app": "whatsapp-web",
+  "headline": "The same chat, *on the big screen*",
+  "content": {
+    "name": "Nora Finch",
+    "messages": [
+      {
+        "text": "Hi! Is the long table free on Friday?",
+        "time": "9:36",
+        "before": true
+      },
+      {
+        "from": "me",
+        "text": "It is. For how many?",
+        "time": "9:37",
+        "before": true
+      },
+      {
+        "text": "Twelve. Two of us do not eat meat.",
+        "time": "9:38",
+        "before": true
+      },
+      {
+        "from": "me",
+        "text": "Perfect. The table is yours from seven."
+      },
+      {
+        "text": "You are the best. See you Friday!"
+      }
+    ],
+    "chats": [
+      {
+        "name": "Friday team",
+        "text": "Juno: Flowers arrive at four",
+        "time": "9:21",
+        "unread": 2
+      },
+      {
+        "name": "Tomas Vale",
+        "text": "The lasagne is ready to go in",
+        "time": "9:02"
+      },
+      {
+        "name": "Elio Park",
+        "text": "Thank you!",
+        "time": "8:47"
+      },
+      {
+        "name": "Fennel Home",
+        "text": "Your lamps are on the way",
+        "time": "Yesterday"
+      },
+      {
+        "name": "Marlow Street",
+        "text": "We loved the evening",
+        "time": "Yesterday"
+      }
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false,
+  "camera": "auto"
+}

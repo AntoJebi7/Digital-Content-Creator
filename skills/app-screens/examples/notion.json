@@ -1,0 +1,25 @@
+{
+  "app": "notion",
+  "headline": "The plan, *ticked off*",
+  "content": {
+    "title": "Friday dinner",
+    "emoji": "🍝",
+    "note": "Twelve guests. Two of them do not eat meat.",
+    "tasks": [
+      "Confirm the table",
+      "Send the menu",
+      "Buy candles",
+      "Chill the lemonade"
+    ],
+    "tick": 1,
+    "add": "Order the flowers"
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false,
+  "camera": "auto"
+}

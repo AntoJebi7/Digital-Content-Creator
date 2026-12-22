@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="181 styles: 16 promo videos and edits, 10 screens and recordings, 21 app screens, 15 whatsapp messages, 15 business software, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 10 categories, 13 skills, 12 business types, 102 moving previews, 28 credited sources, 248 linked resources, 21 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="200 styles: 16 promo videos and edits, 10 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 10 categories, 13 skills, 12 business types, 121 moving previews, 29 credited sources, 252 linked resources, 22 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -85,9 +85,36 @@ No screenshots? Name the app. The screen is drawn from how the app looks today a
 <td width="33%"><img src="showcase/app-airbnb-live.webp" alt="Airbnb"><br><b>Airbnb.</b> A place is saved.</td>
 <td width="33%"><img src="showcase/app-slack-desktop-live.webp" alt="Slack on a computer"><br><b>Slack on a computer.</b> A team at work.</td>
 </tr>
+<tr>
+<td width="33%"><img src="showcase/app-netflix-live.webp" alt="Netflix"><br><b>Netflix.</b> Saved to My List.</td>
+<td width="33%"><img src="showcase/app-facebook-live.webp" alt="Facebook"><br><b>Facebook.</b> Hold for a reaction.</td>
+<td width="33%"><img src="showcase/app-amazon-shopping-live.webp" alt="Amazon"><br><b>Amazon.</b> Added to the cart.</td>
+</tr>
+<tr>
+<td width="33%"><img src="showcase/app-booking-com-live.webp" alt="Booking.com"><br><b>Booking.com.</b> Search, compare, save.</td>
+<td width="33%"><img src="showcase/app-trello-live.webp" alt="Trello"><br><b>Trello.</b> A card moves to Done.</td>
+<td width="33%"><img src="showcase/app-discord-live.webp" alt="Discord"><br><b>Discord.</b> Friends type and react.</td>
+</tr>
+<tr>
+<td width="33%"><img src="showcase/app-whatsapp-web-live.webp" alt="WhatsApp on a computer"><br><b>WhatsApp on a computer.</b> Typed, sent and read.</td>
+<td width="33%"><img src="showcase/app-gmail-web-live.webp" alt="Gmail on a computer"><br><b>Gmail on a computer.</b> Open, reply, send.</td>
+<td width="33%"><img src="showcase/app-reddit-live.webp" alt="Reddit"><br><b>Reddit.</b> A vote and an answer.</td>
+</tr>
 </table>
 
-Telegram, Instagram messages, Messenger, Gmail, LinkedIn, X, Slack, Microsoft Teams, Threads and Slack on a computer are in the [gallery](GALLERY.md#popular-app-screens). Written guides for 200 apps help with the rest. Screens use made-up names. Each app belongs to its owner.
+Telegram, Instagram messages, Messenger, Gmail, LinkedIn, X, Slack, Microsoft Teams, Threads, Notion, Uber Eats, DoorDash, PayPal, Apple Music, Snapchat and Pinterest are in the [gallery](GALLERY.md#popular-app-screens). Written guides for 200 apps help with the rest. Screens use made-up names. Each app belongs to its owner.
+
+### Android, tablet, Windows, Mac and web
+
+The same story on the screen your customers use. Frames, bars, arrows and keyboards change with the system.
+
+<table>
+<tr>
+<td width="33%"><img src="showcase/screen-android-live.webp" alt="Android"><br><b>Android.</b> Its own bars and keyboard.</td>
+<td width="33%"><img src="showcase/screen-windows-live.webp" alt="Windows"><br><b>Windows.</b> Buttons on the right.</td>
+<td width="33%"><img src="showcase/screen-tablet-live.webp" alt="Tablet"><br><b>Tablet.</b> Your own tablet picture.</td>
+</tr>
+</table>
 
 ### A camera for any screen
 
@@ -197,7 +224,7 @@ Hotel systems, sales, billing, support, stock and reports. Most screens have two
 | Promo with footage, voice and captions | Brightline | [promo video](skills/video-studio/references/promo-video.md) |
 | Logo intro with sound | Close-Up, Panel Cut, Draftline, Pop Burst | [logo intro](skills/video-studio/references/logo-intro.md) |
 | A screenshot, explained | Spotlight Tour, Magnifier, Raised Parts, Big Detail, Drawing Sheet, Colour Blocks, Card Stack, Before and After | [screenshot styles](skills/screenshot-styles/SKILL.md) |
-| A popular app on screen | WhatsApp, Instagram, Instagram messages, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Microsoft Teams, Airbnb, Google Calendar, Threads, any website in a browser | [app screens](skills/app-screens/SKILL.md) |
+| A popular app on screen | WhatsApp, Instagram, Instagram messages, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Microsoft Teams, Airbnb, Google Calendar, Threads, Netflix, Notion, Trello, Uber Eats, DoorDash, Facebook, Amazon, Booking.com, PayPal, Discord, Apple Music, Snapchat, Pinterest, Reddit, any website in a browser. iPhone, Android, tablet, Windows or Mac | [app screens](skills/app-screens/SKILL.md) |
 | Logo ideas | Fineline, Solid Geometry, Letter Mark, Crest, Pure Type, Hidden Shape | [logo concepts](skills/video-studio/references/logo-concepts.md) |
 | A full logo identity, tested and shown in use | Full Logo Identity | [logo design](skills/logo-design/SKILL.md) |
 | Logo, fonts and colours as one brand | Full Brand System | [brand identity](skills/brand-identity/SKILL.md) |

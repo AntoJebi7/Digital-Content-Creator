@@ -1,0 +1,78 @@
+{
+  "app": "slack-desktop",
+  "headline": "The same work *on Windows*",
+  "content": {
+    "channel": "friday-dinner",
+    "members": 9,
+    "messages": [
+      {
+        "name": "Juno Kim",
+        "text": "Morning! Do we have a final number for Friday?",
+        "time": "9:12",
+        "before": true
+      },
+      {
+        "name": "Mira Holt",
+        "text": "Twelve. They confirmed last night.",
+        "time": "9:15",
+        "before": true
+      },
+      {
+        "name": "Mira Holt",
+        "text": "Two of them do not eat meat.",
+        "time": "9:15",
+        "before": true
+      },
+      {
+        "name": "Tomas Vale",
+        "text": "Then lasagne works for everyone. I can make it a day before.",
+        "time": "9:20",
+        "before": true
+      },
+      {
+        "name": "Juno Kim",
+        "text": "Love that. I will do the flowers and the table cards.",
+        "time": "9:24",
+        "before": true
+      },
+      {
+        "name": "Mira Holt",
+        "text": "Menu is final. Twelve guests, two vegetarian.",
+        "time": "9:36",
+        "before": true
+      },
+      {
+        "name": "Tomas Vale",
+        "text": "Great. I will prep on Thursday.",
+        "time": "9:38",
+        "before": true
+      },
+      {
+        "name": "Juno Kim",
+        "text": "Flowers arrive at 4 pm."
+      },
+      {
+        "name": "Mira Holt",
+        "text": "We are ready. Thank you all!",
+        "reaction": "🎉",
+        "count": 3
+      }
+    ],
+    "workspace": "Olive & Rye",
+    "channels": [
+      "friday-dinner",
+      "general",
+      "ideas",
+      "suppliers"
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false,
+  "os": "windows",
+  "camera": "auto"
+}

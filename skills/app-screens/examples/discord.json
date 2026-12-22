@@ -1,0 +1,58 @@
+{
+  "app": "discord",
+  "headline": "A place *to plan together*",
+  "content": {
+    "channel": "friday-dinner",
+    "online": "12",
+    "messages": [
+      {
+        "name": "Juno",
+        "text": "Who is bringing dessert?",
+        "time": "Today at 2:04 PM",
+        "before": true
+      },
+      {
+        "name": "Tomas",
+        "text": "Not me. You remember last time.",
+        "time": "Today at 2:05 PM",
+        "before": true
+      },
+      {
+        "name": "Nora",
+        "text": "We remember. The smoke alarm remembers too.",
+        "time": "Today at 2:06 PM",
+        "before": true
+      },
+      {
+        "name": "Juno",
+        "text": "So that is a no from Tomas.",
+        "time": "Today at 2:08 PM",
+        "before": true
+      },
+      {
+        "name": "Elio",
+        "text": "I can make lemon tart. Enough for twelve.",
+        "time": "Today at 2:11 PM",
+        "before": true
+      },
+      {
+        "name": "Nora",
+        "text": "Lemon tart it is!"
+      },
+      {
+        "name": "Juno",
+        "text": "Best news of the week.",
+        "reaction": "🍋",
+        "count": 4
+      }
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false,
+  "camera": "auto"
+}

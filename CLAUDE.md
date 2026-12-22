@@ -19,13 +19,19 @@ Promos made from recordings and screenshots are the main job here. Order: brand,
 ## Any size
 Every video, poster, post and advert can be made in any ratio or exact pixel size. Ask where it will be shown, lay it out again for each size and never crop one version into another. If a script has a fixed list of sizes, say so and add the size.
 
+## Nothing cut off
+No word, logo, price or face may be cut by an edge, lie on another word or sit under an app's buttons. Renders run a fit check by themselves. For any other design page run `node skills/video-studio/kit/fit-page.mjs page.html 1080x1350`. Fix everything it lists, then look at the picture yourself. Safe areas for Reels, Stories, Shorts, TikTok, thumbnails and print are in [safe-areas.md](skills/video-studio/references/safe-areas.md).
+
+## The right screen
+Ask whether the product runs on iPhone, Android, tablet, Windows, Mac or the web and show that one. Bars, arrows, keyboards and window buttons must match the system. See [app-screens](skills/app-screens/SKILL.md).
+
 ## Starting from a link
 When the user gives a website, social page, business name or files, run [brand-from-link](skills/brand-from-link/SKILL.md) first. Use the real logo, colours, fonts and facts it finds. It works without Firecrawl or Apify.
 
 ## Making a video
 1. Settle length, size, voice and style before building. Ask once, not in pieces.
 2. Render still frames first and look at them. Render the full video only when the stills are right.
-3. After the render, check it: picture size, length, sound present, no blank or broken frames, nothing cut off at the edges.
+3. After the render, check it: picture size, length, sound present, no blank or broken frames and a clean fit check.
 4. Long renders are saved in parts, so a stopped render continues where it left off.
 
 ## Adding a source

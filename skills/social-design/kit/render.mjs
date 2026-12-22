@@ -15,6 +15,7 @@ const face = fs.readdirSync(fonts).filter((f) => f.endsWith('.woff2')).map((f) =
 const br = await pw.chromium.launch({ executablePath: exe, args: ['--no-sandbox', '--force-color-profile=srgb', '--allow-file-access-from-files'] }), pg = await br.newPage();
 pg.on('pageerror', (e) => { console.error('[page]', e.message); process.exitCode = 1; });
 const shell = path.join(here, 'shell.html'); await pg.goto(pathToFileURL(shell).href);
+await pg.addScriptTag({ path: path.join(here, '..', '..', 'video-studio', 'kit', 'fit.js') });
 await pg.addStyleTag({ content: face + 'body{margin:0}' });
 for (const b of list) {
   if (b.photo) b.photo = pathToFileURL(path.resolve(path.dirname(brief), b.photo)).href;
@@ -23,6 +24,7 @@ for (const b of list) {
     const [w, h] = await pg.evaluate((k) => SIZE[k], k); await pg.setViewportSize({ width: w, height: h });
     const warn = await pg.evaluate(([b, k]) => draw(b, k), [b, k]);
     warn.forEach((x) => console.log(`${b.id || b.name}: ${x}`));
+    const bad = await pg.evaluate(([w, h, seams, corner]) => window.FIT(w, h, { seams, corner }), [w, h, k === 'carousel' ? [1080, 2160, 3240] : [], k === 'thumb']); bad.forEach((q) => { process.exitCode = 1; console.log(`FIT ${b.id || b.name} ${k}: ${q.kind}: "${q.what}" at ${q.x},${q.y}`); });
     if (k === 'carousel') for (let i = 0; i < 4; i++) await pg.screenshot({ path: path.join(dir, `carousel-${i + 1}.png`), clip: { x: i * 1080, y: 0, width: 1080, height: 1350 } });
     await pg.screenshot({ path: path.join(dir, k === 'carousel' ? 'carousel-wide.png' : `${k}.png`) });
   }
