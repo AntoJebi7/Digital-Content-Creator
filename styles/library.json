@@ -1,61 +1,524 @@
 {
-  "about": "Every style this repo can make. One entry each: what it looks like, what it suits, the prompt to use, who the idea came from, and its preview pictures. GALLERY.md is built from this file.",
-  "styles": [
-    {"id": "cosmo-pop", "name": "Cosmo Pop", "kind": "explainer", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "Flat cartoon space: navy and violet gradients, glowing planets, round characters, big rounded numbers.",
-     "suits": ["explainer", "education", "kids", "tech", "fun"], "not_for": ["luxury", "serious news"], "formats": ["16:9"],
-     "prompt": "Make a 20 second explainer about [topic] in the Cosmo Pop style. Give the idea a small round hero character, one big number and three steps. Show me the storyboard first."},
-    {"id": "sketchbook-bloom", "name": "Sketchbook Bloom", "kind": "explainer", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "Watercolour on a long sketchbook sheet: pooled washes, pencil lines, brush lettering.",
-     "suits": ["explainer", "education", "wellness", "travel", "warm", "story"], "not_for": ["hard tech specs"], "formats": ["16:9"],
-     "prompt": "Make a 20 second explainer about [topic] in the Sketchbook Bloom style. Paint each step onto one long sheet, with the camera travelling along it. End on one hand-lettered line."},
-    {"id": "lantern-shadows", "name": "Lantern Shadows", "kind": "explainer", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "Shadow-puppet stage: black cut-out puppets on rods against lamp-lit amber cloth, punched-paper labels.",
-     "suits": ["explainer", "story", "history", "culture", "moody"], "not_for": ["app demo", "bright retail"], "formats": ["16:9"],
-     "prompt": "Make a 25 second explainer about [topic] in the Lantern Shadows style. Tell it as a puppet play with one main puppet, and hang the numbers from rods."},
-    {"id": "brightline", "name": "Brightline", "kind": "promo", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "Clean white template: real footage in panels, white cards with soft shadows, one accent colour, line icons, charts and an end card.",
-     "suits": ["promo", "business", "real estate", "data", "clean", "corporate"], "not_for": ["comedy"], "formats": ["16:9", "9:16", "1:1"],
-     "prompt": "Make a 30 second vertical promo for [brand] in the Brightline style. Use my photos and clips, these facts: [facts], a voiceover in English, captions and an end card with [contact]."},
-    {"id": "draftline", "name": "Draftline", "kind": "logo-intro", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "Light drafting grid, the logo drawn by pen strokes, letters rising from a baseline, one cool sweep of light.",
-     "suits": ["logo", "architecture", "engineering", "clean", "corporate"], "not_for": [], "formats": ["16:9", "9:16", "1:1"],
-     "prompt": "Turn the attached logo into a 6 second intro in the Draftline style, with sound."},
-    {"id": "neon-pulse", "name": "Neon Pulse", "kind": "logo-intro", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "Dark room, neon tubes flicker on with a buzz and glow, then a synth drop.",
-     "suits": ["logo", "nightlife", "gaming", "music", "tech", "bold"], "not_for": ["medical", "legal"], "formats": ["16:9", "9:16", "1:1"],
-     "prompt": "Turn the attached logo into a 6 second intro in the Neon Pulse style, with sound."},
-    {"id": "pop-burst", "name": "Pop Burst", "kind": "logo-intro", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "Bright tint, shapes pop with a bounce and confetti, springy letters, a clap and a chord.",
-     "suits": ["logo", "kids", "food", "retail", "fun"], "not_for": ["luxury", "legal"], "formats": ["16:9", "9:16", "1:1"],
-     "prompt": "Turn the attached logo into a 5 second intro in the Pop Burst style, with sound."},
-    {"id": "gold-reveal", "name": "Gold Reveal", "kind": "logo-intro", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "Dark cinematic stage, brushed-gold logo, slow light sweep, drifting dust, one deep boom.",
-     "suits": ["logo", "luxury", "hospitality", "events", "premium"], "not_for": ["kids"], "formats": ["16:9", "9:16", "1:1"],
-     "prompt": "Turn the attached logo into a 7 second intro in the Gold Reveal style, with sound."},
-    {"id": "fineline", "name": "Fineline", "kind": "logo-concept", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "Single-weight outline mark with open line ends. Architectural and calm.",
-     "suits": ["logo design", "architecture", "wellness", "clean"], "not_for": [], "formats": ["PNG", "SVG"],
-     "prompt": "Design a logo concept for [brand], [what it does], in the Fineline style."},
-    {"id": "solid-geometry", "name": "Solid Geometry", "kind": "logo-concept", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "Bold flat shapes composed into one mark.",
-     "suits": ["logo design", "tech", "creative", "bold"], "not_for": [], "formats": ["PNG", "SVG"],
-     "prompt": "Design a logo concept for [brand], [what it does], in the Solid Geometry style."},
-    {"id": "letter-mark", "name": "Letter Mark", "kind": "logo-concept", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "The brand's initials built from geometric pieces.",
-     "suits": ["logo design", "corporate", "finance", "clean"], "not_for": [], "formats": ["PNG", "SVG"],
-     "prompt": "Design a logo concept for [brand] from its initials, in the Letter Mark style."},
-    {"id": "crest", "name": "Crest", "kind": "logo-concept", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "A badge or seal: ring, emblem and classic serif type.",
-     "suits": ["logo design", "hospitality", "food", "heritage", "premium"], "not_for": [], "formats": ["PNG", "SVG"],
-     "prompt": "Design a logo concept for [brand], founded [year], in the Crest style."},
-    {"id": "pure-type", "name": "Pure Type", "kind": "logo-concept", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "Wordmark only, carefully spaced, with one accent.",
-     "suits": ["logo design", "fashion", "media", "clean"], "not_for": [], "formats": ["PNG", "SVG"],
-     "prompt": "Design a wordmark for [brand] in the Pure Type style, with one accent colour."},
-    {"id": "hidden-shape", "name": "Hidden Shape", "kind": "logo-concept", "skill": "video-studio", "source": "S-0001", "ready": true,
-     "look": "A second shape hidden in the empty space of the first.",
-     "suits": ["logo design", "creative", "logistics", "clever"], "not_for": [], "formats": ["PNG", "SVG"],
-     "prompt": "Design a logo concept for [brand] in the Hidden Shape style, hiding a [shape] inside the mark."}
-  ]
+ "about": "Every style this repo can make. One entry each: what it looks like, what it suits, the prompt to use, who the idea came from and its preview pictures. GALLERY.md is built from this file.",
+ "styles": [
+  {
+   "id": "cosmo-pop",
+   "name": "Cosmo Pop",
+   "kind": "explainer",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "Flat cartoon space: navy and violet gradients, glowing planets, round characters, big rounded numbers.",
+   "suits": [
+    "explainer",
+    "education",
+    "kids",
+    "tech",
+    "fun"
+   ],
+   "not_for": [
+    "luxury",
+    "serious news"
+   ],
+   "formats": [
+    "16:9"
+   ],
+   "prompt": "Make a 20 second explainer about [topic] in the Cosmo Pop style. Give the idea a small round hero character, one big number and three steps. Show me the storyboard first."
+  },
+  {
+   "id": "sketchbook-bloom",
+   "name": "Sketchbook Bloom",
+   "kind": "explainer",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "Watercolour on a long sketchbook sheet: pooled washes, pencil lines and a clean book serif.",
+   "suits": [
+    "explainer",
+    "education",
+    "wellness",
+    "travel",
+    "warm",
+    "story"
+   ],
+   "not_for": [
+    "hard tech specs"
+   ],
+   "formats": [
+    "16:9"
+   ],
+   "prompt": "Make a 20 second explainer about [topic] in the Sketchbook Bloom style. Paint each step onto one long sheet, with the camera travelling along it. End on one painted line."
+  },
+  {
+   "id": "lantern-shadows",
+   "name": "Lantern Shadows",
+   "kind": "explainer",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "Shadow-puppet stage: black cut-out puppets on rods against lamp-lit amber cloth, punched-paper labels.",
+   "suits": [
+    "explainer",
+    "story",
+    "history",
+    "culture",
+    "moody"
+   ],
+   "not_for": [
+    "app demo",
+    "bright retail"
+   ],
+   "formats": [
+    "16:9"
+   ],
+   "prompt": "Make a 25 second explainer about [topic] in the Lantern Shadows style. Tell it as a puppet play with one main puppet and hang the numbers from rods."
+  },
+  {
+   "id": "brightline",
+   "name": "Brightline",
+   "kind": "promo",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "Clean white template: real footage in panels, white cards with soft shadows, one accent colour, line icons, charts and an end card.",
+   "suits": [
+    "promo",
+    "business",
+    "real estate",
+    "data",
+    "clean",
+    "corporate"
+   ],
+   "not_for": [
+    "comedy"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Make a 30 second vertical promo for [brand] in the Brightline style. Use my photos and clips, these facts: [facts], a voiceover in English, captions and an end card with [contact]."
+  },
+  {
+   "id": "draftline",
+   "name": "Draftline",
+   "kind": "logo-intro",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "Light drafting grid, the logo drawn by pen strokes, letters rising from a baseline, one cool sweep of light.",
+   "suits": [
+    "logo",
+    "architecture",
+    "engineering",
+    "clean",
+    "corporate"
+   ],
+   "not_for": [],
+   "formats": [
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Turn the attached logo into a 6 second intro in the Draftline style, with sound."
+  },
+  {
+   "id": "neon-pulse",
+   "name": "Neon Pulse",
+   "kind": "logo-intro",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "Dark room, neon tubes flicker on with a buzz and glow, then a synth drop.",
+   "suits": [
+    "logo",
+    "nightlife",
+    "gaming",
+    "music",
+    "tech",
+    "bold"
+   ],
+   "not_for": [
+    "medical",
+    "legal"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Turn the attached logo into a 6 second intro in the Neon Pulse style, with sound."
+  },
+  {
+   "id": "pop-burst",
+   "name": "Pop Burst",
+   "kind": "logo-intro",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "Bright tint, shapes pop with a bounce and confetti, springy letters, a clap and a chord.",
+   "suits": [
+    "logo",
+    "kids",
+    "food",
+    "retail",
+    "fun"
+   ],
+   "not_for": [
+    "luxury",
+    "legal"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Turn the attached logo into a 5 second intro in the Pop Burst style, with sound."
+  },
+  {
+   "id": "gold-reveal",
+   "name": "Gold Reveal",
+   "kind": "logo-intro",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "Dark cinematic stage, brushed-gold logo, slow light sweep, drifting dust, one deep boom.",
+   "suits": [
+    "logo",
+    "luxury",
+    "hospitality",
+    "events",
+    "premium"
+   ],
+   "not_for": [
+    "kids"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Turn the attached logo into a 7 second intro in the Gold Reveal style, with sound."
+  },
+  {
+   "id": "fineline",
+   "name": "Fineline",
+   "kind": "logo-concept",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "Single-weight outline mark with open line ends. Architectural and calm.",
+   "suits": [
+    "logo design",
+    "architecture",
+    "wellness",
+    "clean"
+   ],
+   "not_for": [],
+   "formats": [
+    "PNG",
+    "SVG"
+   ],
+   "prompt": "Design a logo concept for [brand], [what it does], in the Fineline style."
+  },
+  {
+   "id": "solid-geometry",
+   "name": "Solid Geometry",
+   "kind": "logo-concept",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "Bold flat shapes composed into one mark.",
+   "suits": [
+    "logo design",
+    "tech",
+    "creative",
+    "bold"
+   ],
+   "not_for": [],
+   "formats": [
+    "PNG",
+    "SVG"
+   ],
+   "prompt": "Design a logo concept for [brand], [what it does], in the Solid Geometry style."
+  },
+  {
+   "id": "letter-mark",
+   "name": "Letter Mark",
+   "kind": "logo-concept",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "The brand's initials built from geometric pieces.",
+   "suits": [
+    "logo design",
+    "corporate",
+    "finance",
+    "clean"
+   ],
+   "not_for": [],
+   "formats": [
+    "PNG",
+    "SVG"
+   ],
+   "prompt": "Design a logo concept for [brand] from its initials, in the Letter Mark style."
+  },
+  {
+   "id": "crest",
+   "name": "Crest",
+   "kind": "logo-concept",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "A badge or seal: ring, emblem and classic serif type.",
+   "suits": [
+    "logo design",
+    "hospitality",
+    "food",
+    "heritage",
+    "premium"
+   ],
+   "not_for": [],
+   "formats": [
+    "PNG",
+    "SVG"
+   ],
+   "prompt": "Design a logo concept for [brand], founded [year], in the Crest style."
+  },
+  {
+   "id": "pure-type",
+   "name": "Pure Type",
+   "kind": "logo-concept",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "Wordmark only, carefully spaced, with one accent.",
+   "suits": [
+    "logo design",
+    "fashion",
+    "media",
+    "clean"
+   ],
+   "not_for": [],
+   "formats": [
+    "PNG",
+    "SVG"
+   ],
+   "prompt": "Design a wordmark for [brand] in the Pure Type style, with one accent colour."
+  },
+  {
+   "id": "hidden-shape",
+   "name": "Hidden Shape",
+   "kind": "logo-concept",
+   "skill": "video-studio",
+   "source": "S-0001",
+   "ready": true,
+   "look": "A second shape hidden in the empty space of the first.",
+   "suits": [
+    "logo design",
+    "creative",
+    "logistics",
+    "clever"
+   ],
+   "not_for": [],
+   "formats": [
+    "PNG",
+    "SVG"
+   ],
+   "prompt": "Design a logo concept for [brand] in the Hidden Shape style, hiding a [shape] inside the mark."
+  },
+  {
+   "id": "cut-paper",
+   "name": "Cut Paper",
+   "kind": "explainer",
+   "skill": "animate",
+   "source": "S-0007",
+   "ready": true,
+   "look": "Torn paper shapes with soft shadows, paper grain and full colour worlds. Small characters move at 12 frames a second like real stop motion.",
+   "suits": [
+    "story",
+    "history",
+    "explainer",
+    "family",
+    "food",
+    "education"
+   ],
+   "not_for": [
+    "finance",
+    "legal"
+   ],
+   "formats": [
+    "9:16",
+    "1:1",
+    "4:5",
+    "16:9"
+   ],
+   "prompt": "Make a 30 second story about [topic] in the Cut Paper style with [brand name]'s colours. Follow one small character through three places. Turn each scene into the next with one shape. Show me the storyboard first."
+  },
+  {
+   "id": "crosshatch",
+   "name": "Ink Crosshatch",
+   "kind": "explainer",
+   "skill": "animate",
+   "source": "S-0007",
+   "ready": true,
+   "look": "Ink outlines with crosshatch and pencil shading. Warm desks by day and dark blue worlds inside the machine.",
+   "suits": [
+    "how it works",
+    "software",
+    "behind the scenes",
+    "education"
+   ],
+   "not_for": [
+    "luxury",
+    "kids"
+   ],
+   "formats": [
+    "9:16",
+    "1:1",
+    "4:5",
+    "16:9"
+   ],
+   "prompt": "Make a 30 second explainer of how [product] works in the Ink Crosshatch style. Start on a real desk, then go inside the machine to show the steps. Finish back at the desk with the result."
+  },
+  {
+   "id": "riso-print",
+   "name": "Riso Print",
+   "kind": "explainer",
+   "skill": "animate",
+   "source": "S-0007",
+   "ready": true,
+   "look": "A three-ink print look: dot screens, overprinted colour and plates slightly out of line. Bright, flat and warm.",
+   "suits": [
+    "events",
+    "food",
+    "music",
+    "retail",
+    "launch",
+    "social post"
+   ],
+   "not_for": [
+    "medical",
+    "legal"
+   ],
+   "formats": [
+    "9:16",
+    "1:1",
+    "4:5",
+    "16:9"
+   ],
+   "prompt": "Make a 15 second announcement for [event or offer] in the Riso Print style. Use three inks picked from [brand name]'s colours. Two scenes and one short line in each."
+  },
+  {
+   "id": "pencil-sketchbook",
+   "name": "Pencil Sketchbook",
+   "kind": "explainer",
+   "skill": "animate",
+   "source": "S-0007",
+   "ready": true,
+   "look": "Pencil and one accent colour on a sketchbook page. Objects are drawn, inked and then coloured while the camera moves over the page.",
+   "suits": [
+    "idea",
+    "startup",
+    "education",
+    "story",
+    "coaching"
+   ],
+   "not_for": [
+    "luxury",
+    "news"
+   ],
+   "formats": [
+    "9:16",
+    "1:1",
+    "4:5",
+    "16:9"
+   ],
+   "prompt": "Make a 20 second video about how [idea] grew into [result] in the Pencil Sketchbook style. Keep everything black and grey except one object in [brand colour]."
+  },
+  {
+   "id": "math-board",
+   "name": "Math Board",
+   "kind": "explainer",
+   "skill": "animate",
+   "source": "S-0007",
+   "ready": true,
+   "look": "Formulas, graphs and shapes on a near-black stage. Every colour stands for one value and the numbers update as things move.",
+   "suits": [
+    "numbers",
+    "science",
+    "finance",
+    "pricing",
+    "data",
+    "education"
+   ],
+   "not_for": [
+    "fashion",
+    "kids"
+   ],
+   "formats": [
+    "9:16",
+    "1:1",
+    "4:5",
+    "16:9"
+   ],
+   "prompt": "Explain [formula, price or trend] in 30 seconds in the Math Board style. Give each value its own colour and keep that colour in the graph. Check every number before you draw it."
+  },
+  {
+   "id": "pixel-game",
+   "name": "Pixel Game",
+   "kind": "explainer",
+   "skill": "animate",
+   "source": "S-0007",
+   "ready": true,
+   "look": "Real low-resolution pixel art, from a four-colour handheld screen to a bright arcade city with coins and a score.",
+   "suits": [
+    "games",
+    "tech",
+    "history",
+    "fun",
+    "launch"
+   ],
+   "not_for": [
+    "luxury",
+    "health",
+    "serious news"
+   ],
+   "formats": [
+    "9:16",
+    "1:1",
+    "4:5",
+    "16:9"
+   ],
+   "prompt": "Make a 20 second video in the Pixel Game style where [customer] collects [three benefits] like coins. Start on a green handheld screen, then level up to full colour for the offer."
+  },
+  {
+   "id": "isometric-line",
+   "name": "Isometric Line",
+   "kind": "explainer",
+   "skill": "animate",
+   "source": "S-0007",
+   "ready": true,
+   "look": "Thin grey line drawings of products seen from above at an angle, on white, with one dark accent.",
+   "suits": [
+    "product",
+    "software",
+    "hardware",
+    "infrastructure",
+    "process",
+    "business"
+   ],
+   "not_for": [
+    "kids",
+    "food"
+   ],
+   "formats": [
+    "9:16",
+    "1:1",
+    "4:5",
+    "16:9"
+   ],
+   "prompt": "Show how [product] works in 20 seconds in the Isometric Line style. Draw the real parts, open them layer by layer and mark the one part that matters in [brand colour]."
+  }
+ ]
 }

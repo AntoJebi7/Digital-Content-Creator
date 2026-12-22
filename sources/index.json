@@ -1,125 +1,427 @@
 {
-  "about": "Every source this repo learned from, one entry each. Checked by scripts/check-sources.py.",
-  "sources": [
+ "about": "Every source this repo learned from, one entry each. Checked by scripts/check-sources.py.",
+ "sources": [
+  {
+   "id": "S-0001",
+   "title": "video-studio 0.2.0",
+   "credit": "AntoJebi7, video-studio",
+   "url": null,
+   "type": "our own skill",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
     {
-      "id": "S-0001",
-      "title": "video-studio 0.2.0",
-      "credit": "AntoJebi7, video-studio",
-      "url": null,
-      "type": "our own skill",
-      "added": "2026-12-22",
-      "state": "done",
-      "items": [
-        {
-          "item": "Skill guide",
-          "status": "verified",
-          "used_in": [
-            "skills/video-studio/SKILL.md"
-          ]
-        },
-        {
-          "item": "Logo concepts: 6 styles",
-          "status": "verified",
-          "used_in": [
-            "skills/video-studio/references/logo-concepts.md",
-            "skills/video-studio/logo/logo_board.py"
-          ]
-        },
-        {
-          "item": "Logo intros: 4 styles",
-          "status": "verified",
-          "used_in": [
-            "skills/video-studio/references/logo-intro.md",
-            "skills/video-studio/logo/logo_intro.py"
-          ]
-        },
-        {
-          "item": "Logo intro sound",
-          "status": "verified",
-          "used_in": [
-            "skills/video-studio/logo/logo_audio.py"
-          ]
-        },
-        {
-          "item": "Logo tracing from a picture",
-          "status": "verified",
-          "used_in": [
-            "skills/video-studio/logo/trace_mask.py"
-          ]
-        },
-        {
-          "item": "Explainers: 3 styles",
-          "status": "verified",
-          "used_in": [
-            "skills/video-studio/references/explainer.md",
-            "skills/video-studio/styles/cosmo-pop",
-            "skills/video-studio/styles/sketchbook-bloom",
-            "skills/video-studio/styles/lantern-shadows"
-          ]
-        },
-        {
-          "item": "Promo style Brightline",
-          "status": "verified",
-          "used_in": [
-            "skills/video-studio/references/promo-video.md",
-            "skills/video-studio/styles/brightline"
-          ]
-        },
-        {
-          "item": "Render kit, player and storyboard",
-          "status": "verified",
-          "used_in": [
-            "skills/video-studio/kit/render.mjs",
-            "skills/video-studio/kit/assemble.py",
-            "skills/video-studio/kit/harness.js",
-            "skills/video-studio/kit/player.html",
-            "skills/video-studio/kit/storyboard.html"
-          ]
-        },
-        {
-          "item": "Generated sound library",
-          "status": "verified",
-          "used_in": [
-            "skills/video-studio/kit/sound.js"
-          ]
-        },
-        {
-          "item": "Voice placing, clip prep and final mix",
-          "status": "verified",
-          "used_in": [
-            "skills/video-studio/promo/place_vo.py",
-            "skills/video-studio/promo/prep_clips.py",
-            "skills/video-studio/promo/final_mix.sh"
-          ]
-        },
-        {
-          "item": "Bundled fonts (SIL Open Font License)",
-          "status": "verified",
-          "used_in": [
-            "skills/video-studio/kit/fonts"
-          ]
-        },
-        {
-          "item": "Add a style, fetch fonts",
-          "status": "verified",
-          "used_in": [
-            "skills/video-studio/scripts/add_style.py",
-            "skills/video-studio/scripts/fetch_fonts.py"
-          ]
-        },
-        {
-          "item": "Sample property photos (9) and voiceover (1)",
-          "status": "unverified",
-          "used_in": [],
-          "why_not_used": "No licence came with them, so they stay on the owner's PC."
-        },
-        {
-          "item": "Zip README and icon",
-          "status": "verified",
-          "used_in": [],
-          "why_not_used": "This repo has its own README."
-        }
-      ]
+     "item": "Skill guide",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/SKILL.md"
+     ]
+    },
+    {
+     "item": "Logo concepts: 6 styles",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/references/logo-concepts.md",
+      "skills/video-studio/logo/logo_board.py"
+     ]
+    },
+    {
+     "item": "Logo intros: 4 styles",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/references/logo-intro.md",
+      "skills/video-studio/logo/logo_intro.py"
+     ]
+    },
+    {
+     "item": "Logo intro sound",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/logo/logo_audio.py"
+     ]
+    },
+    {
+     "item": "Logo tracing from a picture",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/logo/trace_mask.py"
+     ]
+    },
+    {
+     "item": "Explainers: 3 styles",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/references/explainer.md",
+      "skills/video-studio/styles/cosmo-pop",
+      "skills/video-studio/styles/sketchbook-bloom",
+      "skills/video-studio/styles/lantern-shadows"
+     ]
+    },
+    {
+     "item": "Promo style Brightline",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/references/promo-video.md",
+      "skills/video-studio/styles/brightline"
+     ]
+    },
+    {
+     "item": "Render kit, player and storyboard",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/render.mjs",
+      "skills/video-studio/kit/assemble.py",
+      "skills/video-studio/kit/harness.js",
+      "skills/video-studio/kit/player.html",
+      "skills/video-studio/kit/storyboard.html"
+     ]
+    },
+    {
+     "item": "Generated sound library",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/sound.js"
+     ]
+    },
+    {
+     "item": "Voice placing, clip prep and final mix",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/promo/place_vo.py",
+      "skills/video-studio/promo/prep_clips.py",
+      "skills/video-studio/promo/final_mix.sh"
+     ]
+    },
+    {
+     "item": "Bundled fonts (SIL Open Font License)",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/fonts"
+     ]
+    },
+    {
+     "item": "Add a style, fetch fonts",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/scripts/add_style.py",
+      "skills/video-studio/scripts/fetch_fonts.py"
+     ]
+    },
+    {
+     "item": "Sample property photos (9) and voiceover (1)",
+     "status": "unverified",
+     "used_in": [],
+     "why_not_used": "No licence came with them, so they stay on the owner's PC."
+    },
+    {
+     "item": "Zip README and icon",
+     "status": "verified",
+     "used_in": [],
+     "why_not_used": "This repo has its own README."
     }
-  ]
+   ]
+  },
+  {
+   "id": "S-0007",
+   "title": "animate 0.4.0",
+   "credit": "cth9191, animate (MIT)",
+   "url": "https://github.com/cth9191/animate",
+   "type": "GitHub repo",
+   "version": "commit 7e5eb56",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Main guide: the five steps from questions to delivery",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/SKILL.md"
+     ]
+    },
+    {
+     "item": "Craft guide: motion, sound and scene building",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/craft.md"
+     ]
+    },
+    {
+     "item": "Questions to ask before starting",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/intake.md"
+     ]
+    },
+    {
+     "item": "How to make a new style from references",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/new-style.md"
+     ]
+    },
+    {
+     "item": "Story rules",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/grammar/STORY.md"
+     ]
+    },
+    {
+     "item": "Frame rules",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/grammar/FRAME.md"
+     ]
+    },
+    {
+     "item": "Video formats and their plots",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/grammar/FORMATS.md"
+     ]
+    },
+    {
+     "item": "Style: cut paper",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/styles/cut-paper/STYLE.md",
+      "skills/animate/styles/cut-paper/kit.js",
+      "skills/animate/styles/cut-paper/demo/piece.json",
+      "showcase/cut-paper-1.jpg"
+     ]
+    },
+    {
+     "item": "Style: crosshatch ink",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/styles/crosshatch/STYLE.md",
+      "skills/animate/styles/crosshatch/kit.js",
+      "skills/animate/styles/crosshatch/demo/piece.json",
+      "showcase/crosshatch-1.jpg"
+     ]
+    },
+    {
+     "item": "Style: risograph print",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/styles/riso/STYLE.md",
+      "skills/animate/styles/riso/kit.js",
+      "skills/animate/styles/riso/demo/piece.json",
+      "showcase/riso-print-1.jpg"
+     ]
+    },
+    {
+     "item": "Style: sketchbook",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/styles/sketchbook/STYLE.md",
+      "skills/animate/styles/sketchbook/kit.js",
+      "skills/animate/styles/sketchbook/demo/piece.json",
+      "showcase/pencil-sketchbook-1.jpg"
+     ]
+    },
+    {
+     "item": "Style: math",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/styles/math/STYLE.md",
+      "skills/animate/styles/math/kit.js",
+      "skills/animate/styles/math/demo/piece.json",
+      "showcase/math-board-1.jpg"
+     ]
+    },
+    {
+     "item": "Style: pixel art",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/styles/pixel/STYLE.md",
+      "skills/animate/styles/pixel/kit.js",
+      "skills/animate/styles/pixel/demo/piece.json",
+      "showcase/pixel-game-1.jpg"
+     ]
+    },
+    {
+     "item": "Style: isometric line art",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/styles/isometric/STYLE.md",
+      "skills/animate/styles/isometric/kit.js",
+      "skills/animate/styles/isometric/demo/piece.json",
+      "showcase/isometric-line-1.jpg"
+     ]
+    },
+    {
+     "item": "Isometric style on a dark ground",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/styles/isometric/demo-dark/piece.json"
+     ]
+    },
+    {
+     "item": "Finished example: history of AI",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/examples/history-of-ai/piece.json"
+     ]
+    },
+    {
+     "item": "Starter: scenes joined by a shape change",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/templates/piece"
+     ]
+    },
+    {
+     "item": "Starter: hard cuts on the beat",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/templates/beat-cut"
+     ]
+    },
+    {
+     "item": "Starter: a new style",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/templates/style"
+     ]
+    },
+    {
+     "item": "Shared drawing, scene-change and sound code",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/kit"
+     ]
+    },
+    {
+     "item": "Tool: beats.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/beats.mjs"
+     ]
+    },
+    {
+     "item": "Tool: build.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/build.mjs"
+     ]
+    },
+    {
+     "item": "Tool: capture.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/capture.mjs"
+     ]
+    },
+    {
+     "item": "Tool: compare.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/compare.mjs"
+     ]
+    },
+    {
+     "item": "Tool: export.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/export.mjs"
+     ]
+    },
+    {
+     "item": "Tool: framehash.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/framehash.mjs"
+     ]
+    },
+    {
+     "item": "Tool: gallery.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/gallery.mjs"
+     ]
+    },
+    {
+     "item": "Tool: gpu.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/gpu.mjs"
+     ]
+    },
+    {
+     "item": "Tool: refs.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/measure/refs.mjs"
+     ]
+    },
+    {
+     "item": "Tool: shotlog.py",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/measure/shotlog.py"
+     ]
+    },
+    {
+     "item": "Tool: review.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/review.mjs"
+     ]
+    },
+    {
+     "item": "Tool: still.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/still.mjs"
+     ]
+    },
+    {
+     "item": "Tool: storyboard.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/storyboard.mjs"
+     ]
+    },
+    {
+     "item": "Tool: textcheck.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/textcheck.mjs"
+     ]
+    },
+    {
+     "item": "Tool: tile.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/tile.mjs"
+     ]
+    },
+    {
+     "item": "Tool: voice.mjs",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/voice.mjs"
+     ]
+    },
+    {
+     "item": "Tool: voice_words.py",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/tools/voice_words.py"
+     ]
+    },
+    {
+     "item": "README pictures: style board and storyboard",
+     "status": "verified",
+     "why_not_used": "We render our own previews instead."
+    },
+    {
+     "item": "Plugin listing files",
+     "status": "verified",
+     "why_not_used": "This repo has its own plugin files."
+    }
+   ]
+  }
+ ]
 }

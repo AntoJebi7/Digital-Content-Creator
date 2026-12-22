@@ -19,11 +19,17 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 <td><img src="showcase/gold-reveal-2.jpg" alt="Gold Reveal logo intro"><br><b>Gold Reveal.</b> Cinematic logo intro.</td>
 <td><img src="showcase/neon-pulse-2.jpg" alt="Neon Pulse logo intro"><br><b>Neon Pulse.</b> Neon logo intro.</td>
 </tr>
+<tr>
+<td align="center"><img src="showcase/cut-paper-2.jpg" width="60%" alt="Cut Paper explainer"><br><b>Cut Paper.</b> Torn-paper story.</td>
+<td align="center"><img src="showcase/riso-print-1.jpg" width="60%" alt="Riso Print explainer"><br><b>Riso Print.</b> Three-ink print look.</td>
+<td align="center"><img src="showcase/math-board-2.jpg" width="60%" alt="Math Board explainer"><br><b>Math Board.</b> Formulas that move.</td>
+</tr>
 </table>
 
 | You want | Styles | Guide |
 |---|---|---|
 | Animated explainer | Cosmo Pop, Sketchbook Bloom, Lantern Shadows | [explainer](skills/video-studio/references/explainer.md) |
+| Short explainer or story, tall or wide | Cut Paper, Ink Crosshatch, Riso Print, Pencil Sketchbook, Math Board, Pixel Game, Isometric Line | [animate](skills/animate/SKILL.md) |
 | Promo with footage, voice and captions | Brightline | [promo video](skills/video-studio/references/promo-video.md) |
 | Logo intro with sound | Draftline, Neon Pulse, Pop Burst, Gold Reveal | [logo intro](skills/video-studio/references/logo-intro.md) |
 | Logo ideas | Fineline, Solid Geometry, Letter Mark, Crest, Pure Type, Hidden Shape | [logo concepts](skills/video-studio/references/logo-concepts.md) |
@@ -43,12 +49,16 @@ Then just ask, for example: *"Turn this logo into a 6 second intro in the Neon P
 
 **It needs:** Python 3.10 or newer, Node.js, FFmpeg and Chrome or Chromium. The skill checks for its Python and Node packages and installs what is missing. Tested on Windows 11 and Ubuntu 24.04.
 
+## Made for your business
+
+Every video starts from the client's own colours, fonts and words. No curvy fonts, no filler text and nothing that looks AI-made. The rules are in [brand and type](docs/brand-and-type.md).
+
 ## Sources and credits
 
-Every idea keeps its source. [sources/index.json](sources/index.json) lists each one with everything found in it, and the [gallery](GALLERY.md) credits the source under every style.
+Every idea keeps its source. [sources/index.json](sources/index.json) lists each one with everything found in it. The [gallery](GALLERY.md) credits the source under every style.
 
 Bundled fonts are Google Fonts under the SIL Open Font License, with each licence beside its font.
 
 ## Rule for this repo
 
-It is public: method, scripts and sample pictures only. No client names, logins or client footage, and no one else's files without a licence that allows it.
+It is public: method, scripts and sample pictures only. No client names, logins or client footage. Nobody else's files unless their licence allows it.

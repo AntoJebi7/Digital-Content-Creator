@@ -23,12 +23,12 @@ Make a 20 second explainer about [topic] in the Cosmo Pop style. Give the idea a
 
 <img src="showcase/sketchbook-bloom-1.jpg" width="48%" alt="Sketchbook Bloom preview 1"> <img src="showcase/sketchbook-bloom-2.jpg" width="48%" alt="Sketchbook Bloom preview 2">
 
-Watercolour on a long sketchbook sheet: pooled washes, pencil lines, brush lettering.
+Watercolour on a long sketchbook sheet: pooled washes, pencil lines and a clean book serif.
 
 **Good for:** explainer, education, wellness, travel, warm, story. **Sizes:** 16:9.
 
 ```text
-Make a 20 second explainer about [topic] in the Sketchbook Bloom style. Paint each step onto one long sheet, with the camera travelling along it. End on one hand-lettered line.
+Make a 20 second explainer about [topic] in the Sketchbook Bloom style. Paint each step onto one long sheet, with the camera travelling along it. End on one painted line.
 ```
 
 **Credit:** AntoJebi7, video-studio (S-0001)
@@ -42,10 +42,108 @@ Shadow-puppet stage: black cut-out puppets on rods against lamp-lit amber cloth,
 **Good for:** explainer, story, history, culture, moody. **Sizes:** 16:9.
 
 ```text
-Make a 25 second explainer about [topic] in the Lantern Shadows style. Tell it as a puppet play with one main puppet, and hang the numbers from rods.
+Make a 25 second explainer about [topic] in the Lantern Shadows style. Tell it as a puppet play with one main puppet and hang the numbers from rods.
 ```
 
 **Credit:** AntoJebi7, video-studio (S-0001)
+
+### Cut Paper
+
+<img src="showcase/cut-paper-1.jpg" width="48%" alt="Cut Paper preview 1"> <img src="showcase/cut-paper-2.jpg" width="48%" alt="Cut Paper preview 2">
+
+Torn paper shapes with soft shadows, paper grain and full colour worlds. Small characters move at 12 frames a second like real stop motion.
+
+**Good for:** story, history, explainer, family, food, education. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+
+```text
+Make a 30 second story about [topic] in the Cut Paper style with [brand name]'s colours. Follow one small character through three places. Turn each scene into the next with one shape. Show me the storyboard first.
+```
+
+**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
+
+### Ink Crosshatch
+
+<img src="showcase/crosshatch-1.jpg" width="48%" alt="Ink Crosshatch preview 1"> <img src="showcase/crosshatch-2.jpg" width="48%" alt="Ink Crosshatch preview 2">
+
+Ink outlines with crosshatch and pencil shading. Warm desks by day and dark blue worlds inside the machine.
+
+**Good for:** how it works, software, behind the scenes, education. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+
+```text
+Make a 30 second explainer of how [product] works in the Ink Crosshatch style. Start on a real desk, then go inside the machine to show the steps. Finish back at the desk with the result.
+```
+
+**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
+
+### Riso Print
+
+<img src="showcase/riso-print-1.jpg" width="48%" alt="Riso Print preview 1"> <img src="showcase/riso-print-2.jpg" width="48%" alt="Riso Print preview 2">
+
+A three-ink print look: dot screens, overprinted colour and plates slightly out of line. Bright, flat and warm.
+
+**Good for:** events, food, music, retail, launch, social post. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+
+```text
+Make a 15 second announcement for [event or offer] in the Riso Print style. Use three inks picked from [brand name]'s colours. Two scenes and one short line in each.
+```
+
+**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
+
+### Pencil Sketchbook
+
+<img src="showcase/pencil-sketchbook-1.jpg" width="48%" alt="Pencil Sketchbook preview 1"> <img src="showcase/pencil-sketchbook-2.jpg" width="48%" alt="Pencil Sketchbook preview 2">
+
+Pencil and one accent colour on a sketchbook page. Objects are drawn, inked and then coloured while the camera moves over the page.
+
+**Good for:** idea, startup, education, story, coaching. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+
+```text
+Make a 20 second video about how [idea] grew into [result] in the Pencil Sketchbook style. Keep everything black and grey except one object in [brand colour].
+```
+
+**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
+
+### Math Board
+
+<img src="showcase/math-board-1.jpg" width="48%" alt="Math Board preview 1"> <img src="showcase/math-board-2.jpg" width="48%" alt="Math Board preview 2">
+
+Formulas, graphs and shapes on a near-black stage. Every colour stands for one value and the numbers update as things move.
+
+**Good for:** numbers, science, finance, pricing, data, education. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+
+```text
+Explain [formula, price or trend] in 30 seconds in the Math Board style. Give each value its own colour and keep that colour in the graph. Check every number before you draw it.
+```
+
+**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
+
+### Pixel Game
+
+<img src="showcase/pixel-game-1.jpg" width="48%" alt="Pixel Game preview 1"> <img src="showcase/pixel-game-2.jpg" width="48%" alt="Pixel Game preview 2">
+
+Real low-resolution pixel art, from a four-colour handheld screen to a bright arcade city with coins and a score.
+
+**Good for:** games, tech, history, fun, launch. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+
+```text
+Make a 20 second video in the Pixel Game style where [customer] collects [three benefits] like coins. Start on a green handheld screen, then level up to full colour for the offer.
+```
+
+**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
+
+### Isometric Line
+
+<img src="showcase/isometric-line-1.jpg" width="48%" alt="Isometric Line preview 1"> <img src="showcase/isometric-line-2.jpg" width="48%" alt="Isometric Line preview 2">
+
+Thin grey line drawings of products seen from above at an angle, on white, with one dark accent.
+
+**Good for:** product, software, hardware, infrastructure, process, business. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+
+```text
+Show how [product] works in 20 seconds in the Isometric Line style. Draw the real parts, open them layer by layer and mark the one part that matters in [brand colour].
+```
+
+**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
 
 ## Promo videos
 

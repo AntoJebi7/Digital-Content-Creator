@@ -4,7 +4,7 @@
   "family": "Hand-painted",
   "fonts": [
     {
-      "family": "Caveat",
+      "family": "Libre Baskerville",
       "weights": [
         "400",
         "700"
@@ -13,9 +13,9 @@
     }
   ],
   "font_specs": [
-    "700 132px \"Caveat\"",
-    "400 30px \"Caveat\"",
-    "700 40px \"Caveat\""
+    "700 87px \"Libre Baskerville\"",
+    "400 20px \"Libre Baskerville\"",
+    "700 26px \"Libre Baskerville\""
   ],
   "reference_duration": 15,
   "reads_pixels": true

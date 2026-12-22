@@ -2,6 +2,9 @@
 
 Read this first. `styles/library.json` lists every style, `GALLERY.md` shows them, `sources/index.json` says where each came from.
 
+## Brand, type and text
+Read [docs/brand-and-type.md](docs/brand-and-type.md) before every job. Match the client's colours, fonts and words. No curvy fonts, no long dashes, no comma before "and", nothing that looks AI-made.
+
 ## Choosing a style
 1. A style the user names always wins.
 2. Otherwise keep only the styles whose `suits` fit the job and whose `not_for` does not, then vary between them. Do not use the same style for every video.
@@ -22,5 +25,6 @@ Read this first. `styles/library.json` lists every style, `GALLERY.md` shows the
 ```bash
 python scripts/check-sources.py
 python scripts/build-gallery.py --check
+python scripts/check-text.py
 ```
-Then search the changes for client names, private addresses and keys. This repo is public.
+Then search the changes for client names, private addresses and keys. This repo is public. Commits carry no AI co-author line.

@@ -284,10 +284,10 @@
     const C = cachedExplainer(), key = str + '|' + size + '|' + col + '|' + font;
     let cv = C.text.get(key);
     if (!cv) {
-      const m = H.layer(4, 4).getContext('2d'); m.font = `${font} ${size}px "Caveat"`;
+      const m = H.layer(4, 4).getContext('2d'); m.font = `${font} ${size * 0.66}px "Libre Baskerville"`;
       const w = Math.ceil(m.measureText(str).width) + 30, h = Math.ceil(size * 1.5);
       cv = H.layer(w, h); const tc = cv.getContext('2d');
-      tc.font = `${font} ${size}px "Caveat"`; tc.fillStyle = col; tc.textBaseline = 'alphabetic';
+      tc.font = `${font} ${size * 0.66}px "Libre Baskerville"`; tc.fillStyle = col; tc.textBaseline = 'alphabetic';
       tc.globalAlpha = 0.85; tc.fillText(str, 15, size * 1.08); tc.globalAlpha = 0.25; tc.fillText(str, 16.5, size * 1.08 + 1);
       rimPool(cv, 2.4, 2.5);
       cv.base = size * 1.08;
@@ -468,12 +468,12 @@
 
     // ---------- beat 5: takeaway (screen space) ----------
     if (t > 13.2) {
-      wcText(ctx, 'More examples → better guesses', 640, 690, 62, `rgb(${INDIGO})`, { align: 'center', reveal: ez((t - 13.2) / 0.7) });
+      wcText(ctx, 'More examples, better guesses', 640, 690, 62, `rgb(${INDIGO})`, { align: 'center', reveal: ez((t - 13.2) / 0.7) });
     }
     // ---------- beat 1: hook, then it becomes the corner header ----------
     {
       const k = ez((t - 1.5) / 0.8), s = lerp(1, 0.42, k);
-      const m = H.layer(4, 4).getContext('2d'); m.font = '700 110px "Caveat"'; const tw = m.measureText('How does AI learn?').width;
+      const m = H.layer(4, 4).getContext('2d'); m.font = `700 ${110 * 0.66}px "Libre Baskerville"`; const tw = m.measureText('How does AI learn?').width;
       const x = lerp(640 - tw / 2, 40, k), y = lerp(370, 66, k);
       ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
       wcText(ctx, 'How does AI learn?', 0, 0, 110, `rgb(${INDIGO})`, { reveal: win(t, 0.1, 1.1) });
@@ -487,7 +487,7 @@
     category: 'Hand-painted',
     description: 'Transparent pigment glazed in dozens of ragged low-opacity layers on cold-press paper: dark pooled edges, wet-in-wet bleeds, cauliflower blooms, granulation and untouched white paper for the lights, over a faint pencil sketch.',
     motion: 'Each wash floods in from its pencil outline, edges darken as the water dries and blooms creep outward; the title is brushed in stroke by stroke.',
-    fonts: ['700 132px "Caveat"', '400 30px "Caveat"', '700 40px "Caveat"'],
+    fonts: ['700 87px "Libre Baskerville"', '400 20px "Libre Baskerville"', '700 26px "Libre Baskerville"'],
     duration: 6,
     frameT: 5.9,
     readsPixels: true,
@@ -592,7 +592,7 @@
       brush(12.9, 13.2, 0.9, 0.6);                               // small ring on the last point
 
       // ---- 5 TAKEAWAY (reveal 13.2-13.9), then a resolving chord
-      letter('More examples → better guesses', 13.2, 13.9, 1.1);
+      letter('More examples, better guesses', 13.2, 13.9, 1.1);
       k.play('ding', 13.95, { f: 'F4', gain: 0.42 });   // resolving chord, rolled upward
       ['A4', 'C5', 'F5'].forEach((f, i) => k.tone(14.01 + i * 0.06, { f, dur: 1.2, gain: 0.07 - i * 0.01, verb: 0.3, pan: (i - 1) * 0.3 }));
     },
@@ -846,18 +846,18 @@
       lx.save(); lx.fillStyle = 'rgb(44,52,112)';
       let chK = 0;
       function letter(str, x, y, size, rot = 0.03) {
-        lx.font = `700 ${size}px "Caveat"`;
+        lx.font = `700 ${size * 0.6}px "Libre Baskerville"`;
         let xx = x;
         for (const ch of str) {
           const w = lx.measureText(ch).width;
-          lx.save(); lx.translate(xx, y + tr.gauss() * 2.5); lx.rotate(tr.gauss() * rot);
+          lx.save(); lx.translate(xx, y);
           const reveal = H.ease.out(H.clamp((t - 3.55 - chK++ * 0.06) / 0.16));
           if (reveal > 0) {
             lx.beginPath(); lx.rect(-10, -size, (w + 24) * reveal, size * 1.5); lx.clip();
             lx.globalAlpha = 0.82; lx.fillText(ch, 0, 0); lx.globalAlpha = 0.25; lx.fillText(ch, 1.5, 1);
           }
           lx.restore();
-          xx += w * 0.96;
+          xx += w;
         }
       }
       letter('Ideas', 770, 312, 138);
@@ -878,9 +878,9 @@
       }
       ctx.restore();
       // pencil caption
-      ctx.save(); ctx.font = '400 30px "Caveat"'; ctx.fillStyle = 'rgba(80,78,84,0.62)';
-      ctx.translate(808, 530); ctx.rotate(-0.012);
-      const cap = 'fig. 1 — where the spark begins', nc = Math.floor(cap.length * H.clamp((t - 4.4) / 0.6));
+      ctx.save(); ctx.font = '400 20px "Libre Baskerville"'; ctx.fillStyle = 'rgba(80,78,84,0.62)';
+      ctx.translate(808, 530); 
+      const cap = 'Fig. 1: where the spark begins', nc = Math.floor(cap.length * H.clamp((t - 4.4) / 0.6));
       ctx.fillText(cap.slice(0, nc), 0, 0); ctx.restore();
 
       // ---------- 11. paper: cold-press tooth, granulation, pigment settling in the valleys ----------
