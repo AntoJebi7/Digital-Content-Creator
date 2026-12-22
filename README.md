@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="212 styles: 16 promo videos and edits, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 11 categories, 16 skills, 12 business types, 133 moving previews, 33 credited sources, 277 linked resources, 40 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="245 styles: 16 promo videos and edits, 33 camera and motion moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 17 skills, 12 business types, 166 moving previews, 34 credited sources, 402 linked resources, 40 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -46,6 +46,30 @@ Every preview below was made by this repo from its own sample apps. No After Eff
 **Any size:** `16:9`, `9:16`, `1:1`, `4:5`, `21:9` or exact pixels such as `1200x628`. Each size gets its own layout.
 
 **Where the ideas come from:** measured Apple films, Atlassian's published motion timings and more than 20 open skills, all [linked and credited](docs/promo-research.md).
+
+## Camera and motion moves
+
+33 single shots and scene changes to use alone or in a row. Give a screenshot or a line of text and pick a move.
+
+<table>
+<tr>
+<td width="33%"><img src="showcase/move-crash-zoom-live.webp" alt="Crash Zoom move"><br><b>Crash Zoom.</b> The camera rushes at one number and stops on it.</td>
+<td width="33%"><img src="showcase/move-exploded-live.webp" alt="Lifted Parts move"><br><b>Lifted Parts.</b> Parts of the screen rise off it like glass plates.</td>
+<td width="33%"><img src="showcase/move-deal-live.webp" alt="Dealt Cards move"><br><b>Dealt Cards.</b> Cards are dealt onto the table one after another, faster and faster.</td>
+</tr>
+<tr>
+<td width="33%"><img src="showcase/move-dots-to-number-live.webp" alt="Dots to Number move"><br><b>Dots to Number.</b> A cloud of dots gathers into one large number.</td>
+<td width="33%"><img src="showcase/move-field-by-field-live.webp" alt="Built Field by Field move"><br><b>Built Field by Field.</b> A card fills in by itself: picture, name, price, button.</td>
+<td width="33%"><img src="showcase/move-hub-live.webp" alt="Hub and Lines move"><br><b>Hub and Lines.</b> Lines grow from your logo to everything it connects to.</td>
+</tr>
+<tr>
+<td width="33%"><img src="showcase/move-axis-break-live.webp" alt="Broken Scale move"><br><b>Broken Scale.</b> The last bar shoots past the top and the chart has to stretch.</td>
+<td width="33%"><img src="showcase/move-tile-gather-live.webp" alt="Gathering Tiles move"><br><b>Gathering Tiles.</b> Small tiles fly in and lock together into the full screen.</td>
+<td width="33%"><img src="showcase/move-group-photo-live.webp" alt="Group Photo move"><br><b>Group Photo.</b> Everything shown so far comes back and gathers around the logo.</td>
+</tr>
+</table>
+
+The other 24 are in the [gallery](GALLERY.md#camera-and-motion-moves). How it works: [shot moves](skills/shot-moves/SKILL.md).
 
 ## Presentations
 
@@ -255,6 +279,7 @@ Hotel systems, sales, billing, support, stock and reports. Most screens have two
 | Promo with footage, voice and captions | Brightline | [promo video](skills/video-studio/references/promo-video.md) |
 | Logo intro with sound | Close-Up, Panel Cut, Draftline, Pop Burst | [logo intro](skills/video-studio/references/logo-intro.md) |
 | A screenshot, explained | Spotlight Tour, Magnifier, Raised Parts, Big Detail, Drawing Sheet, Colour Blocks, Card Stack, Before and After | [screenshot styles](skills/screenshot-styles/SKILL.md) |
+| One strong shot or scene change | Crash Zoom, Pointer Tour, Lifted Parts, Dealt Cards, Broken Scale, Circle Opening and 27 more | [shot moves](skills/shot-moves/SKILL.md) |
 | A presentation | Clear White, Light and Dark, Night Stage, Swiss Column, Magazine Serif, Colour Band, Soft Tint, Board Report, Big Words, Technical Sheet | [slide deck](skills/slide-deck/SKILL.md) |
 | A popular app on screen | WhatsApp, Instagram, Instagram messages, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Microsoft Teams, Airbnb, Google Calendar, Threads, Netflix, Notion, Trello, Uber Eats, DoorDash, Facebook, Amazon, Booking.com, PayPal, Discord, Apple Music, Snapchat, Pinterest, Reddit, any website in a browser. iPhone, Android, tablet, Windows or Mac | [app screens](skills/app-screens/SKILL.md) |
 | Logo ideas | Fineline, Solid Geometry, Letter Mark, Crest, Pure Type, Hidden Shape | [logo concepts](skills/video-studio/references/logo-concepts.md) |

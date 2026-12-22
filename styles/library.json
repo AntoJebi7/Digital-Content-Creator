@@ -4139,6 +4139,805 @@
    ],
    "prompt": "Make a technical overview as an editable PowerPoint deck in the Technical Sheet look for [company], brand colour [colour], logo [file]. For: [who]. After it they should: [next step]. Material: [files, notes or link].",
    "credit_note": "Our own design and builder. The guides we learned from are named in the source"
+  },
+  {
+   "id": "move-crash-zoom",
+   "name": "Crash Zoom",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "The camera rushes at one number and stops on it.",
+   "suits": [
+    "one key result"
+   ],
+   "not_for": [
+    "long tables"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Crash Zoom move, pointing at [number] on this screenshot. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-cursor-tour",
+   "name": "Pointer Tour",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "The pointer goes first and the camera follows it from stop to stop.",
+   "suits": [
+    "guided demos"
+   ],
+   "not_for": [
+    "screens with one button"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Pointer Tour move, walking through [three places] on this screenshot. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-side-glide",
+   "name": "Side Glide",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "The screen turns to the side and glides past the lens.",
+   "suits": [
+    "openings"
+   ],
+   "not_for": [
+    "reading small text"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Side Glide move, gliding along this screenshot. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-crane-up",
+   "name": "Crane Up",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "It starts close on a detail, then rises to show the whole screen.",
+   "suits": [
+    "openings",
+    "dashboards"
+   ],
+   "not_for": [
+    "single buttons"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Crane Up move, starting on [detail] and rising to the full screen. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-exploded",
+   "name": "Lifted Parts",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "Parts of the screen rise off it like glass plates.",
+   "suits": [
+    "showing what a page holds"
+   ],
+   "not_for": [
+    "plain pages"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Lifted Parts move, lifting [parts] off this screenshot. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-three-cuts",
+   "name": "Three Cuts In",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "Three hard cuts, each one closer, with no movement at all.",
+   "suits": [
+    "a strong beat"
+   ],
+   "not_for": [
+    "calm films"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Three Cuts In move, cutting in on [button] in three steps. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-layers",
+   "name": "Layers",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "Cards sit at different depths and slide past each other.",
+   "suits": [
+    "feature groups"
+   ],
+   "not_for": [
+    "one simple idea"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Layers move, sliding these cards past each other with [card] in front. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-slot-word",
+   "name": "Changing Word",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "One word in the line keeps changing until it lands on the last.",
+   "suits": [
+    "many uses or audiences"
+   ],
+   "not_for": [
+    "long lines"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Changing Word move, saying \"[start of line]\" with [words] taking turns. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-lead-word",
+   "name": "Lead Word",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "The word that matters lands first and the rest of the line joins it.",
+   "suits": [
+    "claims"
+   ],
+   "not_for": [
+    "long sentences"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Lead Word move, saying \"[line]\" with [word] first. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-outline-fill",
+   "name": "Outline Fill",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "An empty outline of the words fills with colour in one hit.",
+   "suits": [
+    "launches"
+   ],
+   "not_for": [
+    "quiet brands"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Outline Fill move, announcing \"[two words]\". Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-marker-line",
+   "name": "Marker Line",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "A hand marker underlines the one word to remember.",
+   "suits": [
+    "promises",
+    "lessons"
+   ],
+   "not_for": [
+    "very formal reports"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Marker Line move, saying \"[line]\" and underlining [word]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-title-to-label",
+   "name": "Title to Label",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "A big title shrinks into the label above the pictures it introduces.",
+   "suits": [
+    "new chapters"
+   ],
+   "not_for": [
+    "single shots"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Title to Label move, turning \"[title]\" into the label for these pictures. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-deal",
+   "name": "Dealt Cards",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "Cards are dealt onto the table one after another, faster and faster.",
+   "suits": [
+    "showing how much there is"
+   ],
+   "not_for": [
+    "fewer than four parts"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Dealt Cards move, dealing out these [parts]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-fan",
+   "name": "Card Fan",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "A pile of cards opens like a hand of playing cards.",
+   "suits": [
+    "collections"
+   ],
+   "not_for": [
+    "wide screenshots"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Card Fan move, opening these [cards] into a fan. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-wall",
+   "name": "Screen Wall",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "A moving wall of screens sits behind one clear line.",
+   "suits": [
+    "big range",
+    "closing lines"
+   ],
+   "not_for": [
+    "detail"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Screen Wall move, showing all our screens behind \"[line]\". Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-field-by-field",
+   "name": "Built Field by Field",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "A card fills in by itself: picture, name, price, button.",
+   "suits": [
+    "creating things in an app"
+   ],
+   "not_for": [
+    "finished results only"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Built Field by Field move, filling in this card: [name, price, text, button]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-hub",
+   "name": "Hub and Lines",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "Lines grow from your logo to everything it connects to.",
+   "suits": [
+    "integrations"
+   ],
+   "not_for": [
+    "one partner only"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Hub and Lines move, connecting [logo] to [names]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-tile-gather",
+   "name": "Gathering Tiles",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "Small tiles fly in and lock together into the full screen.",
+   "suits": [
+    "reveals"
+   ],
+   "not_for": [
+    "fast cuts"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Gathering Tiles move, building this screenshot out of tiles. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-before-after",
+   "name": "Before and After",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "A handle slides across and the old screen becomes the new one.",
+   "suits": [
+    "redesigns",
+    "results"
+   ],
+   "not_for": [
+    "unrelated pictures"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Before and After move, sliding from [before] to [after]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-axis-break",
+   "name": "Broken Scale",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "The last bar shoots past the top and the chart has to stretch.",
+   "suits": [
+    "record months"
+   ],
+   "not_for": [
+    "flat results"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Broken Scale move, showing [values] with the last one breaking the scale. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-dots-to-number",
+   "name": "Dots to Number",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "A cloud of dots gathers into one large number.",
+   "suits": [
+    "totals",
+    "milestones"
+   ],
+   "not_for": [
+    "many numbers"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Dots to Number move, gathering dots into [number]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-gauge",
+   "name": "Gauge",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "The needle swings past, settles and the number counts up.",
+   "suits": [
+    "scores and percentages"
+   ],
+   "not_for": [
+    "amounts of money"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Gauge move, showing [score] percent for [what]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-flip-cards",
+   "name": "Flip Cards",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "Plain cards turn over one by one to show the results.",
+   "suits": [
+    "three results"
+   ],
+   "not_for": [
+    "one result"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Flip Cards move, turning over [three results]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-switch",
+   "name": "Switch",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "One press moves the switch and the whole scene follows.",
+   "suits": [
+    "manual to automatic"
+   ],
+   "not_for": [
+    "long steps"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Switch move, switching from [old way] to [new way]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-theme-sweep",
+   "name": "Light to Dark Sweep",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "A line sweeps over the screen and turns it from light to dark.",
+   "suits": [
+    "dark mode",
+    "evenings"
+   ],
+   "not_for": [
+    "products with one theme"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Light to Dark Sweep move, sweeping this screenshot from light to dark. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-type-filter",
+   "name": "Type to Filter",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "Typing makes a crowd of cards shrink to the right one.",
+   "suits": [
+    "search"
+   ],
+   "not_for": [
+    "small lists"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Type to Filter move, typing [search] until only [result] is left. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-voice",
+   "name": "Voice Line",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "A small pill listens and the spoken words appear in it.",
+   "suits": [
+    "voice features"
+   ],
+   "not_for": [
+    "silent products"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Voice Line move, showing someone say \"[request]\". Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-push-up",
+   "name": "Push Up",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "Each new colour panel pushes the last one off the top.",
+   "suits": [
+    "lists of three or four"
+   ],
+   "not_for": [
+    "calm films"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Push Up move, pushing through [words]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-iris",
+   "name": "Circle Opening",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "A circle opens from the button that was pressed into the next screen.",
+   "suits": [
+    "going from one screen to the next"
+   ],
+   "not_for": [
+    "unrelated scenes"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Circle Opening move, opening [next screen] from [button]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-blinds",
+   "name": "Blinds",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "The picture turns over in strips and the next one is behind it.",
+   "suits": [
+    "scene changes"
+   ],
+   "not_for": [
+    "small text"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Blinds move, turning [first screen] into [second screen]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-quad",
+   "name": "Four Panels",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "Four moments share the frame, then one of them takes it all.",
+   "suits": [
+    "busy days",
+    "many users"
+   ],
+   "not_for": [
+    "one story"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Four Panels move, showing [four scenes] at once and ending on [one]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-strip-away",
+   "name": "Strip Away",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "Everything leaves the screen until only the button and the name stay.",
+   "suits": [
+    "endings"
+   ],
+   "not_for": [
+    "openings"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Strip Away move, clearing this screenshot down to [button] and [logo]. Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "move-group-photo",
+   "name": "Group Photo",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0044",
+   "ready": true,
+   "look": "Everything shown so far comes back and gathers around the logo.",
+   "suits": [
+    "endings"
+   ],
+   "not_for": [
+    "very short clips"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Group Photo move, bringing back [parts] around [logo] with \"[line]\". Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code. The idea list we learned from is in the source"
   }
  ]
 }

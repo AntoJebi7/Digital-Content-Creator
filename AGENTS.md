@@ -18,6 +18,7 @@ These rules are for any AI tool: Claude, Codex, Cursor, Copilot, Gemini, Windsur
 | [promo-video](skills/promo-video/SKILL.md) | Turns screen recordings, screenshots, clips or plain facts into a finished promo or product demo video with planned camera moves, angles, captions, sound and brand colours in any size. |
 | [screen-rebuild](skills/screen-rebuild/SKILL.md) | Rebuilds a screenshot as an exact live page and animates it with taps, typing, counting numbers and growing charts. |
 | [screen-capture](skills/screen-capture/SKILL.md) | Records videos and takes screenshots of websites, web apps, signed-in dashboards and desktop windows such as WhatsApp, then sorts every file into a clean project folder with private data hidden. |
+| [shot-moves](skills/shot-moves/SKILL.md) | 33 camera, type and transition moves for product films, plus an index of 124 shot ideas. |
 | [slide-deck](skills/slide-deck/SKILL.md) | Makes professional presentations as editable PowerPoint files and PDF in ten looks. |
 | [screenshot-styles](skills/screenshot-styles/SKILL.md) | Presents and explains a screenshot in eight designed styles, as a picture or a short moving clip, instead of posting it plain. |
 | [social-design](skills/social-design/SKILL.md) | Design thumbnails, social posts, posters and swipe carousels for any business, as one matching set built from its colours, font and one strong picture. |

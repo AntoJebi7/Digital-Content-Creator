@@ -3,7 +3,7 @@
 Every style this skill can make: what it looks like in motion, the prompt to use and who the idea came from.
 This repo rendered the pictures unless the credit line says otherwise. Click a picture to see it large. Open *Copy the prompt*, press the copy button and replace the words in [brackets].
 
-**Jump to:** [Promo videos](#promo-videos) · [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Screen recording and screenshots](#screen-recording-and-screenshots) · [Screenshots, presented](#screenshots-presented) · [Popular app screens](#popular-app-screens) · [WhatsApp business messages and Flows](#whatsapp-business-messages-and-flows) · [Business software: hotels, sales, billing and more](#business-software-hotels-sales-billing-and-more) · [Presentations](#presentations) · [Animated explainers](#animated-explainers) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
+**Jump to:** [Promo videos](#promo-videos) · [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Camera and motion moves](#camera-and-motion-moves) · [Screen recording and screenshots](#screen-recording-and-screenshots) · [Screenshots, presented](#screenshots-presented) · [Popular app screens](#popular-app-screens) · [WhatsApp business messages and Flows](#whatsapp-business-messages-and-flows) · [Business software: hotels, sales, billing and more](#business-software-hotels-sales-billing-and-more) · [Presentations](#presentations) · [Animated explainers](#animated-explainers) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
 
 ## Promo videos
 
@@ -394,6 +394,742 @@ Keep our colours [colours] and font [font].
 ```
 
 <b>Good for:</b> any video, any logo or graphic, a video that looks AI-made, final check.<br><b>Sizes:</b> 9:16, 16:9, 1:1.<br><b>Credit:</b> <a href="https://github.com/heydamir/unslop">Damir Sokolovsky (@heydamir), unslop, CC BY 4.0</a> (S-0016). Own guide and checker. Studied: unslop by Damir Sokolovsky (CC BY 4.0), antialgorithm by mankidev, unslop-ui by Felipe Basurto, unslop-anything by Erkam Yaman and Hallmark (all MIT)..
+
+</details>
+
+</td>
+</tr>
+</table>
+
+## Camera and motion moves
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-crash-zoom-live.webp"><img src="showcase/move-crash-zoom-live.webp" width="100%" alt="Crash Zoom"></a>
+
+**Crash Zoom**<br>The camera rushes at one number and stops on it.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Crash Zoom move, pointing at
+[number] on this screenshot.
+Screenshots: [files]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> one key result.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-cursor-tour-live.webp"><img src="showcase/move-cursor-tour-live.webp" width="100%" alt="Pointer Tour"></a>
+
+**Pointer Tour**<br>The pointer goes first and the camera follows it from stop to stop.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Pointer Tour move, walking through
+[three places] on this screenshot.
+Screenshots: [files]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> guided demos.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-side-glide-live.webp"><img src="showcase/move-side-glide-live.webp" width="100%" alt="Side Glide"></a>
+
+**Side Glide**<br>The screen turns to the side and glides past the lens.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Side
+Glide move, gliding along this
+screenshot. Screenshots: [files].
+Brand colour [colour], logo [file].
+Size: [16:9 or any].
+```
+
+<b>Good for:</b> openings.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-crane-up-live.webp"><img src="showcase/move-crane-up-live.webp" width="100%" alt="Crane Up"></a>
+
+**Crane Up**<br>It starts close on a detail, then rises to show the whole screen.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Crane Up move, starting on [detail]
+and rising to the full screen.
+Screenshots: [files]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> openings, dashboards.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-exploded-live.webp"><img src="showcase/move-exploded-live.webp" width="100%" alt="Lifted Parts"></a>
+
+**Lifted Parts**<br>Parts of the screen rise off it like glass plates.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Lifted Parts move, lifting [parts]
+off this screenshot. Screenshots:
+[files]. Brand colour [colour], logo
+[file]. Size: [16:9 or any].
+```
+
+<b>Good for:</b> showing what a page holds.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-three-cuts-live.webp"><img src="showcase/move-three-cuts-live.webp" width="100%" alt="Three Cuts In"></a>
+
+**Three Cuts In**<br>Three hard cuts, each one closer, with no movement at all.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Three Cuts In move, cutting in on
+[button] in three steps.
+Screenshots: [files]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> a strong beat.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-layers-live.webp"><img src="showcase/move-layers-live.webp" width="100%" alt="Layers"></a>
+
+**Layers**<br>Cards sit at different depths and slide past each other.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Layers move, sliding these cards
+past each other with [card] in
+front. Screenshots: [files]. Brand
+colour [colour], logo [file]. Size:
+[16:9 or any].
+```
+
+<b>Good for:</b> feature groups.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-slot-word-live.webp"><img src="showcase/move-slot-word-live.webp" width="100%" alt="Changing Word"></a>
+
+**Changing Word**<br>One word in the line keeps changing until it lands on the last.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Changing Word move, saying "[start
+of line]" with [words] taking turns.
+Screenshots: [files]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> many uses or audiences.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-lead-word-live.webp"><img src="showcase/move-lead-word-live.webp" width="100%" alt="Lead Word"></a>
+
+**Lead Word**<br>The word that matters lands first and the rest of the line joins it.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Lead
+Word move, saying "[line]" with
+[word] first. Screenshots: [files].
+Brand colour [colour], logo [file].
+Size: [16:9 or any].
+```
+
+<b>Good for:</b> claims.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-outline-fill-live.webp"><img src="showcase/move-outline-fill-live.webp" width="100%" alt="Outline Fill"></a>
+
+**Outline Fill**<br>An empty outline of the words fills with colour in one hit.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Outline Fill move, announcing "[two
+words]". Screenshots: [files]. Brand
+colour [colour], logo [file]. Size:
+[16:9 or any].
+```
+
+<b>Good for:</b> launches.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-marker-line-live.webp"><img src="showcase/move-marker-line-live.webp" width="100%" alt="Marker Line"></a>
+
+**Marker Line**<br>A hand marker underlines the one word to remember.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Marker Line move, saying "[line]"
+and underlining [word]. Screenshots:
+[files]. Brand colour [colour], logo
+[file]. Size: [16:9 or any].
+```
+
+<b>Good for:</b> promises, lessons.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-title-to-label-live.webp"><img src="showcase/move-title-to-label-live.webp" width="100%" alt="Title to Label"></a>
+
+**Title to Label**<br>A big title shrinks into the label above the pictures it introduces.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Title to Label move, turning
+"[title]" into the label for these
+pictures. Screenshots: [files].
+Brand colour [colour], logo [file].
+Size: [16:9 or any].
+```
+
+<b>Good for:</b> new chapters.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-deal-live.webp"><img src="showcase/move-deal-live.webp" width="100%" alt="Dealt Cards"></a>
+
+**Dealt Cards**<br>Cards are dealt onto the table one after another, faster and faster.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Dealt Cards move, dealing out these
+[parts]. Screenshots: [files]. Brand
+colour [colour], logo [file]. Size:
+[16:9 or any].
+```
+
+<b>Good for:</b> showing how much there is.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-fan-live.webp"><img src="showcase/move-fan-live.webp" width="100%" alt="Card Fan"></a>
+
+**Card Fan**<br>A pile of cards opens like a hand of playing cards.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Card
+Fan move, opening these [cards] into
+a fan. Screenshots: [files]. Brand
+colour [colour], logo [file]. Size:
+[16:9 or any].
+```
+
+<b>Good for:</b> collections.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-wall-live.webp"><img src="showcase/move-wall-live.webp" width="100%" alt="Screen Wall"></a>
+
+**Screen Wall**<br>A moving wall of screens sits behind one clear line.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Screen Wall move, showing all our
+screens behind "[line]".
+Screenshots: [files]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> big range, closing lines.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-field-by-field-live.webp"><img src="showcase/move-field-by-field-live.webp" width="100%" alt="Built Field by Field"></a>
+
+**Built Field by Field**<br>A card fills in by itself: picture, name, price, button.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Built Field by Field move, filling
+in this card: [name, price, text,
+button]. Screenshots: [files]. Brand
+colour [colour], logo [file]. Size:
+[16:9 or any].
+```
+
+<b>Good for:</b> creating things in an app.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-hub-live.webp"><img src="showcase/move-hub-live.webp" width="100%" alt="Hub and Lines"></a>
+
+**Hub and Lines**<br>Lines grow from your logo to everything it connects to.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Hub
+and Lines move, connecting [logo] to
+[names]. Screenshots: [files]. Brand
+colour [colour], logo [file]. Size:
+[16:9 or any].
+```
+
+<b>Good for:</b> integrations.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-tile-gather-live.webp"><img src="showcase/move-tile-gather-live.webp" width="100%" alt="Gathering Tiles"></a>
+
+**Gathering Tiles**<br>Small tiles fly in and lock together into the full screen.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Gathering Tiles move, building this
+screenshot out of tiles.
+Screenshots: [files]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> reveals.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-before-after-live.webp"><img src="showcase/move-before-after-live.webp" width="100%" alt="Before and After"></a>
+
+**Before and After**<br>A handle slides across and the old screen becomes the new one.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Before and After move, sliding from
+[before] to [after]. Screenshots:
+[files]. Brand colour [colour], logo
+[file]. Size: [16:9 or any].
+```
+
+<b>Good for:</b> redesigns, results.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-axis-break-live.webp"><img src="showcase/move-axis-break-live.webp" width="100%" alt="Broken Scale"></a>
+
+**Broken Scale**<br>The last bar shoots past the top and the chart has to stretch.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Broken Scale move, showing [values]
+with the last one breaking the
+scale. Screenshots: [files]. Brand
+colour [colour], logo [file]. Size:
+[16:9 or any].
+```
+
+<b>Good for:</b> record months.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-dots-to-number-live.webp"><img src="showcase/move-dots-to-number-live.webp" width="100%" alt="Dots to Number"></a>
+
+**Dots to Number**<br>A cloud of dots gathers into one large number.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Dots
+to Number move, gathering dots into
+[number]. Screenshots: [files].
+Brand colour [colour], logo [file].
+Size: [16:9 or any].
+```
+
+<b>Good for:</b> totals, milestones.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-gauge-live.webp"><img src="showcase/move-gauge-live.webp" width="100%" alt="Gauge"></a>
+
+**Gauge**<br>The needle swings past, settles and the number counts up.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Gauge move, showing [score] percent
+for [what]. Screenshots: [files].
+Brand colour [colour], logo [file].
+Size: [16:9 or any].
+```
+
+<b>Good for:</b> scores and percentages.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-flip-cards-live.webp"><img src="showcase/move-flip-cards-live.webp" width="100%" alt="Flip Cards"></a>
+
+**Flip Cards**<br>Plain cards turn over one by one to show the results.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Flip
+Cards move, turning over [three
+results]. Screenshots: [files].
+Brand colour [colour], logo [file].
+Size: [16:9 or any].
+```
+
+<b>Good for:</b> three results.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-switch-live.webp"><img src="showcase/move-switch-live.webp" width="100%" alt="Switch"></a>
+
+**Switch**<br>One press moves the switch and the whole scene follows.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Switch move, switching from [old
+way] to [new way]. Screenshots:
+[files]. Brand colour [colour], logo
+[file]. Size: [16:9 or any].
+```
+
+<b>Good for:</b> manual to automatic.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-theme-sweep-live.webp"><img src="showcase/move-theme-sweep-live.webp" width="100%" alt="Light to Dark Sweep"></a>
+
+**Light to Dark Sweep**<br>A line sweeps over the screen and turns it from light to dark.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Light to Dark Sweep move, sweeping
+this screenshot from light to dark.
+Screenshots: [files]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> dark mode, evenings.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-type-filter-live.webp"><img src="showcase/move-type-filter-live.webp" width="100%" alt="Type to Filter"></a>
+
+**Type to Filter**<br>Typing makes a crowd of cards shrink to the right one.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Type
+to Filter move, typing [search]
+until only [result] is left.
+Screenshots: [files]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> search.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-voice-live.webp"><img src="showcase/move-voice-live.webp" width="100%" alt="Voice Line"></a>
+
+**Voice Line**<br>A small pill listens and the spoken words appear in it.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Voice Line move, showing someone say
+"[request]". Screenshots: [files].
+Brand colour [colour], logo [file].
+Size: [16:9 or any].
+```
+
+<b>Good for:</b> voice features.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-push-up-live.webp"><img src="showcase/move-push-up-live.webp" width="100%" alt="Push Up"></a>
+
+**Push Up**<br>Each new colour panel pushes the last one off the top.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Push
+Up move, pushing through [words].
+Screenshots: [files]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> lists of three or four.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-iris-live.webp"><img src="showcase/move-iris-live.webp" width="100%" alt="Circle Opening"></a>
+
+**Circle Opening**<br>A circle opens from the button that was pressed into the next screen.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Circle Opening move, opening [next
+screen] from [button]. Screenshots:
+[files]. Brand colour [colour], logo
+[file]. Size: [16:9 or any].
+```
+
+<b>Good for:</b> going from one screen to the next.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-blinds-live.webp"><img src="showcase/move-blinds-live.webp" width="100%" alt="Blinds"></a>
+
+**Blinds**<br>The picture turns over in strips and the next one is behind it.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Blinds move, turning [first screen]
+into [second screen]. Screenshots:
+[files]. Brand colour [colour], logo
+[file]. Size: [16:9 or any].
+```
+
+<b>Good for:</b> scene changes.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-quad-live.webp"><img src="showcase/move-quad-live.webp" width="100%" alt="Four Panels"></a>
+
+**Four Panels**<br>Four moments share the frame, then one of them takes it all.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Four
+Panels move, showing [four scenes]
+at once and ending on [one].
+Screenshots: [files]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> busy days, many users.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-strip-away-live.webp"><img src="showcase/move-strip-away-live.webp" width="100%" alt="Strip Away"></a>
+
+**Strip Away**<br>Everything leaves the screen until only the button and the name stay.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Strip Away move, clearing this
+screenshot down to [button] and
+[logo]. Screenshots: [files]. Brand
+colour [colour], logo [file]. Size:
+[16:9 or any].
+```
+
+<b>Good for:</b> endings.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-group-photo-live.webp"><img src="showcase/move-group-photo-live.webp" width="100%" alt="Group Photo"></a>
+
+**Group Photo**<br>Everything shown so far comes back and gathers around the logo.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Group Photo move, bringing back
+[parts] around [logo] with "[line]".
+Screenshots: [files]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> endings.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> <a href="https://github.com/Vincentwei1021/video-shotcraft">Vincentwei1021</a> (S-0044). Our own code. The idea list we learned from is in the source.
 
 </details>
 

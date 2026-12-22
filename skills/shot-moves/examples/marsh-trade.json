@@ -1,0 +1,503 @@
+{
+ "brand": {
+  "name": "Marsh Trade",
+  "accent": "#2457C5"
+ },
+ "screens": [
+  "../../screen-rebuild/examples/dashboard-shot.jpg",
+  "../../app-screens/examples/media/stock-1.jpg",
+  "../../app-screens/examples/media/stock-2.jpg",
+  "../../app-screens/examples/media/stock-3.jpg"
+ ],
+ "parts": [
+  {
+   "screen": 0,
+   "box": [
+    54,
+    501,
+    1525,
+    1017
+   ]
+  },
+  {
+   "screen": 0,
+   "box": [
+    54,
+    245,
+    592,
+    220
+   ]
+  },
+  {
+   "screen": 0,
+   "box": [
+    1613,
+    501,
+    893,
+    1017
+   ]
+  },
+  {
+   "screen": 0,
+   "box": [
+    674,
+    245,
+    592,
+    220
+   ]
+  },
+  {
+   "screen": 1,
+   "box": [
+    443,
+    144,
+    2072,
+    821
+   ]
+  },
+  {
+   "screen": 0,
+   "box": [
+    1912,
+    245,
+    594,
+    220
+   ]
+  },
+  {
+   "screen": 3,
+   "box": [
+    1790,
+    20,
+    760,
+    830
+   ]
+  },
+  {
+   "screen": 0,
+   "box": [
+    1293,
+    245,
+    592,
+    220
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "move": "crash-zoom",
+   "screen": 0,
+   "spot": [
+    0.37,
+    0.215
+   ],
+   "zoom": 3.2,
+   "title": "Up again in December"
+  },
+  {
+   "move": "cursor-tour",
+   "screen": 0,
+   "spots": [
+    [
+     0.12,
+     0.215,
+     "Orders"
+    ],
+    [
+     0.62,
+     0.8,
+     "Best month"
+    ],
+    [
+     0.85,
+     0.47,
+     "Where buyers live"
+    ]
+   ],
+   "zoom": 1.9
+  },
+  {
+   "move": "side-glide",
+   "screen": 0
+  },
+  {
+   "move": "crane-up",
+   "screen": 1,
+   "spot": [
+    0.28,
+    0.25
+   ],
+   "zoom": 3.4
+  },
+  {
+   "move": "exploded",
+   "screen": 0,
+   "parts": [
+    {
+     "screen": 0,
+     "box": [
+      54,
+      245,
+      592,
+      220
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      1912,
+      245,
+      594,
+      220
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      54,
+      501,
+      1525,
+      1017
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      1613,
+      501,
+      893,
+      1017
+     ]
+    }
+   ]
+  },
+  {
+   "move": "three-cuts",
+   "screen": 1,
+   "spot": [
+    0.86,
+    0.248
+   ],
+   "zoom": 4.2,
+   "title": "Order it today"
+  },
+  {
+   "move": "layers",
+   "hero": 0
+  },
+  {
+   "move": "slot-word",
+   "before": "Know what is",
+   "words": [
+    "in stock",
+    "running low",
+    "on its way",
+    "sold"
+   ]
+  },
+  {
+   "move": "lead-word",
+   "title": "Every shelf in one *list*"
+  },
+  {
+   "move": "outline-fill",
+   "title": "Now live"
+  },
+  {
+   "move": "marker-line",
+   "title": "Counted *once* a day"
+  },
+  {
+   "move": "title-to-label",
+   "title": "December",
+   "parts": [
+    {
+     "screen": 0,
+     "box": [
+      54,
+      501,
+      1525,
+      1017
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      1613,
+      501,
+      893,
+      1017
+     ]
+    },
+    {
+     "screen": 3,
+     "box": [
+      1790,
+      20,
+      760,
+      830
+     ]
+    }
+   ]
+  },
+  {
+   "move": "deal",
+   "count": 8
+  },
+  {
+   "move": "fan",
+   "parts": [
+    {
+     "screen": 0,
+     "box": [
+      1613,
+      501,
+      893,
+      1017
+     ]
+    },
+    {
+     "screen": 3,
+     "box": [
+      1790,
+      20,
+      760,
+      830
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      54,
+      245,
+      592,
+      220
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      54,
+      501,
+      1525,
+      1017
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      674,
+      245,
+      592,
+      220
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      1613,
+      501,
+      893,
+      1017
+     ]
+    },
+    {
+     "screen": 3,
+     "box": [
+      1790,
+      20,
+      760,
+      830
+     ]
+    }
+   ]
+  },
+  {
+   "move": "wall",
+   "title": "One view of *every* shop"
+  },
+  {
+   "move": "field-by-field"
+  },
+  {
+   "move": "hub"
+  },
+  {
+   "move": "tile-gather",
+   "screen": 0
+  },
+  {
+   "move": "before-after",
+   "screen": 1,
+   "labels": [
+    "Last year",
+    "Today"
+   ]
+  },
+  {
+   "move": "axis-break",
+   "title": "Orders by month",
+   "values": [
+    46,
+    58,
+    47,
+    41,
+    44,
+    212
+   ]
+  },
+  {
+   "move": "dots-to-number",
+   "number": "2,140",
+   "title": "items counted this morning"
+  },
+  {
+   "move": "gauge",
+   "value": 93,
+   "title": "Shelves filled on time"
+  },
+  {
+   "move": "flip-cards"
+  },
+  {
+   "move": "switch"
+  },
+  {
+   "move": "theme-sweep",
+   "screen": 0
+  },
+  {
+   "move": "type-filter"
+  },
+  {
+   "move": "voice"
+  },
+  {
+   "move": "push-up"
+  },
+  {
+   "move": "iris",
+   "screen": 1,
+   "next": 0,
+   "spot": [
+    0.86,
+    0.248
+   ]
+  },
+  {
+   "move": "blinds",
+   "screen": 1,
+   "next": 3
+  },
+  {
+   "move": "quad",
+   "parts": [
+    {
+     "screen": 0,
+     "box": [
+      54,
+      501,
+      1525,
+      1017
+     ]
+    },
+    {
+     "screen": 3,
+     "box": [
+      1790,
+      20,
+      760,
+      830
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      1613,
+      501,
+      893,
+      1017
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      54,
+      245,
+      592,
+      220
+     ]
+    }
+   ]
+  },
+  {
+   "move": "strip-away",
+   "screen": 0,
+   "parts": [
+    {
+     "screen": 0,
+     "box": [
+      54,
+      245,
+      592,
+      220
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      674,
+      245,
+      592,
+      220
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      1293,
+      245,
+      592,
+      220
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      1912,
+      245,
+      594,
+      220
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      54,
+      501,
+      1525,
+      1017
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      1613,
+      501,
+      893,
+      1017
+     ]
+    }
+   ],
+   "button": "Send report",
+   "spot": [
+    0.93,
+    0.068
+   ]
+  },
+  {
+   "move": "group-photo",
+   "title": "Every shop, one list"
+  }
+ ]
+}

@@ -2517,6 +2517,58 @@
    ]
   },
   {
+   "id": "S-0044",
+   "title": "Video Shotcraft: shot cards for product films",
+   "credit": "Vincentwei1021",
+   "url": "https://github.com/Vincentwei1021/video-shotcraft",
+   "type": "GitHub repo",
+   "version": "ea1eaab",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "124 shot cards: camera, type, arrival, number, action, scene change and ending ideas",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/references/shot-index.md"
+     ]
+    },
+    {
+     "item": "Rules for speed, holds, big hits and matching cuts",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/SKILL.md"
+     ]
+    },
+    {
+     "item": "33 of the ideas rebuilt in our own code for any size",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/kit/moves.js"
+     ]
+    },
+    {
+     "item": "Finding the beat in a song before cutting",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/scripts/find_beats.py"
+     ]
+    },
+    {
+     "item": "The makers and films the cards were studied from",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/references/shot-index.md"
+     ]
+    },
+    {
+     "item": "Remotion code of the original cards (Apache 2.0)",
+     "status": "verified",
+     "why_not_used": "Our renderer needs no Remotion. Each card links to the original code"
+    }
+   ]
+  },
+  {
    "id": "S-0045",
    "title": "librosa",
    "credit": "librosa by Brian McFee and the librosa development team, ISC licence",
