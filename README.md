@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="202 styles: 16 promo videos and edits, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 10 categories, 15 skills, 12 business types, 123 moving previews, 32 credited sources, 269 linked resources, 22 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="212 styles: 16 promo videos and edits, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 11 categories, 16 skills, 12 business types, 133 moving previews, 33 credited sources, 277 linked resources, 40 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -46,6 +46,25 @@ Every preview below was made by this repo from its own sample apps. No After Eff
 **Any size:** `16:9`, `9:16`, `1:1`, `4:5`, `21:9` or exact pixels such as `1200x628`. Each size gets its own layout.
 
 **Where the ideas come from:** measured Apple films, Atlassian's published motion timings and more than 20 open skills, all [linked and credited](docs/promo-research.md).
+
+## Presentations
+
+Real PowerPoint files you can edit: titles, tables, charts and notes, with the fonts packed inside. Give notes, screenshots or a link.
+
+<table>
+<tr>
+<td width="33%"><img src="showcase/deck-clear-live.webp" alt="Clear White slides"><br><b>Clear White.</b> For product tours.</td>
+<td width="33%"><img src="showcase/deck-alternate-live.webp" alt="Light and Dark slides"><br><b>Light and Dark.</b> For long feature tours.</td>
+<td width="33%"><img src="showcase/deck-night-live.webp" alt="Night Stage slides"><br><b>Night Stage.</b> For launches and talks.</td>
+</tr>
+<tr>
+<td width="33%"><img src="showcase/deck-report-live.webp" alt="Board Report slides"><br><b>Board Report.</b> For quarterly reviews.</td>
+<td width="33%"><img src="showcase/deck-swiss-live.webp" alt="Swiss Column slides"><br><b>Swiss Column.</b> For plans and proposals.</td>
+<td width="33%"><img src="showcase/deck-block-live.webp" alt="Colour Band slides"><br><b>Colour Band.</b> For pitches.</td>
+</tr>
+</table>
+
+Four more looks are in the [gallery](GALLERY.md#presentations). How it works: [slide deck](skills/slide-deck/SKILL.md).
 
 ## Screenshots, presented
 
@@ -236,6 +255,7 @@ Hotel systems, sales, billing, support, stock and reports. Most screens have two
 | Promo with footage, voice and captions | Brightline | [promo video](skills/video-studio/references/promo-video.md) |
 | Logo intro with sound | Close-Up, Panel Cut, Draftline, Pop Burst | [logo intro](skills/video-studio/references/logo-intro.md) |
 | A screenshot, explained | Spotlight Tour, Magnifier, Raised Parts, Big Detail, Drawing Sheet, Colour Blocks, Card Stack, Before and After | [screenshot styles](skills/screenshot-styles/SKILL.md) |
+| A presentation | Clear White, Light and Dark, Night Stage, Swiss Column, Magazine Serif, Colour Band, Soft Tint, Board Report, Big Words, Technical Sheet | [slide deck](skills/slide-deck/SKILL.md) |
 | A popular app on screen | WhatsApp, Instagram, Instagram messages, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Microsoft Teams, Airbnb, Google Calendar, Threads, Netflix, Notion, Trello, Uber Eats, DoorDash, Facebook, Amazon, Booking.com, PayPal, Discord, Apple Music, Snapchat, Pinterest, Reddit, any website in a browser. iPhone, Android, tablet, Windows or Mac | [app screens](skills/app-screens/SKILL.md) |
 | Logo ideas | Fineline, Solid Geometry, Letter Mark, Crest, Pure Type, Hidden Shape | [logo concepts](skills/video-studio/references/logo-concepts.md) |
 | A full logo identity, tested and shown in use | Full Logo Identity | [logo design](skills/logo-design/SKILL.md) |

@@ -2608,6 +2608,72 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0049",
+   "title": "Open guides and skills for presentations",
+   "credit": "hugohe3, zarazhangrui, Gabberflast, brycewang-stanford and others",
+   "url": "https://github.com/hugohe3/ppt-master",
+   "type": "GitHub repos",
+   "version": "read 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "https://github.com/hugohe3/ppt-master (MIT): editable slides, plan before drawing",
+     "status": "verified",
+     "used_in": [
+      "skills/slide-deck/references/story.md",
+      "skills/slide-deck/SKILL.md"
+     ]
+    },
+    {
+     "item": "https://github.com/zarazhangrui/frontend-slides (MIT): show looks instead of asking for taste, split instead of shrinking",
+     "status": "verified",
+     "used_in": [
+      "skills/slide-deck/references/story.md",
+      "skills/slide-deck/SKILL.md"
+     ]
+    },
+    {
+     "item": "https://github.com/Gabberflast/academic-pptx-skill (MIT): titles that make a claim, one exhibit a slide",
+     "status": "verified",
+     "used_in": [
+      "skills/slide-deck/references/story.md",
+      "skills/slide-deck/SKILL.md"
+     ]
+    },
+    {
+     "item": "https://github.com/brycewang-stanford/many-ppt-skills: check list for a finished deck",
+     "status": "verified",
+     "used_in": [
+      "skills/slide-deck/references/story.md",
+      "skills/slide-deck/SKILL.md"
+     ]
+    },
+    {
+     "item": "https://github.com/gitbrent/PptxGenJS (MIT): another way to write PowerPoint files",
+     "status": "verified",
+     "why_not_used": "Not needed, python-pptx does the work here"
+    },
+    {
+     "item": "https://python-pptx.readthedocs.io (MIT): the library that writes the file",
+     "status": "verified",
+     "used_in": [
+      "skills/slide-deck/scripts/deck.py"
+     ]
+    },
+    {
+     "item": "https://github.com/op7418/guizang-ppt-skill (AGPL)",
+     "status": "verified",
+     "why_not_used": "Its licence does not let us reuse it here, so it is linked only"
+    },
+    {
+     "item": "https://github.com/chuspeeism/dashi-ppt-skill (AGPL)",
+     "status": "verified",
+     "why_not_used": "Its licence does not let us reuse it here, so it is linked only"
+    }
+   ]
   }
  ]
 }

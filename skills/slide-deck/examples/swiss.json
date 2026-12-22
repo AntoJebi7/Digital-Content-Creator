@@ -1,0 +1,141 @@
+{
+ "name": "Kadence Rail",
+ "brand": "#D7261E",
+ "look": "swiss",
+ "title": "Kadence timetable plan",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "A train every ten minutes",
+   "sub": "Timetable plan for the valley line",
+   "date": "March 2027"
+  },
+  {
+   "kind": "agenda",
+   "title": "What we decide *today*",
+   "items": [
+    [
+     "The gap",
+     "Where riders leave us"
+    ],
+    [
+     "The plan",
+     "Ten minutes, all day"
+    ],
+    [
+     "The cost",
+     "Four trains and one siding"
+    ],
+    [
+     "The vote",
+     "Go or wait a year"
+    ]
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "We lose riders *between* the peaks",
+   "sub": "Riders per hour on a weekday",
+   "labels": [
+    "6",
+    "8",
+    "10",
+    "12",
+    "14",
+    "16",
+    "18",
+    "20"
+   ],
+   "series": {
+    "Riders": [
+     320,
+     1480,
+     540,
+     460,
+     510,
+     1310,
+     1390,
+     420
+    ]
+   },
+   "key": 3,
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "table",
+   "title": "Ten minutes costs *less* than a new line",
+   "key": 2,
+   "rows": [
+    [
+     "",
+     "Today",
+     "Ten minutes",
+     "New line"
+    ],
+    [
+     "Trains needed",
+     "9",
+     "13",
+     "21"
+    ],
+    [
+     "Building time",
+     "None",
+     "14 months",
+     "6 years"
+    ],
+    [
+     "Cost",
+     "$0",
+     "$38 m",
+     "$410 m"
+    ],
+    [
+     "Extra riders a day",
+     "0",
+     "6,200",
+     "9,800"
+    ]
+   ],
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "timeline",
+   "title": "Fourteen months to the *first day*",
+   "now": 0,
+   "items": [
+    [
+     "Apr 27",
+     "Vote",
+     "Board agrees the plan and the budget."
+    ],
+    [
+     "Jun 27",
+     "Order",
+     "Four trains from the existing contract."
+    ],
+    [
+     "Jan 28",
+     "Build",
+     "One siding at Mill Halt."
+    ],
+    [
+     "Apr 28",
+     "Test",
+     "Empty trains at night."
+    ],
+    [
+     "Jun 28",
+     "Start",
+     "Every ten minutes, 6 to 22."
+    ]
+   ]
+  },
+  {
+   "kind": "close",
+   "title": "We ask for a *yes* today",
+   "sub": "Every month of waiting costs 4,000 riders.",
+   "contact": "plan@kadence.example"
+  }
+ ]
+}

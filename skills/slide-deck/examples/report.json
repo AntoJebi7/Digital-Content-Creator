@@ -1,0 +1,152 @@
+{
+ "name": "Marsh Trade",
+ "brand": "#1F4FC4",
+ "look": "report",
+ "title": "Marsh Trade quarterly review",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Fewer empty shelves, *less* stock",
+   "sub": "Quarterly review for the board, October to December"
+  },
+  {
+   "kind": "chart",
+   "label": "Results",
+   "title": "Empty shelves fell by *half* while stock went down 12%",
+   "sub": "Share of items out of stock at closing time",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ],
+   "series": {
+    "Out of stock": [
+     8.1,
+     8.4,
+     7.9,
+     8.0,
+     7.6,
+     7.7,
+     7.2,
+     7.0,
+     6.8,
+     5.1,
+     4.2,
+     3.6
+    ]
+   },
+   "key": 11,
+   "format": "0.0\"%\"",
+   "note": [
+    "3.6%",
+    "at the end of December. The goal was 5%."
+   ],
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "screen",
+   "label": "What changed",
+   "title": "Low stock now shows up *before* it runs out",
+   "picture": "../../app-screens/examples/media/stock-1.jpg",
+   "side": "facts",
+   "items": [
+    [
+     "Shown as low at",
+     "Three days of sales left"
+    ],
+    [
+     "Who sees it",
+     "The buyer and the store lead"
+    ],
+    [
+     "Usual reaction time",
+     "Down from 4 days to 1"
+    ],
+    [
+     "Items covered",
+     "2,140 of 2,300"
+    ]
+   ],
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "table",
+   "label": "By store",
+   "title": "Harbour still needs *help*",
+   "key": 4,
+   "first": 0.26,
+   "rows": [
+    [
+     "Store",
+     "Out of stock",
+     "Stock value",
+     "Waste",
+     "Next step"
+    ],
+    [
+     "Old Town",
+     "2.9%",
+     "$212,000",
+     "1.1%",
+     "Keep going"
+    ],
+    [
+     "Station",
+     "3.1%",
+     "$186,000",
+     "1.4%",
+     "Keep going"
+    ],
+    [
+     "Hillside",
+     "3.4%",
+     "$148,000",
+     "0.9%",
+     "Share its method"
+    ],
+    [
+     "Harbour",
+     "6.8%",
+     "$240,000",
+     "2.6%",
+     "New buyer in January"
+    ]
+   ],
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "steps",
+   "label": "Next quarter",
+   "title": "Three things we do *next*",
+   "items": [
+    [
+     "Fix Harbour",
+     "A buyer from Hillside joins for six weeks."
+    ],
+    [
+     "Cover fresh food",
+     "The last 160 items, with daily counts."
+    ],
+    [
+     "Order together",
+     "One weekly order for all four stores."
+    ]
+   ]
+  },
+  {
+   "kind": "close",
+   "title": "We ask the board for *one* thing",
+   "sub": "Approve one more buyer from January, $54,000 a year.",
+   "contact": "board@marsh.example"
+  }
+ ]
+}

@@ -3,7 +3,7 @@
 Every style this skill can make: what it looks like in motion, the prompt to use and who the idea came from.
 This repo rendered the pictures unless the credit line says otherwise. Click a picture to see it large. Open *Copy the prompt*, press the copy button and replace the words in [brackets].
 
-**Jump to:** [Promo videos](#promo-videos) · [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Screen recording and screenshots](#screen-recording-and-screenshots) · [Screenshots, presented](#screenshots-presented) · [Popular app screens](#popular-app-screens) · [WhatsApp business messages and Flows](#whatsapp-business-messages-and-flows) · [Business software: hotels, sales, billing and more](#business-software-hotels-sales-billing-and-more) · [Animated explainers](#animated-explainers) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
+**Jump to:** [Promo videos](#promo-videos) · [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Screen recording and screenshots](#screen-recording-and-screenshots) · [Screenshots, presented](#screenshots-presented) · [Popular app screens](#popular-app-screens) · [WhatsApp business messages and Flows](#whatsapp-business-messages-and-flows) · [Business software: hotels, sales, billing and more](#business-software-hotels-sales-billing-and-more) · [Presentations](#presentations) · [Animated explainers](#animated-explainers) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
 
 ## Promo videos
 
@@ -2193,6 +2193,245 @@ Headline: [headline]. Size [ratio].
 ```
 
 <b>Good for:</b> automation software, marketing, operations.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+</tr>
+</table>
+
+## Presentations
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/deck-clear-live.webp"><img src="showcase/deck-clear-live.webp" width="100%" alt="Clear White"></a>
+
+**Clear White**<br>White slides, one strong colour and room to breathe.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a product tour as an editable
+PowerPoint deck in the Clear White
+look for [company], brand colour
+[colour], logo [file]. For: [who].
+After it they should: [next step].
+Material: [files, notes or link].
+```
+
+<b>Good for:</b> product tours, sales.<br><b>Sizes:</b> PowerPoint 16:9, PDF.<br><b>Credit:</b> <a href="https://github.com/hugohe3/ppt-master">hugohe3, zarazhangrui, Gabberflast, brycewang-stanford and others</a> (S-0049). Our own design and builder. The guides we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/deck-alternate-live.webp"><img src="showcase/deck-alternate-live.webp" width="100%" alt="Light and Dark"></a>
+
+**Light and Dark**<br>White and deep brand colour take turns, so a long tour stays fresh.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a feature tour as an editable
+PowerPoint deck in the Light and
+Dark look for [company], brand
+colour [colour], logo [file]. For:
+[who]. After it they should: [next
+step]. Material: [files, notes or
+link].
+```
+
+<b>Good for:</b> feature tours, clinics, software.<br><b>Sizes:</b> PowerPoint 16:9, PDF.<br><b>Credit:</b> <a href="https://github.com/hugohe3/ppt-master">hugohe3, zarazhangrui, Gabberflast, brycewang-stanford and others</a> (S-0049). Our own design and builder. The guides we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/deck-night-live.webp"><img src="showcase/deck-night-live.webp" width="100%" alt="Night Stage"></a>
+
+**Night Stage**<br>Dark, centred and large, one thought at a time.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a launch talk as an editable
+PowerPoint deck in the Night Stage
+look for [company], brand colour
+[colour], logo [file]. For: [who].
+After it they should: [next step].
+Material: [files, notes or link].
+```
+
+<b>Good for:</b> launches, stage talks.<br><b>Sizes:</b> PowerPoint 16:9, PDF.<br><b>Credit:</b> <a href="https://github.com/hugohe3/ppt-master">hugohe3, zarazhangrui, Gabberflast, brycewang-stanford and others</a> (S-0049). Our own design and builder. The guides we learned from are named in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/deck-swiss-live.webp"><img src="showcase/deck-swiss-live.webp" width="100%" alt="Swiss Column"></a>
+
+**Swiss Column**<br>The title keeps its own column and the proof gets the rest.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a plan that needs a decision as
+an editable PowerPoint deck in the
+Swiss Column look for [company],
+brand colour [colour], logo [file].
+For: [who]. After it they should:
+[next step]. Material: [files, notes
+or link].
+```
+
+<b>Good for:</b> plans, proposals, transport.<br><b>Sizes:</b> PowerPoint 16:9, PDF.<br><b>Credit:</b> <a href="https://github.com/hugohe3/ppt-master">hugohe3, zarazhangrui, Gabberflast, brycewang-stanford and others</a> (S-0049). Our own design and builder. The guides we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/deck-editorial-live.webp"><img src="showcase/deck-editorial-live.webp" width="100%" alt="Magazine Serif"></a>
+
+**Magazine Serif**<br>Tall serif letters, fine lines and quiet pages.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a yearbook as an editable
+PowerPoint deck in the Magazine
+Serif look for [company], brand
+colour [colour], logo [file]. For:
+[who]. After it they should: [next
+step]. Material: [files, notes or
+link].
+```
+
+<b>Good for:</b> yearbooks, studios, craft.<br><b>Sizes:</b> PowerPoint 16:9, PDF.<br><b>Credit:</b> <a href="https://github.com/hugohe3/ppt-master">hugohe3, zarazhangrui, Gabberflast, brycewang-stanford and others</a> (S-0049). Our own design and builder. The guides we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/deck-block-live.webp"><img src="showcase/deck-block-live.webp" width="100%" alt="Colour Band"></a>
+
+**Colour Band**<br>A solid band of colour holds each title.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a pitch as an editable
+PowerPoint deck in the Colour Band
+look for [company], brand colour
+[colour], logo [file]. For: [who].
+After it they should: [next step].
+Material: [files, notes or link].
+```
+
+<b>Good for:</b> pitches, bold brands.<br><b>Sizes:</b> PowerPoint 16:9, PDF.<br><b>Credit:</b> <a href="https://github.com/hugohe3/ppt-master">hugohe3, zarazhangrui, Gabberflast, brycewang-stanford and others</a> (S-0049). Our own design and builder. The guides we learned from are named in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/deck-soft-live.webp"><img src="showcase/deck-soft-live.webp" width="100%" alt="Soft Tint"></a>
+
+**Soft Tint**<br>A light tint of the brand colour with round white cards.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a welcome evening as an
+editable PowerPoint deck in the Soft
+Tint look for [company], brand
+colour [colour], logo [file]. For:
+[who]. After it they should: [next
+step]. Material: [files, notes or
+link].
+```
+
+<b>Good for:</b> schools, health, community.<br><b>Sizes:</b> PowerPoint 16:9, PDF.<br><b>Credit:</b> <a href="https://github.com/hugohe3/ppt-master">hugohe3, zarazhangrui, Gabberflast, brycewang-stanford and others</a> (S-0049). Our own design and builder. The guides we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/deck-report-live.webp"><img src="showcase/deck-report-live.webp" width="100%" alt="Board Report"></a>
+
+**Board Report**<br>Quiet serif titles, real charts and tables first.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a quarterly review as an
+editable PowerPoint deck in the
+Board Report look for [company],
+brand colour [colour], logo [file].
+For: [who]. After it they should:
+[next step]. Material: [files, notes
+or link].
+```
+
+<b>Good for:</b> board meetings, quarterly reviews.<br><b>Sizes:</b> PowerPoint 16:9, PDF.<br><b>Credit:</b> <a href="https://github.com/hugohe3/ppt-master">hugohe3, zarazhangrui, Gabberflast, brycewang-stanford and others</a> (S-0049). Our own design and builder. The guides we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/deck-big-type-live.webp"><img src="showcase/deck-big-type-live.webp" width="100%" alt="Big Words"></a>
+
+**Big Words**<br>The picture on top, the title huge below it.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a talk as an editable
+PowerPoint deck in the Big Words
+look for [company], brand colour
+[colour], logo [file]. For: [who].
+After it they should: [next step].
+Material: [files, notes or link].
+```
+
+<b>Good for:</b> talks, keynotes.<br><b>Sizes:</b> PowerPoint 16:9, PDF.<br><b>Credit:</b> <a href="https://github.com/hugohe3/ppt-master">hugohe3, zarazhangrui, Gabberflast, brycewang-stanford and others</a> (S-0049). Our own design and builder. The guides we learned from are named in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/deck-technical-live.webp"><img src="showcase/deck-technical-live.webp" width="100%" alt="Technical Sheet"></a>
+
+**Technical Sheet**<br>Grey ground, thin frames and small machine letters.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a technical overview as an
+editable PowerPoint deck in the
+Technical Sheet look for [company],
+brand colour [colour], logo [file].
+For: [who]. After it they should:
+[next step]. Material: [files, notes
+or link].
+```
+
+<b>Good for:</b> hardware, engineering, how it works.<br><b>Sizes:</b> PowerPoint 16:9, PDF.<br><b>Credit:</b> <a href="https://github.com/hugohe3/ppt-master">hugohe3, zarazhangrui, Gabberflast, brycewang-stanford and others</a> (S-0049). Our own design and builder. The guides we learned from are named in the source.
 
 </details>
 

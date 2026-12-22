@@ -1,0 +1,105 @@
+{
+ "name": "Slotted",
+ "brand": "#E8502A",
+ "look": "clear",
+ "title": "Slotted product tour",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Meetings book *themselves*",
+   "sub": "A product tour for small teams",
+   "picture": "../../promo-video/examples/screens/calendar.png",
+   "notes": "Open with one question: how many messages did your last meeting take to arrange?"
+  },
+  {
+   "kind": "statement",
+   "title": "Four messages to agree on one half hour is *three too many*",
+   "sub": "Slotted shows your free times. Your guest picks one."
+  },
+  {
+   "kind": "screen",
+   "title": "A guest books in *three taps*",
+   "sub": "No account and no app to install",
+   "picture": "../../promo-video/examples/screens/times.png",
+   "items": [
+    [
+     "Pick a day",
+     "Only days with free time can be tapped."
+    ],
+    [
+     "Pick a time",
+     "Shown in the guest's own time zone."
+    ],
+    [
+     "Type a name",
+     "The video link arrives by email."
+    ]
+   ]
+  },
+  {
+   "kind": "numbers",
+   "title": "What teams get back in the *first month*",
+   "items": [
+    [
+     "3.5 h",
+     "saved a week",
+     "Per person, mostly in the inbox."
+    ],
+    [
+     "41%",
+     "fewer missed calls",
+     "Reminders go out a day before."
+    ],
+    [
+     "1 min",
+     "to set up",
+     "Connect a calendar and share one link."
+    ]
+   ],
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "plans",
+   "title": "Start free, pay when the *team* joins",
+   "key": 1,
+   "items": [
+    {
+     "name": "Solo",
+     "price": "$0",
+     "per": "for one person",
+     "items": [
+      "One meeting type",
+      "Email reminders",
+      "Your own link"
+     ]
+    },
+    {
+     "name": "Team",
+     "price": "$9",
+     "per": "a person each month",
+     "items": [
+      "Any number of types",
+      "Shared team page",
+      "Text reminders"
+     ]
+    },
+    {
+     "name": "Office",
+     "price": "$19",
+     "per": "a person each month",
+     "items": [
+      "Rooms and desks",
+      "Single sign-on",
+      "Priority support"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "close",
+   "title": "Send one link instead of *ten messages*",
+   "sub": "Try it with your next meeting.",
+   "contact": "slotted.example"
+  }
+ ]
+}

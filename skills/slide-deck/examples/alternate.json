@@ -1,0 +1,126 @@
+{
+ "name": "Northside Dental",
+ "brand": "#0B7F79",
+ "look": "alternate",
+ "title": "Northside online booking",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Your next check-up, booked in *one minute*",
+   "sub": "How online booking works at Northside",
+   "picture": "../../app-screens/examples/media/tablet.jpg",
+   "phone": true
+  },
+  {
+   "kind": "phone",
+   "title": "Patients see *today's* free times",
+   "sub": "No phone queue and no waiting for a call back",
+   "picture": "../../app-screens/examples/media/tablet.jpg",
+   "items": [
+    [
+     "Choose a day",
+     "The next five open days are shown first."
+    ],
+    [
+     "Choose a time",
+     "Only times that are really free appear."
+    ],
+    [
+     "Meet your dentist",
+     "Name and photo, before the visit."
+    ],
+    [
+     "Done",
+     "A text message confirms it."
+    ]
+   ]
+  },
+  {
+   "kind": "steps",
+   "title": "What happens *after* the booking",
+   "items": [
+    [
+     "Text at once",
+     "Date, time and a map link."
+    ],
+    [
+     "Reminder",
+     "One day before, with a button to move it."
+    ],
+    [
+     "Check in",
+     "On the phone, from the car park."
+    ],
+    [
+     "Care plan",
+     "Sent the same evening, with prices."
+    ]
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Online bookings passed *phone calls* in June",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul"
+   ],
+   "series": {
+    "Online": [
+     90,
+     120,
+     165,
+     210,
+     260,
+     340,
+     395
+    ],
+    "Phone": [
+     410,
+     395,
+     370,
+     350,
+     330,
+     300,
+     270
+    ]
+   },
+   "chart": "line",
+   "note": [
+    "59%",
+    "of July visits were booked online."
+   ],
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "compare",
+   "title": "The front desk gets its *mornings* back",
+   "before": {
+    "title": "Before",
+    "items": [
+     "60 calls before noon",
+     "Patients on hold for 6 minutes",
+     "Gaps when someone cancels"
+    ]
+   },
+   "after": {
+    "title": "Now",
+    "items": [
+     "18 calls before noon",
+     "Answered at the first ring",
+     "Gaps filled from the waiting list"
+    ]
+   }
+  },
+  {
+   "kind": "close",
+   "title": "Book your *check-up*",
+   "sub": "Open Monday to Saturday, 8 to 6.",
+   "contact": "northside.example"
+  }
+ ]
+}

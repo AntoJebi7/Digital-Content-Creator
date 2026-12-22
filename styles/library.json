@@ -3913,6 +3913,232 @@
     "a product you may not show"
    ],
    "credit_note": "Our own method, pages and sample products"
+  },
+  {
+   "id": "deck-clear",
+   "name": "Clear White",
+   "kind": "deck",
+   "skill": "slide-deck",
+   "source": "S-0049",
+   "ready": true,
+   "look": "White slides, one strong colour and room to breathe.",
+   "suits": [
+    "product tours",
+    "sales"
+   ],
+   "not_for": [
+    "long reading"
+   ],
+   "formats": [
+    "PowerPoint 16:9",
+    "PDF"
+   ],
+   "prompt": "Make a product tour as an editable PowerPoint deck in the Clear White look for [company], brand colour [colour], logo [file]. For: [who]. After it they should: [next step]. Material: [files, notes or link].",
+   "credit_note": "Our own design and builder. The guides we learned from are named in the source"
+  },
+  {
+   "id": "deck-alternate",
+   "name": "Light and Dark",
+   "kind": "deck",
+   "skill": "slide-deck",
+   "source": "S-0049",
+   "ready": true,
+   "look": "White and deep brand colour take turns, so a long tour stays fresh.",
+   "suits": [
+    "feature tours",
+    "clinics",
+    "software"
+   ],
+   "not_for": [
+    "printing"
+   ],
+   "formats": [
+    "PowerPoint 16:9",
+    "PDF"
+   ],
+   "prompt": "Make a feature tour as an editable PowerPoint deck in the Light and Dark look for [company], brand colour [colour], logo [file]. For: [who]. After it they should: [next step]. Material: [files, notes or link].",
+   "credit_note": "Our own design and builder. The guides we learned from are named in the source"
+  },
+  {
+   "id": "deck-night",
+   "name": "Night Stage",
+   "kind": "deck",
+   "skill": "slide-deck",
+   "source": "S-0049",
+   "ready": true,
+   "look": "Dark, centred and large, one thought at a time.",
+   "suits": [
+    "launches",
+    "stage talks"
+   ],
+   "not_for": [
+    "printing",
+    "bright rooms"
+   ],
+   "formats": [
+    "PowerPoint 16:9",
+    "PDF"
+   ],
+   "prompt": "Make a launch talk as an editable PowerPoint deck in the Night Stage look for [company], brand colour [colour], logo [file]. For: [who]. After it they should: [next step]. Material: [files, notes or link].",
+   "credit_note": "Our own design and builder. The guides we learned from are named in the source"
+  },
+  {
+   "id": "deck-swiss",
+   "name": "Swiss Column",
+   "kind": "deck",
+   "skill": "slide-deck",
+   "source": "S-0049",
+   "ready": true,
+   "look": "The title keeps its own column and the proof gets the rest.",
+   "suits": [
+    "plans",
+    "proposals",
+    "transport"
+   ],
+   "not_for": [
+    "playful brands"
+   ],
+   "formats": [
+    "PowerPoint 16:9",
+    "PDF"
+   ],
+   "prompt": "Make a plan that needs a decision as an editable PowerPoint deck in the Swiss Column look for [company], brand colour [colour], logo [file]. For: [who]. After it they should: [next step]. Material: [files, notes or link].",
+   "credit_note": "Our own design and builder. The guides we learned from are named in the source"
+  },
+  {
+   "id": "deck-editorial",
+   "name": "Magazine Serif",
+   "kind": "deck",
+   "skill": "slide-deck",
+   "source": "S-0049",
+   "ready": true,
+   "look": "Tall serif letters, fine lines and quiet pages.",
+   "suits": [
+    "yearbooks",
+    "studios",
+    "craft"
+   ],
+   "not_for": [
+    "dense data"
+   ],
+   "formats": [
+    "PowerPoint 16:9",
+    "PDF"
+   ],
+   "prompt": "Make a yearbook as an editable PowerPoint deck in the Magazine Serif look for [company], brand colour [colour], logo [file]. For: [who]. After it they should: [next step]. Material: [files, notes or link].",
+   "credit_note": "Our own design and builder. The guides we learned from are named in the source"
+  },
+  {
+   "id": "deck-block",
+   "name": "Colour Band",
+   "kind": "deck",
+   "skill": "slide-deck",
+   "source": "S-0049",
+   "ready": true,
+   "look": "A solid band of colour holds each title.",
+   "suits": [
+    "pitches",
+    "bold brands"
+   ],
+   "not_for": [
+    "quiet brands"
+   ],
+   "formats": [
+    "PowerPoint 16:9",
+    "PDF"
+   ],
+   "prompt": "Make a pitch as an editable PowerPoint deck in the Colour Band look for [company], brand colour [colour], logo [file]. For: [who]. After it they should: [next step]. Material: [files, notes or link].",
+   "credit_note": "Our own design and builder. The guides we learned from are named in the source"
+  },
+  {
+   "id": "deck-soft",
+   "name": "Soft Tint",
+   "kind": "deck",
+   "skill": "slide-deck",
+   "source": "S-0049",
+   "ready": true,
+   "look": "A light tint of the brand colour with round white cards.",
+   "suits": [
+    "schools",
+    "health",
+    "community"
+   ],
+   "not_for": [
+    "finance"
+   ],
+   "formats": [
+    "PowerPoint 16:9",
+    "PDF"
+   ],
+   "prompt": "Make a welcome evening as an editable PowerPoint deck in the Soft Tint look for [company], brand colour [colour], logo [file]. For: [who]. After it they should: [next step]. Material: [files, notes or link].",
+   "credit_note": "Our own design and builder. The guides we learned from are named in the source"
+  },
+  {
+   "id": "deck-report",
+   "name": "Board Report",
+   "kind": "deck",
+   "skill": "slide-deck",
+   "source": "S-0049",
+   "ready": true,
+   "look": "Quiet serif titles, real charts and tables first.",
+   "suits": [
+    "board meetings",
+    "quarterly reviews"
+   ],
+   "not_for": [
+    "stage talks"
+   ],
+   "formats": [
+    "PowerPoint 16:9",
+    "PDF"
+   ],
+   "prompt": "Make a quarterly review as an editable PowerPoint deck in the Board Report look for [company], brand colour [colour], logo [file]. For: [who]. After it they should: [next step]. Material: [files, notes or link].",
+   "credit_note": "Our own design and builder. The guides we learned from are named in the source"
+  },
+  {
+   "id": "deck-big-type",
+   "name": "Big Words",
+   "kind": "deck",
+   "skill": "slide-deck",
+   "source": "S-0049",
+   "ready": true,
+   "look": "The picture on top, the title huge below it.",
+   "suits": [
+    "talks",
+    "keynotes"
+   ],
+   "not_for": [
+    "long tables"
+   ],
+   "formats": [
+    "PowerPoint 16:9",
+    "PDF"
+   ],
+   "prompt": "Make a talk as an editable PowerPoint deck in the Big Words look for [company], brand colour [colour], logo [file]. For: [who]. After it they should: [next step]. Material: [files, notes or link].",
+   "credit_note": "Our own design and builder. The guides we learned from are named in the source"
+  },
+  {
+   "id": "deck-technical",
+   "name": "Technical Sheet",
+   "kind": "deck",
+   "skill": "slide-deck",
+   "source": "S-0049",
+   "ready": true,
+   "look": "Grey ground, thin frames and small machine letters.",
+   "suits": [
+    "hardware",
+    "engineering",
+    "how it works"
+   ],
+   "not_for": [
+    "emotional stories"
+   ],
+   "formats": [
+    "PowerPoint 16:9",
+    "PDF"
+   ],
+   "prompt": "Make a technical overview as an editable PowerPoint deck in the Technical Sheet look for [company], brand colour [colour], logo [file]. For: [who]. After it they should: [next step]. Material: [files, notes or link].",
+   "credit_note": "Our own design and builder. The guides we learned from are named in the source"
   }
  ]
 }

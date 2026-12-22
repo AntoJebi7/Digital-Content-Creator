@@ -1,0 +1,126 @@
+{
+ "name": "Little Acorn Nursery",
+ "brand": "#3F7D4E",
+ "look": "soft",
+ "title": "Little Acorn welcome evening",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Welcome to your child's *first week*",
+   "sub": "Parents' evening, September"
+  },
+  {
+   "kind": "steps",
+   "title": "We start *slowly*",
+   "items": [
+    [
+     "Monday",
+     "One hour together with you."
+    ],
+    [
+     "Tuesday",
+     "You have a coffee next door."
+    ],
+    [
+     "Wednesday",
+     "A morning with lunch."
+    ],
+    [
+     "Friday",
+     "A full day, if it feels right."
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "A normal *day*",
+   "first": 0.24,
+   "rows": [
+    [
+     "Time",
+     "Acorns, 1 to 2",
+     "Oaks, 3 to 5"
+    ],
+    [
+     "8:00",
+     "Arrive and play",
+     "Arrive and play"
+    ],
+    [
+     "9:30",
+     "Garden",
+     "Forest walk"
+    ],
+    [
+     "11:30",
+     "Lunch and sleep",
+     "Lunch"
+    ],
+    [
+     "14:00",
+     "Songs",
+     "Building and painting"
+    ],
+    [
+     "16:30",
+     "Home",
+     "Home"
+    ]
+   ]
+  },
+  {
+   "kind": "numbers",
+   "title": "Always *enough* hands",
+   "items": [
+    [
+     "1 to 3",
+     "for the smallest",
+     "One adult for three children."
+    ],
+    [
+     "1 to 6",
+     "for ages 3 to 5",
+     "Better than the rule of 1 to 8."
+    ],
+    [
+     "100%",
+     "trained in first aid",
+     "Renewed every two years."
+    ]
+   ],
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "timeline",
+   "title": "What to *bring*",
+   "items": [
+    [
+     "Shoes",
+     "Two pairs",
+     "One for the garden, one for inside."
+    ],
+    [
+     "Clothes",
+     "A full change",
+     "In a bag with a name on it."
+    ],
+    [
+     "Friend",
+     "A small toy",
+     "For the sleeping corner."
+    ],
+    [
+     "Paper",
+     "The yellow form",
+     "Allergies and who may collect."
+    ]
+   ]
+  },
+  {
+   "kind": "close",
+   "title": "Any questions? *Ask us* anything",
+   "sub": "We are here until eight tonight.",
+   "contact": "littleacorn.example"
+  }
+ ]
+}

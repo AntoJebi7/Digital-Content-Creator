@@ -1,0 +1,85 @@
+{
+ "name": "Fathom",
+ "brand": "#5B3DF5",
+ "look": "big-type",
+ "title": "Fathom ocean talk",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "We know the moon *better* than our own sea floor",
+   "sub": "A talk by Fathom, ocean mapping"
+  },
+  {
+   "kind": "numbers",
+   "title": "Most of it is *dark*",
+   "items": [
+    [
+     "27%",
+     "is mapped well",
+     "The rest is a guess from space."
+    ],
+    [
+     "11 km",
+     "at the deepest point",
+     "Deeper than Everest is high."
+    ]
+   ],
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "statement",
+   "title": "A map changes where *cables, ships and nets* go"
+  },
+  {
+   "kind": "steps",
+   "title": "Robots do the *slow* part",
+   "items": [
+    [
+     "Dive",
+     "Forty small robots, no crew."
+    ],
+    [
+     "Sing",
+     "Each one sends a click a second."
+    ],
+    [
+     "Listen",
+     "The echo draws the floor."
+    ],
+    [
+     "Share",
+     "The map is free for everyone."
+    ]
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Ten times *faster* since 2024",
+   "labels": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "series": {
+    "Area": [
+     1.1,
+     1.4,
+     2.0,
+     9.5,
+     20.4
+    ]
+   },
+   "key": 4,
+   "format": "0.0\" m km²\"",
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "close",
+   "title": "Name a *mountain* with us",
+   "sub": "Every new one needs a name.",
+   "contact": "fathom.example"
+  }
+ ]
+}

@@ -38,6 +38,9 @@ Every correction a client or user makes is written here the same day: what was w
 | Words lay over a phone or over each other | Measure the text in the largest state it reaches, not only at rest | Look at stills at the start, middle and end of each entrance |
 | A dark panel behind a phone in a white film | Keep the ground light unless the dark has a meaning, such as night | Look at all stills side by side |
 | A layer stayed visible or never appeared | Easing curves may never return exactly 0 or 1. Clamp the ends before using them to show or hide something | Still frames just before and after each cut |
+| A slide showed Arial in the check picture although the font was packed in the file | PowerPoint's picture export skips packed fonts. Its PDF export draws them | Check slides from the PDF |
+| One word stood alone on the last line of a title | Break earlier so the last line holds two words or more. Keep a highlighted pair together | Look at the overview of all slides |
+| A screenshot on a slide lost its edges | Fit the whole screen first. Crop only when the plan names the part to show | The full screen is visible |
 | Curvy fonts, long dashes, cards with a coloured edge, gold or neon shine | Not used here. See [brand-and-type.md](brand-and-type.md) | `python scripts/check-text.py` and the anti-slop check |
 
 ## Adding a lesson

@@ -1,0 +1,103 @@
+{
+ "name": "Marrow & Pine",
+ "brand": "#7A4B2A",
+ "look": "editorial",
+ "title": "Marrow and Pine yearbook",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "A year of making *fewer* chairs",
+   "sub": "Studio yearbook, 2026"
+  },
+  {
+   "kind": "quote",
+   "title": "We stopped asking how many we could sell. We asked how long *one chair* could last.",
+   "name": "Ines Marrow",
+   "role": "Founder and chair maker",
+   "label": "The idea"
+  },
+  {
+   "kind": "numbers",
+   "title": "Slower, and *better* for it",
+   "label": "The year",
+   "items": [
+    [
+     "212",
+     "chairs made",
+     "Down from 540 the year before."
+    ],
+    [
+     "0",
+     "sent back",
+     "For the first time."
+    ],
+    [
+     "60 y",
+     "expected life",
+     "With one new seat along the way."
+    ]
+   ],
+   "key": 1,
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "chart",
+   "title": "Most of our wood now comes from *fallen* trees",
+   "label": "The wood",
+   "chart": "share",
+   "labels": [
+    "Fallen trees",
+    "Local forest",
+    "Old beams",
+    "Bought in"
+   ],
+   "series": {
+    "Share": [
+     54,
+     24,
+     15,
+     7
+    ]
+   },
+   "format": "0\"%\"",
+   "note": [
+    "54%",
+    "from trees brought down by storms within 80 km."
+   ],
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "timeline",
+   "title": "One chair, *eleven* weeks",
+   "label": "The work",
+   "items": [
+    [
+     "Week 1",
+     "Choose",
+     "Reading the grain and marking the legs."
+    ],
+    [
+     "Week 3",
+     "Dry",
+     "The parts rest until they stop moving."
+    ],
+    [
+     "Week 8",
+     "Join",
+     "No screws. Every joint is cut by hand."
+    ],
+    [
+     "Week 11",
+     "Finish",
+     "Three coats of oil and a number."
+    ]
+   ]
+  },
+  {
+   "kind": "close",
+   "title": "Come and *sit* down",
+   "sub": "The workshop is open on Fridays.",
+   "contact": "marrowpine.example"
+  }
+ ]
+}

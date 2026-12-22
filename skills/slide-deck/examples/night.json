@@ -1,0 +1,87 @@
+{
+ "name": "Halden Audio",
+ "brand": "#FF6B3D",
+ "look": "night",
+ "title": "Halden One launch",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Hear the *room*, not the speaker",
+   "sub": "Halden One"
+  },
+  {
+   "kind": "statement",
+   "title": "Most speakers are tuned for a room *you do not live in*"
+  },
+  {
+   "kind": "steps",
+   "title": "It *listens* first",
+   "sub": "Every time you move it",
+   "items": [
+    [
+     "One tone",
+     "Two seconds, quieter than speech."
+    ],
+    [
+     "Six ears",
+     "Microphones measure walls and sofas."
+    ],
+    [
+     "New tuning",
+     "Bass and voices are set for that spot."
+    ]
+   ]
+  },
+  {
+   "kind": "numbers",
+   "title": "Small enough to *carry*",
+   "items": [
+    [
+     "1.4 kg",
+     "light",
+     "One hand is enough."
+    ],
+    [
+     "22 h",
+     "of music",
+     "On one charge."
+    ],
+    [
+     "38 Hz",
+     "deep bass",
+     "Measured in a living room."
+    ]
+   ],
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "chart",
+   "title": "Flatter is *truer*",
+   "sub": "Difference from the studio recording, lower is better",
+   "chart": "bar",
+   "labels": [
+    "Halden One",
+    "Speaker A",
+    "Speaker B",
+    "Speaker C"
+   ],
+   "series": {
+    "dB": [
+     1.8,
+     4.6,
+     5.2,
+     6.9
+    ]
+   },
+   "key": 0,
+   "format": "0.0\" dB\"",
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "close",
+   "title": "Out on *9 March*",
+   "sub": "$349, in black or chalk.",
+   "contact": "halden.example"
+  }
+ ]
+}

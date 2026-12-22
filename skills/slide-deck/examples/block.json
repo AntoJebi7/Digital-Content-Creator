@@ -1,0 +1,108 @@
+{
+ "name": "Loop Courier",
+ "brand": "#2447F5",
+ "look": "block",
+ "title": "Loop Courier pitch",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Same day. *No vans.*",
+   "sub": "Seed round, spring 2027"
+  },
+  {
+   "kind": "compare",
+   "title": "City delivery is stuck behind its own van",
+   "before": {
+    "title": "Van",
+    "items": [
+     "11 stops an hour",
+     "22 minutes a day finding parking",
+     "$6.10 a parcel"
+    ]
+   },
+   "after": {
+    "title": "Loop bike",
+    "items": [
+     "19 stops an hour",
+     "Parks at the door",
+     "$3.40 a parcel"
+    ]
+   }
+  },
+  {
+   "kind": "steps",
+   "title": "One loop, all day",
+   "items": [
+    [
+     "Collect",
+     "Shops drop parcels at 40 lockers."
+    ],
+    [
+     "Ride",
+     "Bikes run the same loop every 30 minutes."
+    ],
+    [
+     "Drop",
+     "To the door, or to a locker nearby."
+    ]
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Parcels doubled in two quarters",
+   "labels": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q1",
+    "Q2"
+   ],
+   "series": {
+    "Parcels": [
+     4200,
+     6900,
+     9800,
+     14100,
+     21500,
+     29600
+    ]
+   },
+   "key": 5,
+   "note": [
+    "2.1x",
+    "since the fourth quarter, in one city."
+   ],
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "numbers",
+   "title": "We are raising 2.4 million dollars",
+   "key": 0,
+   "items": [
+    [
+     "$2.4 m",
+     "to raise",
+     "For 18 months."
+    ],
+    [
+     "3",
+     "new cities",
+     "Each one pays for itself in month 7."
+    ],
+    [
+     "120",
+     "riders",
+     "Employed, with paid holidays."
+    ]
+   ],
+   "source": "Sample figures for this example"
+  },
+  {
+   "kind": "close",
+   "title": "Ride a loop with us",
+   "sub": "Any weekday, helmets provided.",
+   "contact": "hello@loop.example"
+  }
+ ]
+}
