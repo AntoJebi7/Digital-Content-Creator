@@ -16,8 +16,9 @@ Read [docs/brand-and-type.md](docs/brand-and-type.md) before every job. Match th
 4. Long renders are saved in parts, so a stopped render continues where it left off.
 
 ## Adding a source
+0. Store it before reading it. Every image, link, file or page the user shares goes into `sources/private/S-NNNN-name/` at once, with a line in `sources/private/INBOX.md`. Work from that stored copy. When the source is finished and its push to GitHub is confirmed, delete the stored copy and mark the line done. Keep the copy while any item is still unread or unpushed. Remove tracking codes and email addresses from links before opening or publishing them.
 1. Finish one source completely before starting the next: read all of it, list every item in `sources/index.json` with a status, build what it teaches, render previews, then push.
-2. Each new style needs an entry in `styles/library.json` with its prompt and source, plus preview pictures in `showcase/` rendered by us.
+2. Each new style needs an entry in `styles/library.json` with its prompt and source, plus previews in `showcase/` rendered by us. Anything that moves also needs a 3 second loop: `python scripts/make-live.py`.
 3. Write in our own words. Link and credit the maker. Never publish their files, footage or paid material.
 4. Say plainly what could not be read or checked. Never guess.
 

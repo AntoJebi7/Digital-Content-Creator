@@ -424,6 +424,199 @@
    ]
   },
   {
+   "id": "S-0009",
+   "title": "video-use",
+   "credit": "Browser Use, video-use (MIT)",
+   "url": "https://github.com/browser-use/video-use",
+   "type": "GitHub repo",
+   "version": "commit 43cfc56",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Main guide: 12 hard rules, cutting, grading, captions, animation, sound, memory",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/SKILL.md"
+     ]
+    },
+    {
+     "item": "Word-by-word transcript (ElevenLabs Scribe)",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/helpers/transcribe.py",
+      "skills/video-use/helpers/transcribe_local.py"
+     ]
+    },
+    {
+     "item": "Many clips at once",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/helpers/transcribe_batch.py"
+     ]
+    },
+    {
+     "item": "Readable transcript for choosing cuts",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/helpers/pack_transcripts.py"
+     ]
+    },
+    {
+     "item": "Timeline picture: frames, words and pauses",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/helpers/timeline_view.py"
+     ]
+    },
+    {
+     "item": "Colour grade: automatic and presets",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/helpers/grade.py"
+     ]
+    },
+    {
+     "item": "Final render from a cut list",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/helpers/render.py"
+     ]
+    },
+    {
+     "item": "Tests",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/tests/test_render_captions.py",
+      "skills/video-use/tests/test_render_fps.py",
+      "skills/video-use/tests/test_render_orientation.py"
+     ]
+    },
+    {
+     "item": "Manim guide for maths and technical videos",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/SKILL.md"
+     ]
+    },
+    {
+     "item": "Manim: animation design thinking",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/animation-design-thinking.md"
+     ]
+    },
+    {
+     "item": "Manim: animations",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/animations.md"
+     ]
+    },
+    {
+     "item": "Manim: camera and 3d",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/camera-and-3d.md"
+     ]
+    },
+    {
+     "item": "Manim: decorations",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/decorations.md"
+     ]
+    },
+    {
+     "item": "Manim: equations",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/equations.md"
+     ]
+    },
+    {
+     "item": "Manim: graphs and data",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/graphs-and-data.md"
+     ]
+    },
+    {
+     "item": "Manim: mobjects",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/mobjects.md"
+     ]
+    },
+    {
+     "item": "Manim: paper explainer",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/paper-explainer.md"
+     ]
+    },
+    {
+     "item": "Manim: production quality",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/production-quality.md"
+     ]
+    },
+    {
+     "item": "Manim: rendering",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/rendering.md"
+     ]
+    },
+    {
+     "item": "Manim: scene planning",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/scene-planning.md"
+     ]
+    },
+    {
+     "item": "Manim: troubleshooting",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/troubleshooting.md"
+     ]
+    },
+    {
+     "item": "Manim: updaters and trackers",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/updaters-and-trackers.md"
+     ]
+    },
+    {
+     "item": "Manim: visual design",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/references/visual-design.md"
+     ]
+    },
+    {
+     "item": "Manim setup check",
+     "status": "verified",
+     "used_in": [
+      "skills/video-use/skills/manim-video/scripts/setup.sh"
+     ]
+    },
+    {
+     "item": "Install guide",
+     "status": "verified",
+     "why_not_used": "Our plugin installs the skill. The key and tool checks are in SKILL.md."
+    },
+    {
+     "item": "README, poster, banner and timeline picture",
+     "status": "verified",
+     "why_not_used": "We made and rendered our own example instead."
+    }
+   ]
+  },
+  {
    "id": "S-0014",
    "title": "logo-design-skill",
    "credit": "kaankiziltug, logo-design-skill (MIT)",
@@ -643,199 +836,6 @@
      "item": "Tests and packaging tools",
      "status": "verified",
      "why_not_used": "Only needed to maintain the original repo."
-    }
-   ]
-  },
-  {
-   "id": "S-0009",
-   "title": "video-use",
-   "credit": "Browser Use, video-use (MIT)",
-   "url": "https://github.com/browser-use/video-use",
-   "type": "GitHub repo",
-   "version": "commit 43cfc56",
-   "added": "2026-12-22",
-   "state": "done",
-   "items": [
-    {
-     "item": "Main guide: 12 hard rules, cutting, grading, captions, animation, sound, memory",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/SKILL.md"
-     ]
-    },
-    {
-     "item": "Word-by-word transcript (ElevenLabs Scribe)",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/helpers/transcribe.py",
-      "skills/video-use/helpers/transcribe_local.py"
-     ]
-    },
-    {
-     "item": "Many clips at once",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/helpers/transcribe_batch.py"
-     ]
-    },
-    {
-     "item": "Readable transcript for choosing cuts",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/helpers/pack_transcripts.py"
-     ]
-    },
-    {
-     "item": "Timeline picture: frames, words and pauses",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/helpers/timeline_view.py"
-     ]
-    },
-    {
-     "item": "Colour grade: automatic and presets",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/helpers/grade.py"
-     ]
-    },
-    {
-     "item": "Final render from a cut list",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/helpers/render.py"
-     ]
-    },
-    {
-     "item": "Tests",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/tests/test_render_captions.py",
-      "skills/video-use/tests/test_render_fps.py",
-      "skills/video-use/tests/test_render_orientation.py"
-     ]
-    },
-    {
-     "item": "Manim guide for maths and technical videos",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/SKILL.md"
-     ]
-    },
-    {
-     "item": "Manim: animation design thinking",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/animation-design-thinking.md"
-     ]
-    },
-    {
-     "item": "Manim: animations",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/animations.md"
-     ]
-    },
-    {
-     "item": "Manim: camera and 3d",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/camera-and-3d.md"
-     ]
-    },
-    {
-     "item": "Manim: decorations",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/decorations.md"
-     ]
-    },
-    {
-     "item": "Manim: equations",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/equations.md"
-     ]
-    },
-    {
-     "item": "Manim: graphs and data",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/graphs-and-data.md"
-     ]
-    },
-    {
-     "item": "Manim: mobjects",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/mobjects.md"
-     ]
-    },
-    {
-     "item": "Manim: paper explainer",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/paper-explainer.md"
-     ]
-    },
-    {
-     "item": "Manim: production quality",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/production-quality.md"
-     ]
-    },
-    {
-     "item": "Manim: rendering",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/rendering.md"
-     ]
-    },
-    {
-     "item": "Manim: scene planning",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/scene-planning.md"
-     ]
-    },
-    {
-     "item": "Manim: troubleshooting",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/troubleshooting.md"
-     ]
-    },
-    {
-     "item": "Manim: updaters and trackers",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/updaters-and-trackers.md"
-     ]
-    },
-    {
-     "item": "Manim: visual design",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/references/visual-design.md"
-     ]
-    },
-    {
-     "item": "Manim setup check",
-     "status": "verified",
-     "used_in": [
-      "skills/video-use/skills/manim-video/scripts/setup.sh"
-     ]
-    },
-    {
-     "item": "Install guide",
-     "status": "verified",
-     "why_not_used": "Our plugin installs the skill. The key and tool checks are in SKILL.md."
-    },
-    {
-     "item": "README, poster, banner and timeline picture",
-     "status": "verified",
-     "why_not_used": "We made and rendered our own example instead."
     }
    ]
   },
@@ -1339,6 +1339,87 @@
      "item": "Four-model comparison page",
      "status": "unverified",
      "why_not_used": "Linked in their README. Not opened."
+    }
+   ]
+  },
+  {
+   "id": "S-0022",
+   "title": "Instagram Carousel Skill",
+   "credit": "Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)",
+   "url": "https://github.com/social-media-skills/instagram-carousel-skill",
+   "type": "GitHub repo",
+   "version": "commit 00722be",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Writing rules: short cover, slide two works alone, one idea per slide, one request at the end",
+     "status": "verified",
+     "used_in": [
+      "skills/social-design/SKILL.md"
+     ]
+    },
+    {
+     "item": "Eight carousel formats, from step by step to photo story",
+     "status": "verified",
+     "used_in": [
+      "skills/social-design/SKILL.md"
+     ]
+    },
+    {
+     "item": "Size and export advice: 1080 x 1350",
+     "status": "verified",
+     "used_in": [
+      "skills/social-design/SKILL.md"
+     ]
+    },
+    {
+     "item": "Slide renderer",
+     "status": "verified",
+     "why_not_used": "Tested on three made-up businesses. The slides looked too plain, so this repo draws its own"
+    },
+    {
+     "item": "Posting service guide",
+     "status": "verified",
+     "why_not_used": "Posting is not part of this repo"
+    }
+   ]
+  },
+  {
+   "id": "S-0023",
+   "title": "Thumbnail Prompt Studio",
+   "credit": "Ozan Sihay (youtube.com/ozansihay), Thumbnail Prompt Studio (CC BY 4.0)",
+   "url": "https://github.com/ozansihay/thumbnail-prompt-studio",
+   "type": "GitHub repo",
+   "version": "commit 2314e9a",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Thumbnail rules: few words, one focus, title says the rest, small-size check",
+     "status": "verified",
+     "used_in": [
+      "skills/social-design/SKILL.md"
+     ]
+    },
+    {
+     "item": "Type by niche",
+     "status": "verified",
+     "used_in": [
+      "skills/social-design/SKILL.md"
+     ]
+    },
+    {
+     "item": "Prompt blocks for image models",
+     "status": "verified",
+     "why_not_used": "Linked only. Our thumbnails are drawn in code, so no prompt is needed"
+    },
+    {
+     "item": "Interview questions",
+     "status": "verified",
+     "used_in": [
+      "skills/social-design/SKILL.md"
+     ]
     }
    ]
   }

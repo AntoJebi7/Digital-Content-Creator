@@ -1421,6 +1421,294 @@
    ],
    "prompt": "Make a poster in the Clay World style (tactile-clay-diorama) for [business]: [sweater mending club]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
    "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "set-restaurant",
+   "name": "Seafood restaurant set",
+   "kind": "social-set",
+   "skill": "social-design",
+   "source": "S-0022",
+   "ready": true,
+   "look": "Sardines in a tin on sunny yellow, with a sharp warm serif.",
+   "suits": [
+    "restaurants",
+    "food delivery",
+    "markets"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "16:9",
+    "4:5",
+    "3:4"
+   ],
+   "prompt": "Make a matching set in the Seafood restaurant set look (set-restaurant) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].",
+   "credit_note": "Drawn and laid out by this repo. The business is made up"
+  },
+  {
+   "id": "set-cafe",
+   "name": "Coffee bar set",
+   "kind": "social-set",
+   "skill": "social-design",
+   "source": "S-0022",
+   "ready": true,
+   "look": "One cup from above on soft green, with a sturdy friendly headline.",
+   "suits": [
+    "cafes",
+    "bakeries",
+    "tea shops"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "16:9",
+    "4:5",
+    "3:4"
+   ],
+   "prompt": "Make a matching set in the Coffee bar set look (set-cafe) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].",
+   "credit_note": "Drawn and laid out by this repo. The business is made up"
+  },
+  {
+   "id": "set-hotel",
+   "name": "Hotel set",
+   "kind": "social-set",
+   "skill": "social-design",
+   "source": "S-0022",
+   "ready": true,
+   "look": "The view through an arch, with a tall light serif and lots of white.",
+   "suits": [
+    "hotels",
+    "resorts",
+    "holiday homes"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "16:9",
+    "4:5",
+    "3:4"
+   ],
+   "prompt": "Make a matching set in the Hotel set look (set-hotel) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].",
+   "credit_note": "Drawn and laid out by this repo. The business is made up"
+  },
+  {
+   "id": "set-real-estate",
+   "name": "Real estate set",
+   "kind": "social-set",
+   "skill": "social-design",
+   "source": "S-0022",
+   "ready": true,
+   "look": "A white house in daylight, with plain sturdy type.",
+   "suits": [
+    "estate agents",
+    "builders",
+    "interior firms"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "16:9",
+    "4:5",
+    "3:4"
+   ],
+   "prompt": "Make a matching set in the Real estate set look (set-real-estate) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].",
+   "credit_note": "Drawn and laid out by this repo. The business is made up"
+  },
+  {
+   "id": "set-gym",
+   "name": "Gym set",
+   "kind": "social-set",
+   "skill": "social-design",
+   "source": "S-0022",
+   "ready": true,
+   "look": "A weight plate larger than the frame on acid green, with condensed capitals.",
+   "suits": [
+    "gyms",
+    "sports clubs",
+    "trainers"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "16:9",
+    "4:5",
+    "3:4"
+   ],
+   "prompt": "Make a matching set in the Gym set look (set-gym) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].",
+   "credit_note": "Drawn and laid out by this repo. The business is made up"
+  },
+  {
+   "id": "set-salon",
+   "name": "Salon set",
+   "kind": "social-set",
+   "skill": "social-design",
+   "source": "S-0022",
+   "ready": true,
+   "look": "Waves of red hair and a comb, with a high-contrast serif.",
+   "suits": [
+    "salons",
+    "beauty",
+    "spas"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "16:9",
+    "4:5",
+    "3:4"
+   ],
+   "prompt": "Make a matching set in the Salon set look (set-salon) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].",
+   "credit_note": "Drawn and laid out by this repo. The business is made up"
+  },
+  {
+   "id": "set-clinic",
+   "name": "Dental clinic set",
+   "kind": "social-set",
+   "skill": "social-design",
+   "source": "S-0022",
+   "ready": true,
+   "look": "A clean tooth and mirror on pale blue, with calm clear type.",
+   "suits": [
+    "dentists",
+    "clinics",
+    "pharmacies"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "16:9",
+    "4:5",
+    "3:4"
+   ],
+   "prompt": "Make a matching set in the Dental clinic set look (set-clinic) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].",
+   "credit_note": "Drawn and laid out by this repo. The business is made up"
+  },
+  {
+   "id": "set-shop",
+   "name": "Craft shop set",
+   "kind": "social-set",
+   "skill": "social-design",
+   "source": "S-0022",
+   "ready": true,
+   "look": "Three pots on a shelf in clay colours, with a serif that has character.",
+   "suits": [
+    "shops",
+    "makers",
+    "home goods"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "16:9",
+    "4:5",
+    "3:4"
+   ],
+   "prompt": "Make a matching set in the Craft shop set look (set-shop) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].",
+   "credit_note": "Drawn and laid out by this repo. The business is made up"
+  },
+  {
+   "id": "set-school",
+   "name": "Tutoring set",
+   "kind": "social-set",
+   "skill": "social-design",
+   "source": "S-0022",
+   "ready": true,
+   "look": "A pencil and set square on yellow, with open simple type.",
+   "suits": [
+    "schools",
+    "tutors",
+    "courses"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "16:9",
+    "4:5",
+    "3:4"
+   ],
+   "prompt": "Make a matching set in the Tutoring set look (set-school) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].",
+   "credit_note": "Drawn and laid out by this repo. The business is made up"
+  },
+  {
+   "id": "set-event",
+   "name": "Event set",
+   "kind": "social-set",
+   "skill": "social-design",
+   "source": "S-0022",
+   "ready": true,
+   "look": "A vinyl record on bright orange, with loud poster capitals.",
+   "suits": [
+    "events",
+    "music",
+    "clubs"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "16:9",
+    "4:5",
+    "3:4"
+   ],
+   "prompt": "Make a matching set in the Event set look (set-event) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].",
+   "credit_note": "Drawn and laid out by this repo. The business is made up"
+  },
+  {
+   "id": "set-garage",
+   "name": "Garage set",
+   "kind": "social-set",
+   "skill": "social-design",
+   "source": "S-0022",
+   "ready": true,
+   "look": "A wheel filling the frame on amber, with wide heavy type.",
+   "suits": [
+    "garages",
+    "car dealers",
+    "trades"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "16:9",
+    "4:5",
+    "3:4"
+   ],
+   "prompt": "Make a matching set in the Garage set look (set-garage) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].",
+   "credit_note": "Drawn and laid out by this repo. The business is made up"
+  },
+  {
+   "id": "set-software",
+   "name": "Software set",
+   "kind": "social-set",
+   "skill": "social-design",
+   "source": "S-0022",
+   "ready": true,
+   "look": "A calendar with one day ticked, with clean geometric type.",
+   "suits": [
+    "apps",
+    "software",
+    "online services"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "16:9",
+    "4:5",
+    "3:4"
+   ],
+   "prompt": "Make a matching set in the Software set look (set-software) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].",
+   "credit_note": "Drawn and laid out by this repo. The business is made up"
   }
  ]
 }

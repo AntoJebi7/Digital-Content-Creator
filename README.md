@@ -6,23 +6,23 @@ It grows one source at a time. Everything listed here works today.
 
 ## What it can do
 
-**[Open the full gallery](GALLERY.md)** for all styles, each with its picture, prompt and credit.
+**[Open the full gallery](GALLERY.md)** for all styles, each with a moving preview or picture, its prompt and credit.
 
 <table>
 <tr>
-<td width="33%"><img src="showcase/cosmo-pop-2.jpg" alt="Cosmo Pop explainer"><br><b>Cosmo Pop.</b> Cartoon space explainer.</td>
-<td width="33%"><img src="showcase/sketchbook-bloom-2.jpg" alt="Sketchbook Bloom explainer"><br><b>Sketchbook Bloom.</b> Watercolour explainer.</td>
-<td width="33%"><img src="showcase/lantern-shadows-1.jpg" alt="Lantern Shadows explainer"><br><b>Lantern Shadows.</b> Shadow-puppet explainer.</td>
+<td width="33%"><img src="showcase/cosmo-pop-live.webp" alt="Cosmo Pop explainer"><br><b>Cosmo Pop.</b> Cartoon space explainer.</td>
+<td width="33%"><img src="showcase/sketchbook-bloom-live.webp" alt="Sketchbook Bloom explainer"><br><b>Sketchbook Bloom.</b> Watercolour explainer.</td>
+<td width="33%"><img src="showcase/lantern-shadows-live.webp" alt="Lantern Shadows explainer"><br><b>Lantern Shadows.</b> Shadow-puppet explainer.</td>
 </tr>
 <tr>
-<td><img src="showcase/brightline-2.jpg" alt="Brightline promo"><br><b>Brightline.</b> Clean promo with data cards.</td>
-<td><img src="showcase/close-up-1.jpg" alt="Close-Up logo intro"><br><b>Close-Up.</b> Logo intro that pulls back from inside the mark.</td>
-<td><img src="showcase/panel-cut-1.jpg" alt="Panel Cut logo intro"><br><b>Panel Cut.</b> Logo intro in flat brand colours.</td>
+<td><img src="showcase/brightline-live.webp" alt="Brightline promo"><br><b>Brightline.</b> Clean promo with data cards.</td>
+<td><img src="showcase/close-up-live.webp" alt="Close-Up logo intro"><br><b>Close-Up.</b> Logo intro that pulls back from inside the mark.</td>
+<td><img src="showcase/panel-cut-live.webp" alt="Panel Cut logo intro"><br><b>Panel Cut.</b> Logo intro in flat brand colours.</td>
 </tr>
 <tr>
-<td align="center"><img src="showcase/cut-paper-2.jpg" width="60%" alt="Cut Paper explainer"><br><b>Cut Paper.</b> Torn-paper story.</td>
-<td align="center"><img src="showcase/riso-print-1.jpg" width="60%" alt="Riso Print explainer"><br><b>Riso Print.</b> Three-ink print look.</td>
-<td align="center"><img src="showcase/math-board-2.jpg" width="60%" alt="Math Board explainer"><br><b>Math Board.</b> Formulas that move.</td>
+<td align="center"><img src="showcase/cut-paper-live.webp" width="60%" alt="Cut Paper explainer"><br><b>Cut Paper.</b> Torn-paper story.</td>
+<td align="center"><img src="showcase/riso-print-live.webp" width="60%" alt="Riso Print explainer"><br><b>Riso Print.</b> Three-ink print look.</td>
+<td align="center"><img src="showcase/math-board-live.webp" width="60%" alt="Math Board explainer"><br><b>Math Board.</b> Formulas that move.</td>
 </tr>
 <tr>
 <td align="center"><img src="showcase/editorial-hero-photo-1.jpg" width="60%" alt="Croissant poster"><br><b>Editorial Hero Photo.</b> One of 30 poster styles.</td>
@@ -30,10 +30,18 @@ It grows one source at a time. Everything listed here works today.
 <td align="center"><img src="showcase/kinetic-action-type-1.jpg" width="60%" alt="Dance event poster"><br><b>Action Type.</b> Poster for sport, music and fashion.</td>
 </tr>
 <tr>
+<td align="center"><img src="showcase/set-restaurant-live.webp" width="60%" alt="Seafood restaurant carousel being swiped"><br><b>Restaurant set.</b> A picture that runs across the slides.</td>
+<td align="center"><img src="showcase/set-hotel-live.webp" width="60%" alt="Hotel carousel being swiped"><br><b>Hotel set.</b> One of 12 business types.</td>
+<td align="center"><img src="showcase/set-event-live.webp" width="60%" alt="Record night carousel being swiped"><br><b>Event set.</b> Loud type for one night.</td>
+</tr>
+<tr>
+<td colspan="3"><img src="showcase/set-real-estate-1.jpg" alt="Thumbnail, post and poster for a made-up estate agent"><br><b>Matching set.</b> Thumbnail, post and poster from one brief.</td>
+</tr>
+<tr>
 <td colspan="3"><img src="showcase/logo-identity-2.jpg" alt="Logo shown on packaging, a sign, an app icon, a website, a shirt and cards"><br><b>Full Logo Identity.</b> From three ideas to a logo shown in use.</td>
 </tr>
 <tr>
-<td colspan="3"><img src="showcase/footage-edit-2.jpg" alt="A baker talking to camera with captions"><br><b>Clean Footage Cut.</b> Pauses and slips removed, captions on the exact word.</td>
+<td colspan="3"><img src="showcase/footage-edit-live.webp" alt="A baker talking to camera with captions"><br><b>Clean Footage Cut.</b> Pauses and slips removed, captions on the exact word.</td>
 </tr>
 <tr>
 <td colspan="3"><img src="showcase/brand-system-2.jpg" alt="Brand guidelines pages for a made-up bakery"><br><b>Full Brand System.</b> Logo, fonts and colours built together, with a guidelines PDF.</td>
@@ -54,6 +62,7 @@ It grows one source at a time. Everything listed here works today.
 | Logo, fonts and colours as one brand | Full Brand System | [brand identity](skills/brand-identity/SKILL.md) |
 | Real footage cut clean with captions | Clean Footage Cut | [video use](skills/video-use/SKILL.md) |
 | Posters and flyers | 30 styles, from Editorial Hero Photo to Torn Horizons, plus 40 for holidays | [poster generator](skills/poster-generator/SKILL.md) |
+| Thumbnail, post, poster and carousel that match | 12 business types: restaurant, cafe, hotel, real estate, gym, salon, clinic, shop, school, event, garage, software | [social design](skills/social-design/SKILL.md) |
 | Work that does not look AI-made | Anti-Slop Check | [anti-slop](skills/anti-slop/SKILL.md) |
 
 ## Install

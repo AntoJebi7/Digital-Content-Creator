@@ -1,0 +1,506 @@
+[
+ {
+  "id": "restaurant",
+  "name": "Salt Lane",
+  "font": [
+   "Gloock",
+   400
+  ],
+  "art": "tin",
+  "p": {
+   "bg": "#F2C230",
+   "ink": "#14213D",
+   "a": "#E0442B",
+   "b": "#2B6CB0",
+   "c": "#9FB7C9",
+   "paper": "#FFFDF5"
+  },
+  "words": {
+   "thumb": "This\nmorning's\ncatch",
+   "head": "Landed at five.\nLunch by twelve.",
+   "sub": "Six boats, one blackboard and whatever they bring in.",
+   "where": "14 Harbour Street",
+   "facts": [
+    "Tue to Sun\n12 to 10",
+    "14 Harbour\nStreet",
+    "Walk in,\nno booking"
+   ],
+   "slides": [
+    [
+     "Look at the eye.\nIt should be clear.",
+     "Cloudy means it left the water days ago."
+    ],
+    [
+     "Press the side.\nIt springs back.",
+     "If your finger leaves a mark, choose another one."
+    ],
+    [
+     "Ask us what\ncame in today.",
+     "We write it on the board at eleven."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "cafe",
+  "name": "Platform Nine Coffee",
+  "font": [
+   "Bricolage Grotesque",
+   800
+  ],
+  "art": "cup",
+  "p": {
+   "bg": "#BFD8CB",
+   "ink": "#231714",
+   "a": "#D9502E",
+   "b": "#B9723C",
+   "c": "#F0C25A",
+   "paper": "#FFFFFF"
+  },
+  "words": {
+   "thumb": "Coffee\nbefore\nthe 6:42",
+   "head": "Open before\nyour train.",
+   "sub": "First cup at half past five, right beside platform nine.",
+   "where": "Central Station",
+   "facts": [
+    "Mon to Fri\nfrom 5:30",
+    "Central Station\nplatform 9",
+    "Bring a cup,\nsave 10%"
+   ],
+   "slides": [
+    [
+     "Order at the hatch.",
+     "No queue inside. The hatch faces the platform."
+    ],
+    [
+     "Say your train time.",
+     "We make the 6:42 cups first."
+    ],
+    [
+     "Tag who misses\nthe 6:42.",
+     "We are open until the last train."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hotel",
+  "name": "Casa Marea",
+  "font": [
+   "Instrument Serif",
+   400
+  ],
+  "art": "arch",
+  "p": {
+   "bg": "#FFFDF8",
+   "ink": "#1C2B3A",
+   "a": "#E9A48A",
+   "b": "#F6CF7A",
+   "c": "#2F7F93",
+   "paper": "#FFFDF8"
+  },
+  "words": {
+   "thumb": "Your\nmorning\nview",
+   "head": "Every room\nfaces the water.",
+   "sub": "Eleven rooms on the harbour wall. Breakfast comes to the balcony.",
+   "where": "Book direct",
+   "facts": [
+    "Eleven rooms",
+    "Breakfast on\nthe balcony",
+    "Book direct,\nstay later"
+   ],
+   "slides": [
+    [
+     "Ask for a\ncorner room.",
+     "Two windows, so you get sunrise and sunset."
+    ],
+    [
+     "Swim before\nbreakfast.",
+     "The steps go straight into the harbour."
+    ],
+    [
+     "Save this for\nyour next escape.",
+     "Book direct and keep the room until two."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "real-estate",
+  "name": "Alder & Finch Homes",
+  "font": [
+   "Familjen Grotesk",
+   700
+  ],
+  "art": "house",
+  "p": {
+   "bg": "#F7F3EA",
+   "ink": "#20302B",
+   "a": "#E2714A",
+   "b": "#8FC1DB",
+   "c": "#7E9B62",
+   "paper": "#FFFFFF"
+  },
+  "words": {
+   "thumb": "See it\nbefore\nSunday",
+   "head": "Three bedrooms.\nOne orange tree.",
+   "sub": "A white house on a corner plot with sun until seven.",
+   "where": "Viewings Saturday",
+   "facts": [
+    "3 bedrooms\n2 bathrooms",
+    "Viewings\nSat 10 to 2",
+    "18 Orchard\nCorner"
+   ],
+   "slides": [
+    [
+     "Visit at\nfive o'clock.",
+     "That is when you see the real light in a house."
+    ],
+    [
+     "Run every tap.",
+     "Do it while someone flushes upstairs."
+    ],
+    [
+     "Send this to your\nhouse-hunting friend.",
+     "Viewings are on Saturday, ten to two."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "gym",
+  "name": "Northside Gym",
+  "font": [
+   "Big Shoulders Display",
+   900
+  ],
+  "art": "plate",
+  "p": {
+   "bg": "#D8F24A",
+   "ink": "#15171A",
+   "a": "#2743E3",
+   "b": "#F4F5F7",
+   "c": "#C9CED6",
+   "paper": "#FFFFFF"
+  },
+  "words": {
+   "thumb": "20 minutes.\nThat's it.",
+   "head": "Lift. Rest.\nGo home.",
+   "sub": "Twenty-minute classes that start every half hour.",
+   "where": "From 6 am",
+   "facts": [
+    "Every half hour\nfrom 6 am",
+    "8 people\nper class",
+    "First week\nis free"
+   ],
+   "slides": [
+    [
+     "Three lifts,\nnot twelve.",
+     "Squat, press and row cover the whole body."
+    ],
+    [
+     "Rest a full\nminute.",
+     "You lift more in the next set when you wait."
+    ],
+    [
+     "Save it for your\nnext busy day.",
+     "Your first week is free."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "salon",
+  "name": "Fern Street Salon",
+  "font": [
+   "Bodoni Moda",
+   600
+  ],
+  "art": "hair",
+  "p": {
+   "bg": "#F4D9D6",
+   "ink": "#3A1220",
+   "a": "#8C2F39",
+   "b": "#C75B39",
+   "c": "#E39B5A",
+   "paper": "#FFF6F0"
+  },
+  "words": {
+   "thumb": "Red that\nstays red",
+   "head": "Your colour fades\nin the shower.",
+   "sub": "Four small changes that keep it bright until your next visit.",
+   "where": "Fern Street",
+   "facts": [
+    "Colour days\nTue to Fri",
+    "Free patch\ntest first",
+    "9 Fern\nStreet"
+   ],
+   "slides": [
+    [
+     "Turn the\nheat down.",
+     "Hot water opens the hair and lets the colour out."
+    ],
+    [
+     "Wash every\nthird day.",
+     "Rinse with cool water in between."
+    ],
+    [
+     "Send this to a friend\nwho just went red.",
+     "Colour days are Tuesday to Friday."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "clinic",
+  "name": "Harbour Dental",
+  "font": [
+   "Schibsted Grotesk",
+   800
+  ],
+  "art": "tooth",
+  "p": {
+   "bg": "#CFE8F5",
+   "ink": "#0F2E4D",
+   "a": "#1E6FB8",
+   "b": "#F6B9A6",
+   "c": "#9CCFE8",
+   "paper": "#FFFFFF"
+  },
+  "words": {
+   "thumb": "First visit,\nno drill",
+   "head": "We talk first.\nChair second.",
+   "sub": "Ten minutes, two normal chairs and a written price.",
+   "where": "New patients welcome",
+   "facts": [
+    "New patients\nwelcome",
+    "Written price\nfirst",
+    "Open late\non Thursday"
+   ],
+   "slides": [
+    [
+     "Tell us what\nworries you.",
+     "We write it down and plan around it."
+    ],
+    [
+     "See the price\nbefore we start.",
+     "On paper, with every step listed."
+    ],
+    [
+     "Send this to someone\nwho keeps waiting.",
+     "We are open late on Thursday."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "shop",
+  "name": "Kiln & Clay",
+  "font": [
+   "Young Serif",
+   400
+  ],
+  "art": "pots",
+  "p": {
+   "bg": "#F5E9D6",
+   "ink": "#2A2320",
+   "a": "#C4532D",
+   "b": "#E8B04A",
+   "c": "#4F7C78",
+   "paper": "#FBF6EC"
+  },
+  "words": {
+   "thumb": "Second\nfirings,\nhalf price",
+   "head": "No two came out\nthe same.",
+   "sub": "Forty new pots from the winter firing. When they go, they go.",
+   "where": "Open Saturday",
+   "facts": [
+    "40 pots,\none of each",
+    "Saturday\n10 to 4",
+    "Yard 3,\nMill Lane"
+   ],
+   "slides": [
+    [
+     "Tap it and\nlisten.",
+     "A clear ring means there are no cracks."
+    ],
+    [
+     "Check the foot.",
+     "Smooth glaze there will not scratch your table."
+    ],
+    [
+     "Which one would\nyou take home?",
+     "They go on sale on Saturday at ten."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "school",
+  "name": "Number Room",
+  "font": [
+   "Rethink Sans",
+   800
+  ],
+  "art": "maths",
+  "p": {
+   "bg": "#FFFFFF",
+   "ink": "#1D1A4B",
+   "a": "#FFC940",
+   "b": "#EF5B4C",
+   "c": "#3C9D8F",
+   "paper": "#FFF4D6"
+  },
+  "words": {
+   "thumb": "Fractions\nin ten\nminutes",
+   "head": "Maths homework\nwithout the tears.",
+   "sub": "One tutor, two children and a table full of things to cut up.",
+   "where": "Ages 7 to 12",
+   "facts": [
+    "Ages 7 to 12",
+    "Mon and Wed\nafter school",
+    "Two children\nper tutor"
+   ],
+   "slides": [
+    [
+     "Cut a pizza,\nnot a page.",
+     "Children see a quarter before they can write one."
+    ],
+    [
+     "Ask how,\nnot what.",
+     "\"How did you get that?\" finds the mistake faster."
+    ],
+    [
+     "Save this for\ntonight's homework.",
+     "Classes run on Monday and Wednesday."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "event",
+  "name": "Low Season Records",
+  "font": [
+   "Anton",
+   400
+  ],
+  "art": "record",
+  "p": {
+   "bg": "#FF5A36",
+   "ink": "#1A1214",
+   "a": "#F7C6D9",
+   "b": "#2E4BD8",
+   "c": "#F4E04D",
+   "paper": "#FFF7EC"
+  },
+  "words": {
+   "thumb": "All vinyl.\nAll night.",
+   "head": "Bring one record.\nWe play it.",
+   "sub": "Every guest picks one track. The order is drawn from a hat.",
+   "where": "Fri 29 January",
+   "facts": [
+    "Fri 29 January\n9 pm to 2 am",
+    "The Boiler\nHouse",
+    "Entry is\none record"
+   ],
+   "slides": [
+    [
+     "Write your name\non the sleeve.",
+     "You get it back before you leave."
+    ],
+    [
+     "Pick track two.",
+     "Everyone already knows track one."
+    ],
+    [
+     "Tag the friend with\ntoo much vinyl.",
+     "Friday 29 January at the Boiler House."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "garage",
+  "name": "Ridge Road Tyres",
+  "font": [
+   "Archivo",
+   900
+  ],
+  "art": "wheel",
+  "p": {
+   "bg": "#FFB400",
+   "ink": "#17191C",
+   "a": "#D62828",
+   "b": "#17191C",
+   "c": "#B9BEC6",
+   "paper": "#FFFFFF"
+  },
+  "words": {
+   "thumb": "The coin\ntest",
+   "head": "Winter tyres,\nfitted in an hour.",
+   "sub": "Drive in, have a coffee and drive out with grip.",
+   "where": "No booking needed",
+   "facts": [
+    "One hour,\nfour tyres",
+    "We store your\nsummer set",
+    "Ridge Road 40\nMon to Sat"
+   ],
+   "slides": [
+    [
+     "Push a coin into\nthe groove.",
+     "If you can see its rim, the tyre is worn."
+    ],
+    [
+     "Check when\nthey are cold.",
+     "Warm tyres show more pressure than they have."
+    ],
+    [
+     "Save this for the\nfirst cold morning.",
+     "We are open Monday to Saturday."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "software",
+  "name": "Slotted",
+  "font": [
+   "Onest",
+   800
+  ],
+  "art": "month",
+  "p": {
+   "bg": "#EDEAFF",
+   "ink": "#17142B",
+   "a": "#F0532D",
+   "b": "#B7A9F7",
+   "c": "#17142B",
+   "paper": "#FFFFFF"
+  },
+  "words": {
+   "thumb": "Stop\nemailing\ndates",
+   "head": "Send one link.\nGet one date.",
+   "sub": "Slotted shows clients the days you have free. They tap one.",
+   "where": "Free for one calendar",
+   "facts": [
+    "Free for one\ncalendar",
+    "Works with\nyour email",
+    "Set up in\ntwo minutes"
+   ],
+   "slides": [
+    [
+     "Block lunch\nfirst.",
+     "Then let people book around it."
+    ],
+    [
+     "Offer three days,\nnot thirty.",
+     "People choose faster when there is less to read."
+    ],
+    [
+     "Send this to whoever\nplans the meeting.",
+     "It is free for one calendar."
+    ]
+   ]
+  }
+ }
+]
