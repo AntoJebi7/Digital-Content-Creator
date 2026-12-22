@@ -91,6 +91,31 @@ Look at the PDF and not at PowerPoint's own picture export. That export draws pa
 
 Give the `.pptx` and the PDF. Say in one line what the user can change by hand. Fonts travel inside the file for PowerPoint. Google Slides has the same fonts by name. Keynote needs them installed from [fonts](fonts).
 
+## A strong cover
+
+The first slide is seen the longest. For a product, show the product.
+
+1. **Same subject.** The picture shows what the title names. A dashboard title gets the dashboard, not a phone chat.
+2. **Large.** On a wide slide the picture takes 50 to 60 percent of the width and about 70 percent of the height. A very wide screenshot leaves the slide empty, so lay the screen out again at about 4:3.
+3. **Sharp.** Take a new screenshot at double size. If that is not possible, use [screen rebuild](../screen-rebuild/SKILL.md) with the product's own font, logo, icons and colours. Export it at three times the size with a transparent ground.
+4. **Whole.** Keep the menu and the top bar so people see a full product. A plain window frame and one soft shadow are enough.
+5. **True.** Keep the same numbers and chart shape as the slide that shows this screen later. Leave out the client's name if it is not theirs to show. Tell the user what was simplified.
+6. **Marked.** Write "Sample data" inside the picture when the numbers are made up.
+
+Then place it on the slide, look at the full slide and only after that put it in the deck.
+
+## Change a deck that is already online
+
+The user may have edited the online copy, so that one is the master. Never upload the whole deck again for one slide.
+
+1. Open the online deck and look at it first. Keep what the user has changed. Touch only the slide they named.
+2. If it is only text, give the exact old and new words so they can paste them without formatting (Ctrl+Shift+V).
+3. To add a picture in a browser session, copy the picture file and paste it on the slide. Save what was on the user's clipboard first and put it back afterwards.
+4. Wait until the page has loaded and check what is selected before you delete anything.
+5. Set size and position with numbers in Format options. Keep the aspect ratio locked for pictures and unlock it to narrow a text box. No text may run under the new picture.
+6. Reload the page. The change counts only when it is still there.
+7. Say which copy is the newest. The file on the computer is now older.
+
 ## An old deck to improve
 
 Read its text and notes with python-pptx, keep every fact and number, write new titles that say something, then build it again with a look. Say what you left out and why. To keep the company template, edit the file itself and leave its master alone.

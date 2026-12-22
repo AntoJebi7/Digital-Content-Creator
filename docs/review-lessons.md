@@ -19,6 +19,7 @@ Every correction a client or user makes is written here the same day: what was w
 |---|---|---|
 | The end screen used another file of the same logo and its letters did not match | Use the exact logo file the user gave. A second file, a white version or a redraw can have different letters | Put the logo in the film beside the original at the same size. Letters, spacing and colours must match |
 | A small logo looked soft when enlarged | Cut it into clean pieces at a larger size and compare them with the original. Never type the name in a similar font | Measure the difference between the two pictures |
+| The colour list used the bright accent from the logo, but the client meant the calmer colour of the product | A logo colour and a product colour can differ. Read the main colour from the real product, show both and ask which one leads | The buttons in the product and the main colour in the work match |
 | Colours looked slightly green after export | Check that white is still white in the finished file | Read a white pixel from the video |
 
 ## Voice and music
@@ -45,6 +46,10 @@ Every correction a client or user makes is written here the same day: what was w
 | A slide showed Arial in the check picture although the font was packed in the file | PowerPoint's picture export skips packed fonts. Its PDF export draws them | Check slides from the PDF |
 | One word stood alone on the last line of a title | Break earlier so the last line holds two words or more. Keep a highlighted pair together | Look at the overview of all slides |
 | A screenshot on a slide lost its edges | Fit the whole screen first. Crop only when the plan names the part to show | The full screen is visible |
+| The first slide named one thing and its picture showed another | The picture on a cover shows the thing in the title. When either one changes, check the other and the line below it | Cover the title. Does the picture alone say the same? |
+| A wide screenshot was cut out of another slide and placed small on the cover. It looked flat, its text could not be read and much of the slide was empty | Do not reuse a cut-out. Lay the screen out again for the space, as in [a strong cover](../skills/slide-deck/SKILL.md#a-strong-cover) | The main numbers can be read in the slide overview |
+| A picture was taken from a slide and its "Sample data" label stayed behind | The label travels with the picture. Put it inside the picture, small and in a quiet place | Every picture with made-up numbers says so by itself |
+| A client's photo was cropped to make a second picture and a blurry copy stayed in the folder | Use the client's photo whole. If another one is needed, ask for it. Hand over only the sharpest copy of each picture | Compare the size and edges with the original. No second, smaller copy in the folder |
 | Curvy fonts, long dashes, cards with a coloured edge, gold or neon shine | Not used here. See [brand-and-type.md](brand-and-type.md) | `python scripts/check-text.py` and the anti-slop check |
 
 ## Adding a lesson
