@@ -1,0 +1,55 @@
+{
+ "app": "my-screen",
+ "headline": "Three screenshots, *one* film",
+ "content": {
+  "address": "erp.example",
+  "images": [
+   {
+    "file": "media/stock-1.jpg",
+    "for": 2.4
+   },
+   {
+    "file": "media/stock-2.jpg",
+    "for": 2.3
+   },
+   {
+    "file": "media/stock-3.jpg",
+    "for": 5
+   }
+  ],
+  "taps": [
+   {
+    "at": 1.6,
+    "x": 2050,
+    "y": 72
+   },
+   {
+    "at": 4.2,
+    "x": 1105,
+    "y": 283
+   },
+   {
+    "at": 7,
+    "x": 2170,
+    "y": 778
+   }
+  ],
+  "read": [
+   {
+    "at": 5,
+    "for": 1.2,
+    "x": 2170,
+    "y": 510,
+    "h": 700
+   }
+  ]
+ },
+ "brand": {
+  "name": "Marsh Trade",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#2457C5"
+ },
+ "camera": "auto",
+ "ending": false
+}

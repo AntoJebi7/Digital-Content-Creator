@@ -3371,6 +3371,72 @@
    ],
    "prompt": "Show an automation called [name] with these steps: [steps]. Run it. The camera follows the pointer. Headline: [headline]. Size [ratio].",
    "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "cam-screenshots",
+   "name": "Screenshots to Film",
+   "kind": "promo",
+   "skill": "app-screens",
+   "source": "S-0038",
+   "ready": true,
+   "look": "A few screenshots become one film. The pointer clicks and the camera follows.",
+   "suits": [
+    "web apps",
+    "dashboards",
+    "websites"
+   ],
+   "not_for": [
+    "small or blurry captures"
+   ],
+   "formats": [
+    "any size"
+   ],
+   "prompt": "Turn these screenshots into a demo: [files]. Click [places] in this order. Address bar: [address]. Camera [subtle, balanced or punchy]. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own code and sample screens. Timings compared with the credited guides"
+  },
+  {
+   "id": "cam-angles",
+   "name": "Angled Camera",
+   "kind": "promo",
+   "skill": "app-screens",
+   "source": "S-0038",
+   "ready": true,
+   "look": "The screen turns left, swings right and comes back flat.",
+   "suits": [
+    "launches",
+    "feature clips",
+    "ads"
+   ],
+   "not_for": [
+    "small or blurry captures"
+   ],
+   "formats": [
+    "any size"
+   ],
+   "prompt": "Show my screen [file] from different angles. Look at [place one] from the left, swing to [place two] from the right and finish on the whole screen. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own code and sample screens. Timings compared with the credited guides"
+  },
+  {
+   "id": "cam-recording",
+   "name": "Recording, Closer",
+   "kind": "promo",
+   "skill": "app-screens",
+   "source": "S-0038",
+   "ready": true,
+   "look": "A phone recording with close-ups on every tap and on typing.",
+   "suits": [
+    "mobile apps",
+    "chats",
+    "sign-up steps"
+   ],
+   "not_for": [
+    "small or blurry captures"
+   ],
+   "formats": [
+    "any size"
+   ],
+   "prompt": "Use my recording [file] from [start] to [end]. Move in on each tap and while I type. Cover [private details]. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own code and sample screens. Timings compared with the credited guides"
   }
  ]
 }

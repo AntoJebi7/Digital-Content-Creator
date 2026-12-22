@@ -1,0 +1,35 @@
+{
+ "app": "my-screen",
+ "headline": "Your recording, *closer*",
+ "content": {
+  "video": "media/phone-recording.mp4",
+  "taps": [
+   {
+    "at": 2.6,
+    "x": 320,
+    "y": 1472
+   },
+   {
+    "at": 5.2,
+    "x": 400,
+    "y": 795
+   }
+  ],
+  "typing": [
+   {
+    "from": 7.4,
+    "to": 8.6,
+    "x": 380,
+    "y": 330
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#1F7A4D"
+ },
+ "camera": "auto",
+ "ending": false
+}

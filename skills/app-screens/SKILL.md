@@ -1,11 +1,11 @@
 ---
 name: app-screens
-description: Builds accurate moving screens of popular apps, websites and desktop apps when the user has no screenshots or recordings. Covers WhatsApp with every business template, carousel, offer and Flow, plus Instagram, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Microsoft Teams, Airbnb, Google Calendar and Threads, a browser window for any website, zooming camera moves, and business software in old and modern looks: booking engines, hotel front desk, channel managers, CRM, billing, point of sale, help desk, stock, reports. Reference guides for 200 apps. Use when a video needs a chat, post, email, map, ride, song or any known app on screen, or when the user names an app and gives no pictures of it.
+description: Builds accurate moving screens of popular apps, websites and desktop apps when the user has no screenshots or recordings. Covers WhatsApp with every business template, carousel, offer and Flow, plus Instagram, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Microsoft Teams, Airbnb, Google Calendar and Threads, a browser window for any website, zooming camera moves for the user's own screenshots or recordings, and business software in old and modern looks: booking engines, hotel front desk, channel managers, CRM, billing, point of sale, help desk, stock, reports. Reference guides for 200 apps. Use when a video needs a chat, post, email, map, ride, song or any known app on screen, or when the user names an app and gives no pictures of it.
 ---
 
 # App screens
 
-Use this when a video needs a known app and there is no recording of it. If the user has a real recording or screenshot, use that instead: see [promo-video](../promo-video/SKILL.md) and [screenshot-styles](../screenshot-styles/SKILL.md).
+Use this when a video needs a known app and there is no recording of it. If the user has a real recording or screenshot, use that instead. The `my-screen` app puts it in a phone or window with zooms and angles: see [camera.md](references/camera.md). For full promo films see [promo-video](../promo-video/SKILL.md) and for still pictures [screenshot-styles](../screenshot-styles/SKILL.md).
 
 A copied screen fails in two ways. It looks slightly wrong, or it behaves wrongly. Check both.
 
@@ -67,6 +67,10 @@ Compared by eye with the store pictures of these versions on 2026-12-22.
 Known differences: text is set in Inter, because the apps' own fonts are not free to share. Icons are from Lucide and close, not identical. Names such as Instagram are typed, not drawn as the logo.
 
 Messages with `"before": true` are already on screen when the film starts. Give your own pictures in `content.photos`: `main` for the post, or a person's name for their face.
+
+## Camera
+
+Turn on `"camera": "auto"` for every demo. It moves in while someone types, follows taps and ends on the whole screen, in any size. Read [camera.md](references/camera.md) for the three feelings, the angles, choosing each shot and using the person's own screenshots or recording.
 
 ## WhatsApp for a business
 

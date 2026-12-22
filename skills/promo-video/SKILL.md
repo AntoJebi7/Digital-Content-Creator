@@ -75,6 +75,8 @@ Pick by the job. Do not use the same one twice in a row for one client. For logo
 
 ## Camera moves
 
+For close-ups on typing, taps and dashboards from a screenshot or recording, the quickest way is `my-screen` in [app-screens](../app-screens/references/camera.md).
+
 Name the move for every shot in the shot list. One kind of move leads the video and the others support it.
 
 | Move | How it goes | Use it to |

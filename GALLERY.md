@@ -255,6 +255,72 @@ words or fewer: [benefits]. Size
 </details>
 
 </td>
+<td width="33%" valign="top">
+
+<a href="showcase/cam-screenshots-live.webp"><img src="showcase/cam-screenshots-live.webp" width="100%" alt="Screenshots to Film"></a>
+
+**Screenshots to Film**<br>A few screenshots become one film. The pointer clicks and the camera follows.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Turn these screenshots into a demo:
+[files]. Click [places] in this
+order. Address bar: [address].
+Camera [subtle, balanced or punchy].
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> web apps, dashboards, websites.<br><b>Sizes:</b> any size.<br><b>Credit:</b> <a href="https://github.com/varghq/skills">varghq, PicsArt, HeyGen, anugotta</a> (S-0038). Our own code and sample screens. Timings compared with the credited guides.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/cam-angles-live.webp"><img src="showcase/cam-angles-live.webp" width="100%" alt="Angled Camera"></a>
+
+**Angled Camera**<br>The screen turns left, swings right and comes back flat.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show my screen [file] from different
+angles. Look at [place one] from the
+left, swing to [place two] from the
+right and finish on the whole
+screen. Headline: [headline]. Size
+[ratio].
+```
+
+<b>Good for:</b> launches, feature clips, ads.<br><b>Sizes:</b> any size.<br><b>Credit:</b> <a href="https://github.com/varghq/skills">varghq, PicsArt, HeyGen, anugotta</a> (S-0038). Our own code and sample screens. Timings compared with the credited guides.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/cam-recording-live.webp"><img src="showcase/cam-recording-live.webp" width="100%" alt="Recording, Closer"></a>
+
+**Recording, Closer**<br>A phone recording with close-ups on every tap and on typing.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Use my recording [file] from [start]
+to [end]. Move in on each tap and
+while I type. Cover [private
+details]. Headline: [headline]. Size
+[ratio].
+```
+
+<b>Good for:</b> mobile apps, chats, sign-up steps.<br><b>Sizes:</b> any size.<br><b>Credit:</b> <a href="https://github.com/varghq/skills">varghq, PicsArt, HeyGen, anugotta</a> (S-0038). Our own code and sample screens. Timings compared with the credited guides.
+
+</details>
+
+</td>
 </tr>
 </table>
 

@@ -2294,6 +2294,60 @@
    ]
   },
   {
+   "id": "S-0038",
+   "title": "Camera moves for screen demos",
+   "credit": "varghq, PicsArt, HeyGen, anugotta",
+   "url": "https://github.com/varghq/skills",
+   "type": "GitHub repo",
+   "version": "read 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "varghq/skills: screen moves and touch timing (MIT, 4810922)",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/camera.md",
+      "skills/app-screens/kit/camera.js"
+     ]
+    },
+    {
+     "item": "PicsArt/gen-ai-skills: recording zoom rules (MIT, 4f3624c)",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/camera.md",
+      "skills/app-screens/kit/camera.js"
+     ]
+    },
+    {
+     "item": "HyperFrames: cursor zoom, focus zoom and camera layers (Apache 2.0, 29ba3cc)",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/camera.md",
+      "skills/app-screens/kit/camera.js"
+     ]
+    },
+    {
+     "item": "anugotta/cursorfly: pointer paths (MIT, 43eb14f)",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/camera.md",
+      "skills/app-screens/kit/camera.js"
+     ]
+    },
+    {
+     "item": "evovexai/evoflow (c09c3b8)",
+     "status": "verified",
+     "why_not_used": "No clear licence, so linked only"
+    },
+    {
+     "item": "choya-tomoki/focus-cam (8c762d5)",
+     "status": "verified",
+     "why_not_used": "No clear licence, so linked only"
+    }
+   ]
+  },
+  {
    "id": "S-0039",
    "title": "Business and enterprise software list",
    "credit": "List sent by the owner of this repo",

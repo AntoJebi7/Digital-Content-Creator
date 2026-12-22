@@ -1,0 +1,65 @@
+{
+ "app": "my-screen",
+ "headline": "Seen from *every* side",
+ "content": {
+  "address": "erp.example",
+  "images": [
+   {
+    "file": "media/stock-1.jpg",
+    "for": 2.4
+   },
+   {
+    "file": "media/stock-2.jpg",
+    "for": 2.3
+   },
+   {
+    "file": "media/stock-3.jpg",
+    "for": 3.6
+   }
+  ],
+  "taps": [],
+  "read": []
+ },
+ "brand": {
+  "name": "Marsh Trade",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#2457C5"
+ },
+ "ending": false,
+ "camera": {
+  "feel": "balanced",
+  "reveal": "high",
+  "shots": [
+   {
+    "at": 1.6,
+    "to": [
+     1000,
+     120
+    ],
+    "zoom": 1.7,
+    "angle": "left"
+   },
+   {
+    "at": 3.4,
+    "to": [
+     640,
+     230
+    ],
+    "zoom": 1.5,
+    "angle": "right",
+    "style": "whip"
+   },
+   {
+    "at": 5.5,
+    "to": [
+     1085,
+     300
+    ],
+    "zoom": 1.9,
+    "angle": "left",
+    "for": 1.4
+   }
+  ]
+ }
+}

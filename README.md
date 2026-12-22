@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="178 styles: 13 promo videos and edits, 10 screens and recordings, 21 app screens, 15 whatsapp messages, 15 business software, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 10 categories, 13 skills, 12 business types, 99 moving previews, 27 credited sources, 234 linked resources, 21 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="181 styles: 16 promo videos and edits, 10 screens and recordings, 21 app screens, 15 whatsapp messages, 15 business software, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 10 categories, 13 skills, 12 business types, 102 moving previews, 28 credited sources, 239 linked resources, 21 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -88,6 +88,18 @@ No screenshots? Name the app. The screen is drawn from how the app looks today a
 </table>
 
 Telegram, Instagram messages, Messenger, Gmail, LinkedIn, X, Slack, Microsoft Teams, Threads and Slack on a computer are in the [gallery](GALLERY.md#popular-app-screens). Written guides for 200 apps help with the rest. Screens use made-up names. Each app belongs to its owner.
+
+### A camera for any screen
+
+Give a recording or a few screenshots. The camera moves in while someone types, follows each tap, turns the screen to an angle and pulls back at the end. It works for phones, dashboards and websites in any size. See the [camera guide](skills/app-screens/references/camera.md).
+
+<table>
+<tr>
+<td width="33%"><img src="showcase/cam-recording-live.webp" alt="Recording, closer"><br><b>Recording, closer.</b> Close-ups on taps and typing.</td>
+<td width="33%"><img src="showcase/cam-screenshots-live.webp" alt="Screenshots to film"><br><b>Screenshots to film.</b> Three pictures, one demo.</td>
+<td width="33%"><img src="showcase/cam-angles-live.webp" alt="Angled camera"><br><b>Angled camera.</b> Left, right, then flat.</td>
+</tr>
+</table>
 
 ### WhatsApp for a business
 
