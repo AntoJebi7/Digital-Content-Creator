@@ -2517,6 +2517,58 @@
    ]
   },
   {
+   "id": "S-0045",
+   "title": "librosa",
+   "credit": "librosa by Brian McFee and the librosa development team, ISC licence",
+   "url": "https://github.com/librosa/librosa",
+   "type": "GitHub repo",
+   "version": "1.0.1, commit 052e15f",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Tempo and beat tracking",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/scripts/find_beats.py",
+      "skills/sound-and-assets/SKILL.md"
+     ]
+    },
+    {
+     "item": "Kick, snare and hi-hat strength at every beat",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/scripts/find_beats.py",
+      "skills/sound-and-assets/SKILL.md"
+     ]
+    },
+    {
+     "item": "Bars and first beat of the bar from chord changes",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/scripts/find_beats.py",
+      "skills/sound-and-assets/SKILL.md"
+     ]
+    },
+    {
+     "item": "Drops from bass energy",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/scripts/find_beats.py",
+      "skills/sound-and-assets/SKILL.md"
+     ]
+    },
+    {
+     "item": "Moving planned scene times onto the beat",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/scripts/find_beats.py",
+      "skills/sound-and-assets/SKILL.md"
+     ]
+    }
+   ]
+  },
+  {
    "id": "S-0046",
    "title": "From a screenshot to a moving screen",
    "credit": "Our own method, asked for by the people who use this repo",

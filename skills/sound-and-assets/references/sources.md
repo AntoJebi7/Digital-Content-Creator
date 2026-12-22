@@ -2,6 +2,8 @@
 
 Checked on December 22, 2026. Licences change, so open the licence page again before a paid job and save the link with the file.
 
+**Finding beats:** [librosa](https://github.com/librosa/librosa) by Brian McFee and the librosa team, ISC licence. Used by [find_beats.py](../scripts/find_beats.py).
+
 ## Sound effects and music
 
 | Source | Credit | Good for | Watch out |

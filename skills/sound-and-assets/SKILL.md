@@ -53,6 +53,17 @@ python scripts/voice_mix.py voice.mp3 phrases.json music.wav mix.wav --effects e
 
 [phrases.json](examples/phrases.json) lists start and end in the recording and the second in the film. It prints the levels. The voice should sit 6 to 8 dB above the music. Claude can measure sound but not hear it, so ask the user to listen.
 
+## Cut a film on a real song
+
+`find_beats.py` reads any song and writes its tempo, every beat, the bars, the drums and the drops. It uses [librosa](https://github.com/librosa/librosa).
+
+```bash
+pip install librosa
+python scripts/find_beats.py song.mp3 beats.json --snap 2.1,4.8,7.6
+```
+
+`--snap` moves your planned scene times onto the nearest beat and bar. Choose the song first, then write the shot list in beats: scene changes on bars, small movements on beats, the reveal on a drop. Three hits that shake the whole screen are enough for one film. A cut may miss its beat by three frames at most. If it warns that the tempo is not steady, cut by ear.
+
 ## Which sound source
 
 | Need | First | Then |
