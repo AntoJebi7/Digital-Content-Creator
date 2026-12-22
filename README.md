@@ -1,5 +1,20 @@
 # Digital Content Creator
 
+<!-- numbers: written by scripts/build-gallery.py -->
+<table>
+<tr>
+<td align="center" width="16%"><h2>75</h2><a href="GALLERY.md">ready styles</a></td>
+<td align="center" width="16%"><h2>9</h2><a href="GALLERY.md">categories</a></td>
+<td align="center" width="16%"><h2>12</h2><a href="skills">skills</a></td>
+<td align="center" width="16%"><h2>12</h2><a href="GALLERY.md#matching-sets-thumbnail-post-poster-and-carousel">business types</a></td>
+<td align="center" width="16%"><h2>36</h2><a href="GALLERY.md">moving previews</a></td>
+<td align="center" width="16%"><h2>23</h2><a href="sources/index.json">credited sources</a></td>
+</tr>
+</table>
+
+[Promo videos](GALLERY.md#promo-videos) **7** · [Brand packs from a link](GALLERY.md#brand-packs-from-a-link) **1** · [Whole-video editing styles](GALLERY.md#whole-video-editing-styles) **2** · [Screen recording and screenshots](GALLERY.md#screen-recording-and-screenshots) **1** · [Animated explainers](GALLERY.md#animated-explainers) **10** · [Logo intros](GALLERY.md#logo-intros) **4** · [Logo concepts](GALLERY.md#logo-concepts) **8** · [Posters](GALLERY.md#posters) **30** · [Matching sets](GALLERY.md#matching-sets-thumbnail-post-poster-and-carousel) **12**
+<!-- end of numbers -->
+
 Turns a website, a screen recording or a few screenshots into a finished promo video. Tell Claude what you want in plain words. It reads the brand, records the product, plans the camera moves, adds sound and checks its own work before showing you.
 
 It starts white and clean by default. Ask for any other look, colour or size and you get that instead.
