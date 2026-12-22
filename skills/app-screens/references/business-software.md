@@ -55,7 +55,7 @@ A strong promo idea: show the job in the classic look, cut to the same job in th
 |---|---|
 | Djubo | `booking-engine` for guests, `front-desk` or `rate-grid` for staff |
 | STAAH | `rate-grid` for channels, `booking-engine` for guests |
-| Simplotel, ASR, EaseRoom | `booking-engine` |
+| Simplotel, ASR | `booking-engine` |
 
 A hotel usually has three parts. Guests book in the booking engine. The channel manager keeps prices and rooms the same on every site. The front desk system knows who sleeps where.
 
