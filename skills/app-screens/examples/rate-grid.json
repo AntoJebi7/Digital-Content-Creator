@@ -1,0 +1,122 @@
+{
+ "app": "rate-grid",
+ "headline": "Change a price *everywhere*",
+ "content": {
+  "hotel": "Harbor House",
+  "days": [
+   "Fri 15",
+   "Sat 16",
+   "Sun 17",
+   "Mon 18",
+   "Tue 19",
+   "Wed 20",
+   "Thu 21",
+   "Fri 22"
+  ],
+  "rooms": [
+   {
+    "name": "Garden Room",
+    "left": [
+     4,
+     2,
+     3,
+     6,
+     6,
+     5,
+     4,
+     2
+    ],
+    "plans": [
+     [
+      "Room only",
+      [
+       120,
+       120,
+       110,
+       98,
+       98,
+       98,
+       105,
+       120
+      ]
+     ],
+     [
+      "With breakfast",
+      [
+       142,
+       142,
+       132,
+       120,
+       120,
+       120,
+       127,
+       142
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Sea View Suite",
+    "left": [
+     2,
+     0,
+     1,
+     3,
+     3,
+     3,
+     2,
+     1
+    ],
+    "plans": [
+     [
+      "With breakfast",
+      [
+       210,
+       210,
+       195,
+       180,
+       180,
+       180,
+       190,
+       210
+      ]
+     ],
+     [
+      "Half board",
+      [
+       255,
+       255,
+       240,
+       225,
+       225,
+       225,
+       235,
+       255
+      ]
+     ]
+    ]
+   }
+  ],
+  "change": {
+   "room": 0,
+   "plan": 0,
+   "from": 3,
+   "to": 6,
+   "price": 109
+  },
+  "channels": [
+   "Own website",
+   "Booking site A",
+   "Booking site B",
+   "Travel agents"
+  ]
+ },
+ "brand": {
+  "name": "Harbor House",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#2457C5"
+ },
+ "ending": false,
+ "camera": "auto"
+}

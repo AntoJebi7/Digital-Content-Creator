@@ -1,0 +1,99 @@
+{
+ "app": "records",
+ "headline": "The old system, *still* working",
+ "content": {
+  "company": "Marsh Trade",
+  "title": "Stock",
+  "menu": [
+   "Home",
+   "Stock",
+   "Suppliers",
+   "Orders",
+   "Reports",
+   "Settings"
+  ],
+  "columns": [
+   "Item",
+   "Code",
+   "Place",
+   "In stock",
+   "Status"
+  ],
+  "rows": [
+   [
+    "Olive oil 5 L",
+    "OL-05",
+    "A1",
+    "48",
+    "In stock"
+   ],
+   [
+    "Rye flour 25 kg",
+    "RF-25",
+    "B2",
+    "6",
+    "Low"
+   ],
+   [
+    "Sea salt 1 kg",
+    "SS-01",
+    "A3",
+    "120",
+    "In stock"
+   ],
+   [
+    "Rye bread mix",
+    "RB-10",
+    "B4",
+    "32",
+    "In stock"
+   ],
+   [
+    "Lentils 10 kg",
+    "LN-10",
+    "C1",
+    "18",
+    "In stock"
+   ],
+   [
+    "Rye flakes 5 kg",
+    "RK-05",
+    "B3",
+    "24",
+    "In stock"
+   ],
+   [
+    "Tomato tins",
+    "TT-12",
+    "C4",
+    "75",
+    "In stock"
+   ],
+   [
+    "Honey 1 kg",
+    "HN-01",
+    "A5",
+    "40",
+    "In stock"
+   ]
+  ],
+  "search": "rye",
+  "edit": {
+   "row": "Rye flour 25 kg",
+   "column": 3,
+   "value": "60",
+   "state": "In stock"
+  }
+ },
+ "brand": {
+  "name": "Harbor House",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#2457C5"
+ },
+ "ending": false,
+ "camera": "auto",
+ "look": {
+  "era": "classic"
+ }
+}

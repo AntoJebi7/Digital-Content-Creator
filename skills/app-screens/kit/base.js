@@ -1,6 +1,6 @@
 // A phone, its status bar and the small motions every app shares. Sizes are iPhone points (393 by 852), scaled to the film.
 // Desktop screens are 1280 by 800 instead.
-const DESK = ['browser', 'slack-desktop'].includes(JOB.app), PW = DESK ? 1280 : 393, PH = DESK ? 800 : 852, dark = JOB.dark ?? null, D = JOB.content, LOOK = JOB.look || {};
+const DESK = !!JOB.desk, PW = DESK ? 1280 : 393, PH = JOB.media?.high ?? (DESK ? 800 : 852), dark = JOB.dark ?? null, D = JOB.content, LOOK = JOB.look || {};
 // A filled house keeps its door open, the way real tab bars draw it.
 const ic = (n, s = 24, c = 'currentColor', w = 2, fill = 'none') => n === 'house' && fill !== 'none' ? `<svg width="${s}" height="${s}" viewBox="0 0 24 24" style="display:block;flex:none"><path fill="${fill}" d="M10.8 2.400a2 2 0 0 1 2.4 0l7 5.900A2.3 2.3 0 0 1 21 10v9a2.2 2.2 0 0 1-2.2 2.200H15V14.500a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v6.700H5.200A2.2 2.2 0 0 1 3 19v-9c0-.660.3-1.280.8-1.700z"/></svg>` : `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="${fill}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none">${ICONS[n] || ''}</svg>`;
 const HUES = ['#E07A5F', '#3D8B7D', '#5B6EE1', '#C08A2B', '#9A5BB8', '#3A7CA5', '#B8505F'];
@@ -27,7 +27,7 @@ function film(app) {
   return { len: ui.len + (end ? 2 : .4), draw(t) {
     const p = JOB.bare ? 1 : spr(t + .3, .8, .08), z = end ? leave(seg(t, ui.len - .25, ui.len + .1)) : 0, drift = JOB.bare ? 1 : 1 + .022 * seg(t, 0, ui.len);
     if (cam) { const c = cam(t); phone.style.transformOrigin = `${c.x}px ${c.y}px`; phone.style.visibility = z > .995 ? 'hidden' : 'visible'; phone.style.filter = c.blur > .3 ? `blur(${c.blur}px)` : ''; phone.style.transform = `translate(${c.ax - c.x}px,${c.ay - c.y + (1 - p) * H * .5 + z * H * 1.1}px) perspective(${2300 * U}px) rotateX(${c.r[0]}deg) rotateY(${c.r[1]}deg) rotateZ(${c.r[2]}deg) scale(${k * c.z * drift})`; if (line) line.box.style.opacity = 1 - c.near; }
-    else put(phone, cx, cy + (1 - p) * H * .5 + z * H * 1.1, { s: k * drift, a: z > .995 ? 0 : 1 }); ui.draw(t); line && line.draw(t + .3, 0, end ? ui.len - .3 : 1e9); if (note) note.style.opacity = 1 - z;
-    dots.forEach(([e, x, y], i) => { const a = tapAt[i][2], q = seg(t, a - .16, a), o = seg(t, a + .06, a + .3); e.style.opacity = q * (1 - o); e.style.transform = `translate(${x - 23}px,${y - 23}px) scale(${1.35 - .5 * q + .35 * o})`; }); end && end(t);
+    else put(phone, cx, cy + (1 - p) * H * .5 + z * H * 1.1, { s: k * drift, a: z > .995 ? 0 : 1 }); const drawn = ui.draw(t); line && line.draw(t + .3, 0, end ? ui.len - .3 : 1e9); if (note) note.style.opacity = 1 - z;
+    dots.forEach(([e, x, y], i) => { const a = tapAt[i][2], q = seg(t, a - .16, a), o = seg(t, a + .06, a + .3); e.style.opacity = q * (1 - o); e.style.transform = `translate(${x - 23}px,${y - 23}px) scale(${1.35 - .5 * q + .35 * o})`; }); end && end(t); return drawn;
   } };
 }

@@ -1,0 +1,40 @@
+{
+ "app": "classic-billing",
+ "headline": "Billing without a *mouse*",
+ "content": {
+  "company": "Marsh Traders",
+  "number": "1042",
+  "party": "Olive & Rye",
+  "balance": "$1,240.00 Dr",
+  "items": [
+   [
+    "Olive oil 5 L",
+    12,
+    38.5,
+    "can"
+   ],
+   [
+    "Sea salt 1 kg",
+    40,
+    2.4,
+    "bag"
+   ],
+   [
+    "Rye flour 25 kg",
+    6,
+    21,
+    "bag"
+   ]
+  ],
+  "tax": 8,
+  "narration": "Delivery on Friday"
+ },
+ "brand": {
+  "name": "Harbor House",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#2457C5"
+ },
+ "ending": false,
+ "camera": "auto"
+}

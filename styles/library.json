@@ -3030,6 +3030,347 @@
    ],
    "prompt": "Show a WhatsApp Flow for [business] that asks about [subject] with these answers: [answers]. The customer adds a photo. Move the camera in for typing and taps. Headline: [headline]. Size [ratio].",
    "credit_note": "Our own drawing with made-up names, laid out like the examples in Meta's guides. WhatsApp belongs to Meta"
+  },
+  {
+   "id": "biz-booking-engine",
+   "name": "Booking Engine",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "Dates, rooms, a rate, guest details and a reference.",
+   "suits": [
+    "hotels",
+    "resorts",
+    "tours"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show the booking engine of [hotel]: [dates], [guests], these rooms and prices: [rooms]. The guest books [room]. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-booking-engine-classic",
+   "name": "Booking Engine, Old Look",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "The same booking in an older program window.",
+   "suits": [
+    "before and after films",
+    "older systems"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show the booking engine of [hotel]: [dates], [guests], these rooms and prices: [rooms]. The guest books [room]. Use the classic look. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-front-desk",
+   "name": "Hotel Front Desk",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "Rooms down, nights across. A guest is moved and checked in.",
+   "suits": [
+    "hotels",
+    "hostels",
+    "property software"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show the front desk screen of [hotel]. Move [guest] to room [number] and check them in. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-front-desk-classic",
+   "name": "Hotel Front Desk, Old Look",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "The room calendar with menus, grey panels and square corners.",
+   "suits": [
+    "before and after films",
+    "staff training"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show the front desk screen of [hotel]. Move [guest] to room [number] and check them in. Use the classic look. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-rate-grid",
+   "name": "Rates and Channels",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "One price change goes to every booking site.",
+   "suits": [
+    "channel managers",
+    "revenue teams"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show the rates of [hotel] for [days]. Change [plan] to [price] for [nights] and update [channels]. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-crm-board",
+   "name": "Sales Board",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "A deal is dragged to Won and the totals follow.",
+   "suits": [
+    "sales software",
+    "agencies",
+    "task boards"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show the sales board of [team] with these stages and deals: [deals]. Move [deal] to [stage]. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-classic-billing",
+   "name": "Old Style Billing",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "A sales bill typed with the keyboard, then Accept?",
+   "suits": [
+    "traders",
+    "accountants",
+    "before and after films"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show old style billing for [company]: bill to [customer], these items: [items], tax [rate]. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-invoice",
+   "name": "Modern Invoice",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "Written on the left, seen on the right, sent and then paid.",
+   "suits": [
+    "billing software",
+    "freelancers",
+    "agencies"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show an invoice from [company] to [client] with these items: [items], tax [rate]. Send it and mark it paid. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-pos",
+   "name": "Point of Sale",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "Items are tapped, the card is paid, the receipt prints.",
+   "suits": [
+    "restaurants",
+    "shops",
+    "cafes"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show the sales screen of [shop] with these products and prices: [products]. Sell [items] and take the payment. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-helpdesk",
+   "name": "Help Desk Ticket",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "A question is answered, solved and leaves the list.",
+   "suits": [
+    "support software",
+    "customer service"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show the help desk of [team]. [Customer] asks [question]. Answer with [answer] and solve it. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-stock-records",
+   "name": "Stock and Records",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "Search, open, change, save.",
+   "suits": [
+    "stock software",
+    "clinics",
+    "schools",
+    "staff software"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show the [stock, orders, patients or staff] list of [company] with these rows: [rows]. Search for [word], open [row] and change [field] to [value]. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-stock-records-classic",
+   "name": "Stock and Records, Old Look",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "Dense rows, a blue title bar and menus.",
+   "suits": [
+    "before and after films",
+    "older systems"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show the [stock, orders, patients or staff] list of [company] with these rows: [rows]. Search for [word], open [row] and change [field] to [value]. Use the classic look. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-insights",
+   "name": "Reports and Charts",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "One filter changes every number and chart.",
+   "suits": [
+    "report software",
+    "owners",
+    "monthly updates"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a report for [company] with these figures: [figures]. Then switch the filter to [view]. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-schedule",
+   "name": "Project Schedule",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "One task moves and the linked work follows.",
+   "suits": [
+    "builders",
+    "factories",
+    "project software"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show the schedule for [project] with these tasks and days: [tasks]. Move [task] by [days]. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
+  },
+  {
+   "id": "biz-automation",
+   "name": "Automation Flow",
+   "kind": "business-app",
+   "skill": "app-screens",
+   "source": "S-0039",
+   "ready": true,
+   "look": "Joined steps light up as they run.",
+   "suits": [
+    "automation software",
+    "marketing",
+    "operations"
+   ],
+   "not_for": [
+    "showing a named product without checking its real screen"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show an automation called [name] with these steps: [steps]. Run it. The camera follows the pointer. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own design with made-up names. It follows the working order these products share and copies none of them"
   }
  ]
 }

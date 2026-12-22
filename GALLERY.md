@@ -3,7 +3,7 @@
 Every style this skill can make: what it looks like in motion, the prompt to use and who the idea came from.
 This repo rendered the pictures unless the credit line says otherwise. Click a picture to see it large. Open *Copy the prompt*, press the copy button and replace the words in [brackets].
 
-**Jump to:** [Promo videos](#promo-videos) · [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Screen recording and screenshots](#screen-recording-and-screenshots) · [Screenshots, presented](#screenshots-presented) · [Popular app screens](#popular-app-screens) · [WhatsApp business messages and Flows](#whatsapp-business-messages-and-flows) · [Animated explainers](#animated-explainers) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
+**Jump to:** [Promo videos](#promo-videos) · [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Screen recording and screenshots](#screen-recording-and-screenshots) · [Screenshots, presented](#screenshots-presented) · [Popular app screens](#popular-app-screens) · [WhatsApp business messages and Flows](#whatsapp-business-messages-and-flows) · [Business software: hotels, sales, billing and more](#business-software-hotels-sales-billing-and-more) · [Animated explainers](#animated-explainers) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
 
 ## Promo videos
 
@@ -1334,6 +1334,344 @@ typing and taps. Headline:
 ```
 
 <b>Good for:</b> restaurants, shops, support.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components">Meta</a> (S-0037). Our own drawing with made-up names, laid out like the examples in Meta&#x27;s guides. WhatsApp belongs to Meta.
+
+</details>
+
+</td>
+</tr>
+</table>
+
+## Business software: hotels, sales, billing and more
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-booking-engine-live.webp"><img src="showcase/biz-booking-engine-live.webp" width="100%" alt="Booking Engine"></a>
+
+**Booking Engine**<br>Dates, rooms, a rate, guest details and a reference.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show the booking engine of [hotel]:
+[dates], [guests], these rooms and
+prices: [rooms]. The guest books
+[room]. The camera follows the
+pointer. Headline: [headline]. Size
+[ratio].
+```
+
+<b>Good for:</b> hotels, resorts, tours.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-booking-engine-classic-live.webp"><img src="showcase/biz-booking-engine-classic-live.webp" width="100%" alt="Booking Engine, Old Look"></a>
+
+**Booking Engine, Old Look**<br>The same booking in an older program window.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show the booking engine of [hotel]:
+[dates], [guests], these rooms and
+prices: [rooms]. The guest books
+[room]. Use the classic look. The
+camera follows the pointer.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> before and after films, older systems.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-front-desk-live.webp"><img src="showcase/biz-front-desk-live.webp" width="100%" alt="Hotel Front Desk"></a>
+
+**Hotel Front Desk**<br>Rooms down, nights across. A guest is moved and checked in.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show the front desk screen of
+[hotel]. Move [guest] to room
+[number] and check them in. The
+camera follows the pointer.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> hotels, hostels, property software.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-front-desk-classic-live.webp"><img src="showcase/biz-front-desk-classic-live.webp" width="100%" alt="Hotel Front Desk, Old Look"></a>
+
+**Hotel Front Desk, Old Look**<br>The room calendar with menus, grey panels and square corners.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show the front desk screen of
+[hotel]. Move [guest] to room
+[number] and check them in. Use the
+classic look. The camera follows the
+pointer. Headline: [headline]. Size
+[ratio].
+```
+
+<b>Good for:</b> before and after films, staff training.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-rate-grid-live.webp"><img src="showcase/biz-rate-grid-live.webp" width="100%" alt="Rates and Channels"></a>
+
+**Rates and Channels**<br>One price change goes to every booking site.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show the rates of [hotel] for
+[days]. Change [plan] to [price] for
+[nights] and update [channels]. The
+camera follows the pointer.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> channel managers, revenue teams.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-crm-board-live.webp"><img src="showcase/biz-crm-board-live.webp" width="100%" alt="Sales Board"></a>
+
+**Sales Board**<br>A deal is dragged to Won and the totals follow.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show the sales board of [team] with
+these stages and deals: [deals].
+Move [deal] to [stage]. The camera
+follows the pointer. Headline:
+[headline]. Size [ratio].
+```
+
+<b>Good for:</b> sales software, agencies, task boards.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-classic-billing-live.webp"><img src="showcase/biz-classic-billing-live.webp" width="100%" alt="Old Style Billing"></a>
+
+**Old Style Billing**<br>A sales bill typed with the keyboard, then Accept?
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show old style billing for
+[company]: bill to [customer], these
+items: [items], tax [rate]. The
+camera follows the pointer.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> traders, accountants, before and after films.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-invoice-live.webp"><img src="showcase/biz-invoice-live.webp" width="100%" alt="Modern Invoice"></a>
+
+**Modern Invoice**<br>Written on the left, seen on the right, sent and then paid.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show an invoice from [company] to
+[client] with these items: [items],
+tax [rate]. Send it and mark it
+paid. The camera follows the
+pointer. Headline: [headline]. Size
+[ratio].
+```
+
+<b>Good for:</b> billing software, freelancers, agencies.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-pos-live.webp"><img src="showcase/biz-pos-live.webp" width="100%" alt="Point of Sale"></a>
+
+**Point of Sale**<br>Items are tapped, the card is paid, the receipt prints.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show the sales screen of [shop] with
+these products and prices:
+[products]. Sell [items] and take
+the payment. The camera follows the
+pointer. Headline: [headline]. Size
+[ratio].
+```
+
+<b>Good for:</b> restaurants, shops, cafes.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-helpdesk-live.webp"><img src="showcase/biz-helpdesk-live.webp" width="100%" alt="Help Desk Ticket"></a>
+
+**Help Desk Ticket**<br>A question is answered, solved and leaves the list.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show the help desk of [team].
+[Customer] asks [question]. Answer
+with [answer] and solve it. The
+camera follows the pointer.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> support software, customer service.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-stock-records-live.webp"><img src="showcase/biz-stock-records-live.webp" width="100%" alt="Stock and Records"></a>
+
+**Stock and Records**<br>Search, open, change, save.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show the [stock, orders, patients or
+staff] list of [company] with these
+rows: [rows]. Search for [word],
+open [row] and change [field] to
+[value]. The camera follows the
+pointer. Headline: [headline]. Size
+[ratio].
+```
+
+<b>Good for:</b> stock software, clinics, schools, staff software.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-stock-records-classic-live.webp"><img src="showcase/biz-stock-records-classic-live.webp" width="100%" alt="Stock and Records, Old Look"></a>
+
+**Stock and Records, Old Look**<br>Dense rows, a blue title bar and menus.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show the [stock, orders, patients or
+staff] list of [company] with these
+rows: [rows]. Search for [word],
+open [row] and change [field] to
+[value]. Use the classic look. The
+camera follows the pointer.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> before and after films, older systems.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-insights-live.webp"><img src="showcase/biz-insights-live.webp" width="100%" alt="Reports and Charts"></a>
+
+**Reports and Charts**<br>One filter changes every number and chart.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show a report for [company] with
+these figures: [figures]. Then
+switch the filter to [view]. The
+camera follows the pointer.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> report software, owners, monthly updates.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-schedule-live.webp"><img src="showcase/biz-schedule-live.webp" width="100%" alt="Project Schedule"></a>
+
+**Project Schedule**<br>One task moves and the linked work follows.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show the schedule for [project] with
+these tasks and days: [tasks]. Move
+[task] by [days]. The camera follows
+the pointer. Headline: [headline].
+Size [ratio].
+```
+
+<b>Good for:</b> builders, factories, project software.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/biz-automation-live.webp"><img src="showcase/biz-automation-live.webp" width="100%" alt="Automation Flow"></a>
+
+**Automation Flow**<br>Joined steps light up as they run.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show an automation called [name]
+with these steps: [steps]. Run it.
+The camera follows the pointer.
+Headline: [headline]. Size [ratio].
+```
+
+<b>Good for:</b> automation software, marketing, operations.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://www.djubo.com/blog/hotel-booking-engine-direct-reservations">List sent by the owner of this repo</a> (S-0039). Our own design with made-up names. It follows the working order these products share and copies none of them.
 
 </details>
 

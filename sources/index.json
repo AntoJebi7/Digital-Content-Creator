@@ -2292,6 +2292,46 @@
      "why_not_used": "Not found in the guides. Drawn from the written rules and marked as not exact"
     }
    ]
+  },
+  {
+   "id": "S-0039",
+   "title": "Business and enterprise software list",
+   "credit": "List sent by the owner of this repo",
+   "url": "https://www.djubo.com/blog/hotel-booking-engine-direct-reservations",
+   "type": "List and public guides",
+   "version": "read 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "All 286 names and short names, each matched to a screen",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/business-software.md"
+     ]
+    },
+    {
+     "item": "Hotel booking, front desk and channel order",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/business-software.md",
+      "skills/app-screens/kit/business.js"
+     ]
+    },
+    {
+     "item": "Billing, sales, support, stock, reports, schedule and automation screens",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/business-software.md",
+      "skills/app-screens/kit/business-more.js"
+     ]
+    },
+    {
+     "item": "How each of the other products looks today",
+     "status": "unverified",
+     "why_not_used": "Not opened one by one. The guide says to look at the real product before drawing it"
+    }
+   ]
   }
  ]
 }

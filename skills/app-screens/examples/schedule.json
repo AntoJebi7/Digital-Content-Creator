@@ -1,0 +1,75 @@
+{
+ "app": "schedule",
+ "headline": "Move one, the rest *follows*",
+ "content": {
+  "title": "Kitchen renovation",
+  "dates": [
+   "Mon 4",
+   "Tue 5",
+   "Wed 6",
+   "Thu 7",
+   "Fri 8",
+   "Mon 11",
+   "Tue 12",
+   "Wed 13",
+   "Thu 14",
+   "Fri 15"
+  ],
+  "tasks": [
+   [
+    "Clear the room",
+    "Owen",
+    0,
+    1,
+    null
+   ],
+   [
+    "Plumbing",
+    "Lina",
+    1,
+    2,
+    0
+   ],
+   [
+    "Electric work",
+    "Ravi",
+    1,
+    2,
+    0
+   ],
+   [
+    "Walls and paint",
+    "Tess",
+    3,
+    2,
+    1
+   ],
+   [
+    "Fit the units",
+    "Owen",
+    5,
+    2,
+    3
+   ],
+   [
+    "Clean and check",
+    "Ana",
+    7,
+    1,
+    4
+   ]
+  ],
+  "move": {
+   "task": 1,
+   "days": 2
+  }
+ },
+ "brand": {
+  "name": "Harbor House",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#2457C5"
+ },
+ "ending": false,
+ "camera": "auto"
+}

@@ -1,0 +1,90 @@
+{
+ "app": "automation",
+ "headline": "A booking runs the *rest*",
+ "content": {
+  "title": "New booking",
+  "steps": [
+   {
+    "name": "New booking",
+    "about": "From the website",
+    "icon": "calendar",
+    "at": [
+     60,
+     300
+    ],
+    "color": "#2457C5"
+   },
+   {
+    "name": "Guest is new?",
+    "about": "Check the list",
+    "icon": "split",
+    "at": [
+     360,
+     300
+    ],
+    "color": "#7A5BC4"
+   },
+   {
+    "name": "Welcome message",
+    "about": "Send by chat",
+    "icon": "message-circle",
+    "at": [
+     680,
+     150
+    ],
+    "color": "#1F8F5F"
+   },
+   {
+    "name": "Save the guest",
+    "about": "Add to contacts",
+    "icon": "database",
+    "at": [
+     680,
+     440
+    ],
+    "color": "#C77A1F"
+   },
+   {
+    "name": "Tell the front desk",
+    "about": "Room and time",
+    "icon": "bell",
+    "at": [
+     1000,
+     300
+    ],
+    "color": "#B14A68"
+   }
+  ],
+  "links": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "done": "All 5 steps finished"
+ },
+ "brand": {
+  "name": "Harbor House",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#2457C5"
+ },
+ "ending": false,
+ "camera": "auto"
+}

@@ -1,0 +1,63 @@
+{
+ "app": "pos",
+ "headline": "Tap, pay, *done*",
+ "content": {
+  "shop": "Olive & Rye",
+  "table": "Table 7",
+  "groups": [
+   "Plates",
+   "Soups",
+   "Cakes",
+   "Drinks"
+  ],
+  "products": [
+   [
+    "Roast squash",
+    14
+   ],
+   [
+    "Bean stew",
+    12.5
+   ],
+   [
+    "Garden salad",
+    10
+   ],
+   [
+    "Lentil soup",
+    8
+   ],
+   [
+    "Lemon cake",
+    6.5
+   ],
+   [
+    "Rye toast",
+    5
+   ],
+   [
+    "Stuffed peppers",
+    13
+   ],
+   [
+    "Fig tart",
+    7
+   ]
+  ],
+  "taps": [
+   0,
+   1,
+   4,
+   4
+  ],
+  "tax": 8
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
+}

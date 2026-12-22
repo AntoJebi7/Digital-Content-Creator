@@ -1,0 +1,51 @@
+{
+ "app": "helpdesk",
+ "headline": "Answered and *solved*",
+ "content": {
+  "team": "Harbor Help",
+  "open": 12,
+  "agent": "Tess Lane",
+  "question": "Hi, I booked two rooms for March but I need three. Can you add one more at the same price?",
+  "answer": "Hi Owen, I added a third Garden Room at the same price. Your new confirmation is in your inbox.",
+  "tickets": [
+   [
+    "Owen Pike",
+    "Add a third room",
+    "2 min",
+    "High"
+   ],
+   [
+    "Lina Moss",
+    "Late check-out on Sunday",
+    "9 min",
+    "Normal"
+   ],
+   [
+    "Ravi Cole",
+    "Copy of my invoice",
+    "21 min",
+    "Low"
+   ],
+   [
+    "Ana Reed",
+    "Is parking included?",
+    "34 min",
+    "Normal"
+   ],
+   [
+    "June Park",
+    "Change of name",
+    "1 h",
+    "Low"
+   ]
+  ]
+ },
+ "brand": {
+  "name": "Harbor House",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#2457C5"
+ },
+ "ending": false,
+ "camera": "auto"
+}

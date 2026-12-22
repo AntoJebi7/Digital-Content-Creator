@@ -1,0 +1,85 @@
+{
+ "app": "crm-board",
+ "headline": "Every deal *moves* forward",
+ "content": {
+  "team": "Harbor Sales",
+  "title": "Group bookings",
+  "stages": [
+   {
+    "name": "New",
+    "deals": [
+     [
+      "Pike Wedding",
+      8200,
+      "80 guests",
+      "Lina"
+     ],
+     [
+      "Moss Retreat",
+      3400,
+      "12 rooms",
+      "Owen"
+     ]
+    ]
+   },
+   {
+    "name": "Contacted",
+    "deals": [
+     [
+      "Cole Offsite",
+      5600,
+      "2 nights",
+      "Lina"
+     ],
+     [
+      "Lane Reunion",
+      2900,
+      "35 guests",
+      "Tess"
+     ]
+    ]
+   },
+   {
+    "name": "Offer sent",
+    "deals": [
+     [
+      "Reed Conference",
+      12400,
+      "120 guests",
+      "Owen"
+     ],
+     [
+      "Park Birthday",
+      1800,
+      "40 guests",
+      "Tess"
+     ]
+    ]
+   },
+   {
+    "name": "Won",
+    "deals": [
+     [
+      "Finch Launch",
+      7300,
+      "60 guests",
+      "Lina"
+     ]
+    ]
+   }
+  ],
+  "move": {
+   "deal": "Reed Conference",
+   "to": 3,
+   "top": true
+  }
+ },
+ "brand": {
+  "name": "Harbor House",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#2457C5"
+ },
+ "ending": false,
+ "camera": "auto"
+}

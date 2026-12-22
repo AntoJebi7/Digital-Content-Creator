@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="163 styles: 13 promo videos and edits, 10 screens and recordings, 21 app screens, 15 whatsapp messages, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 9 categories, 13 skills, 12 business types, 84 moving previews, 26 credited sources, 229 linked resources, 21 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="178 styles: 13 promo videos and edits, 10 screens and recordings, 21 app screens, 15 whatsapp messages, 15 business software, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 10 categories, 13 skills, 12 business types, 99 moving previews, 27 credited sources, 234 linked resources, 21 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -107,6 +107,28 @@ Every kind of WhatsApp business message: templates, buttons, lists, carousels, o
 </table>
 
 All 15 types are in the [gallery](GALLERY.md) and the [guide](skills/app-screens/references/whatsapp-business.md).
+
+### Business software, old and modern
+
+Hotel systems, sales, billing, support, stock and reports. Most screens have two looks: modern and the older program window that many businesses still use. The [guide](skills/app-screens/references/business-software.md) says which screen fits 286 well-known products and short names.
+
+<table>
+<tr>
+<td width="33%"><img src="showcase/biz-booking-engine-live.webp" alt="Booking engine"><br><b>Booking engine.</b> Dates to a booked room.</td>
+<td width="33%"><img src="showcase/biz-front-desk-live.webp" alt="Hotel front desk"><br><b>Hotel front desk.</b> Move a guest, check in.</td>
+<td width="33%"><img src="showcase/biz-rate-grid-live.webp" alt="Rates and channels"><br><b>Rates and channels.</b> One change, every site.</td>
+</tr>
+<tr>
+<td width="33%"><img src="showcase/biz-crm-board-live.webp" alt="Sales board"><br><b>Sales board.</b> A deal moves to Won.</td>
+<td width="33%"><img src="showcase/biz-classic-billing-live.webp" alt="Old style billing"><br><b>Old style billing.</b> All keyboard, no mouse.</td>
+<td width="33%"><img src="showcase/biz-invoice-live.webp" alt="Modern invoice"><br><b>Modern invoice.</b> Sent, then paid.</td>
+</tr>
+<tr>
+<td width="33%"><img src="showcase/biz-pos-live.webp" alt="Point of sale"><br><b>Point of sale.</b> Tap, pay, receipt.</td>
+<td width="33%"><img src="showcase/biz-stock-records-classic-live.webp" alt="Old stock system"><br><b>Old stock system.</b> Grey panels and menus.</td>
+<td width="33%"><img src="showcase/biz-insights-live.webp" alt="Reports"><br><b>Reports.</b> One filter, new numbers.</td>
+</tr>
+</table>
 
 ## What else it can do
 

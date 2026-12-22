@@ -1,6 +1,6 @@
 ---
 name: app-screens
-description: Builds accurate moving screens of popular apps, websites and desktop apps when the user has no screenshots or recordings. Covers WhatsApp with every business template, carousel, offer and Flow, plus Instagram, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Microsoft Teams, Airbnb, Google Calendar and Threads, a browser window for any website, zooming camera moves, with reference guides for 200 apps. Use when a video needs a chat, post, email, map, ride, song or any known app on screen, or when the user names an app and gives no pictures of it.
+description: Builds accurate moving screens of popular apps, websites and desktop apps when the user has no screenshots or recordings. Covers WhatsApp with every business template, carousel, offer and Flow, plus Instagram, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Microsoft Teams, Airbnb, Google Calendar and Threads, a browser window for any website, zooming camera moves, and business software in old and modern looks: booking engines, hotel front desk, channel managers, CRM, billing, point of sale, help desk, stock, reports. Reference guides for 200 apps. Use when a video needs a chat, post, email, map, ride, song or any known app on screen, or when the user names an app and gives no pictures of it.
 ---
 
 # App screens
@@ -71,6 +71,12 @@ Messages with `"before": true` are already on screen when the film starts. Give 
 ## WhatsApp for a business
 
 Templates, buttons, lists, carousels, offers, codes, orders and Flows all run inside `whatsapp`. Read [whatsapp-business.md](references/whatsapp-business.md), then copy one of the 15 `wa-` files in [examples](examples). The script stops if a message breaks a limit that WhatsApp has.
+
+## Business software
+
+Booking engines, hotel front desks, channel rates, sales boards, old and new billing, sales counters, help desks, stock lists, reports, schedules and automations. Read [business-software.md](references/business-software.md). It has the twelve screens, the rules each one keeps and which screen fits 286 well-known products and short names. Add `"look": { "era": "classic" }` for the old look.
+
+These screens are our own designs. For a named product, look at its real screen first.
 
 ## An app that is not in the list
 

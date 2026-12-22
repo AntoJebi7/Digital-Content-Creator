@@ -1,0 +1,174 @@
+{
+ "app": "front-desk",
+ "headline": "Every room, *one* screen",
+ "content": {
+  "hotel": "Harbor House",
+  "days": [
+   [
+    "Fri",
+    "15 Jan"
+   ],
+   [
+    "Sat",
+    "16 Jan"
+   ],
+   [
+    "Sun",
+    "17 Jan"
+   ],
+   [
+    "Mon",
+    "18 Jan"
+   ],
+   [
+    "Tue",
+    "19 Jan"
+   ],
+   [
+    "Wed",
+    "20 Jan"
+   ],
+   [
+    "Thu",
+    "21 Jan"
+   ],
+   [
+    "Fri",
+    "22 Jan"
+   ],
+   [
+    "Sat",
+    "23 Jan"
+   ]
+  ],
+  "rooms": [
+   [
+    "101",
+    "Garden Room",
+    "clean"
+   ],
+   [
+    "102",
+    "Garden Room",
+    "dirty"
+   ],
+   [
+    "103",
+    "Garden Room",
+    "clean"
+   ],
+   [
+    "201",
+    "Sea View Suite",
+    "clean"
+   ],
+   [
+    "202",
+    "Sea View Suite",
+    "clean"
+   ],
+   [
+    "203",
+    "Family Room",
+    "dirty"
+   ],
+   [
+    "204",
+    "Family Room",
+    "clean"
+   ],
+   [
+    "301",
+    "Loft",
+    "clean"
+   ],
+   [
+    "302",
+    "Loft",
+    "clean"
+   ]
+  ],
+  "stays": [
+   {
+    "name": "Owen Pike",
+    "room": 1,
+    "day": 0,
+    "nights": 3,
+    "state": "in"
+   },
+   {
+    "name": "Lina Moss",
+    "room": 2,
+    "day": -1,
+    "nights": 2,
+    "state": "out"
+   },
+   {
+    "name": "Ravi Cole",
+    "room": 3,
+    "day": 1,
+    "nights": 4,
+    "state": "due"
+   },
+   {
+    "name": "Tess Lane",
+    "room": 5,
+    "day": 0,
+    "nights": 2,
+    "state": "in"
+   },
+   {
+    "name": "Ivo Marsh",
+    "room": 5,
+    "day": 3,
+    "nights": 3,
+    "state": "due"
+   },
+   {
+    "name": "June Park",
+    "room": 6,
+    "day": -1,
+    "nights": 2,
+    "state": "out"
+   },
+   {
+    "name": "Ana Reed",
+    "room": 7,
+    "day": 2,
+    "nights": 5,
+    "state": "due"
+   },
+   {
+    "name": "Noah Finch",
+    "room": 8,
+    "day": 0,
+    "nights": 4,
+    "state": "in"
+   },
+   {
+    "name": "Elsa Wood",
+    "room": 9,
+    "day": 4,
+    "nights": 3,
+    "state": "due"
+   }
+  ],
+  "move": {
+   "name": "Maya Hart",
+   "day": 0,
+   "nights": 3,
+   "to": 4,
+   "guests": "2 adults",
+   "rate": "$210 a night",
+   "balance": "$716"
+  }
+ },
+ "brand": {
+  "name": "Harbor House",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#2457C5"
+ },
+ "ending": false,
+ "camera": "auto"
+}

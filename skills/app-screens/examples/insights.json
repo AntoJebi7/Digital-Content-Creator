@@ -1,0 +1,153 @@
+{
+ "app": "insights",
+ "headline": "One click, *new* answers",
+ "content": {
+  "title": "Sales report",
+  "bars_title": "Bookings by month",
+  "share_title": "Where guests book",
+  "views": [
+   {
+    "name": "This year",
+    "figures": [
+     [
+      "Bookings",
+      1284
+     ],
+     [
+      "Income",
+      214600,
+      "money"
+     ],
+     [
+      "Average stay",
+      2.6
+     ],
+     [
+      "Rooms filled",
+      71,
+      "%"
+     ]
+    ],
+    "bars": [
+     [
+      "Jul",
+      140
+     ],
+     [
+      "Aug",
+      168
+     ],
+     [
+      "Sep",
+      122
+     ],
+     [
+      "Oct",
+      96
+     ],
+     [
+      "Nov",
+      88
+     ],
+     [
+      "Dec",
+      132
+     ]
+    ],
+    "shares": [
+     [
+      "Own website",
+      38
+     ],
+     [
+      "Booking sites",
+      44
+     ],
+     [
+      "Phone",
+      11
+     ],
+     [
+      "Agents",
+      7
+     ]
+    ]
+   },
+   {
+    "name": "Own website",
+    "figures": [
+     [
+      "Bookings",
+      488
+     ],
+     [
+      "Income",
+      96100,
+      "money"
+     ],
+     [
+      "Average stay",
+      3.1
+     ],
+     [
+      "Rooms filled",
+      27,
+      "%"
+     ]
+    ],
+    "bars": [
+     [
+      "Jul",
+      46
+     ],
+     [
+      "Aug",
+      58
+     ],
+     [
+      "Sep",
+      47
+     ],
+     [
+      "Oct",
+      41
+     ],
+     [
+      "Nov",
+      44
+     ],
+     [
+      "Dec",
+      72
+     ]
+    ],
+    "shares": [
+     [
+      "Own website",
+      100
+     ],
+     [
+      "Booking sites",
+      0
+     ],
+     [
+      "Phone",
+      0
+     ],
+     [
+      "Agents",
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "brand": {
+  "name": "Harbor House",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#2457C5"
+ },
+ "ending": false,
+ "camera": "auto"
+}

@@ -1,0 +1,65 @@
+{
+ "app": "booking-engine",
+ "headline": "From dates to a *booked* room",
+ "content": {
+  "hotel": "Harbor House",
+  "address": "harborhouse.example/book",
+  "in": "Fri 15 Jan",
+  "out": "Mon 18 Jan",
+  "guests": "2 adults",
+  "nights": 3,
+  "tax": 86,
+  "currency": "$",
+  "rooms": [
+   {
+    "name": "Garden Room",
+    "about": "24 m², queen bed, garden view",
+    "left": 2,
+    "rates": [
+     [
+      "Room only",
+      120,
+      "Free cancellation"
+     ],
+     [
+      "With breakfast",
+      142,
+      "Breakfast for 2"
+     ]
+    ]
+   },
+   {
+    "name": "Sea View Suite",
+    "about": "41 m², king bed, balcony",
+    "left": 1,
+    "rates": [
+     [
+      "With breakfast",
+      210,
+      "Free cancellation"
+     ],
+     [
+      "Half board",
+      255,
+      "Dinner included"
+     ]
+    ]
+   }
+  ],
+  "pick": [
+   1,
+   0
+  ],
+  "guest": "Maya Hart",
+  "email": "maya@example.com",
+  "reference": "HH-20418"
+ },
+ "brand": {
+  "name": "Harbor House",
+  "ink": "#16181F",
+  "soft": "#5E6472",
+  "accent": "#2457C5"
+ },
+ "ending": false,
+ "camera": "auto"
+}

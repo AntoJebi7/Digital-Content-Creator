@@ -10,7 +10,7 @@ from numbers_panel import THEMES, panel
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KINDS = [("promo", "Promo videos"), ("brand-pack", "Brand packs from a link"), ("effect", "Effects for talking videos"), ("edit-style", "Whole-video editing styles"), ("caption", "Caption styles"),
-         ("capture", "Screen recording and screenshots"), ("screenshot", "Screenshots, presented"), ("app-screen", "Popular app screens"), ("wa-message", "WhatsApp business messages and Flows"), ("explainer", "Animated explainers"), ("logo-intro", "Logo intros"), ("logo-concept", "Logo concepts"), ("carousel", "Carousels"), ("poster", "Posters"), ("thumbnail", "Thumbnails"), ("social-set", "Matching sets: thumbnail, post, poster and carousel"), ("ad", "Ads and social posts")]
+         ("capture", "Screen recording and screenshots"), ("screenshot", "Screenshots, presented"), ("app-screen", "Popular app screens"), ("wa-message", "WhatsApp business messages and Flows"), ("business-app", "Business software: hotels, sales, billing and more"), ("explainer", "Animated explainers"), ("logo-intro", "Logo intros"), ("logo-concept", "Logo concepts"), ("carousel", "Carousels"), ("poster", "Posters"), ("thumbnail", "Thumbnails"), ("social-set", "Matching sets: thumbnail, post, poster and carousel"), ("ad", "Ads and social posts")]
 
 MARK = ("<!-- numbers: written by scripts/build-gallery.py -->", "<!-- end of numbers -->")
 FOUR = {"poster"}                 # four cards in a row; every other kind gets three
@@ -40,7 +40,7 @@ def anchor(title):
     return re.sub(r"[^a-z0-9 -]", "", title.lower()).replace(" ", "-")
 
 
-PANEL = [("Promo videos and edits", {"promo", "edit-style"}), ("Screens and recordings", {"capture", "screenshot", "brand-pack"}), ("App screens", {"app-screen"}), ("WhatsApp messages", {"wa-message"}), ("Animated explainers", {"explainer"}),
+PANEL = [("Promo videos and edits", {"promo", "edit-style"}), ("Screens and recordings", {"capture", "screenshot", "brand-pack"}), ("App screens", {"app-screen"}), ("WhatsApp messages", {"wa-message"}), ("Business software", {"business-app"}), ("Animated explainers", {"explainer"}),
          ("Logo designs and intros", {"logo-intro", "logo-concept"}), ("Talking video looks", {"effect", "caption"}), ("Social sets", {"social-set"}), ("Carousels and ads", {"carousel", "thumbnail", "ad"}), ("Posters", {"poster"})]
 FEWEST = 10                       # a line on the README panel needs at least this many designs
 
