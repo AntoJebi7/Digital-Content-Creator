@@ -2,12 +2,12 @@
 """Synthesised sound for a logo intro, timed from the same JSON config as logo_intro.py, with one
 sound palette per intro style. No samples, no licensed music.
 
-    python3 logo_audio.py CONFIG.json OUT.wav [--style draftline|neon-pulse|pop-burst|gold-reveal]
+    python3 logo_audio.py CONFIG.json OUT.wav [--style draftline|panel-cut|pop-burst|close-up]
 
   draftline   : airy pen swipes, soft settle whoomp, sub thump + warm bell arpeggio, sparkle on the sheen, pad
-  neon-pulse  : electric buzz-crackle as each tube flickers on, mains hum, synth bass drop + filtered saw arp
+  panel-cut   : dry wooden knocks on every cut, a rising four-note figure, one low hit as the logo locks up
   pop-burst   : bubbly boops as shapes pop, letter ticks rising in pitch, clap + bright chord stab, confetti pings
-  gold-reveal : low drone riser, deep boom with a long tail, metallic shimmer on the light sweep, warm choir pad
+  close-up    : one long breath of air as the camera pulls back, a deep soft landing, two warm notes, a paper turn
 """
 import json
 import sys
@@ -141,25 +141,22 @@ if STYLE == "draftline":
         s = sweep_bp(rng.standard_normal(N), 3000, 9000, sheen["start"] - 0.05, sheen["start"] + sheen["dur"] + 0.1, q=1.4)
         add(s * swell(sheen["start"] - 0.05, sheen["start"] + sheen["dur"] + 0.1, 0.5), 0.18)
 
-elif STYLE == "neon-pulse":
-    first = min((e.get("start", 0.3) for e in els), default=0.3)
-    hum = (np.sin(2 * np.pi * 60 * t) + 0.5 * np.sin(2 * np.pi * 120 * t) + 0.2 * saw(180)) * np.clip((t - first) / 0.3, 0, 1) * np.clip((DUR - t) / 0.6, 0, 1)
-    add(lowpass(hum, 900), 0.05)
-    starts = [(e.get("start", 0.3), pan_of(i)) for i, e in enumerate(els)] + [(tx.get("start", 2.0), 0.0) for tx in texts]
-    for k, (st, pn) in enumerate(starts):
-        for j in range(7):   # the stutter of a tube catching
-            tj = st + 0.45 * (j / 7) ** 1.4 + rng.uniform(0, 0.02)
-            z = saw(118) * env(tj, 0.002, 0.03 + 0.03 * rng.random(), 5)
-            add(lowpass(z, 2400), 0.24, pn)
-            noise_hit(tj, 0.012, 2500, 9000, 0.14, pn)
-        add(lowpass(saw(236) * env(st + 0.45, 0.01, 0.6, 4), 1800), 0.09, pn)  # settles into a steady zing
-    x = np.clip(t - land, 0, None)
-    add(np.sin(2 * np.pi * np.cumsum(110 * np.exp(-x * 4) + 48) / SR) * env(land, 0.01, 1.2, 4), 0.85)  # bass drop
-    arp = [220.0, 277.18, 329.63, 440.0, 554.37, 659.25]
-    for i, f in enumerate(arp):
-        ti = land + 0.08 + i * 0.09
-        add(lowpass(saw(f) * env(ti, 0.004, 0.5, 5), 2600 - 200 * i), 0.09, [-0.3, 0.3][i % 2])
-    pad([110.0, 164.81, 220.0, 277.18], land, 0.035, cutoff=900, wave="saw")
+elif STYLE == "panel-cut":
+    beats = cfg.get("style_overrides", {}).get("panel-cut", {}).get("beats", [0.5, 1.05, 1.6, 2.2])
+    def knock(t0, f, g, pn=0.0):
+        add(np.sin(2 * np.pi * f * (t - t0)) * env(t0, 0.002, 0.11, 6), 0.5 * g, pn)
+        noise_hit(t0, 0.03, f * 1.6, f * 5, 0.32 * g, pn)
+    for i, b0 in enumerate(beats):
+        m = b0 + 0.25                                        # the cut is fastest halfway through
+        knock(m, [220, 277.18, 329.63, 415.3][i % 4], 1.0, [-0.3, 0.3, -0.15, 0][i % 4])
+        s = sweep_bp(rng.standard_normal(N), 700, 3200, m - 0.16, m + 0.12, q=0.9)
+        add(s * swell(m - 0.16, m + 0.12, 0.6), 0.3, [-0.3, 0.3, -0.15, 0][i % 4])
+    end = beats[-1] + 0.5
+    sub_thump(beats[-1] + 0.27, gain=0.7, decay=0.8)
+    s = sweep_bp(rng.standard_normal(N), 500, 2000, end + 0.2, end + 0.8, q=0.8)
+    add(s * swell(end + 0.2, end + 0.8, 0.45), 0.22)
+    for i, f in enumerate([220.0, 329.63, 440.0, 554.37]):
+        bell(end + 0.42 + 0.03 * i, f, 0.2 - 0.03 * i, [-0.2, 0.2, -0.1, 0.1][i], decay=2.0, partials=((1, 1.0, 1.0), (2.0, 0.18, 0.4)))
 
 elif STYLE == "pop-burst":
     for i, e in enumerate(els):
@@ -184,40 +181,30 @@ elif STYLE == "pop-burst":
         add(np.sin(2 * np.pi * rng.uniform(2000, 4200) * (t - tk)) * env(tk, 0.002, 0.25, 6), 0.04, rng.uniform(-0.7, 0.7))
     pad(pad_notes, land + 0.3, 0.03)
 
-elif STYLE == "gold-reveal":
-    end_rise = land
-    drone = sum(saw(f, rng.uniform()) for f in (55.0, 55.3, 82.4, 110.2))
-    rise = np.clip(t / max(end_rise, 0.1), 0, 1)
-    b, a = signal.butter(2, 300 / (SR / 2))
-    d = signal.lfilter(b, a, drone) * (0.2 + 0.8 * rise ** 2) * (t < end_rise + 0.05) * np.clip(t / 0.6, 0, 1)
-    add(d, 0.18)
-    s = sweep_bp(rng.standard_normal(N), 200, 3000, end_rise - 1.2, end_rise, q=0.8)
-    add(s * swell(end_rise - 1.2, end_rise, 0.92), 0.35)
-    x = np.clip(t - land, 0, None)
-    add(np.sin(2 * np.pi * np.cumsum(70 * np.exp(-x * 2.5) + 38) / SR) * env(land, 0.01, 2.2, 3.5), 1.0)  # deep boom
-    noise_hit(land, 0.5, 60, 600, 0.6)
-    for i, f in enumerate([392.0, 587.33, 783.99, 1174.66]):
-        bell(land + 0.05 + 0.12 * i, f, 0.12, [-0.3, 0.3, -0.15, 0.15][i], decay=3.2,
-             partials=((1, 1.0, 1.0), (2.76, 0.4, 0.5), (5.4, 0.2, 0.3), (8.9, 0.08, 0.2)))
-    if sheen:
-        s = sweep_bp(rng.standard_normal(N), 800, 6000, sheen["start"], sheen["start"] + sheen["dur"], q=1.1)
-        add(s * swell(sheen["start"], sheen["start"] + sheen["dur"], 0.5), 0.22)
-        for k in range(9):
-            tk = sheen["start"] + sheen["dur"] * (0.2 + 0.6 * k / 9)
-            bell(tk, rng.uniform(2400, 4200), 0.025, rng.uniform(-0.6, 0.6), decay=1.5,
-                 partials=((1, 1.0, 1.0), (2.76, 0.5, 0.5)))
-    pad([98.0, 146.83, 196.0, 246.94, 293.66], land, 0.04, cutoff=1100, wave="saw")
+elif STYLE == "close-up":
+    s = sweep_bp(rng.standard_normal(N), 2600, 240, 0.05, 1.45, q=0.7)
+    add(s * swell(0.05, 1.45, 0.52), 0.8)
+    x = np.clip(t - 0.1, 0, 1.3)
+    add(np.sin(2 * np.pi * np.cumsum(150 - 70 * x) / SR) * swell(0.1, 1.5, 0.6), 0.22)
+    sub_thump(1.42, gain=0.9, decay=1.1)
+    s = sweep_bp(rng.standard_normal(N), 420, 1500, 1.75, 2.6, q=0.8)
+    add(s * swell(1.75, 2.6, 0.4), 0.3, 0.2)
+    for t0, chord in ((2.45, [174.61, 261.63, 349.23]), (3.55, [196.0, 293.66, 392.0, 493.88])):
+        for i, f in enumerate(chord):
+            bell(t0 + 0.02 * i, f, 0.2 - 0.03 * i, [-0.25, 0.2, -0.1, 0.15][i], decay=2.4, partials=((1, 1.0, 1.0), (2.0, 0.22, 0.45), (3.0, 0.06, 0.25)))
+    s = sweep_bp(rng.standard_normal(N), 900, 4200, 3.15, 3.75, q=0.7)
+    add(s * swell(3.15, 3.75, 0.55), 0.35)
 else:
     sys.exit(f"unknown style {STYLE!r}")
 
 # ------------------------------------------------------------------ reverb, clean-up, -3 dBFS
-ti = np.arange(int((3.2 if STYLE == "gold-reveal" else 2.4) * SR)) / SR
+ti = np.arange(int(2.4 * SR)) / SR
 bl, al = signal.butter(1, 5000 / (SR / 2))
 irs = []
 for _ in range(2):
-    ir = signal.lfilter(bl, al, rng.standard_normal(ti.size) * np.exp(-ti * (2.4 if STYLE == "gold-reveal" else 3.2)))
+    ir = signal.lfilter(bl, al, rng.standard_normal(ti.size) * np.exp(-ti * 3.2))
     irs.append(ir / np.sqrt(np.sum(ir ** 2)))
-wet = {"draftline": 0.32, "neon-pulse": 0.22, "pop-burst": 0.18, "gold-reveal": 0.42}[STYLE]
+wet = {"draftline": 0.32, "panel-cut": 0.14, "pop-burst": 0.18, "close-up": 0.28}[STYLE]
 mixL = L + wet * signal.fftconvolve(L, irs[0])[:N]
 mixR = R + wet * signal.fftconvolve(R, irs[1])[:N]
 bh, ah = signal.butter(2, 28 / (SR / 2), "high")

@@ -106,7 +106,7 @@
    "skill": "video-studio",
    "source": "S-0001",
    "ready": true,
-   "look": "Light drafting grid, the logo drawn by pen strokes, letters rising from a baseline, one cool sweep of light.",
+   "look": "Light drafting grid tinted with the brand's colour, shapes grow into place on a baseline and letters rise from it.",
    "suits": [
     "logo",
     "architecture",
@@ -123,31 +123,30 @@
    "prompt": "Turn the attached logo into a 6 second intro in the Draftline style, with sound."
   },
   {
-   "id": "neon-pulse",
-   "name": "Neon Pulse",
+   "id": "panel-cut",
+   "name": "Panel Cut",
    "kind": "logo-intro",
    "skill": "video-studio",
    "source": "S-0001",
    "ready": true,
-   "look": "Dark room, neon tubes flicker on with a buzz and glow, then a synth drop.",
+   "look": "Flat panels in the brand's colours, each showing a close crop of the logo. The panels change on a beat, then one fills the frame and the name slides out.",
    "suits": [
     "logo",
-    "nightlife",
-    "gaming",
-    "music",
     "tech",
+    "creative",
+    "retail",
+    "events",
     "bold"
    ],
    "not_for": [
-    "medical",
-    "legal"
+    "logos without a symbol"
    ],
    "formats": [
     "16:9",
     "9:16",
     "1:1"
    ],
-   "prompt": "Turn the attached logo into a 6 second intro in the Neon Pulse style, with sound."
+   "prompt": "Turn the attached logo into a 5 second intro in the Panel Cut style, with sound. Use our colours [colours]."
   },
   {
    "id": "pop-burst",
@@ -176,29 +175,30 @@
    "prompt": "Turn the attached logo into a 5 second intro in the Pop Burst style, with sound."
   },
   {
-   "id": "gold-reveal",
-   "name": "Gold Reveal",
+   "id": "close-up",
+   "name": "Close-Up",
    "kind": "logo-intro",
    "skill": "video-studio",
    "source": "S-0001",
    "ready": true,
-   "look": "Dark cinematic stage, brushed-gold logo, slow light sweep, drifting dust, one deep boom.",
+   "look": "Starts inside the logo on one flat brand colour, pulls back in a single move, then the name slides out and the ground turns over to the full-colour logo.",
    "suits": [
     "logo",
-    "luxury",
+    "premium",
     "hospitality",
-    "events",
-    "premium"
+    "corporate",
+    "tech",
+    "clean"
    ],
    "not_for": [
-    "kids"
+    "logos without a symbol"
    ],
    "formats": [
     "16:9",
     "9:16",
     "1:1"
    ],
-   "prompt": "Turn the attached logo into a 7 second intro in the Gold Reveal style, with sound."
+   "prompt": "Turn the attached logo into a 5 second intro in the Close-Up style, with sound. Use our main colour [colour] for the ground."
   },
   {
    "id": "fineline",

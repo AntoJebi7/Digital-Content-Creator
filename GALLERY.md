@@ -197,7 +197,7 @@ Make a 30 second vertical promo for [brand] in the Brightline style. Use my phot
 
 <img src="showcase/draftline-1.jpg" width="48%" alt="Draftline preview 1"> <img src="showcase/draftline-2.jpg" width="48%" alt="Draftline preview 2">
 
-Light drafting grid, the logo drawn by pen strokes, letters rising from a baseline, one cool sweep of light.
+Light drafting grid tinted with the brand's colour, shapes grow into place on a baseline and letters rise from it.
 
 **Good for:** logo, architecture, engineering, clean, corporate. **Sizes:** 16:9, 9:16, 1:1.
 
@@ -207,16 +207,16 @@ Turn the attached logo into a 6 second intro in the Draftline style, with sound.
 
 **Credit:** AntoJebi7, video-studio (S-0001)
 
-### Neon Pulse
+### Panel Cut
 
-<img src="showcase/neon-pulse-1.jpg" width="48%" alt="Neon Pulse preview 1"> <img src="showcase/neon-pulse-2.jpg" width="48%" alt="Neon Pulse preview 2">
+<img src="showcase/panel-cut-1.jpg" width="48%" alt="Panel Cut preview 1"> <img src="showcase/panel-cut-2.jpg" width="48%" alt="Panel Cut preview 2">
 
-Dark room, neon tubes flicker on with a buzz and glow, then a synth drop.
+Flat panels in the brand's colours, each showing a close crop of the logo. The panels change on a beat, then one fills the frame and the name slides out.
 
-**Good for:** logo, nightlife, gaming, music, tech, bold. **Sizes:** 16:9, 9:16, 1:1.
+**Good for:** logo, tech, creative, retail, events, bold. **Sizes:** 16:9, 9:16, 1:1.
 
 ```text
-Turn the attached logo into a 6 second intro in the Neon Pulse style, with sound.
+Turn the attached logo into a 5 second intro in the Panel Cut style, with sound. Use our colours [colours].
 ```
 
 **Credit:** AntoJebi7, video-studio (S-0001)
@@ -235,16 +235,16 @@ Turn the attached logo into a 5 second intro in the Pop Burst style, with sound.
 
 **Credit:** AntoJebi7, video-studio (S-0001)
 
-### Gold Reveal
+### Close-Up
 
-<img src="showcase/gold-reveal-1.jpg" width="48%" alt="Gold Reveal preview 1"> <img src="showcase/gold-reveal-2.jpg" width="48%" alt="Gold Reveal preview 2">
+<img src="showcase/close-up-1.jpg" width="48%" alt="Close-Up preview 1"> <img src="showcase/close-up-2.jpg" width="48%" alt="Close-Up preview 2">
 
-Dark cinematic stage, brushed-gold logo, slow light sweep, drifting dust, one deep boom.
+Starts inside the logo on one flat brand colour, pulls back in a single move, then the name slides out and the ground turns over to the full-colour logo.
 
-**Good for:** logo, luxury, hospitality, events, premium. **Sizes:** 16:9, 9:16, 1:1.
+**Good for:** logo, premium, hospitality, corporate, tech, clean. **Sizes:** 16:9, 9:16, 1:1.
 
 ```text
-Turn the attached logo into a 7 second intro in the Gold Reveal style, with sound.
+Turn the attached logo into a 5 second intro in the Close-Up style, with sound. Use our main colour [colour] for the ground.
 ```
 
 **Credit:** AntoJebi7, video-studio (S-0001)

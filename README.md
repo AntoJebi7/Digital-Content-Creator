@@ -16,8 +16,8 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 </tr>
 <tr>
 <td><img src="showcase/brightline-2.jpg" alt="Brightline promo"><br><b>Brightline.</b> Clean promo with data cards.</td>
-<td><img src="showcase/gold-reveal-2.jpg" alt="Gold Reveal logo intro"><br><b>Gold Reveal.</b> Cinematic logo intro.</td>
-<td><img src="showcase/neon-pulse-2.jpg" alt="Neon Pulse logo intro"><br><b>Neon Pulse.</b> Neon logo intro.</td>
+<td><img src="showcase/close-up-1.jpg" alt="Close-Up logo intro"><br><b>Close-Up.</b> Logo intro that pulls back from inside the mark.</td>
+<td><img src="showcase/panel-cut-1.jpg" alt="Panel Cut logo intro"><br><b>Panel Cut.</b> Logo intro in flat brand colours.</td>
 </tr>
 <tr>
 <td align="center"><img src="showcase/cut-paper-2.jpg" width="60%" alt="Cut Paper explainer"><br><b>Cut Paper.</b> Torn-paper story.</td>
@@ -43,7 +43,7 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 | Animated explainer | Cosmo Pop, Sketchbook Bloom, Lantern Shadows | [explainer](skills/video-studio/references/explainer.md) |
 | Short explainer or story, tall or wide | Cut Paper, Ink Crosshatch, Riso Print, Pencil Sketchbook, Math Board, Pixel Game, Isometric Line | [animate](skills/animate/SKILL.md) |
 | Promo with footage, voice and captions | Brightline | [promo video](skills/video-studio/references/promo-video.md) |
-| Logo intro with sound | Draftline, Neon Pulse, Pop Burst, Gold Reveal | [logo intro](skills/video-studio/references/logo-intro.md) |
+| Logo intro with sound | Close-Up, Panel Cut, Draftline, Pop Burst | [logo intro](skills/video-studio/references/logo-intro.md) |
 | Logo ideas | Fineline, Solid Geometry, Letter Mark, Crest, Pure Type, Hidden Shape | [logo concepts](skills/video-studio/references/logo-concepts.md) |
 | A full logo identity, tested and shown in use | Full Logo Identity | [logo design](skills/logo-design/SKILL.md) |
 | Logo, fonts and colours as one brand | Full Brand System | [brand identity](skills/brand-identity/SKILL.md) |
@@ -61,7 +61,7 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 
 **Claude in the browser or the desktop app:** download this repo as a zip (green Code button, Download ZIP), then add it in Claude under Customize, Plugins, Add, Upload plugin.
 
-Then just ask, for example: *"Turn this logo into a 6 second intro in the Neon Pulse style, with sound."*
+Then just ask, for example: *"Turn this logo into a 6 second intro in the Panel Cut style, with sound."*
 
 **It needs:** Python 3.10 or newer, Node.js, FFmpeg and Chrome or Chromium. The skill checks for its Python and Node packages and installs what is missing. Video Studio is tested on Windows 11 and Ubuntu 24.04. The other skills are tested on Windows 11 so far.
 

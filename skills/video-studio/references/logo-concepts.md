@@ -19,17 +19,17 @@ Draw every subject accurately (a house has a believable roofline; an initial is 
 
 ### Concept styles
 
-**Fineline**: single-weight outline strokes (width ≈ 4% of mark height), mitred corners, butt ends; lines stop where a front shape would hide them (overlap by occlusion, not crossings). Type: Montserrat 600 / 400, or Urbanist, Outfit. Intro fit: Draftline, Neon Pulse.
+**Fineline**: single-weight outline strokes (width ≈ 4% of mark height), mitred corners, butt ends; lines stop where a front shape would hide them (overlap by occlusion, not crossings). Type: Montserrat 600 / 400, or Urbanist, Outfit. Intro fit: Draftline, Panel Cut.
 
 **Solid Geometry**: 2–5 filled primitives (square, circle, quarter-circle, triangle, bar) on a tight grid with equal gaps, two colours max plus neutral. Type: Poppins 700 / 500, Sora, Lexend. Intro fit: Pop Burst.
 
-**Letter Mark**: the initial(s) built from geometric parts (bars, diagonals, arcs, counters as negative space); one part in the accent colour. Type: Raleway 700, Josefin Sans, Red Hat Display. Intro fit: Draftline, Gold Reveal.
+**Letter Mark**: the initial(s) built from geometric parts (bars, diagonals, arcs, counters as negative space); one part in the accent colour. Type: Raleway 700, Josefin Sans, Red Hat Display. Intro fit: Draftline, Close-Up.
 
-**Crest**: outer ring (stroke) + inner emblem (fill, often with negative-space cut-outs using `fill_rule: evenodd`); symmetrical; classic proportions. Type: Cinzel 700 / 400, Cormorant Garamond, Playfair Display. Intro fit: Gold Reveal.
+**Crest**: outer ring (stroke) + inner emblem (fill, often with negative-space cut-outs using `fill_rule: evenodd`); symmetrical; classic proportions. Type: Cinzel 700 / 400, Cormorant Garamond, Playfair Display. Intro fit: Close-Up.
 
 **Pure Type**: the name is the logo: choose weight and tracking deliberately, then add exactly one accent (a bar, a dot, a cut, a colour change in one letter). Type: Montserrat 800, Archivo Black, DM Serif Display, Space Grotesk. Intro fit: Draftline, Pop Burst.
 
-**Hidden Shape**: one solid shape with a second meaning cut into it (an arrow, a leaf, a letter) via `fill_rule: evenodd`; the hidden shape must be obvious once seen. Type: Poppins 600 / 400, Manrope, Plus Jakarta Sans. Intro fit: Neon Pulse, Pop Burst.
+**Hidden Shape**: one solid shape with a second meaning cut into it (an arrow, a leaf, a letter) via `fill_rule: evenodd`; the hidden shape must be obvious once seen. Type: Poppins 600 / 400, Manrope, Plus Jakarta Sans. Intro fit: Panel Cut, Pop Burst.
 
 Colour: start from the user's colours; otherwise one deep neutral (navy, ink, forest, oxblood) + one accent. Check contrast on white.
 

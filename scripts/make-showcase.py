@@ -14,7 +14,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 VS, OUT = ROOT / "skills" / "video-studio", ROOT / "showcase"
 LOGO = VS / "logo" / "examples" / "example-logo.json"
 EXPLAINERS = {"cosmo-pop": (3, 9), "sketchbook-bloom": (4, 14.5), "lantern-shadows": (4, 11), "brightline": (5, 13.5)}
-INTROS = {"draftline": (1.0, 4.5), "neon-pulse": (1.2, 4.5), "pop-burst": (1.7, 4.0), "gold-reveal": (1.6, 4.4)}
+INTROS = {"draftline": (1.0, 4.5), "panel-cut": (1.45, 5.2), "pop-burst": (1.05, 4.0), "close-up": (0.62, 2.9)}
 
 
 def save(src, name):

@@ -3,10 +3,10 @@
 
 One JSON config describes a logo as vector elements + text lines in "ref units" (pixels of an enlarged
 crop, or any design grid you choose), plus a timeline. The same config is used for:
-  * logo intro videos, in any intro style (draftline | neon-pulse | pop-burst | gold-reveal)
+  * logo intro videos, in any intro style (draftline | panel-cut | pop-burst | close-up)
   * still renders and SVG export for logo concept boards (see logo_board.py)
 
-    python3 logo_intro.py stills CONFIG.json OUTDIR 0.9 2.4 5.9 [--style neon-pulse] [--size 1080x1920]
+    python3 logo_intro.py stills CONFIG.json OUTDIR 0.9 2.4 5.9 [--style panel-cut] [--size 1080x1920]
     python3 logo_intro.py video  CONFIG.json OUT.mp4 [--style ...] [--size WxH]     # silent; add logo_audio.py
     python3 logo_intro.py png    CONFIG.json OUT.png [--px 1600] [--bg "#FFFFFF" | --transparent]
     python3 logo_intro.py svg    CONFIG.json OUT.svg                                  # outlined, editable
@@ -40,21 +40,18 @@ CACHE = pathlib.Path(os.environ.get("VIDEO_STUDIO_CACHE", pathlib.Path.home() / 
 # ------------------------------------------------------------------ intro styles
 INTRO_STYLES = {
     # light, architectural: drafting grid + baseline guide, pen-drawn strokes, letters rise from a baseline mask
-    "draftline": dict(bg="radial", bg_in="#FFFFFF", bg_out="#EBF0F7", grid=True, guide=True, stroke="draw",
-                      fill="grow", text=["rise", "track"], sheen="#78AFFF", sheen_alpha=0.69, push=0.035),
-    # dark, electric: tubes flicker on, double glow + white-hot core, letters buzz on one by one, scanlines
-    "neon-pulse": dict(bg="radial", bg_in="#19123A", bg_out="#04030A", grid=False, guide=False, stroke="flicker",
-                       fill="flicker", text=["flicker", "flicker"], glow=True, recolor="neon", scanlines=True, fill_outline=True,
-                       sheen=None, push=0.03),
+    "draftline": dict(bg="paper", grid=True, guide=True, stroke="draw", fill="grow", text=["rise", "track"], sheen=None,
+                      push=0.02),
+    # modern, graphic: the frame is cut into flat brand-colour panels, each showing a crop of the mark; the cuts
+    # jump on a beat until one panel takes the whole frame and the logo locks up
+    "panel-cut": dict(bg="flat", scene="panels", grid=False, guide=False, stroke="draw", fill="fade", text=["slide"], push=0.0),
     # bright, bouncy: shapes pop with overshoot and confetti bursts, letters bounce in, a camera bump on landing
     "pop-burst": dict(bg="tint", grid=False, guide=False, stroke="draw-fast", fill="pop", text=["bounce", "bounce"],
                       particles="burst", bump=True, sheen=None, push=0.0),
-    # cinematic: dark stage, everything in brushed gold, wipe reveals, a slow light sweep with a flare, drifting dust
-    "gold-reveal": dict(bg="radial", bg_in="#221C13", bg_out="#050404", grid=False, guide=False, stroke="draw",
-                        fill="wipe", text=["fade-up", "track"], recolor="gold", sheen="#FFF4D2", sheen_alpha=0.9,
-                        flare=True, particles="dust", push=0.05),
+    # modern, confident: starts inside the mark on a flat brand colour, pulls back in one move, the name slides out
+    # from behind the mark, then the ground turns over to reveal the logo in its own colours
+    "close-up": dict(bg="flat", scene="pullback", grid=False, guide=False, stroke="draw", fill="fade", text=["slide"], push=0.0),
 }
-GOLD_STOPS = ["#5E4216", "#B8892F", "#F6E3A1", "#C99A3E", "#6E4F1E"]
 
 
 # ------------------------------------------------------------------ helpers
@@ -73,18 +70,20 @@ def mix_hex(a, b, k):
     return "#%02X%02X%02X" % tuple(int(x + (y - x) * k) for x, y in zip(ra, rb))
 
 
-def neonize(c):
-    r, g, b = (v / 255 for v in hexrgb(c))
-    h, s, v = colorsys.rgb_to_hsv(r, g, b)
-    if s < 0.25 or v < 0.35:      # navy / black / grey ink -> cool white-cyan tube
-        return "#BFF4FF"
-    r, g, b = colorsys.hsv_to_rgb(h, min(1, max(s, 0.65)), 1.0)
-    return "#%02X%02X%02X" % (int(r * 255), int(g * 255), int(b * 255))
-
-
 def saturation(c):
     r, g, b = (v / 255 for v in hexrgb(c))
     return colorsys.rgb_to_hsv(r, g, b)[1] * colorsys.rgb_to_hsv(r, g, b)[2]
+
+
+def ink_on(bg):
+    """White or near-black, whichever reads better on this colour."""
+    lin = [v / 12.92 if v <= 0.03928 else ((v + 0.055) / 1.055) ** 2.4 for v in (x / 255 for x in hexrgb(bg))]
+    lum = 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
+    return "#FFFFFF" if 1.05 / (lum + 0.05) >= 3.0 else "#141414"
+
+
+def ease_expo_io(x):
+    return 0.0 if x <= 0 else 1.0 if x >= 1 else 0.5 * 2 ** (20 * x - 10) if x < 0.5 else 1 - 0.5 * 2 ** (-20 * x + 10)
 
 
 def clamp01(x):
@@ -128,17 +127,6 @@ def hash01(*k):
     return (h & 0xFFFFFF) / 0xFFFFFF
 
 
-def flicker(t, t_on, seed, dur=0.45):
-    """neon-tube switch-on: off, a stutter of on/off, then on with a faint mains shimmer."""
-    if t < t_on:
-        return 0.0
-    u = (t - t_on) / dur
-    if u >= 1:
-        return 0.94 + 0.06 * hash01(seed, int(t * 24))
-    return 1.0 if hash01(seed, int((t - t_on) * 30)) < 0.25 + 0.75 * u * u else 0.08
-
-
-# ------------------------------------------------------------------ fonts (Google Fonts, consistently)
 def _fc_files(family):
     try:
         out = subprocess.run(["fc-list", f":family={family}", "file"], capture_output=True, text=True).stdout
@@ -182,7 +170,12 @@ def _fontsource(family, weight, italic=False):
     tt = TTFont(str(files[min(files, key=lambda w: abs(w - weight))]))
     tt.flavor = None
     dst.parent.mkdir(parents=True, exist_ok=True)
-    tt.save(dst)
+    tmp = dst.with_suffix(f".{os.getpid()}.tmp")
+    tt.save(tmp)
+    try:
+        os.replace(tmp, dst)
+    except PermissionError:   # another run saved it first (Windows)
+        tmp.unlink(missing_ok=True)
     return str(dst)
 
 
@@ -392,28 +385,14 @@ class Intro:
         self.bcx, self.bcy = (l + r) / 2, (tp + bt) / 2
         cols = [e.el.get("color") for e in self.els if e.el.get("color")] + [t.cfg.get("color", "#000000") for t in self.texts]
         self.accent = max(cols, key=saturation) if cols else "#3366FF"
-        self.static = False
+        self.static, self.mono = False, None
 
     # ---- colours per style
-    def ink(self, c, box=None):
-        rc = self.S.get("recolor")
-        if self.static or not rc:
-            return c
-        if rc == "neon":
-            return neonize(c)
-        if rc == "gold":
-            l, tp, r, bt = self.block
-            return skia.GradientShader.MakeLinear([(l, tp), (r, bt)], [color(s) for s in GOLD_STOPS],
-                                                  [0.0, 0.3, 0.5, 0.72, 1.0])
-        return c
+    def ink(self, c):
+        return self.mono or c
 
     def paint_fill(self, c, alpha=1.0):
-        ink = self.ink(c)
-        p = skia.Paint(AntiAlias=True)
-        if isinstance(ink, str):
-            p.setColor(color(ink))
-        else:
-            p.setShader(ink)
+        p = skia.Paint(AntiAlias=True, Color=color(self.ink(c)))
         p.setAlphaf(alpha)
         return p
 
@@ -425,9 +404,10 @@ class Intro:
             edge = mix_hex(base, self.accent, 0.10)
             sh = skia.GradientShader.MakeRadial((self.W / 2, self.H * 0.45), max(self.W, self.H) * 0.7, [color(base), color(edge)])
         else:
-            sh = skia.GradientShader.MakeRadial((self.W / 2, self.H * 0.46), max(self.W, self.H) * 0.62,
-                                                [color(S["bg_in"]), color(S["bg_out"])])
-        c.drawPaint(skia.Paint(Shader=sh))
+            c.drawPaint(skia.Paint(Color=color(S.get("bg_color") or mix_hex(self.accent, "#FFFFFF", 0.965))))
+            sh = None
+        if sh:
+            c.drawPaint(skia.Paint(Shader=sh))
         if S.get("grid"):
             g = self.cfg.get("grid_timing", {"in": [0.0, 0.6], "out": [1.9, 1.2]})
             a = ease_out_cubic(prog(t, *g["in"])) * (1 - ease_io_cubic(prog(t, *g["out"])))
@@ -441,25 +421,6 @@ class Intro:
                 while y < self.H:
                     c.drawLine(0, y, self.W, y, gp)
                     y += step
-        if S.get("particles") == "dust":
-            p = skia.Paint(AntiAlias=True, Color=color("#F6E3A1"))
-            for i in range(70):
-                x = (hash01("dx", i) * self.W + t * (8 + 14 * hash01("vx", i))) % self.W
-                y = (hash01("dy", i) * self.H - t * (5 + 10 * hash01("vy", i))) % self.H
-                p.setAlphaf(0.10 + 0.25 * hash01("da", i) * (0.6 + 0.4 * math.sin(t * 2 + i)))
-                c.drawCircle(x, y, 0.8 + 1.8 * hash01("ds", i), p)
-
-    def overlay(self, c, t):
-        if self.S.get("scanlines"):
-            p = skia.Paint(Color=color("#000000"))
-            p.setAlphaf(0.10)
-            for y in range(0, self.H, 4):
-                c.drawRect(skia.Rect(0, y, self.W, y + 1.5), p)
-        if self.S.get("bg") != "tint":
-            sh = skia.GradientShader.MakeRadial((self.W / 2, self.H / 2), math.hypot(self.W, self.H) * 0.6,
-                                                [color("#000000", 0), color("#000000", 0.0), color("#000000", 0.35 if self.S.get("recolor") else 0.0)],
-                                                [0.0, 0.55, 1.0])
-            c.drawPaint(skia.Paint(Shader=sh))
 
     # ---- logo layers
     def guide(self, c, t):
@@ -478,7 +439,7 @@ class Intro:
         for sx in (-1, 1):
             c.drawLine(cx + sx * half, y - 7, cx + sx * half, y + 9, p)
 
-    def draw_element(self, c, e, t, core=False):
+    def draw_element(self, c, e, t):
         el, S = e.el, self.S
         if self.static:
             t = 1e9
@@ -486,25 +447,18 @@ class Intro:
         if p <= 0:
             return
         mode = S["stroke"] if e.type == "stroke" else S["fill"]
-        if not self.static and el.get("reveal") and e.type != "stroke" and mode not in ("flicker",):
+        if not self.static and el.get("reveal") and e.type != "stroke":
             mode = el["reveal"]
         b = e.box
         if e.type == "stroke":
-            ink = "#FFFFFF" if core else self.ink(el.get("color", "#000000"))
-            paint = e.stroke_paint(ink, 0.38 if core else 1.0)
-            if mode == "flicker" and not self.static:
-                paint.setAlphaf(flicker(t, e.start, ("s", e.idx)) * (0.85 if core else 1))
-                c.drawPath(e.path, paint)
-            else:
-                fr = 1.0 if self.static else ease_io_cubic(prog(t, e.start, e.dur * (0.7 if mode == "draw-fast" else 1)))
-                c.drawPath(e.trimmed(fr), paint)
+            paint = e.stroke_paint(self.ink(el.get("color", "#000000")))
+            fr = 1.0 if self.static else ease_io_cubic(prog(t, e.start, e.dur * (0.7 if mode == "draw-fast" else 1)))
+            c.drawPath(e.trimmed(fr), paint)
             return
         c.save()
         alpha = 1.0
         if self.static:
             pass
-        elif mode == "flicker":
-            alpha = flicker(t, e.start, ("f", e.idx))
         elif mode == "grow":
             s = ease_out_back(p, 1.3)
             anchor = el.get("anchor", "bottom")
@@ -533,32 +487,28 @@ class Intro:
             pt = skia.Paint(AntiAlias=True)
             pt.setAlphaf(alpha)
             c.drawImageRect(e.img, e.box, skia.SamplingOptions(skia.CubicResampler.Mitchell()), pt)
-        elif self.S.get("fill_outline") and not self.static:
-            # neon: a filled shape becomes a glowing tube that traces its outline
-            w = max(5.0, 0.03 * max(b.width(), b.height()))
-            pt = skia.Paint(AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=w * (0.38 if core else 1.0),
-                            Color=color("#FFFFFF" if core else neonize(el.get("color", "#000000"))))
-            pt.setStrokeJoin(skia.Paint.kRound_Join)
-            pt.setAlphaf(alpha * (0.85 if core else 1))
-            c.drawPath(e.path, pt)
         else:
-            c.drawPath(e.path, self.paint_fill("#FFFFFF" if core else el.get("color", "#000000"), alpha * (0.5 if core else 1)))
+            pt = self.paint_fill(el.get("color", "#000000"), alpha)
+            if self.mono:   # touching shapes in one colour must not show a seam
+                pt.setStyle(skia.Paint.kStrokeAndFill_Style)
+                pt.setStrokeWidth(0.004 * max(self.mark_box.width(), self.mark_box.height()))
+            c.drawPath(e.path, pt)
         c.restore()
 
-    def draw_text(self, c, t, core=False):
+    def draw_text(self, c, t):
         anims = self.S["text"]
         for li, (tl, ax) in enumerate(zip(self.texts, self.anchor_x)):
             cfg, font = tl.cfg, tl.font()
             anim = cfg.get("anim") if self.style_name == "draftline" and cfg.get("anim") else anims[min(li, len(anims) - 1)]
             start, dur, base, cap = cfg.get("start", 2.0), cfg.get("dur", 0.6), cfg["baseline"], cfg["cap_height"]
-            paint = self.paint_fill("#FFFFFF" if core else cfg.get("color", "#000000"))
+            paint = self.paint_fill(cfg.get("color", "#000000"))
             if self.static:
                 for i, x in enumerate(tl.layout(tl.track)):
                     gp = tl.glyph_path(i, ax + x, base)
                     if gp:
                         c.drawPath(gp, paint)
                 continue
-            if anim in ("rise", "bounce", "flicker"):
+            if anim in ("rise", "bounce"):
                 xs = tl.layout(tl.track)
                 c.save()
                 if anim == "rise":
@@ -567,13 +517,6 @@ class Intro:
                     if ch == " ":
                         continue
                     ts = start + i * cfg.get("stagger", 0.05)
-                    if anim == "flicker":
-                        a = flicker(t, start + hash01("t", li, i) * 0.45, ("t", li, i), 0.3)
-                        if a <= 0:
-                            continue
-                        pt = self.paint_fill("#FFFFFF" if core else cfg.get("color", "#000000"), a)
-                        c.drawTextBlob(skia.TextBlob.MakeFromText(ch, font), ax + x, base, pt)
-                        continue
                     pr = prog(t, ts, dur)
                     if pr <= 0:
                         continue
@@ -609,6 +552,10 @@ class Intro:
         cols = [e.el.get("color", self.accent) for e in self.els] + [self.accent, mix_hex(self.accent, "#FFD23F", 0.6)]
         events = [(e.start + e.dur * 0.55, e.box.centerX(), e.box.centerY(), max(e.box.width(), e.box.height()), i)
                   for i, e in enumerate(self.els)]
+        st = self.cfg.get("mark", {}).get("settle")
+        if st and self.texts and self.mark_box:
+            dx, dy = self.bcx - self.mark_box.centerX(), self.bcy - self.mark_box.centerY()
+            events = [(t0, x0 + dx, y0 + dy, z, k) if t0 < st["start"] else (t0, x0, y0, z, k) for t0, x0, y0, z, k in events]
         if self.texts:
             tl = self.texts[0]
             l, tp, r, bt = tl.ink_box(self.anchor_x[0])
@@ -648,22 +595,7 @@ class Intro:
                                            [color(col, 0), color(col, a), color(col, 0)], [0.0, 0.5, 1.0])
         c.drawRect(skia.Rect(-1e5, -1e5, 1e5, 1e5), skia.Paint(Shader=g, BlendMode=skia.BlendMode.kSrcATop))
 
-    def flare(self, c, t):
-        sh = self.cfg.get("sheen")
-        if self.static or not self.S.get("flare") or not sh:
-            return
-        p = prog(t, sh["start"], sh["dur"])
-        if p <= 0 or p >= 1:
-            return
-        l, tp, r, bt = self.block
-        x, y = lerp(l - 300, r + 300, ease_io_cubic(p)), lerp(tp, bt, 0.35)
-        k = math.sin(math.pi * p)
-        g = skia.GradientShader.MakeRadial((x, y), 260, [color("#FFF4D2", 0.55 * k), color("#FFB648", 0.12 * k), color("#FFB648", 0)])
-        c.drawCircle(x, y, 260, skia.Paint(Shader=g, BlendMode=skia.BlendMode.kPlus))
-        s = skia.GradientShader.MakeLinear([(x - 700, y), (x + 700, y)], [color("#FFE7A8", 0), color("#FFF4D2", 0.5 * k), color("#FFE7A8", 0)])
-        c.drawRect(skia.Rect(x - 700, y - 1.5, x + 700, y + 1.5), skia.Paint(Shader=s, BlendMode=skia.BlendMode.kPlus))
-
-    def logo(self, c, t, core=False):
+    def logo(self, c, t):
         if self.mark_box:
             st = self.cfg.get("mark", {}).get("settle")
             mcx, mcy = self.mark_box.centerX(), self.mark_box.centerY()
@@ -676,14 +608,126 @@ class Intro:
             c.translate(cx, cy)
             c.scale(sc, sc)
             c.translate(-mcx, -mcy)
-            if not core:
-                self.guide(c, t)
+            self.guide(c, t)
             for e in self.els:
-                self.draw_element(c, e, t, core)
+                self.draw_element(c, e, t)
             c.restore()
-        self.draw_text(c, t, core)
+        self.draw_text(c, t)
+
+    # ---- modern scenes: flat colour, big crops, one clean lock-up
+    def lockup(self, c, t, move, name, mono=None):
+        """The logo at rest. `move` 0..1 takes the mark from the centre to its place, `name` 0..1 brings the text out."""
+        self.mono = mono
+        c.save()
+        c.translate(self.W / 2, self.H / 2)
+        c.scale(self.scale, self.scale)
+        c.translate(-self.bcx, -self.bcy)
+        for tl, ax in zip(self.texts, self.anchor_x):
+            l, tp, r, bt = tl.ink_box(ax)
+            k = ease_out_cubic(clamp01(name))
+            if k <= 0:
+                continue
+            c.save()
+            beside = self.mark_box and l >= self.mark_box.right() - 1
+            edge = lerp(self.bcx + self.mark_box.width() / 2, self.mark_box.right(), move) if beside else 0
+            c.clipRect(skia.Rect(edge, -1e5, 1e5, 1e5) if beside else skia.Rect(-1e5, tp - 6, 1e5, bt + 6))
+            c.translate(-(1 - k) * (r - edge + 20) if beside else 0, 0 if beside else (1 - k) * (bt - tp + 20))
+            pt = self.paint_fill(tl.cfg.get("color", "#000000"))
+            for i, x in enumerate(tl.layout(tl.track)):
+                gp = tl.glyph_path(i, ax + x, tl.cfg["baseline"])
+                if gp:
+                    c.drawPath(gp, pt)
+            c.restore()
+        if self.mark_box:
+            c.translate((1 - move) * (self.bcx - self.mark_box.centerX()), (1 - move) * (self.bcy - self.mark_box.centerY()))
+            self.marks(c)
+        c.restore()
+        self.mono = None
+
+    def marks(self, c, only=None):
+        keep, self.static = self.static, True
+        for e in self.els:
+            if only is None or e.idx == only:
+                self.draw_element(c, e, 1e9)
+        self.static = keep
+
+    def crop(self, c, x, y, w, h, bg, zoom, fx, fy, mono, turn=0):
+        """One panel: flat colour with the mark at `zoom` times the panel, centred on point fx, fy of the mark box."""
+        if w < 1 or h < 1:
+            return
+        b = self.mark_box
+        c.save()
+        c.clipRect(skia.Rect(x, y, x + w, y + h), skia.ClipOp.kIntersect, True)
+        c.drawPaint(skia.Paint(Color=color(bg)))
+        c.translate(x + w / 2, y + h / 2)
+        k = zoom * min(self.W, self.H) / max(b.width(), b.height())
+        c.scale(k, k)
+        c.rotate(turn)
+        c.translate(-lerp(b.left(), b.right(), fx), -lerp(b.top(), b.bottom(), fy))
+        self.mono = mono
+        self.marks(c)
+        self.mono = None
+        c.restore()
+
+    def pullback(self, c, t):
+        S, acc = self.S, self.S.get("ground") or self.accent
+        on, paper = ink_on(acc), S.get("paper", "#FFFFFF")
+        base = self.scale * max(self.mark_box.width(), self.mark_box.height()) / min(self.W, self.H)
+        fx, fy = S.get("focus", [0.5, 0.56])
+        if t < 1.55:
+            u = ease_expo_io(prog(t, 0.12, 1.3)) * 0.94 + 0.06 * ease_out_cubic(prog(t, 0.0, 1.5))
+            z = math.exp(lerp(math.log(base * 9), math.log(base), u))
+            f = u ** 0.35
+            self.crop(c, 0, 0, self.W, self.H, acc, z, lerp(fx, 0.5, f), lerp(fy, 0.5, f), on, turn=0)
+            return
+        mv = ease_io_quart(prog(t, 1.65, 0.8)) if self.texts else 1.0
+        c.drawPaint(skia.Paint(Color=color(acc)))
+        self.lockup(c, t, mv, prog(t, 1.95, 0.75), on)
+        w = ease_expo_io(prog(t, 3.0, 0.85))
+        if w > 0:
+            c.save()
+            c.clipRect(skia.Rect(0, self.H * (1 - w), self.W, self.H), skia.ClipOp.kIntersect, True)
+            c.drawPaint(skia.Paint(Color=color(paper)))
+            self.lockup(c, t, 1, 1)
+            c.restore()
+
+    def panels(self, c, t):
+        S, acc = self.S, self.accent
+        dark = S.get("dark") or self.texts[0].cfg.get("color", "#141414") if self.texts else S.get("dark", "#141414")
+        tint, paper = S.get("tint") or mix_hex(acc, "#FFFFFF", 0.78), S.get("paper", "#FFFFFF")
+        # x, y, w, h of four panels at each beat (fractions of the frame, for a wide frame; tall frames swap the axes)
+        L = [[(0, 0, 1, 1), (1, 0, 0, .5), (0, 1, .5, 0), (1, .5, 0, .5)],
+             [(0, 0, .62, 1), (.62, 0, .38, .5), (0, 1, .62, 0), (.62, .5, .38, .5)],
+             [(0, 0, .3, .58), (.3, 0, .7, .58), (0, .58, .55, .42), (.55, .58, .45, .42)],
+             [(0, 0, .5, .34), (.5, 0, .5, .34), (0, .34, .72, .66), (.72, .34, .28, .66)],
+             [(0, 0, 1, 0), (1, 0, 0, 0), (0, 0, 1, 1), (1, 0, 0, 1)]]
+        beats, d = S.get("beats", [0.5, 1.05, 1.6, 2.2]), 0.5
+        rects = [list(q) for q in L[0]]
+        for i, b in enumerate(beats):
+            u = ease_expo_io(prog(t, b, d))
+            rects = [[lerp(p, q, u) for p, q in zip(a, z)] for a, z in zip(rects, L[i + 1])]
+        tall = self.H > self.W * 1.1
+        n = max(1, len(self.els))
+        looks = [(acc, 1.9 - 0.12 * t, .5, .62, ink_on(acc), 0), (dark, 1.15, .5, .5, tint, 90 * sum(ease_expo_io(prog(t, b, d)) for b in beats[1:3])),
+                 (paper, 0.42, .5, .5, None, 0), (tint, 2.3, .74, .7 - 0.05 * t, acc, 0)]
+        end = beats[-1] + d
+        for (x, y, w, h), (bg, z, fx, fy, mono, turn) in zip(rects, looks):
+            if tall:
+                x, y, w, h = y, x, h, w
+            if bg == paper and mono is None:
+                base = self.scale * max(self.mark_box.width(), self.mark_box.height()) / min(self.W, self.H)
+                z = lerp(z, base, ease_expo_io(prog(t, beats[-1], d)))
+            self.crop(c, x * self.W, y * self.H, w * self.W + 0.6, h * self.H + 0.6, bg, z, fx, fy, mono, turn)
+        if t >= end:
+            c.drawPaint(skia.Paint(Color=color(paper)))
+            self.lockup(c, t, ease_io_quart(prog(t, end, 0.75)) if self.texts else 1, prog(t, end + 0.28, 0.7))
 
     def frame(self, c, t):
+        if self.S.get("scene"):
+            if not self.mark_box:
+                sys.exit("this intro style needs a mark; use draftline or pop-burst for a text-only logo")
+            getattr(self, self.S["scene"])(c, t)
+            return
         self.background(c, t)
         cam = 1.0 + self.S.get("push", 0.035) * (t / self.dur)
         if self.S.get("bump") and self.texts:
@@ -693,23 +737,12 @@ class Intro:
         c.translate(self.W / 2, self.H / 2)
         c.scale(cam * self.scale, cam * self.scale)
         c.translate(-self.bcx, -self.bcy)
-        if self.S.get("glow"):
-            for sigma, a in ((26, 0.9), (9, 0.9)):
-                gp = skia.Paint(ImageFilter=skia.ImageFilters.Blur(sigma, sigma), BlendMode=skia.BlendMode.kPlus)
-                gp.setAlphaf(a)
-                c.saveLayer(paint=gp)
-                self.logo(c, t)
-                c.restore()
         c.saveLayer()
         self.logo(c, t)
-        if self.S.get("glow"):
-            self.logo(c, t, core=True)   # white-hot tube core
         self.sheen(c, t)
         c.restore()
         self.particles_burst(c, t)
-        self.flare(c, t)
         c.restore()
-        self.overlay(c, t)
 
     def rgba(self, t):
         surf = skia.Surface(self.W, self.H)

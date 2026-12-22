@@ -1,29 +1,115 @@
 {
-  "name": "Generic example: ring + rising bars mark over a two-line wordmark",
-  "canvas": { "width": 1920, "height": 1080, "fps": 30, "duration": 6.0 },
-  "fit": { "max_w": 0.62, "max_h": 0.49 },
-  "background": { "inner": "#FFFFFF", "outer": "#EBF0F7", "grid": "#1E5BD7", "grid_alpha": 0.055 },
+  "name": "Generic example: four quarter discs with the name beside them (made-up brand)",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 5.5
+  },
+  "fit": {
+    "max_w": 0.66,
+    "max_h": 0.44
+  },
+  "background": {
+    "inner": "#FFFFFF",
+    "outer": "#F1F1EF",
+    "grid": "#E4402A",
+    "grid_alpha": 0.05
+  },
   "mark": {
     "elements": [
-      { "type": "stroke", "svg": "M 330 260 A 170 170 0 0 1 670 260 A 170 170 0 0 1 330 260",
-        "width": 14, "color": "#1E5BD7", "cap": "butt", "start": 0.30, "dur": 1.10 },
-      { "type": "fill", "points": [[412, 300], [458, 300], [458, 372], [412, 372]],
-        "color": "#14213D", "reveal": "grow", "anchor": "bottom", "start": 0.95, "dur": 0.60 },
-      { "type": "fill", "points": [[477, 240], [523, 240], [523, 372], [477, 372]],
-        "color": "#14213D", "reveal": "grow", "anchor": "bottom", "start": 1.08, "dur": 0.60 },
-      { "type": "fill", "points": [[542, 180], [588, 180], [588, 372], [542, 372]],
-        "color": "#1E5BD7", "reveal": "grow", "anchor": "bottom", "start": 1.21, "dur": 0.60 }
+      {
+        "type": "fill",
+        "svg": "M 150 150 L 0 150 A 150 150 0 0 1 150 0 Z",
+        "color": "#E4402A",
+        "reveal": "grow",
+        "anchor": "bottom",
+        "start": 0.35,
+        "dur": 0.6
+      },
+      {
+        "type": "fill",
+        "svg": "M 150 150 L 150 0 A 150 150 0 0 1 300 150 Z",
+        "color": "#1C1B1F",
+        "reveal": "grow",
+        "anchor": "left",
+        "start": 0.51,
+        "dur": 0.6
+      },
+      {
+        "type": "fill",
+        "svg": "M 0 300 L 0 150 A 150 150 0 0 1 150 300 Z",
+        "color": "#E4402A",
+        "reveal": "grow",
+        "anchor": "top",
+        "start": 0.67,
+        "dur": 0.6
+      },
+      {
+        "type": "fill",
+        "svg": "M 300 300 L 300 150 A 150 150 0 0 0 150 300 Z",
+        "color": "#E4402A",
+        "reveal": "grow",
+        "anchor": "right",
+        "start": 0.83,
+        "dur": 0.6
+      }
     ],
-    "guide": { "y": 445, "half_width": 260, "color": "#1E5BD7", "in": [0.10, 0.75], "out": [1.75, 0.55] },
-    "settle": { "start": 1.70, "dur": 0.85, "from_scale": 1.14 }
+    "guide": {
+      "y": 301,
+      "half_width": 240,
+      "color": "#E4402A",
+      "in": [
+        0.1,
+        0.7
+      ],
+      "out": [
+        1.6,
+        0.5
+      ]
+    },
+    "settle": {
+      "start": 1.55,
+      "dur": 0.8,
+      "from_scale": 1.12
+    }
   },
   "text": [
-    { "text": "BRAND NAME", "family": "Montserrat", "weight": 700, "cap_height": 64, "baseline": 548,
-      "width": 720, "color": "#14213D", "anim": "rise", "start": 2.12, "stagger": 0.05, "dur": 0.60 },
-    { "text": "YOUR TAGLINE HERE", "family": "Montserrat", "weight": 500, "cap_height": 26, "baseline": 608,
-      "width": 560, "color": "#14213D", "anim": "track", "start": 2.62, "dur": 0.85 }
+    {
+      "text": "Quarter",
+      "family": "Schibsted Grotesk",
+      "weight": 700,
+      "cap_height": 172,
+      "baseline": 236,
+      "align": "left",
+      "x": 376,
+      "tracking": -7,
+      "color": "#1C1B1F",
+      "anim": "rise",
+      "start": 2.4,
+      "stagger": 0.04,
+      "dur": 0.6
+    }
   ],
-  "sheen": { "start": 3.35, "dur": 0.85, "color": "#78AFFF", "alpha": 0.69 },
-  "push_in": 0.035,
-  "sound": { "notes": [523.25, 659.25, 783.99, 1046.5], "pad": [130.81, 196.0, 261.63, 293.66, 392.0] }
+  "sheen": {
+    "start": 3.0,
+    "dur": 0.8,
+    "color": "#FFFFFF",
+    "alpha": 0.35
+  },
+  "push_in": 0.02,
+  "sound": {
+    "notes": [
+      440,
+      554.37,
+      659.25,
+      880
+    ],
+    "pad": [
+      110,
+      164.81,
+      220,
+      277.18
+    ]
+  }
 }

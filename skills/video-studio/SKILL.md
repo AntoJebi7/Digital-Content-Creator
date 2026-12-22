@@ -10,7 +10,7 @@ Four things, each in named styles. Every path below is relative to this skill's 
 | Make | Styles | Workflow |
 |---|---|---|
 | **Logo concepts**: a numbered board of logo options, plus each as PNG + editable SVG | Fineline · Solid Geometry · Letter Mark · Crest · Pure Type · Hidden Shape | `references/logo-concepts.md` |
-| **Logo intro video**: a 5–8 s reveal of a logo (from an image, or a concept made here) | Draftline · Neon Pulse · Pop Burst · Gold Reveal | `references/logo-intro.md` |
+| **Logo intro video**: a 5–8 s reveal of a logo (from an image, or a concept made here) | Draftline · Panel Cut · Pop Burst · Close-Up | `references/logo-intro.md` |
 | **Animated explainer**: a 12–30 s explainer about the user's topic, storyboard first | Cosmo Pop · Sketchbook Bloom · Lantern Shadows | `references/explainer.md` |
 | **Promo video**: a 15 to 90 s template-based promo with real footage and photos, data cards, line icons, a voiceover and captions | Brightline | `references/promo-video.md` |
 
@@ -47,9 +47,9 @@ Read the whole workflow file before starting. It says which files to read, what 
 | Style | One line |
 |---|---|
 | Draftline | Light drafting grid, pen-drawn strokes, letters rise from a baseline, cool light sweep |
-| Neon Pulse | Dark room, tubes flicker on with buzz and glow, white-hot cores, synth drop |
+| Panel Cut | Flat panels in the brand's colours with close crops of the logo, cut on a beat, then one clean lock-up |
 | Pop Burst | Bright tint, shapes pop with overshoot and confetti bursts, bouncy letters, clap + chord |
-| Gold Reveal | Cinematic dark stage, brushed-gold logo, slow light sweep with flare, drifting dust, deep boom |
+| Close-Up | Starts inside the logo on one flat brand colour, pulls back in one move, the name slides out, the ground turns over |
 
 **Explainer styles** (each folder in `styles/` holds the style card, reference code and font list):
 
