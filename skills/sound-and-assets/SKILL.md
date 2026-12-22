@@ -53,6 +53,18 @@ python scripts/voice_mix.py voice.mp3 phrases.json music.wav mix.wav --effects e
 
 [phrases.json](examples/phrases.json) lists start and end in the recording and the second in the film. It prints the levels. The voice should sit 6 to 8 dB above the music. Claude can measure sound but not hear it, so ask the user to listen.
 
+## Check a song for voices
+
+Singing or a spoken word fights with a voice-over and often hides at the start or the end of a track. Check the whole file, not one minute of it:
+
+```bash
+python scripts/check_voices.py MODEL_FOLDER song1.mp3 song2.mp3
+```
+
+It prints `clean` or the seconds where it hears a voice. The first lines of the script say where the free model comes from.
+
+If the user finds the made-up music plain, move to a produced track from [sources.md](references/sources.md). Measure tempo, brightness and hits per second for about 20 tracks, drop the ones with voices, then join two tracks of the same tempo and notes on the beat when one is too short. Hand over one or two other options as well, because Claude cannot hear them.
+
 ## Cut a film on a real song
 
 `find_beats.py` reads any song and writes its tempo, every beat, the bars, the drums and the drops. It uses [librosa](https://github.com/librosa/librosa).

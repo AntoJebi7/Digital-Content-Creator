@@ -50,6 +50,11 @@ Every correction a client or user makes is written here the same day: what was w
 | A wide screenshot was cut out of another slide and placed small on the cover. It looked flat, its text could not be read and much of the slide was empty | Do not reuse a cut-out. Lay the screen out again for the space, as in [a strong cover](../skills/slide-deck/SKILL.md#a-strong-cover) | The main numbers can be read in the slide overview |
 | A picture was taken from a slide and its "Sample data" label stayed behind | The label travels with the picture. Put it inside the picture, small and in a quiet place | Every picture with made-up numbers says so by itself |
 | A client's photo was cropped to make a second picture and a blurry copy stayed in the folder | Use the client's photo whole. If another one is needed, ask for it. Hand over only the sharpest copy of each picture | Compare the size and edges with the original. No second, smaller copy in the folder |
+| A logo at the start and the end sat on a card with a shadow over a coloured ground | Show a logo large on a plain white ground. No card, no shadow, no tint | Look at the first and last seconds. Only the logo and its line are there |
+| A phone was a plain rounded frame or had a thick black border | Draw the real phone: metal edge, side buttons, a hairline screen edge, camera island and status bar. Show the real app inside | Put a still next to a photo of the phone |
+| A long guided tour was correct but flat | Pull back for a short part title, dive in again, zoom close on each change and use a magnifier or a short label where the eye should go | Every part has at least one close-up. No label covers the text it explains |
+| Music written by a script was called generic twice | Offer a produced track with a free licence, with no voices in it | `check_voices.py` says clean for the whole film |
+| Extra features were added to a film that had a reference | Follow the feature list of the reference. Suggest extras, do not add them | Compare the two lists line by line |
 | Curvy fonts, long dashes, cards with a coloured edge, gold or neon shine | Not used here. See [brand-and-type.md](brand-and-type.md) | `python scripts/check-text.py` and the anti-slop check |
 
 ## Adding a lesson
