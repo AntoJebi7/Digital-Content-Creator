@@ -96,6 +96,8 @@ It also uses [Skia](https://skia.org) through skia-python to draw logo intros, [
 <tr>
 <td align="center" width="25%"><a href="https://elevenlabs.io"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/elevenlabs-white.svg"><img src="docs/logos/elevenlabs.svg" height="40" alt="ElevenLabs logo"></picture></a><br><b>ElevenLabs</b><br>Best voice-over and word timing, when you have credits</td>
 <td align="center" width="25%"><a href="https://www.manim.community"><img src="docs/logos/manim.png" height="40" alt="Manim logo"></a><br><b>Manim</b><br>Maths and diagram animation</td>
+<td align="center" width="25%"><a href="https://www.firecrawl.dev"><img src="docs/logos/firecrawl.png" height="40" alt="Firecrawl logo"></a><br><b>Firecrawl</b><br>Reads a brand from a website, when connected</td>
+<td align="center" width="25%"><a href="https://apify.com"><img src="docs/logos/apify.svg" height="40" alt="Apify logo"></a><br><b>Apify</b><br>Reads social pages and large sites, when connected</td>
 </tr>
 </table>
 

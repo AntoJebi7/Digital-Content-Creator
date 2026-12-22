@@ -1709,6 +1709,29 @@
    ],
    "prompt": "Make a matching set in the Software set look (set-software) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].",
    "credit_note": "Drawn and laid out by this repo. The business is made up"
+  },
+  {
+   "id": "brand-sheet",
+   "name": "Brand Sheet",
+   "kind": "brand-pack",
+   "skill": "brand-from-link",
+   "source": "S-0024",
+   "ready": true,
+   "look": "Real logo, colours, fonts and words from a website on one page to approve.",
+   "suits": [
+    "starting any client job",
+    "new brands",
+    "matching an existing site"
+   ],
+   "not_for": [
+    "inventing a new brand"
+   ],
+   "formats": [
+    "one page",
+    "brand files"
+   ],
+   "prompt": "Read [website or link] and build a brand pack: the exact logo, colours, fonts, main words and pictures, each with where it came from. Show me the brand sheet and wait for my yes before making anything.",
+   "credit_note": "Our own reader. The brand shown is made up"
   }
  ]
 }

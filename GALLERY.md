@@ -3,7 +3,36 @@
 Every style this skill can make: what it looks like in motion, the prompt to use and who the idea came from.
 This repo rendered the pictures unless the credit line says otherwise. Click a picture to see it large. Open *Copy the prompt*, press the copy button and replace the words in [brackets].
 
-**Jump to:** [Whole-video editing styles](#whole-video-editing-styles) · [Animated explainers](#animated-explainers) · [Promo videos](#promo-videos) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
+**Jump to:** [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Animated explainers](#animated-explainers) · [Promo videos](#promo-videos) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
+
+## Brand packs from a link
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/brand-sheet-1.jpg"><img src="showcase/brand-sheet-1.jpg" width="100%" alt="Brand Sheet"></a>
+
+**Brand Sheet**<br>Real logo, colours, fonts and words from a website on one page to approve.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Read [website or link] and build a
+brand pack: the exact logo, colours,
+fonts, main words and pictures, each
+with where it came from. Show me the
+brand sheet and wait for my yes
+before making anything.
+```
+
+<b>Good for:</b> starting any client job, new brands, matching an existing site.<br><b>Sizes:</b> one page, brand files.<br><b>Credit:</b> <a href="https://docs.firecrawl.dev/features/scrape">Firecrawl, official documentation</a> (S-0024). Our own reader. The brand shown is made up.
+
+</details>
+
+</td>
+</tr>
+</table>
 
 ## Whole-video editing styles
 

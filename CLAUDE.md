@@ -9,6 +9,9 @@ Read [docs/brand-and-type.md](docs/brand-and-type.md) before every job. Match th
 1. A style the user names always wins.
 2. Otherwise keep only the styles whose `suits` fit the job and whose `not_for` does not, then vary between them. Do not use the same style for every video.
 
+## Starting from a link
+When the user gives a website, social page, business name or files, run [brand-from-link](skills/brand-from-link/SKILL.md) first. Use the real logo, colours, fonts and facts it finds. It works without Firecrawl or Apify.
+
 ## Making a video
 1. Settle length, size, voice and style before building. Ask once, not in pieces.
 2. Render still frames first and look at them. Render the full video only when the stills are right.
