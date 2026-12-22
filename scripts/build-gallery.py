@@ -6,11 +6,11 @@
 """
 import html, json, pathlib, re, sys, textwrap
 
-from PIL import Image
+from numbers_panel import THEMES, panel
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KINDS = [("promo", "Promo videos"), ("brand-pack", "Brand packs from a link"), ("effect", "Effects for talking videos"), ("edit-style", "Whole-video editing styles"), ("caption", "Caption styles"),
-         ("capture", "Screen recording and screenshots"), ("explainer", "Animated explainers"), ("logo-intro", "Logo intros"), ("logo-concept", "Logo concepts"), ("carousel", "Carousels"), ("poster", "Posters"), ("thumbnail", "Thumbnails"), ("social-set", "Matching sets: thumbnail, post, poster and carousel"), ("ad", "Ads and social posts")]
+         ("capture", "Screen recording and screenshots"), ("screenshot", "Screenshots, presented"), ("explainer", "Animated explainers"), ("logo-intro", "Logo intros"), ("logo-concept", "Logo concepts"), ("carousel", "Carousels"), ("poster", "Posters"), ("thumbnail", "Thumbnails"), ("social-set", "Matching sets: thumbnail, post, poster and carousel"), ("ad", "Ads and social posts")]
 
 MARK = ("<!-- numbers: written by scripts/build-gallery.py -->", "<!-- end of numbers -->")
 FOUR = {"poster"}                 # four cards in a row; every other kind gets three
@@ -40,14 +40,21 @@ def anchor(title):
     return re.sub(r"[^a-z0-9 -]", "", title.lower()).replace(" ", "-")
 
 
+SHORT = {"promo": "Promo videos", "brand-pack": "Brand packs", "effect": "Talking video effects", "edit-style": "Full video edits", "caption": "Caption styles", "capture": "Screen recording",
+         "screenshot": "Screenshot designs", "explainer": "Animated explainers", "social-set": "Matching social sets", "ad": "Ads and posts"}
+
+
 def numbers(lib, src):
-    """The numbers at the top of README.md, counted from the files so they are never out of date."""
-    ready = [s for s in lib if s["ready"]]; per = [(t, sum(s["kind"] == k for s in ready)) for k, t in KINDS]; per = [(t, n) for t, n in per if n]
-    cells = [(len(ready), "ready styles", "GALLERY.md"), (len(per), "categories", "GALLERY.md"), (len(list((ROOT / "skills").glob("*/SKILL.md"))), "skills", "skills"),
-             (sum(s["kind"] == "social-set" for s in ready), "business types", "GALLERY.md#" + anchor(dict(KINDS)["social-set"])),
-             (sum((ROOT / "showcase" / f"{s['id']}-live.webp").exists() for s in ready), "moving previews", "GALLERY.md"), (len(src), "credited sources", "sources/index.json")]
-    row = "\n".join(f'<td align="center" width="{100 // len(cells)}%"><h2>{n}</h2><a href="{u}">{t}</a></td>' for n, t, u in cells)
-    return f"{MARK[0]}\n<table>\n<tr>\n{row}\n</tr>\n</table>\n\n" + " · ".join(f"[{t.split(':')[0]}](GALLERY.md#{anchor(t)}) **{n}**" for t, n in per) + f"\n{MARK[1]}"
+    """The panel at the top of README.md, counted from the files so it is never out of date. Returns the text and the pictures."""
+    ready = [s for s in lib if s["ready"]]; per = [(SHORT.get(k, t), sum(s["kind"] == k for s in ready)) for k, t in KINDS]
+    holiday = len(set(re.findall(r"\b(?:xmas|ny|cny|val)-[a-z0-9-]+", (ROOT / "skills/poster-generator/references/festivals/index.md").read_text(encoding="utf-8"))))
+    per = [(t, n) for t, n in per if n] + [("Holiday posters", holiday)]; total = len(ready) + holiday
+    stats = [(len(per), "categories"), (len(list((ROOT / "skills").glob("*/SKILL.md"))), "skills"), (sum(s["kind"] == "social-set" for s in ready), "business types"),
+             (sum((ROOT / "showcase" / f"{s['id']}-live.webp").exists() for s in ready), "moving previews"), (len(src), "credited sources"), ("Any", "ratio or size")]
+    pics = {f"docs/numbers-{t}.svg": panel(t, total, f"{len(ready)} with a preview and a prompt", stats, per) for t in THEMES}
+    alt = f"{total} styles: " + ", ".join(f"{n} {t.lower()}" for t, n in per) + ". " + ", ".join(f"{n} {t}" for n, t in stats[:-1])
+    return (f'{MARK[0]}\n<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg">'
+            f'<img src="docs/numbers-light.svg" width="100%" alt="{alt}"></picture></a>\n\n**[See every style moving](GALLERY.md)**\n{MARK[1]}'), pics
 
 
 def main():
@@ -77,14 +84,15 @@ def main():
         out += ["</table>", ""]
     bad += [f"{s['id']}: unknown kind {s['kind']}" for s in lib if s["kind"] not in known]
     page, f = "\n".join(out).rstrip() + "\n", ROOT / "GALLERY.md"
-    readme = ROOT / "README.md"; text = readme.read_text(encoding="utf-8"); a, b = (text.find(m) for m in MARK)
+    readme = ROOT / "README.md"; text = readme.read_text(encoding="utf-8"); block, pics = numbers(lib, src); a, b = (text.find(m) for m in MARK)
     if a < 0 or b < a: bad.append("README.md has lost the markers around its numbers"); fresh = text
-    else: fresh = text[:a] + numbers(lib, src) + text[b + len(MARK[1]):]
+    else: fresh = text[:a] + block + text[b + len(MARK[1]):]
     if "--check" in sys.argv:
-        if fresh != text: bad.append("the numbers in README.md are out of date, run scripts/build-gallery.py")
+        if fresh != text or any(not (ROOT / p).exists() or (ROOT / p).read_text(encoding="utf-8") != v for p, v in pics.items()): bad.append("the numbers in README.md are out of date, run scripts/build-gallery.py")
         if not f.exists() or f.read_text(encoding="utf-8") != page: bad.append("GALLERY.md is out of date, run scripts/build-gallery.py")
     else:
         f.write_text(page, encoding="utf-8", newline="\n"); readme.write_text(fresh, encoding="utf-8", newline="\n")
+        for p, v in pics.items(): (ROOT / p).write_text(v, encoding="utf-8", newline="\n")
     print(*bad, sep="\n") if bad else print(f"gallery ok: {sum(s['ready'] for s in lib)} ready styles")
     sys.exit(bool(bad))
 

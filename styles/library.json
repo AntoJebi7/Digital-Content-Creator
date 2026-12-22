@@ -1914,6 +1914,186 @@
    ],
    "prompt": "Make a White Laptop promo for [website or app] from my screenshots. Go close on these parts: [parts] with one short line each, then pull back and end on the logo and [link]. Size [ratio].",
    "credit_note": "Our own film, scenes and sample brand"
+  },
+  {
+   "id": "shot-tour",
+   "name": "Spotlight Tour",
+   "kind": "screenshot",
+   "skill": "screenshot-styles",
+   "source": "S-0035",
+   "ready": true,
+   "look": "Everything dims except one part, with a large number and one sentence, then it moves on.",
+   "suits": [
+    "new screens",
+    "onboarding",
+    "help pages"
+   ],
+   "not_for": [
+    "a single small detail"
+   ],
+   "formats": [
+    "any size",
+    "picture or video"
+   ],
+   "prompt": "Present this screenshot as a Spotlight Tour. Explain these parts in order: [part 1], [part 2], [part 3]. One short sentence each. Use my brand colours. Size [ratio].",
+   "credit_note": "Our own designs and sample app"
+  },
+  {
+   "id": "shot-lens",
+   "name": "Magnifier",
+   "kind": "screenshot",
+   "skill": "screenshot-styles",
+   "source": "S-0035",
+   "ready": true,
+   "look": "A large magnifying glass travels over a softened screen and stops on each detail.",
+   "suits": [
+    "dashboards",
+    "small details",
+    "reports"
+   ],
+   "not_for": [
+    "simple screens"
+   ],
+   "formats": [
+    "any size",
+    "picture or video"
+   ],
+   "prompt": "Present this screenshot with the Magnifier. Stop on [detail 1], [detail 2] and [detail 3] and say why each one matters. Size [ratio].",
+   "credit_note": "Our own designs and sample app"
+  },
+  {
+   "id": "shot-lift",
+   "name": "Raised Parts",
+   "kind": "screenshot",
+   "skill": "screenshot-styles",
+   "source": "S-0035",
+   "ready": true,
+   "look": "The screen lies at an angle and its parts rise off it, each with a name.",
+   "suits": [
+    "launch posts",
+    "feature overviews"
+   ],
+   "not_for": [
+    "reading long text"
+   ],
+   "formats": [
+    "any size",
+    "picture or video"
+   ],
+   "prompt": "Present this screenshot as Raised Parts. Lift up [part 1], [part 2] and [part 3] and name each in two to four words. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own designs and sample app"
+  },
+  {
+   "id": "shot-crop",
+   "name": "Big Detail",
+   "kind": "screenshot",
+   "skill": "screenshot-styles",
+   "source": "S-0035",
+   "ready": true,
+   "look": "One detail, very large, running off the edge beside one short line.",
+   "suits": [
+    "ads",
+    "store pictures",
+    "feeds"
+   ],
+   "not_for": [
+    "showing the whole screen"
+   ],
+   "formats": [
+    "any size",
+    "picture or video"
+   ],
+   "prompt": "Present this screenshot as Big Details. One slide each for [detail 1], [detail 2] and [detail 3] with a line of five words or fewer. Size [ratio].",
+   "credit_note": "Our own designs and sample app"
+  },
+  {
+   "id": "shot-spec",
+   "name": "Drawing Sheet",
+   "kind": "screenshot",
+   "skill": "screenshot-styles",
+   "source": "S-0035",
+   "ready": true,
+   "look": "Outlines and notes in the margin, like a technical drawing.",
+   "suits": [
+    "technical buyers",
+    "help pages",
+    "case studies"
+   ],
+   "not_for": [
+    "fast feeds"
+   ],
+   "formats": [
+    "any size",
+    "picture or video"
+   ],
+   "prompt": "Present this screenshot as a Drawing Sheet. Outline [part 1], [part 2] and [part 3] and put a short note beside each. Size [ratio].",
+   "credit_note": "Our own designs and sample app"
+  },
+  {
+   "id": "shot-mosaic",
+   "name": "Colour Blocks",
+   "kind": "screenshot",
+   "skill": "screenshot-styles",
+   "source": "S-0035",
+   "ready": true,
+   "look": "Everything turns into colour blocks except the one part that matters.",
+   "suits": [
+    "private data",
+    "one clear point"
+   ],
+   "not_for": [
+    "showing the full layout"
+   ],
+   "formats": [
+    "any size",
+    "picture or video"
+   ],
+   "prompt": "Present this screenshot as Colour Blocks. Keep only [part] sharp and hide the rest. Say: [line]. Size [ratio].",
+   "credit_note": "Our own designs and sample app"
+  },
+  {
+   "id": "shot-deck",
+   "name": "Card Stack",
+   "kind": "screenshot",
+   "skill": "screenshot-styles",
+   "source": "S-0035",
+   "ready": true,
+   "look": "Several screens stand in a row and step forward one by one.",
+   "suits": [
+    "a process",
+    "many features"
+   ],
+   "not_for": [
+    "a single screen"
+   ],
+   "formats": [
+    "any size",
+    "picture or video"
+   ],
+   "prompt": "Present these screenshots as a Card Stack in this order: [screens]. Name each step in one to three words and end on [last screen]. Size [ratio].",
+   "credit_note": "Our own designs and sample app"
+  },
+  {
+   "id": "shot-compare",
+   "name": "Before and After",
+   "kind": "screenshot",
+   "skill": "screenshot-styles",
+   "source": "S-0035",
+   "ready": true,
+   "look": "One bar crosses from the old screen to the new one.",
+   "suits": [
+    "redesigns",
+    "results"
+   ],
+   "not_for": [
+    "screens with different shapes"
+   ],
+   "formats": [
+    "any size",
+    "picture or video"
+   ],
+   "prompt": "Present these two screenshots as Before and After. Before: [picture]. After: [picture]. Label them [label 1] and [label 2]. Size [ratio].",
+   "credit_note": "Our own designs and sample app"
   }
  ]
 }

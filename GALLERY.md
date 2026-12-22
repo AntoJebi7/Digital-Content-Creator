@@ -3,7 +3,7 @@
 Every style this skill can make: what it looks like in motion, the prompt to use and who the idea came from.
 This repo rendered the pictures unless the credit line says otherwise. Click a picture to see it large. Open *Copy the prompt*, press the copy button and replace the words in [brackets].
 
-**Jump to:** [Promo videos](#promo-videos) · [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Screen recording and screenshots](#screen-recording-and-screenshots) · [Animated explainers](#animated-explainers) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
+**Jump to:** [Promo videos](#promo-videos) · [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Screen recording and screenshots](#screen-recording-and-screenshots) · [Screenshots, presented](#screenshots-presented) · [Animated explainers](#animated-explainers) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
 
 ## Promo videos
 
@@ -272,6 +272,180 @@ tell me what is missing.
 ```
 
 <b>Good for:</b> apps, websites, dashboards, raw material for promos.<br><b>Sizes:</b> any size, up to 4K wide.<br><b>Credit:</b> <a href="https://github.com/topics/claude-skills">Makers named in each item</a> (S-0027). Our own recorder. Ideas from 16 demo skills listed in the source.
+
+</details>
+
+</td>
+</tr>
+</table>
+
+## Screenshots, presented
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/shot-tour-live.webp"><img src="showcase/shot-tour-live.webp" width="100%" alt="Spotlight Tour"></a>
+
+**Spotlight Tour**<br>Everything dims except one part, with a large number and one sentence, then it moves on.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Present this screenshot as a
+Spotlight Tour. Explain these parts
+in order: [part 1], [part 2], [part
+3]. One short sentence each. Use my
+brand colours. Size [ratio].
+```
+
+<b>Good for:</b> new screens, onboarding, help pages.<br><b>Sizes:</b> any size, picture or video.<br><b>Credit:</b> <a href="https://github.com/ceorkm/aso-shots">Makers named in each item</a> (S-0035). Our own designs and sample app.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/shot-lens-live.webp"><img src="showcase/shot-lens-live.webp" width="100%" alt="Magnifier"></a>
+
+**Magnifier**<br>A large magnifying glass travels over a softened screen and stops on each detail.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Present this screenshot with the
+Magnifier. Stop on [detail 1],
+[detail 2] and [detail 3] and say
+why each one matters. Size [ratio].
+```
+
+<b>Good for:</b> dashboards, small details, reports.<br><b>Sizes:</b> any size, picture or video.<br><b>Credit:</b> <a href="https://github.com/ceorkm/aso-shots">Makers named in each item</a> (S-0035). Our own designs and sample app.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/shot-lift-live.webp"><img src="showcase/shot-lift-live.webp" width="100%" alt="Raised Parts"></a>
+
+**Raised Parts**<br>The screen lies at an angle and its parts rise off it, each with a name.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Present this screenshot as Raised
+Parts. Lift up [part 1], [part 2]
+and [part 3] and name each in two to
+four words. Headline: [headline].
+Size [ratio].
+```
+
+<b>Good for:</b> launch posts, feature overviews.<br><b>Sizes:</b> any size, picture or video.<br><b>Credit:</b> <a href="https://github.com/ceorkm/aso-shots">Makers named in each item</a> (S-0035). Our own designs and sample app.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/shot-crop-live.webp"><img src="showcase/shot-crop-live.webp" width="100%" alt="Big Detail"></a>
+
+**Big Detail**<br>One detail, very large, running off the edge beside one short line.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Present this screenshot as Big
+Details. One slide each for [detail
+1], [detail 2] and [detail 3] with a
+line of five words or fewer. Size
+[ratio].
+```
+
+<b>Good for:</b> ads, store pictures, feeds.<br><b>Sizes:</b> any size, picture or video.<br><b>Credit:</b> <a href="https://github.com/ceorkm/aso-shots">Makers named in each item</a> (S-0035). Our own designs and sample app.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/shot-spec-live.webp"><img src="showcase/shot-spec-live.webp" width="100%" alt="Drawing Sheet"></a>
+
+**Drawing Sheet**<br>Outlines and notes in the margin, like a technical drawing.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Present this screenshot as a Drawing
+Sheet. Outline [part 1], [part 2]
+and [part 3] and put a short note
+beside each. Size [ratio].
+```
+
+<b>Good for:</b> technical buyers, help pages, case studies.<br><b>Sizes:</b> any size, picture or video.<br><b>Credit:</b> <a href="https://github.com/ceorkm/aso-shots">Makers named in each item</a> (S-0035). Our own designs and sample app.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/shot-mosaic-live.webp"><img src="showcase/shot-mosaic-live.webp" width="100%" alt="Colour Blocks"></a>
+
+**Colour Blocks**<br>Everything turns into colour blocks except the one part that matters.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Present this screenshot as Colour
+Blocks. Keep only [part] sharp and
+hide the rest. Say: [line]. Size
+[ratio].
+```
+
+<b>Good for:</b> private data, one clear point.<br><b>Sizes:</b> any size, picture or video.<br><b>Credit:</b> <a href="https://github.com/ceorkm/aso-shots">Makers named in each item</a> (S-0035). Our own designs and sample app.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/shot-deck-live.webp"><img src="showcase/shot-deck-live.webp" width="100%" alt="Card Stack"></a>
+
+**Card Stack**<br>Several screens stand in a row and step forward one by one.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Present these screenshots as a Card
+Stack in this order: [screens]. Name
+each step in one to three words and
+end on [last screen]. Size [ratio].
+```
+
+<b>Good for:</b> a process, many features.<br><b>Sizes:</b> any size, picture or video.<br><b>Credit:</b> <a href="https://github.com/ceorkm/aso-shots">Makers named in each item</a> (S-0035). Our own designs and sample app.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/shot-compare-live.webp"><img src="showcase/shot-compare-live.webp" width="100%" alt="Before and After"></a>
+
+**Before and After**<br>One bar crosses from the old screen to the new one.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Present these two screenshots as
+Before and After. Before: [picture].
+After: [picture]. Label them [label
+1] and [label 2]. Size [ratio].
+```
+
+<b>Good for:</b> redesigns, results.<br><b>Sizes:</b> any size, picture or video.<br><b>Credit:</b> <a href="https://github.com/ceorkm/aso-shots">Makers named in each item</a> (S-0035). Our own designs and sample app.
 
 </details>
 

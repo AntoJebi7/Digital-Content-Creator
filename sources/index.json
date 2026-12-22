@@ -2041,6 +2041,63 @@
      "why_not_used": "None was found. The board and chat films are our own design"
     }
    ]
+  },
+  {
+   "id": "S-0035",
+   "title": "Ways to present a screenshot",
+   "credit": "Makers named in each item",
+   "url": "https://github.com/ceorkm/aso-shots",
+   "type": "GitHub repos and web pages",
+   "version": "read 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "ceorkm/aso-shots (1856b90): words before design, one job per picture",
+     "status": "verified",
+     "used_in": [
+      "skills/screenshot-styles/SKILL.md",
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "7ANV1R/Store-Screenshot-Studio (9b47739): ideas from the product, not a template",
+     "status": "verified",
+     "used_in": [
+      "skills/screenshot-styles/SKILL.md",
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "LeeHueeng/store-screenshots (6174023): never show what the app does not have",
+     "status": "verified",
+     "used_in": [
+      "skills/screenshot-styles/SKILL.md",
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "pritamux/ui-perspective-shots (907a4b5): a screen turned in space",
+     "status": "verified",
+     "used_in": [
+      "skills/screenshot-styles/scripts/present.py"
+     ]
+    },
+    {
+     "item": "btahir/shotcandy, zaferayan kits, image-beautifier, codeimage, Tokokino, quickshot: links only",
+     "status": "unverified",
+     "used_in": [
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "App Screenshot Studio, Mockups.me and App Screen Magic galleries: links only",
+     "status": "unverified",
+     "used_in": [
+      "docs/promo-research.md"
+     ]
+    }
+   ]
   }
  ]
 }

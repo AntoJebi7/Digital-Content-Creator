@@ -1,18 +1,9 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<table>
-<tr>
-<td align="center" width="16%"><h2>75</h2><a href="GALLERY.md">ready styles</a></td>
-<td align="center" width="16%"><h2>9</h2><a href="GALLERY.md">categories</a></td>
-<td align="center" width="16%"><h2>12</h2><a href="skills">skills</a></td>
-<td align="center" width="16%"><h2>12</h2><a href="GALLERY.md#matching-sets-thumbnail-post-poster-and-carousel">business types</a></td>
-<td align="center" width="16%"><h2>36</h2><a href="GALLERY.md">moving previews</a></td>
-<td align="center" width="16%"><h2>23</h2><a href="sources/index.json">credited sources</a></td>
-</tr>
-</table>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="123 styles: 7 promo videos, 1 brand packs, 2 full video edits, 1 screen recording, 8 screenshot designs, 10 animated explainers, 4 logo intros, 8 logo concepts, 30 posters, 12 matching social sets, 40 holiday posters. 11 categories, 12 skills, 12 business types, 44 moving previews, 24 credited sources"></picture></a>
 
-[Promo videos](GALLERY.md#promo-videos) **7** · [Brand packs from a link](GALLERY.md#brand-packs-from-a-link) **1** · [Whole-video editing styles](GALLERY.md#whole-video-editing-styles) **2** · [Screen recording and screenshots](GALLERY.md#screen-recording-and-screenshots) **1** · [Animated explainers](GALLERY.md#animated-explainers) **10** · [Logo intros](GALLERY.md#logo-intros) **4** · [Logo concepts](GALLERY.md#logo-concepts) **8** · [Posters](GALLERY.md#posters) **30** · [Matching sets](GALLERY.md#matching-sets-thumbnail-post-poster-and-carousel) **12**
+**[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
 
 Turns a website, a screen recording or a few screenshots into a finished promo video. Tell Claude what you want in plain words. It reads the brand, records the product, plans the camera moves, adds sound and checks its own work before showing you.
@@ -42,11 +33,26 @@ Every preview below was made by this repo from its own sample apps. No After Eff
 |---|---|---|
 | Only a link | Real logo, colours, fonts and words are collected, with Firecrawl or Apify or without them | [brand from link](skills/brand-from-link/SKILL.md) |
 | A website or an app | Claude records it and takes sharp screenshots | [screen capture](skills/screen-capture/SKILL.md) |
+| One screenshot | It is explained in one of eight designs, as a picture or a short clip | [screenshot styles](skills/screenshot-styles/SKILL.md) |
 | Recordings or screenshots | They become a promo with planned camera moves, words and sound | [promo video](skills/promo-video/SKILL.md) |
 
 **Any size:** `16:9`, `9:16`, `1:1`, `4:5`, `21:9` or exact pixels such as `1200x628`. Each size gets its own layout.
 
 **Where the ideas come from:** measured Apple films, Atlassian's published motion timings and more than 20 open skills, all [linked and credited](docs/promo-research.md).
+
+## Screenshots, presented
+
+A plain screenshot makes people search for the point. These show it to them.
+
+<table>
+<tr>
+<td width="33%"><img src="showcase/shot-lift-live.webp" alt="Raised Parts"><br><b>Raised Parts.</b> Each part rises and gets a name.</td>
+<td width="33%"><img src="showcase/shot-lens-live.webp" alt="Magnifier"><br><b>Magnifier.</b> Small details made clear.</td>
+<td width="33%"><img src="showcase/shot-tour-live.webp" alt="Spotlight Tour"><br><b>Spotlight Tour.</b> One part, one sentence, then the next.</td>
+</tr>
+</table>
+
+Five more are in the [gallery](GALLERY.md#screenshots-presented).
 
 ## What else it can do
 
@@ -102,6 +108,7 @@ Every preview below was made by this repo from its own sample apps. No After Eff
 | Short explainer or story, tall or wide | Cut Paper, Ink Crosshatch, Riso Print, Pencil Sketchbook, Math Board, Pixel Game, Isometric Line | [animate](skills/animate/SKILL.md) |
 | Promo with footage, voice and captions | Brightline | [promo video](skills/video-studio/references/promo-video.md) |
 | Logo intro with sound | Close-Up, Panel Cut, Draftline, Pop Burst | [logo intro](skills/video-studio/references/logo-intro.md) |
+| A screenshot, explained | Spotlight Tour, Magnifier, Raised Parts, Big Detail, Drawing Sheet, Colour Blocks, Card Stack, Before and After | [screenshot styles](skills/screenshot-styles/SKILL.md) |
 | Logo ideas | Fineline, Solid Geometry, Letter Mark, Crest, Pure Type, Hidden Shape | [logo concepts](skills/video-studio/references/logo-concepts.md) |
 | A full logo identity, tested and shown in use | Full Logo Identity | [logo design](skills/logo-design/SKILL.md) |
 | Logo, fonts and colours as one brand | Full Brand System | [brand identity](skills/brand-identity/SKILL.md) |

@@ -271,14 +271,29 @@ class Film:
         for i, r in enumerate(rows): c.drawString(r, x + size * .55, y - h + size * 1.08 + i * lh, f, skia.Paint(AntiAlias=True, Color=colour(s.brand["ink"])))
         c.restore()
 
+    def way_in(s, sc, f, rows, size, lh):
+        """The point inside a letter stroke, near the middle, that the camera flies through and how far it must grow to fill the frame."""
+        if not hasattr(sc, "hole"):
+            a = np.zeros((s.H, s.W, 4), np.uint8); k = skia.Surface(a, colorType=RGBA)
+            with k as c:
+                for i, r in enumerate(rows): c.drawString(r, (s.W - f.measureText(r)) / 2, s.H / 2 + (i - len(rows) / 2) * lh + size * .8, f, skia.Paint(Color=skia.ColorBLACK))
+            I = np.pad((a[..., 3] > 200).astype(np.int32), ((1, 0), (1, 0))).cumsum(0).cumsum(1); sc.hole = (s.W / 2, s.H / 2, 70.)
+            for q in range(int(size * .12), 2, -1):                       # the widest square of solid letter wins
+                n = 2 * q + 1; full = I[n:, n:] - I[:-n, n:] - I[n:, :-n] + I[:-n, :-n] == n * n; ys, xs = np.nonzero(full)
+                if len(xs):
+                    b = np.argmin((xs + q - s.W / 2) ** 2 + (ys + q - s.H / 2) ** 2); x, y = xs[b] + q + .5, ys[b] + q + .5
+                    sc.hole = (x, y, 1.08 * max(max(x, s.W - x), max(y, s.H - y)) / q); break
+        return sc.hole
+
     def portal(s, c, sc, t):
         """The title is a window: its letters grow until the screen inside them fills the frame."""
         text = sc.d.get("text", ""); size = s.H * .2 if s.W > s.H else s.W * .17
         while size > 40 and len(s.lines(text, s.font(size), s.W * .9)) > (2 if s.W > s.H else 4): size -= 6
         f = s.font(size); rows = s.lines(text, f, s.W * .9); lh = size * .98; g = inout((t - sc.len + .95) / .95) ** 2
+        c.drawColor(colour(s.brand["ink"], .9 * (1 - inout(g / .22))))             # letters stay dark until the camera is on its way in, so a light screen never hides the title
         c.saveLayer(None, None); c.clear(colour(s.brand["ground"])); hole = skia.Paint(AntiAlias=True, BlendMode=skia.BlendMode.kDstOut); hole.setAlphaf(1.)
-        r0 = rows[len(rows) // 2]; ax = s.W / 2 - f.measureText(r0) / 2 + f.measureText(r0[:max(1, len(r0) // 2)]) - size * .07; ay = s.H / 2 + (len(rows) // 2 - len(rows) / 2) * lh + size * .62
-        c.translate(ax, ay); c.scale(1 + 70 * g, 1 + 70 * g); c.translate(-ax, -ay)
+        ax, ay, Z = s.way_in(sc, f, rows, size, lh)
+        c.translate(ax, ay); c.scale(1 + Z * g, 1 + Z * g); c.translate(-ax, -ay)
         for i, r in enumerate(rows):
             u = out((t + .25 - i * .1) / .6); yy = s.H / 2 + (i - len(rows) / 2) * lh; c.save()
             if g == 0: c.clipRect(skia.Rect.MakeXYWH(0, yy - size * .05, s.W, lh * 1.1))
