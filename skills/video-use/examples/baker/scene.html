@@ -1,0 +1,43 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#000}canvas{display:block}</style><canvas id="c" width="1920" height="1080"></canvas>
+<script>
+// A made-up baker who talks to camera. renderFrame(t, loud) draws one frame; loud is the voice level from 0 to 1.
+const x=document.getElementById('c').getContext('2d');
+const R=(c,a,b,w,h,r=0)=>{x.fillStyle=c;x.beginPath();x.roundRect(a,b,w,h,r);x.fill()};
+const E=(c,a,b,w,h,q=0)=>{x.fillStyle=c;x.beginPath();x.ellipse(a,b,w,h,q,0,7);x.fill()};
+const P=(c,...p)=>{x.fillStyle=c;x.beginPath();x.moveTo(p[0],p[1]);for(let i=2;i<p.length;i+=6)x.bezierCurveTo(...p.slice(i,i+6));x.closePath();x.fill()};
+const loaf=(a,b,w,c1,c2)=>{E('#00000026',a,b+w*.27,w*.98,w*.09);P(c1,a-w,b+w*.26,a-w*1.12,b-w*.5,a-w*.4,b-w*.52,a,b-w*.52,a+w*.4,b-w*.52,a+w*1.12,b-w*.5,a+w,b+w*.26);
+  x.strokeStyle=c2;x.lineWidth=w*.1;x.lineCap='round';for(const k of[-.45,0,.45]){x.beginPath();x.moveTo(a+k*w-w*.1,b-w*.28);x.lineTo(a+k*w+w*.12,b-w*.02);x.stroke()}};
+function renderFrame(t,loud=0){
+  R('#24423b',0,0,1920,1080);
+  for(let i=0;i<=12;i++)for(let j=0;j<=10;j++)R('#29493f',i*160-(j%2)*80+4,j*92+4,152,84,3);
+  // oven on the left
+  R('#17120f',90,250,520,560,22);R('#2b221c',112,272,476,516,14);
+  const g=.82+.1*Math.sin(t*5)+.06*Math.sin(t*11.3),f=x.createRadialGradient(350,560,20,350,560,270);
+  f.addColorStop(0,`rgba(255,190,92,${g})`);f.addColorStop(.6,`rgba(226,98,32,${g*.9})`);f.addColorStop(1,'#5a1f10');x.fillStyle=f;x.beginPath();x.roundRect(150,360,400,330,150);x.fill();
+  R('#120c09',150,620,400,70,0);loaf(270,592,62,'#a85a24','#e9ab63');loaf(432,592,62,'#b5642a','#f0b872');R('#8d8071',240,730,220,14,7);
+  // shelves on the right
+  for(const[y,n]of[[330,3],[560,3]]){R('#00000030',1330,y+18,520,16);R('#8a5a33',1320,y,540,20,3);R('#6e4526',1320,y+14,540,8,3);
+    for(let i=0;i<n;i++)loaf(1420+i*170,y-20,66,['#c17a37','#b0652a','#cf8c45'][(i+(y>400))%3],'#f1c98d')}
+  // lamp light
+  const l=x.createRadialGradient(960,80,30,960,240,760);l.addColorStop(0,'#ffe2a855');l.addColorStop(1,'#ffe2a800');x.fillStyle=l;x.fillRect(0,0,1920,1080);
+  R('#15100d',956,0,8,64);P('#d9a13b',850,150,856,96,916,60,960,60,1004,60,1064,96,1070,150);E('#fff1cf',960,150,108,12);
+  // the baker
+  const b=Math.sin(t*1.7)*5,n=Math.sin(t*2.3)*.018+loud*.012,blink=(t%3.4)<.12;
+  E('#00000022',960,1000,420,60);
+  P('#f3ead9',590,1080,600,850,700,762,860,730,960,790,1060,730,1060,730,1220,762,1320,850,1330,1080);
+  P('#b5391f',770,1080,780,930,800,830,842,740,960,860,1078,740,1078,740,1120,830,1140,930,1150,1080);
+  R('#b98763',900,650,120,130,40);P('#f8f1e4',846,736,900,800,940,812,960,814,980,812,1020,800,1074,736,1040,850,880,850,846,736);
+  x.save();x.translate(960,690+b);x.rotate(n);x.translate(-960,-690);
+  E('#c4926d',806,520,26,40);E('#c4926d',1114,520,26,40);
+  P('#d3a27c',812,480,806,660,880,716,960,716,1040,716,1114,660,1108,480,1100,360,820,360,812,480);
+  P('#3a2418',800,500,790,400,820,350,960,350,1100,350,1130,400,1120,500,1096,470,1090,430,1070,410,1000,424,900,424,850,410,830,430,824,470,800,500);
+  P('#fbf6ec',800,404,760,250,850,196,900,232,930,170,1010,176,1030,226,1090,200,1160,260,1120,404,1040,376,880,376,800,404);R('#e9dfcd',812,372,296,36,16);
+  for(const s of[-1,1]){const e=960+s*66;R('#3a2418',e-34,470-loud*6,68,11,6);if(blink)R('#3a2418',e-20,522,40,6,3);else{E('#fffaf2',e,522,25,20);E('#2a1a12',e+Math.sin(t*.8)*3,522,12,14);E('#fff',e+5,516,4,4)}E('#e07f5e55',960+s*104,590,30,18)}
+  P('#bd8761',944,536,934,580,930,596,950,600,970,602,988,596,976,582,970,560,964,540,944,536);
+  const m=6+loud*34;P('#6b1f18',908,632,930,622,990,622,1012,632,1000,632+m*1.5,920,632+m*1.5,908,632);if(loud>.18)R('#fffaf2',928,630,64,8,4);
+  P('#3a2418',892,626,900,600,930,596,960,610,990,596,1020,600,1028,626,1000,616,980,620,960,622,940,620,920,616,892,626);
+  x.restore();
+  // counter
+  R('#5b3820',0,960,1920,120);R('#9a663b',0,940,1920,34);R('#b87d4c',0,940,1920,8);loaf(330,925,84,'#c17a37','#f1c98d');loaf(1610,925,84,'#b0652a','#f1c98d');
+}
+</script>

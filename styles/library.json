@@ -543,6 +543,32 @@
     "HTML"
    ],
    "prompt": "Design a logo for [business name], which sells [what] to [whom]. It should feel [three words]. Our rivals are [names]. Show me three different ideas in black first with a recommendation. After I choose, make the full kit with colours, app icon and a one-page guide."
+  },
+  {
+   "id": "footage-edit",
+   "name": "Clean Footage Cut",
+   "kind": "edit-style",
+   "skill": "video-use",
+   "source": "S-0009",
+   "ready": true,
+   "look": "Real footage with the pauses, slips and bad takes cut out, light colour correction and two-word captions on the exact word.",
+   "suits": [
+    "talking head",
+    "interview",
+    "podcast",
+    "tutorial",
+    "testimonial",
+    "travel"
+   ],
+   "not_for": [
+    "projects without footage"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Edit the clips in [folder] into a [length] video for [platform]. Remove pauses, mistakes and repeated takes. Keep [the part that matters most]. Add captions and match our brand: [colours and font]. Show me the plan before you cut."
   }
  ]
 }

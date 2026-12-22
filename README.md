@@ -27,6 +27,9 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 <tr>
 <td colspan="3"><img src="showcase/logo-identity-2.jpg" alt="Logo shown on packaging, a sign, an app icon, a website, a shirt and cards"><br><b>Full Logo Identity.</b> From three ideas to a logo shown in use.</td>
 </tr>
+<tr>
+<td colspan="3"><img src="showcase/footage-edit-2.jpg" alt="A baker talking to camera with captions"><br><b>Clean Footage Cut.</b> Pauses and slips removed, captions on the exact word.</td>
+</tr>
 </table>
 
 | You want | Styles | Guide |
@@ -37,6 +40,7 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 | Logo intro with sound | Draftline, Neon Pulse, Pop Burst, Gold Reveal | [logo intro](skills/video-studio/references/logo-intro.md) |
 | Logo ideas | Fineline, Solid Geometry, Letter Mark, Crest, Pure Type, Hidden Shape | [logo concepts](skills/video-studio/references/logo-concepts.md) |
 | A full logo identity, tested and shown in use | Full Logo Identity | [logo design](skills/logo-design/SKILL.md) |
+| Real footage cut clean with captions | Clean Footage Cut | [video use](skills/video-use/SKILL.md) |
 
 ## Install
 
@@ -51,7 +55,7 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 
 Then just ask, for example: *"Turn this logo into a 6 second intro in the Neon Pulse style, with sound."*
 
-**It needs:** Python 3.10 or newer, Node.js, FFmpeg and Chrome or Chromium. The skill checks for its Python and Node packages and installs what is missing. Tested on Windows 11 and Ubuntu 24.04.
+**It needs:** Python 3.10 or newer, Node.js, FFmpeg and Chrome or Chromium. The skill checks for its Python and Node packages and installs what is missing. Video Studio is tested on Windows 11 and Ubuntu 24.04. The other skills are tested on Windows 11 so far.
 
 ## Made for your business
 

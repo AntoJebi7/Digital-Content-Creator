@@ -3,6 +3,22 @@
 Every style this skill can make: what it looks like, the prompt to use and who the idea came from.
 All pictures were rendered by this repo. Replace the words in [brackets] with your own.
 
+## Whole-video editing styles
+
+### Clean Footage Cut
+
+<img src="showcase/footage-edit-1.jpg" width="48%" alt="Clean Footage Cut preview 1"> <img src="showcase/footage-edit-2.jpg" width="48%" alt="Clean Footage Cut preview 2">
+
+Real footage with the pauses, slips and bad takes cut out, light colour correction and two-word captions on the exact word.
+
+**Good for:** talking head, interview, podcast, tutorial, testimonial, travel. **Sizes:** 16:9, 9:16, 1:1.
+
+```text
+Edit the clips in [folder] into a [length] video for [platform]. Remove pauses, mistakes and repeated takes. Keep [the part that matters most]. Add captions and match our brand: [colours and font]. Show me the plan before you cut.
+```
+
+**Credit:** [Browser Use, video-use (MIT)](https://github.com/browser-use/video-use) (S-0009)
+
 ## Animated explainers
 
 ### Cosmo Pop

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "sources": {"baker": "../baker.mp4"},
+  "ranges": [
+    {"source": "baker", "start": 7.54, "end": 10.98, "beat": "HOOK", "quote": "We open at six", "reason": "Second take. The first has an um in it."},
+    {"source": "baker", "start": 11.86, "end": 14.98, "beat": "CLOSE", "quote": "Come early", "reason": "Reason to visit."}
+  ],
+  "grade": "subtle",
+  "overlays": []
+}
