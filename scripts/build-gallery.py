@@ -8,7 +8,7 @@ import json, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KINDS = [("effect", "Effects for talking videos"), ("edit-style", "Whole-video editing styles"), ("caption", "Caption styles"),
-         ("explainer", "Animated explainers"), ("promo", "Promo videos"), ("logo-intro", "Logo intros"), ("logo-concept", "Logo concepts"), ("carousel", "Carousels")]
+         ("explainer", "Animated explainers"), ("promo", "Promo videos"), ("logo-intro", "Logo intros"), ("logo-concept", "Logo concepts"), ("carousel", "Carousels"), ("poster", "Posters"), ("thumbnail", "Thumbnails"), ("ad", "Ads and social posts")]
 
 
 def previews(sid):
@@ -22,7 +22,7 @@ def main():
     bad += [f"{i}: listed twice" for i in set(ids) if ids.count(i) > 1]
     known = {k for k, _ in KINDS}
     out = ["# Gallery", "", "Every style this skill can make: what it looks like, the prompt to use and who the idea came from.",
-           "All pictures were rendered by this repo. Replace the words in [brackets] with your own.", ""]
+           "This repo rendered the pictures unless the credit line says otherwise. Replace the words in [brackets] with your own.", ""]
     for kind, title in KINDS:
         group = [s for s in lib if s["kind"] == kind and s["ready"]]
         if not group:

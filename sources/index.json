@@ -1269,6 +1269,78 @@
      "why_not_used": "Not read in full. They check web pages in a browser."
     }
    ]
+  },
+  {
+   "id": "S-0021",
+   "title": "Poster Generator",
+   "credit": "yinnhao (howardz27), Poster Generator (MIT)",
+   "url": "https://github.com/howardz27/poster-generator-skill",
+   "type": "GitHub repo",
+   "version": "commit f53def8",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Main guide: exact words, style choice, prompt, render, check",
+     "status": "verified",
+     "used_in": [
+      "skills/poster-generator/SKILL.md"
+     ]
+    },
+    {
+     "item": "30 general style cards and their index",
+     "status": "verified",
+     "used_in": [
+      "skills/poster-generator/references/style-index.md",
+      "styles/library.json"
+     ]
+    },
+    {
+     "item": "40 holiday styles: Christmas, New Year, Lunar New Year, Valentine",
+     "status": "verified",
+     "used_in": [
+      "skills/poster-generator/references/festivals/index.md"
+     ]
+    },
+    {
+     "item": "Art direction and prompt recipe",
+     "status": "verified",
+     "used_in": [
+      "skills/poster-generator/references/art-direction.md",
+      "skills/poster-generator/references/prompt-recipe.md"
+     ]
+    },
+    {
+     "item": "Reference pictures, QR codes and exact logos, with the overlay script",
+     "status": "verified",
+     "used_in": [
+      "skills/poster-generator/references/reference-assets.md",
+      "skills/poster-generator/scripts/composite_overlay.py"
+     ]
+    },
+    {
+     "item": "30 English sample posters",
+     "status": "verified",
+     "used_in": [
+      "GALLERY.md"
+     ]
+    },
+    {
+     "item": "30 Chinese samples, holiday sheets and reference cases",
+     "status": "verified",
+     "why_not_used": "Looked at the English ones. Left out to keep the repo small; they are in the original project."
+    },
+    {
+     "item": "Architecture page, drawio files and announcement post",
+     "status": "verified",
+     "why_not_used": "About the project itself, not needed to make a poster."
+    },
+    {
+     "item": "Four-model comparison page",
+     "status": "unverified",
+     "why_not_used": "Linked in their README. Not opened."
+    }
+   ]
   }
  ]
 }

@@ -6,7 +6,7 @@ It grows one source at a time. Everything listed here works today.
 
 ## What it can do
 
-Every picture below was rendered by this repo. **[Open the full gallery](GALLERY.md)** for all styles, each with its prompt and credit.
+**[Open the full gallery](GALLERY.md)** for all styles, each with its picture, prompt and credit.
 
 <table>
 <tr>
@@ -23,6 +23,11 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 <td align="center"><img src="showcase/cut-paper-2.jpg" width="60%" alt="Cut Paper explainer"><br><b>Cut Paper.</b> Torn-paper story.</td>
 <td align="center"><img src="showcase/riso-print-1.jpg" width="60%" alt="Riso Print explainer"><br><b>Riso Print.</b> Three-ink print look.</td>
 <td align="center"><img src="showcase/math-board-2.jpg" width="60%" alt="Math Board explainer"><br><b>Math Board.</b> Formulas that move.</td>
+</tr>
+<tr>
+<td align="center"><img src="showcase/editorial-hero-photo-1.jpg" width="60%" alt="Croissant poster"><br><b>Editorial Hero Photo.</b> One of 30 poster styles.</td>
+<td align="center"><img src="showcase/quiet-window-luxury-1.jpg" width="60%" alt="Perfume poster"><br><b>Quiet Window Light.</b> Calm poster for hotels, spas and beauty.</td>
+<td align="center"><img src="showcase/kinetic-action-type-1.jpg" width="60%" alt="Dance event poster"><br><b>Action Type.</b> Poster for sport, music and fashion.</td>
 </tr>
 <tr>
 <td colspan="3"><img src="showcase/logo-identity-2.jpg" alt="Logo shown on packaging, a sign, an app icon, a website, a shirt and cards"><br><b>Full Logo Identity.</b> From three ideas to a logo shown in use.</td>
@@ -48,6 +53,7 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 | A full logo identity, tested and shown in use | Full Logo Identity | [logo design](skills/logo-design/SKILL.md) |
 | Logo, fonts and colours as one brand | Full Brand System | [brand identity](skills/brand-identity/SKILL.md) |
 | Real footage cut clean with captions | Clean Footage Cut | [video use](skills/video-use/SKILL.md) |
+| Posters and flyers | 30 styles, from Editorial Hero Photo to Torn Horizons, plus 40 for holidays | [poster generator](skills/poster-generator/SKILL.md) |
 | Work that does not look AI-made | Anti-Slop Check | [anti-slop](skills/anti-slop/SKILL.md) |
 
 ## Install

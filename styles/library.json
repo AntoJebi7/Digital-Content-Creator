@@ -615,6 +615,812 @@
    ],
    "prompt": "This [video or graphic] looks AI-made. Find every sign of it, tell me what you would change and why, then rebuild it around something only [business name] has. Keep our colours [colours] and font [font].",
    "credit_note": "Own guide and checker. Studied: unslop by Damir Sokolovsky (CC BY 4.0), antialgorithm by mankidev, unslop-ui by Felipe Basurto, unslop-anything by Erkam Yaman and Hallmark (all MIT)."
+  },
+  {
+   "id": "dark-brush-impact",
+   "name": "Dark Brush Impact",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "One product lit hard from the side on near-black, with dry brush strokes in one bright colour and worn condensed capitals.",
+   "suits": [
+    "restaurants",
+    "gyms",
+    "sportswear",
+    "concerts",
+    "product launches"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Dark Brush Impact style (dark-brush-impact) for [business]: [running shoe launch]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "kinetic-action-type",
+   "name": "Action Type",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "A moving athlete, dancer or car caught sharp in front of giant wall-sized letters.",
+   "suits": [
+    "gyms",
+    "sports events",
+    "concerts",
+    "fashion",
+    "cars"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Action Type style (kinetic-action-type) for [business]: [dance night on 28 November]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "editorial-hero-photo",
+   "name": "Editorial Hero Photo",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "One very large close-up of the product with a headline that touches its edge.",
+   "suits": [
+    "restaurants",
+    "bakeries",
+    "beauty",
+    "shops",
+    "home goods"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Editorial Hero Photo style (editorial-hero-photo) for [business]: [butter croissant, 4.50 each]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "quiet-window-luxury",
+   "name": "Quiet Window Light",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Soft window light, matt surfaces and lots of calm space around one object.",
+   "suits": [
+    "hotels",
+    "spas",
+    "perfume",
+    "interiors",
+    "real estate"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Quiet Window Light style (quiet-window-luxury) for [business]: [winter perfume, 50 ml]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "magazine-type-layer",
+   "name": "Magazine Cover",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "A strong portrait with oversized type passing behind and in front of the person.",
+   "suits": [
+    "personal brands",
+    "fashion",
+    "interviews",
+    "talks"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Magazine Cover style (magazine-type-layer) for [business]: [talk by an architect]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "luxury-editorial",
+   "name": "Fine Editorial",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Fine high-contrast serif type, one deep colour shape and a black and white cut-out.",
+   "suits": [
+    "galleries",
+    "architects",
+    "reports",
+    "premium brands"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Fine Editorial style (luxury-editorial) for [business]: [architecture exhibition]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "graphic-brutalism",
+   "name": "Raw Black Type",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Full-width ink-black type with torn, dotted black and white photos and one fluorescent strip.",
+   "suits": [
+    "events",
+    "creative studios",
+    "streetwear",
+    "hackathons"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Raw Black Type style (graphic-brutalism) for [business]: [48 hour design sprint]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "risograph-zine",
+   "name": "Three-Ink Zine",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Three spot inks printed slightly off register on cream paper.",
+   "suits": [
+    "cafes",
+    "book fairs",
+    "music",
+    "community events"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Three-Ink Zine style (risograph-zine) for [business]: [coffee and zine fair]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "pop-burst-commercial",
+   "name": "Pop Comic Burst",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Comic speed lines, dots and bold outlined capitals on one loud colour.",
+   "suits": [
+    "hiring",
+    "sales",
+    "store openings",
+    "offers"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Pop Comic Burst style (pop-burst-commercial) for [business]: [we are hiring designers]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "inflatable-transparent-pop",
+   "name": "Clear Inflatable",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "A see-through inflated shape floating over huge black type on one bright colour.",
+   "suits": [
+    "exhibitions",
+    "toys",
+    "pop-up shops",
+    "youth events"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Clear Inflatable style (inflatable-transparent-pop) for [business]: [summer art show]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "liquid-mineral-tech",
+   "name": "Liquid Dark Tech",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Dark, quiet space with sculpted light on metal or liquid and minimal type.",
+   "suits": [
+    "electronics",
+    "cars",
+    "AI",
+    "conferences"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Liquid Dark Tech style (liquid-mineral-tech) for [business]: [wireless headphones]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "glassmorphism-ui",
+   "name": "Frosted Glass",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Frosted glass panels with soft light behind them and clean type.",
+   "suits": [
+    "apps",
+    "software",
+    "AI products"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Frosted Glass style (glassmorphism-ui) for [business]: [app update, public beta]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "retro-futurism",
+   "name": "Space Age Print",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "1950s space age print in teal, orange and cream.",
+   "suits": [
+    "electronic music",
+    "science events",
+    "film nights"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Space Age Print style (retro-futurism) for [business]: [synth weekend]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "cinematic-contrast",
+   "name": "Film Poster",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Two opposite moods of light with one person at the border, set like a film poster.",
+   "suits": [
+    "films",
+    "theatre",
+    "causes",
+    "big launches"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Film Poster style (cinematic-contrast) for [business]: [documentary premiere]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "masked-letter-window",
+   "name": "Letters as Windows",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Huge letters act as windows onto a photo, with a second subject below that answers it.",
+   "suits": [
+    "causes",
+    "city and nature exhibitions",
+    "statements"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Letters as Windows style (masked-letter-window) for [business]: [protect our glaciers]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "screenprint-silhouette",
+   "name": "Screenprint Silhouette",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Four flat inks and one big silhouette holding a second picture inside it.",
+   "suits": [
+    "causes",
+    "museums",
+    "theatre"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Screenprint Silhouette style (screenprint-silhouette) for [business]: [lights out for birds]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "surreal-macro-scale",
+   "name": "Tiny People, Huge Object",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Tiny people do one clear action on a giant everyday object.",
+   "suits": [
+    "causes",
+    "education",
+    "books",
+    "clever product ads"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Tiny People, Huge Object style (surreal-macro-scale) for [business]: [neighbourhood book swap]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "torn-horizon-travel",
+   "name": "Torn Horizons",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Strips of real landscape torn and stacked into one horizon.",
+   "suits": [
+    "travel",
+    "tours",
+    "resorts",
+    "wineries"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Torn Horizons style (torn-horizon-travel) for [business]: [6 day mountain loop]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "watercolor-field-notes",
+   "name": "Watercolour Field Notes",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Clear watercolour washes with fine labels, like a naturalist's notebook.",
+   "suits": [
+    "resorts",
+    "nature",
+    "museums",
+    "publishing"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Watercolour Field Notes style (watercolor-field-notes) for [business]: [coast exhibition]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "japanese-ma-minimal",
+   "name": "Quiet Space",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Mostly empty paper with one small ink subject and a single colour accent.",
+   "suits": [
+    "tea",
+    "spas",
+    "guesthouses",
+    "books"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Quiet Space style (japanese-ma-minimal) for [business]: [winter tea evening]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "ink-wash-editorial",
+   "name": "Ink Wash",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Layered grey ink mountains on rice paper with an elegant serif title.",
+   "suits": [
+    "tea",
+    "festivals",
+    "heritage hotels",
+    "culture"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Ink Wash style (ink-wash-editorial) for [business]: [winter solstice tea]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "narrative-scroll-paint",
+   "name": "Painted Scroll",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Landmarks along a winding mineral-coloured painted scroll.",
+   "suits": [
+    "city tourism",
+    "festivals",
+    "heritage"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Painted Scroll style (narrative-scroll-paint) for [business]: [old city walking route]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "cutout-layer-reveal",
+   "name": "Cut Paper Reveal",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Thick paper letters folded open to show a painted world inside.",
+   "suits": [
+    "festivals",
+    "concerts",
+    "big reveals"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Cut Paper Reveal style (cutout-layer-reveal) for [business]: [new year concert]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "envelope-card-suite",
+   "name": "Formal Invitation",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "A paper envelope and card with gold lines and a formal layout.",
+   "suits": [
+    "weddings",
+    "dinners",
+    "openings",
+    "ceremonies"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Formal Invitation style (envelope-card-suite) for [business]: [winter chamber recital]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "botanical-stamp-pun",
+   "name": "Printed Leaves",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Small prints build one outline, then one part turns into a real object.",
+   "suits": [
+    "sustainable brands",
+    "causes",
+    "craft"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Printed Leaves style (botanical-stamp-pun) for [business]: [clothes repair campaign]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "retro-kraft-collage",
+   "name": "Kraft Collage",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Old kraft paper, pressed slab type and real objects half hidden by torn edges.",
+   "suits": [
+    "markets",
+    "craft",
+    "cafes",
+    "vintage shops"
+   ],
+   "not_for": [
+    "long text"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Kraft Collage style (retro-kraft-collage) for [business]: [vinyl and rare book market]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "object-map-route",
+   "name": "Object as a Map",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "One giant bright object becomes the page and carries the steps on it. It uses hand-lettered type, so choose it only when you ask for that look.",
+   "suits": [
+    "recipes",
+    "workshops",
+    "menus",
+    "event guides"
+   ],
+   "not_for": [
+    "brands that avoid hand-lettered type"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Object as a Map style (object-map-route) for [business]: [make your own jam day]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "doodle-sticker-board",
+   "name": "Doodle Sticker Board",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Thick marker lettering, stickers and simple characters on a clean colour. It uses hand-lettered type, so choose it only when you ask for that look.",
+   "suits": [
+    "clubs",
+    "schools",
+    "community groups"
+   ],
+   "not_for": [
+    "brands that avoid hand-lettered type"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Doodle Sticker Board style (doodle-sticker-board) for [business]: [weekend run club]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "gouache-storybook",
+   "name": "Painted Storybook",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "Bright gouache scene full of small life with a painted title. It uses hand-lettered type, so choose it only when you ask for that look.",
+   "suits": [
+    "schools",
+    "family events",
+    "farms",
+    "bakeries"
+   ],
+   "not_for": [
+    "brands that avoid hand-lettered type"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Painted Storybook style (gouache-storybook) for [business]: [autumn bakery weekend]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
+  },
+  {
+   "id": "tactile-clay-diorama",
+   "name": "Clay World",
+   "kind": "poster",
+   "skill": "poster-generator",
+   "source": "S-0021",
+   "ready": true,
+   "look": "A small clay and card scene with soft shadows and rounded letters. It uses hand-lettered type, so choose it only when you ask for that look.",
+   "suits": [
+    "children",
+    "schools",
+    "craft",
+    "gift sets"
+   ],
+   "not_for": [
+    "brands that avoid hand-lettered type"
+   ],
+   "formats": [
+    "9:16",
+    "3:4",
+    "4:5",
+    "1:1",
+    "16:9"
+   ],
+   "prompt": "Make a poster in the Clay World style (tactile-clay-diorama) for [business]: [sweater mending club]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.",
+   "credit_note": "Sample picture from that project, made with GPT-Image"
   }
  ]
 }

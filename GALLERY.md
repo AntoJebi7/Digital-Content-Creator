@@ -1,7 +1,7 @@
 # Gallery
 
 Every style this skill can make: what it looks like, the prompt to use and who the idea came from.
-All pictures were rendered by this repo. Replace the words in [brackets] with your own.
+This repo rendered the pictures unless the credit line says otherwise. Replace the words in [brackets] with your own.
 
 ## Whole-video editing styles
 
@@ -362,3 +362,425 @@ Build a brand for [business name]. We sell [what] to [whom]. It should feel [thr
 ```
 
 **Credit:** [Fatih Aydost, brand-identity-skill (MIT)](https://github.com/fatihaydost/brand-identity-skill) (S-0015)
+
+## Posters
+
+### Dark Brush Impact
+
+<img src="showcase/dark-brush-impact-1.jpg" width="36%" alt="Dark Brush Impact preview 1">
+
+One product lit hard from the side on near-black, with dry brush strokes in one bright colour and worn condensed capitals.
+
+**Good for:** restaurants, gyms, sportswear, concerts, product launches. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Dark Brush Impact style (dark-brush-impact) for [business]: [running shoe launch]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Action Type
+
+<img src="showcase/kinetic-action-type-1.jpg" width="36%" alt="Action Type preview 1">
+
+A moving athlete, dancer or car caught sharp in front of giant wall-sized letters.
+
+**Good for:** gyms, sports events, concerts, fashion, cars. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Action Type style (kinetic-action-type) for [business]: [dance night on 28 November]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Editorial Hero Photo
+
+<img src="showcase/editorial-hero-photo-1.jpg" width="36%" alt="Editorial Hero Photo preview 1">
+
+One very large close-up of the product with a headline that touches its edge.
+
+**Good for:** restaurants, bakeries, beauty, shops, home goods. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Editorial Hero Photo style (editorial-hero-photo) for [business]: [butter croissant, 4.50 each]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Quiet Window Light
+
+<img src="showcase/quiet-window-luxury-1.jpg" width="36%" alt="Quiet Window Light preview 1">
+
+Soft window light, matt surfaces and lots of calm space around one object.
+
+**Good for:** hotels, spas, perfume, interiors, real estate. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Quiet Window Light style (quiet-window-luxury) for [business]: [winter perfume, 50 ml]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Magazine Cover
+
+<img src="showcase/magazine-type-layer-1.jpg" width="36%" alt="Magazine Cover preview 1">
+
+A strong portrait with oversized type passing behind and in front of the person.
+
+**Good for:** personal brands, fashion, interviews, talks. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Magazine Cover style (magazine-type-layer) for [business]: [talk by an architect]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Fine Editorial
+
+<img src="showcase/luxury-editorial-1.jpg" width="36%" alt="Fine Editorial preview 1">
+
+Fine high-contrast serif type, one deep colour shape and a black and white cut-out.
+
+**Good for:** galleries, architects, reports, premium brands. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Fine Editorial style (luxury-editorial) for [business]: [architecture exhibition]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Raw Black Type
+
+<img src="showcase/graphic-brutalism-1.jpg" width="36%" alt="Raw Black Type preview 1">
+
+Full-width ink-black type with torn, dotted black and white photos and one fluorescent strip.
+
+**Good for:** events, creative studios, streetwear, hackathons. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Raw Black Type style (graphic-brutalism) for [business]: [48 hour design sprint]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Three-Ink Zine
+
+<img src="showcase/risograph-zine-1.jpg" width="36%" alt="Three-Ink Zine preview 1">
+
+Three spot inks printed slightly off register on cream paper.
+
+**Good for:** cafes, book fairs, music, community events. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Three-Ink Zine style (risograph-zine) for [business]: [coffee and zine fair]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Pop Comic Burst
+
+<img src="showcase/pop-burst-commercial-1.jpg" width="36%" alt="Pop Comic Burst preview 1">
+
+Comic speed lines, dots and bold outlined capitals on one loud colour.
+
+**Good for:** hiring, sales, store openings, offers. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Pop Comic Burst style (pop-burst-commercial) for [business]: [we are hiring designers]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Clear Inflatable
+
+<img src="showcase/inflatable-transparent-pop-1.jpg" width="36%" alt="Clear Inflatable preview 1">
+
+A see-through inflated shape floating over huge black type on one bright colour.
+
+**Good for:** exhibitions, toys, pop-up shops, youth events. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Clear Inflatable style (inflatable-transparent-pop) for [business]: [summer art show]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Liquid Dark Tech
+
+<img src="showcase/liquid-mineral-tech-1.jpg" width="36%" alt="Liquid Dark Tech preview 1">
+
+Dark, quiet space with sculpted light on metal or liquid and minimal type.
+
+**Good for:** electronics, cars, AI, conferences. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Liquid Dark Tech style (liquid-mineral-tech) for [business]: [wireless headphones]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Frosted Glass
+
+<img src="showcase/glassmorphism-ui-1.jpg" width="36%" alt="Frosted Glass preview 1">
+
+Frosted glass panels with soft light behind them and clean type.
+
+**Good for:** apps, software, AI products. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Frosted Glass style (glassmorphism-ui) for [business]: [app update, public beta]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Space Age Print
+
+<img src="showcase/retro-futurism-1.jpg" width="36%" alt="Space Age Print preview 1">
+
+1950s space age print in teal, orange and cream.
+
+**Good for:** electronic music, science events, film nights. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Space Age Print style (retro-futurism) for [business]: [synth weekend]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Film Poster
+
+<img src="showcase/cinematic-contrast-1.jpg" width="36%" alt="Film Poster preview 1">
+
+Two opposite moods of light with one person at the border, set like a film poster.
+
+**Good for:** films, theatre, causes, big launches. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Film Poster style (cinematic-contrast) for [business]: [documentary premiere]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Letters as Windows
+
+<img src="showcase/masked-letter-window-1.jpg" width="36%" alt="Letters as Windows preview 1">
+
+Huge letters act as windows onto a photo, with a second subject below that answers it.
+
+**Good for:** causes, city and nature exhibitions, statements. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Letters as Windows style (masked-letter-window) for [business]: [protect our glaciers]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Screenprint Silhouette
+
+<img src="showcase/screenprint-silhouette-1.jpg" width="36%" alt="Screenprint Silhouette preview 1">
+
+Four flat inks and one big silhouette holding a second picture inside it.
+
+**Good for:** causes, museums, theatre. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Screenprint Silhouette style (screenprint-silhouette) for [business]: [lights out for birds]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Tiny People, Huge Object
+
+<img src="showcase/surreal-macro-scale-1.jpg" width="36%" alt="Tiny People, Huge Object preview 1">
+
+Tiny people do one clear action on a giant everyday object.
+
+**Good for:** causes, education, books, clever product ads. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Tiny People, Huge Object style (surreal-macro-scale) for [business]: [neighbourhood book swap]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Torn Horizons
+
+<img src="showcase/torn-horizon-travel-1.jpg" width="36%" alt="Torn Horizons preview 1">
+
+Strips of real landscape torn and stacked into one horizon.
+
+**Good for:** travel, tours, resorts, wineries. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Torn Horizons style (torn-horizon-travel) for [business]: [6 day mountain loop]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Watercolour Field Notes
+
+<img src="showcase/watercolor-field-notes-1.jpg" width="36%" alt="Watercolour Field Notes preview 1">
+
+Clear watercolour washes with fine labels, like a naturalist's notebook.
+
+**Good for:** resorts, nature, museums, publishing. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Watercolour Field Notes style (watercolor-field-notes) for [business]: [coast exhibition]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Quiet Space
+
+<img src="showcase/japanese-ma-minimal-1.jpg" width="36%" alt="Quiet Space preview 1">
+
+Mostly empty paper with one small ink subject and a single colour accent.
+
+**Good for:** tea, spas, guesthouses, books. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Quiet Space style (japanese-ma-minimal) for [business]: [winter tea evening]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Ink Wash
+
+<img src="showcase/ink-wash-editorial-1.jpg" width="36%" alt="Ink Wash preview 1">
+
+Layered grey ink mountains on rice paper with an elegant serif title.
+
+**Good for:** tea, festivals, heritage hotels, culture. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Ink Wash style (ink-wash-editorial) for [business]: [winter solstice tea]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Painted Scroll
+
+<img src="showcase/narrative-scroll-paint-1.jpg" width="36%" alt="Painted Scroll preview 1">
+
+Landmarks along a winding mineral-coloured painted scroll.
+
+**Good for:** city tourism, festivals, heritage. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Painted Scroll style (narrative-scroll-paint) for [business]: [old city walking route]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Cut Paper Reveal
+
+<img src="showcase/cutout-layer-reveal-1.jpg" width="36%" alt="Cut Paper Reveal preview 1">
+
+Thick paper letters folded open to show a painted world inside.
+
+**Good for:** festivals, concerts, big reveals. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Cut Paper Reveal style (cutout-layer-reveal) for [business]: [new year concert]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Formal Invitation
+
+<img src="showcase/envelope-card-suite-1.jpg" width="36%" alt="Formal Invitation preview 1">
+
+A paper envelope and card with gold lines and a formal layout.
+
+**Good for:** weddings, dinners, openings, ceremonies. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Formal Invitation style (envelope-card-suite) for [business]: [winter chamber recital]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Printed Leaves
+
+<img src="showcase/botanical-stamp-pun-1.jpg" width="36%" alt="Printed Leaves preview 1">
+
+Small prints build one outline, then one part turns into a real object.
+
+**Good for:** sustainable brands, causes, craft. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Printed Leaves style (botanical-stamp-pun) for [business]: [clothes repair campaign]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Kraft Collage
+
+<img src="showcase/retro-kraft-collage-1.jpg" width="36%" alt="Kraft Collage preview 1">
+
+Old kraft paper, pressed slab type and real objects half hidden by torn edges.
+
+**Good for:** markets, craft, cafes, vintage shops. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Kraft Collage style (retro-kraft-collage) for [business]: [vinyl and rare book market]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Object as a Map
+
+<img src="showcase/object-map-route-1.jpg" width="36%" alt="Object as a Map preview 1">
+
+One giant bright object becomes the page and carries the steps on it. It uses hand-lettered type, so choose it only when you ask for that look.
+
+**Good for:** recipes, workshops, menus, event guides. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Object as a Map style (object-map-route) for [business]: [make your own jam day]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Doodle Sticker Board
+
+<img src="showcase/doodle-sticker-board-1.jpg" width="36%" alt="Doodle Sticker Board preview 1">
+
+Thick marker lettering, stickers and simple characters on a clean colour. It uses hand-lettered type, so choose it only when you ask for that look.
+
+**Good for:** clubs, schools, community groups. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Doodle Sticker Board style (doodle-sticker-board) for [business]: [weekend run club]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Painted Storybook
+
+<img src="showcase/gouache-storybook-1.jpg" width="36%" alt="Painted Storybook preview 1">
+
+Bright gouache scene full of small life with a painted title. It uses hand-lettered type, so choose it only when you ask for that look.
+
+**Good for:** schools, family events, farms, bakeries. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Painted Storybook style (gouache-storybook) for [business]: [autumn bakery weekend]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+
+### Clay World
+
+<img src="showcase/tactile-clay-diorama-1.jpg" width="36%" alt="Clay World preview 1">
+
+A small clay and card scene with soft shadows and rounded letters. It uses hand-lettered type, so choose it only when you ask for that look.
+
+**Good for:** children, schools, craft, gift sets. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+
+```text
+Make a poster in the Clay World style (tactile-clay-diorama) for [business]: [sweater mending club]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+```
+
+**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
