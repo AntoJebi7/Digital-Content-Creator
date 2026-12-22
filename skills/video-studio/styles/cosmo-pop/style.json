@@ -1,0 +1,33 @@
+{
+  "id": "cosmo-pop",
+  "name": "Cosmo Pop",
+  "family": "Space cartoon",
+  "fonts": [
+    {
+      "family": "Nunito",
+      "weights": [
+        "400",
+        "700",
+        "800",
+        "900"
+      ],
+      "italic_weights": []
+    },
+    {
+      "family": "Fredoka",
+      "weights": [
+        "400",
+        "600",
+        "700"
+      ],
+      "italic_weights": []
+    }
+  ],
+  "font_specs": [
+    "900 64px \"Nunito\"",
+    "800 32px \"Nunito\"",
+    "700 28px \"Nunito\""
+  ],
+  "reference_duration": 15,
+  "reads_pixels": false
+}

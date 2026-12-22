@@ -1,0 +1,8 @@
+{
+  "name": "digital-content-creator",
+  "owner": { "name": "AntoJebi7" },
+  "description": "A video editing and content creation brain for Claude.",
+  "plugins": [
+    { "name": "digital-content-creator", "source": "./", "description": "Edit and create video of any length with Claude, in a library of styles." }
+  ]
+}

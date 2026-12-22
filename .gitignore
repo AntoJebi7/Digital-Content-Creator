@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
+
+# Originals of sources: kept on this PC, never published
+sources/private/
+
+# Working files and renders
+work/
+dist/

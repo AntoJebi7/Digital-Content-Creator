@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@@TITLE@@</title>
+<style>
+/* Google Fonts files for this style, embedded so every viewer and every render uses the same fonts */
+@@FONT_FACES@@
+</style>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; color: #e8e8ee;
+    font: 14px/1.2 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #stage { position: fixed; left: 0; right: 0; top: 0; bottom: 52px; display: flex; align-items: center; justify-content: center; }
+  #cv { display: block; height: auto; background: #000; } /* size and aspect ratio come from CANVAS, set below */
+  #bar { position: fixed; left: 0; right: 0; bottom: 0; height: 52px; display: flex; align-items: center; gap: 12px;
+    padding: 0 14px; box-sizing: border-box; background: #141418; border-top: 1px solid #26262e; }
+  #bar button { background: #26262e; color: #fff; border: 0; border-radius: 8px; height: 34px; min-width: 40px; padding: 0 12px;
+    font: inherit; cursor: pointer; }
+  #bar button:hover { background: #33333d; }
+  #scrub { flex: 1; accent-color: #9aa7ff; }
+  #time { font-variant-numeric: tabular-nums; min-width: 92px; text-align: right; opacity: 0.85; }
+  #bar label { display: flex; align-items: center; gap: 6px; opacity: 0.85; cursor: pointer; }
+  #loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; color: #888; }
+  body.render #bar, body.render #loading { display: none; }
+  body.render #stage { inset: 0; display: block; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="cv" width="1280" height="720"></canvas></div>
+<div id="loading">Loading…</div>
+<div id="bar">
+  <button id="play" title="Play / pause (space)">▶</button>
+  <input id="scrub" type="range" min="0" max="10000" step="1" value="0" aria-label="Scrub">
+  <span id="time">0.00 / 0.00</span>
+  <button id="snd" title="Sound on/off">🔊</button>
+  <label><input id="loop" type="checkbox" checked> Loop</label>
+</div>
+
+<script>
+/* ===== H helper library (unchanged) ===== */
+@@HARNESS@@
+</script>
+<script>
+/* ===== SOUND kit (unchanged) ===== */
+@@SOUND@@
+</script>
+<script>
+/* ===== The explainer: DURATION, FONT_SPECS, explainer(ctx, W, H_, t), scoreSound(k) ===== */
+@@CODE@@
+</script>
+<script>
+(function () {
+  // frame size: the code may define CANVAS = { w, h } (16:9 1280x720 by default; 9:16 720x1280; 1:1 1080x1080)
+  const SZ = (typeof CANVAS !== 'undefined' && CANVAS) || { w: 1280, h: 720 }, W = SZ.w, HH = SZ.h;
+  window.CANVAS_SIZE = { w: W, h: HH };
+  const cv = document.getElementById('cv'); cv.width = W; cv.height = HH;
+  const ctx = cv.getContext('2d', { willReadFrequently: true });
+  cv.style.aspectRatio = W + ' / ' + HH; cv.style.width = 'min(100vw, calc((100vh - 52px) * ' + (W / HH).toFixed(5) + '))';
+  const $ = (id) => document.getElementById(id);
+  const playBtn = $('play'), scrub = $('scrub'), timeEl = $('time'), sndBtn = $('snd'), loopEl = $('loop');
+  const D = DURATION;
+  window.DURATION = D;
+  window.scoreSound = scoreSound;
+  if (/[?&]render\b/.test(location.search)) { document.body.classList.add('render'); cv.style.width = W + 'px'; cv.style.height = HH + 'px'; }
+
+  let t = 0, playing = false, last = 0, soundOn = true, stopSound = null, dragging = false;
+
+  function frame(tt) {
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; ctx.filter = 'none';
+    ctx.clearRect(0, 0, W, HH);
+    ctx.save(); explainer(ctx, W, HH, tt); ctx.restore();
+  }
+  function ui() {
+    playBtn.textContent = playing ? '❚❚' : '▶';
+    if (!dragging) scrub.value = Math.round((t / D) * 10000);
+    timeEl.textContent = t.toFixed(2) + ' / ' + D.toFixed(2);
+    sndBtn.textContent = soundOn ? '🔊' : '🔇';
+  }
+  function stopSnd() { if (stopSound) { stopSound(); stopSound = null; } }
+  function startSnd() { stopSnd(); if (soundOn && playing) stopSound = SOUND.live(scoreSound, t, { voiceover: false }); }
+
+  // seek may wait for video slots to land on their exact frame (window.PREPARE), so renders are frame-accurate
+  window.seek = async (tt) => { t = Math.max(0, Math.min(D, +tt || 0)); if (window.PREPARE) await window.PREPARE(t); frame(t); ui(); };
+  const sync = () => { if (window.SYNC) window.SYNC(t, playing, soundOn); };
+
+  function play() { if (t >= D - 1e-3) t = 0; playing = true; last = performance.now(); startSnd(); sync(); ui(); requestAnimationFrame(tick); }
+  function pause() { playing = false; stopSnd(); sync(); ui(); }
+  function tick(now) {
+    if (!playing) return;
+    t += (now - last) / 1000; last = now;
+    if (t >= D) {
+      if (loopEl.checked) { t = 0; startSnd(); sync(); }
+      else { t = D; frame(t); pause(); return; }
+    }
+    sync(); frame(t); ui(); requestAnimationFrame(tick);
+  }
+
+  playBtn.onclick = () => (playing ? pause() : play());
+  scrub.oninput = () => { dragging = true; stopSnd(); window.seek((scrub.value / 10000) * D); };
+  scrub.onchange = () => { dragging = false; window.seek((scrub.value / 10000) * D); if (playing) { last = performance.now(); startSnd(); } };
+  sndBtn.onclick = () => { soundOn = !soundOn; if (soundOn) startSnd(); else stopSnd(); sync(); ui(); };
+  window.addEventListener('keydown', (e) => { if (e.code === 'Space') { e.preventDefault(); playing ? pause() : play(); } });
+
+  (async function boot() {
+    try {
+      const specs = (typeof FONT_SPECS !== 'undefined' ? FONT_SPECS : []);
+      await Promise.all(specs.map((f) => document.fonts.load(f, 'AaZz09' + (window.FONT_SAMPLE || ''))));
+      await document.fonts.ready;
+      if (window.MEDIA_READY) await window.MEDIA_READY;
+    } catch (e) { /* draw anyway */ }
+    $('loading').style.display = 'none';
+    await window.seek(0);
+    window.READY = true;
+  })();
+})();
+</script>
+</body>
+</html>

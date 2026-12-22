@@ -1,0 +1,35 @@
+{
+  "id": "lantern-shadows",
+  "name": "Lantern Shadows",
+  "family": "Stage craft",
+  "fonts": [
+    {
+      "family": "IM Fell English",
+      "weights": [
+        "400"
+      ],
+      "italic_weights": [
+        "400"
+      ]
+    },
+    {
+      "family": "Libre Baskerville",
+      "weights": [
+        "400",
+        "700"
+      ],
+      "italic_weights": [
+        "400"
+      ]
+    }
+  ],
+  "font_specs": [
+    "400 88px \"Libre Baskerville\"",
+    "400 74px \"IM Fell English\"",
+    "italic 400 52px \"IM Fell English\"",
+    "400 190px \"IM Fell English\"",
+    "italic 400 38px \"IM Fell English\""
+  ],
+  "reference_duration": 15,
+  "reads_pixels": false
+}

@@ -1,0 +1,117 @@
+{
+ "name": "Solid Geometry: bold filled shapes",
+ "style": "pop-burst",
+ "mark": {
+  "elements": [
+   {
+    "type": "fill",
+    "points": [
+     [
+      380,
+      180
+     ],
+     [
+      500,
+      180
+     ],
+     [
+      500,
+      300
+     ],
+     [
+      380,
+      300
+     ]
+    ],
+    "color": "#FF6B35",
+    "reveal": "pop",
+    "start": 0.3,
+    "dur": 0.55
+   },
+   {
+    "type": "fill",
+    "svg": "M 512 180 A 120 120 0 0 1 632 300 L 512 300 Z",
+    "color": "#1B2A49",
+    "reveal": "pop",
+    "start": 0.45,
+    "dur": 0.55
+   },
+   {
+    "type": "fill",
+    "svg": "M 380 372 A 60 60 0 1 1 500 372 A 60 60 0 1 1 380 372 Z",
+    "color": "#1B2A49",
+    "reveal": "pop",
+    "start": 0.6,
+    "dur": 0.55
+   },
+   {
+    "type": "fill",
+    "points": [
+     [
+      512,
+      432
+     ],
+     [
+      632,
+      432
+     ],
+     [
+      632,
+      312
+     ]
+    ],
+    "color": "#FF6B35",
+    "reveal": "pop",
+    "start": 0.75,
+    "dur": 0.55
+   }
+  ],
+  "settle": {
+   "start": 1.7,
+   "dur": 0.85,
+   "from_scale": 1.14
+  }
+ },
+ "text": [
+  {
+   "text": "BRAND NAME",
+   "family": "Poppins",
+   "weight": 700,
+   "cap_height": 54,
+   "baseline": 560,
+   "width": 560,
+   "color": "#1B2A49",
+   "anim": "rise",
+   "start": 2.12,
+   "stagger": 0.05,
+   "dur": 0.6
+  },
+  {
+   "text": "YOUR TAGLINE HERE",
+   "family": "Poppins",
+   "weight": 500,
+   "cap_height": 20,
+   "baseline": 606,
+   "width": 340,
+   "color": "#1B2A49",
+   "anim": "track",
+   "start": 2.62,
+   "dur": 0.85
+  }
+ ],
+ "canvas": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 6.0
+ },
+ "fit": {
+  "max_w": 0.62,
+  "max_h": 0.49
+ },
+ "sheen": {
+  "start": 3.35,
+  "dur": 0.85
+ },
+ "push_in": 0.035
+}

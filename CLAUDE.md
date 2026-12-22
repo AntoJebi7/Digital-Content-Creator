@@ -1,0 +1,26 @@
+# Digital Content Creator: rules for the agent
+
+Read this first. `styles/library.json` lists every style, `GALLERY.md` shows them, `sources/index.json` says where each came from.
+
+## Choosing a style
+1. A style the user names always wins.
+2. Otherwise keep only the styles whose `suits` fit the job and whose `not_for` does not, then vary between them. Do not use the same style for every video.
+
+## Making a video
+1. Settle length, size, voice and style before building. Ask once, not in pieces.
+2. Render still frames first and look at them. Render the full video only when the stills are right.
+3. After the render, check it: picture size, length, sound present, no blank or broken frames, nothing cut off at the edges.
+4. Long renders are saved in parts, so a stopped render continues where it left off.
+
+## Adding a source
+1. Finish one source completely before starting the next: read all of it, list every item in `sources/index.json` with a status, build what it teaches, render previews, then push.
+2. Each new style needs an entry in `styles/library.json` with its prompt and source, plus preview pictures in `showcase/` rendered by us.
+3. Write in our own words. Link and credit the maker. Never publish their files, footage or paid material.
+4. Say plainly what could not be read or checked. Never guess.
+
+## Before every push
+```bash
+python scripts/check-sources.py
+python scripts/build-gallery.py --check
+```
+Then search the changes for client names, private addresses and keys. This repo is public.

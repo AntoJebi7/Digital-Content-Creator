@@ -1,0 +1,29 @@
+{
+ "title": "Brand Name \u00b7 logo concepts",
+ "concepts": [
+  {
+   "label": "Fineline",
+   "config": "01-fineline.json"
+  },
+  {
+   "label": "Solid Geometry",
+   "config": "02-solid-geometry.json"
+  },
+  {
+   "label": "Letter Mark",
+   "config": "03-letter-mark.json"
+  },
+  {
+   "label": "Crest",
+   "config": "04-crest.json"
+  },
+  {
+   "label": "Pure Type",
+   "config": "05-pure-type.json"
+  },
+  {
+   "label": "Hidden Shape",
+   "config": "06-hidden-shape.json"
+  }
+ ]
+}

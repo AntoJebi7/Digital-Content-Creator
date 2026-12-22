@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@@TITLE@@ · storyboard</title>
+<style>
+@@FONT_FACES@@
+</style>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #111116; color: #e9e9ef; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { padding: 28px 32px 8px; }
+  h1 { margin: 0 0 4px; font-size: 26px; }
+  .sub { opacity: 0.7; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 22px; padding: 20px 32px; }
+  .panel { background: #1b1b22; border: 1px solid #2a2a33; border-radius: 12px; overflow: hidden; }
+  .panel canvas { display: block; width: 100%; height: auto; background: #000; }
+  .cap { padding: 12px 14px 14px; }
+  .beat { display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 6px; }
+  .beat span:last-child { font-weight: 500; opacity: 0.7; font-variant-numeric: tabular-nums; }
+  .row { margin: 4px 0; }
+  .row b { display: inline-block; min-width: 84px; opacity: 0.65; font-weight: 600; }
+  .onscreen { color: #fff; }
+  .flow.cut b { color: #ffb86b; } .flow.cont b { color: #8fd3ff; }
+  section.assume { padding: 4px 32px 40px; max-width: 980px; }
+  section.assume h2 { font-size: 18px; margin: 18px 0 8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>@@TITLE@@</h1>
+  <div class="sub">Storyboard · @@STYLE_NAME@@ style · <span id="dur"></span> · still key frames, no motion or sound yet</div>
+</header>
+<div class="grid" id="grid"></div>
+<section class="assume">
+  <h2>Facts and numbers assumed</h2>
+  <ul id="assume"></ul>
+</section>
+
+<script>
+/* ===== H helper library (unchanged) ===== */
+@@HARNESS@@
+</script>
+<script>
+/* ===== SOUND kit (unchanged; not used by stills) ===== */
+@@SOUND@@
+</script>
+<script>
+/* ===== Storyboard code: drawing functions + BEATS + ASSUMPTIONS (+ DURATION, FONT_SPECS) ===== */
+@@CODE@@
+</script>
+<script>
+(async function () {
+  const SZ = (typeof CANVAS !== 'undefined' && CANVAS) || { w: 1280, h: 720 }, W = SZ.w, HH = SZ.h;
+  try {
+    const specs = (typeof FONT_SPECS !== 'undefined' ? FONT_SPECS : []);
+    await Promise.all(specs.map((f) => document.fonts.load(f, 'AaZz09')));
+    await document.fonts.ready;
+      if (window.MEDIA_READY) await window.MEDIA_READY;
+  } catch (e) {}
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  document.getElementById('dur').textContent = (typeof DURATION !== 'undefined' ? DURATION.toFixed(1) + ' s' : '');
+  const grid = document.getElementById('grid');
+  BEATS.forEach((b, i) => {
+    const el = document.createElement('div'); el.className = 'panel';
+    const cv = document.createElement('canvas'); cv.width = W; cv.height = HH; cv.style.aspectRatio = W + ' / ' + HH; el.appendChild(cv);
+    const cut = /^\s*(scene change|cut|transition)/i.test(b.flow || '');
+    el.insertAdjacentHTML('beforeend', `<div class="cap">
+      <div class="beat"><span>Beat ${b.n || i + 1}</span><span>${(+b.t0).toFixed(1)} to ${(+b.t1).toFixed(1)} s</span></div>
+      <div class="row onscreen"><b>On screen</b>${esc(b.text)}</div>
+      <div class="row flow ${cut ? 'cut' : 'cont'}"><b>${i === 0 ? 'Opens' : 'From prev.'}</b>${esc(b.flow)}</div>
+      <div class="row"><b>Sounds</b>${esc(b.sounds)}</div></div>`);
+    grid.appendChild(el);
+    const ctx = cv.getContext('2d', { willReadFrequently: true });
+    ctx.save();
+    if (typeof storyboardFrame === 'function') storyboardFrame(ctx, W, HH, b);
+    else explainer(ctx, W, HH, b.key != null ? b.key : (b.t0 + b.t1) / 2);
+    ctx.restore();
+  });
+  const ul = document.getElementById('assume');
+  (typeof ASSUMPTIONS !== 'undefined' ? ASSUMPTIONS : []).forEach((a) => { const li = document.createElement('li'); li.textContent = a; ul.appendChild(li); });
+  if (!ul.children.length) ul.innerHTML = '<li>None.</li>';
+  window.READY = true;
+})();
+</script>
+</body>
+</html>

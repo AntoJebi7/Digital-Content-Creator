@@ -1,0 +1,382 @@
+[
+ {
+  "text": "[warmly]",
+  "start": 0.0,
+  "end": 0.133
+ },
+ {
+  "text": "The",
+  "start": 0.16,
+  "end": 0.24
+ },
+ {
+  "text": "right",
+  "start": 0.32,
+  "end": 0.56
+ },
+ {
+  "text": "home",
+  "start": 0.64,
+  "end": 0.96
+ },
+ {
+  "text": "changes",
+  "start": 1.12,
+  "end": 1.6
+ },
+ {
+  "text": "everything.",
+  "start": 1.84,
+  "end": 2.68
+ },
+ {
+  "text": "[pause]",
+  "start": 2.96,
+  "end": 3.02
+ },
+ {
+  "text": "Since",
+  "start": 3.04,
+  "end": 3.2
+ },
+ {
+  "text": "2008,",
+  "start": 3.28,
+  "end": 4.32
+ },
+ {
+  "text": "we've",
+  "start": 4.36,
+  "end": 4.56
+ },
+ {
+  "text": "helped",
+  "start": 4.64,
+  "end": 4.8
+ },
+ {
+  "text": "families",
+  "start": 4.84,
+  "end": 5.2
+ },
+ {
+  "text": "find",
+  "start": 5.28,
+  "end": 5.44
+ },
+ {
+  "text": "theirs.",
+  "start": 5.52,
+  "end": 6.16
+ },
+ {
+  "text": "[pause]",
+  "start": 6.4,
+  "end": 6.46
+ },
+ {
+  "text": "24",
+  "start": 6.48,
+  "end": 7.04
+ },
+ {
+  "text": "local",
+  "start": 7.12,
+  "end": 7.36
+ },
+ {
+  "text": "agents",
+  "start": 7.52,
+  "end": 7.84
+ },
+ {
+  "text": "who",
+  "start": 7.92,
+  "end": 8.0
+ },
+ {
+  "text": "know",
+  "start": 8.08,
+  "end": 8.16
+ },
+ {
+  "text": "every",
+  "start": 8.48,
+  "end": 8.72
+ },
+ {
+  "text": "street.",
+  "start": 8.8,
+  "end": 9.48
+ },
+ {
+  "text": "[pause]",
+  "start": 9.68,
+  "end": 9.74
+ },
+ {
+  "text": "More",
+  "start": 9.76,
+  "end": 9.84
+ },
+ {
+  "text": "than",
+  "start": 9.92,
+  "end": 10.16
+ },
+ {
+  "text": "1,000",
+  "start": 10.24,
+  "end": 10.8
+ },
+ {
+  "text": "homes",
+  "start": 10.96,
+  "end": 11.12
+ },
+ {
+  "text": "sold",
+  "start": 11.2,
+  "end": 11.44
+ },
+ {
+  "text": "in",
+  "start": 11.52,
+  "end": 11.76
+ },
+ {
+  "text": "five",
+  "start": 11.92,
+  "end": 12.08
+ },
+ {
+  "text": "years",
+  "start": 12.16,
+  "end": 12.72
+ },
+ {
+  "text": "and",
+  "start": 12.8,
+  "end": 12.88
+ },
+ {
+  "text": "growing",
+  "start": 12.96,
+  "end": 13.36
+ },
+ {
+  "text": "every",
+  "start": 13.44,
+  "end": 13.68
+ },
+ {
+  "text": "year.",
+  "start": 13.76,
+  "end": 14.4
+ },
+ {
+  "text": "[pause]",
+  "start": 14.44,
+  "end": 14.56
+ },
+ {
+  "text": "Our",
+  "start": 14.6,
+  "end": 14.64
+ },
+ {
+  "text": "listings",
+  "start": 14.76,
+  "end": 15.12
+ },
+ {
+  "text": "sell",
+  "start": 15.24,
+  "end": 15.36
+ },
+ {
+  "text": "in",
+  "start": 15.44,
+  "end": 15.6
+ },
+ {
+  "text": "18",
+  "start": 15.68,
+  "end": 16.0
+ },
+ {
+  "text": "days.",
+  "start": 16.16,
+  "end": 16.88
+ },
+ {
+  "text": "The",
+  "start": 16.92,
+  "end": 16.96
+ },
+ {
+  "text": "market",
+  "start": 17.04,
+  "end": 17.44
+ },
+ {
+  "text": "takes",
+  "start": 17.56,
+  "end": 17.68
+ },
+ {
+  "text": "41.",
+  "start": 17.76,
+  "end": 18.72
+ },
+ {
+  "text": "[pause]",
+  "start": 18.747,
+  "end": 18.827
+ },
+ {
+  "text": "That's",
+  "start": 18.853,
+  "end": 19.04
+ },
+ {
+  "text": "$612",
+  "start": 19.16,
+  "end": 19.52
+ },
+ {
+  "text": "million",
+  "start": 19.68,
+  "end": 20.56
+ },
+ {
+  "text": "in",
+  "start": 20.64,
+  "end": 21.12
+ },
+ {
+  "text": "sales,",
+  "start": 21.2,
+  "end": 21.68
+ },
+ {
+  "text": "at",
+  "start": 21.72,
+  "end": 21.76
+ },
+ {
+  "text": "over",
+  "start": 21.84,
+  "end": 22.08
+ },
+ {
+  "text": "99%",
+  "start": 22.16,
+  "end": 23.04
+ },
+ {
+  "text": "of",
+  "start": 23.12,
+  "end": 23.2
+ },
+ {
+  "text": "asking",
+  "start": 23.36,
+  "end": 23.52
+ },
+ {
+  "text": "price.",
+  "start": 23.6,
+  "end": 24.32
+ },
+ {
+  "text": "[pause]",
+  "start": 24.336,
+  "end": 24.384
+ },
+ {
+  "text": "Every",
+  "start": 24.4,
+  "end": 24.64
+ },
+ {
+  "text": "home,",
+  "start": 24.72,
+  "end": 25.2
+ },
+ {
+  "text": "handled",
+  "start": 25.28,
+  "end": 25.6
+ },
+ {
+  "text": "with",
+  "start": 25.68,
+  "end": 25.76
+ },
+ {
+  "text": "the",
+  "start": 25.88,
+  "end": 26.0
+ },
+ {
+  "text": "same",
+  "start": 26.16,
+  "end": 26.32
+ },
+ {
+  "text": "care.",
+  "start": 26.4,
+  "end": 27.12
+ },
+ {
+  "text": "[pause]",
+  "start": 27.16,
+  "end": 27.28
+ },
+ {
+  "text": "Thinking",
+  "start": 27.32,
+  "end": 27.36
+ },
+ {
+  "text": "of",
+  "start": 27.44,
+  "end": 27.52
+ },
+ {
+  "text": "selling?",
+  "start": 27.6,
+  "end": 28.24
+ },
+ {
+  "text": "Book",
+  "start": 28.32,
+  "end": 28.4
+ },
+ {
+  "text": "your",
+  "start": 28.48,
+  "end": 28.64
+ },
+ {
+  "text": "free",
+  "start": 28.72,
+  "end": 28.8
+ },
+ {
+  "text": "home",
+  "start": 28.88,
+  "end": 29.04
+ },
+ {
+  "text": "valuation",
+  "start": 29.12,
+  "end": 29.68
+ },
+ {
+  "text": "today.",
+  "start": 29.76,
+  "end": 30.4
+ }
+]

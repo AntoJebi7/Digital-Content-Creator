@@ -1,0 +1,125 @@
+{
+  "about": "Every source this repo learned from, one entry each. Checked by scripts/check-sources.py.",
+  "sources": [
+    {
+      "id": "S-0001",
+      "title": "video-studio 0.2.0",
+      "credit": "AntoJebi7, video-studio",
+      "url": null,
+      "type": "our own skill",
+      "added": "2026-12-22",
+      "state": "done",
+      "items": [
+        {
+          "item": "Skill guide",
+          "status": "verified",
+          "used_in": [
+            "skills/video-studio/SKILL.md"
+          ]
+        },
+        {
+          "item": "Logo concepts: 6 styles",
+          "status": "verified",
+          "used_in": [
+            "skills/video-studio/references/logo-concepts.md",
+            "skills/video-studio/logo/logo_board.py"
+          ]
+        },
+        {
+          "item": "Logo intros: 4 styles",
+          "status": "verified",
+          "used_in": [
+            "skills/video-studio/references/logo-intro.md",
+            "skills/video-studio/logo/logo_intro.py"
+          ]
+        },
+        {
+          "item": "Logo intro sound",
+          "status": "verified",
+          "used_in": [
+            "skills/video-studio/logo/logo_audio.py"
+          ]
+        },
+        {
+          "item": "Logo tracing from a picture",
+          "status": "verified",
+          "used_in": [
+            "skills/video-studio/logo/trace_mask.py"
+          ]
+        },
+        {
+          "item": "Explainers: 3 styles",
+          "status": "verified",
+          "used_in": [
+            "skills/video-studio/references/explainer.md",
+            "skills/video-studio/styles/cosmo-pop",
+            "skills/video-studio/styles/sketchbook-bloom",
+            "skills/video-studio/styles/lantern-shadows"
+          ]
+        },
+        {
+          "item": "Promo style Brightline",
+          "status": "verified",
+          "used_in": [
+            "skills/video-studio/references/promo-video.md",
+            "skills/video-studio/styles/brightline"
+          ]
+        },
+        {
+          "item": "Render kit, player and storyboard",
+          "status": "verified",
+          "used_in": [
+            "skills/video-studio/kit/render.mjs",
+            "skills/video-studio/kit/assemble.py",
+            "skills/video-studio/kit/harness.js",
+            "skills/video-studio/kit/player.html",
+            "skills/video-studio/kit/storyboard.html"
+          ]
+        },
+        {
+          "item": "Generated sound library",
+          "status": "verified",
+          "used_in": [
+            "skills/video-studio/kit/sound.js"
+          ]
+        },
+        {
+          "item": "Voice placing, clip prep and final mix",
+          "status": "verified",
+          "used_in": [
+            "skills/video-studio/promo/place_vo.py",
+            "skills/video-studio/promo/prep_clips.py",
+            "skills/video-studio/promo/final_mix.sh"
+          ]
+        },
+        {
+          "item": "Bundled fonts (SIL Open Font License)",
+          "status": "verified",
+          "used_in": [
+            "skills/video-studio/kit/fonts"
+          ]
+        },
+        {
+          "item": "Add a style, fetch fonts",
+          "status": "verified",
+          "used_in": [
+            "skills/video-studio/scripts/add_style.py",
+            "skills/video-studio/scripts/fetch_fonts.py"
+          ]
+        },
+        {
+          "item": "Sample property photos (9) and voiceover (1)",
+          "status": "unverified",
+          "used_in": [],
+          "why_not_used": "No licence came with them, so they stay on the owner's PC."
+        },
+        {
+          "item": "Zip README and icon",
+          "status": "verified",
+          "used_in": [],
+          "why_not_used": "This repo has its own README."
+        }
+      ]
+    }
+  ]
+}

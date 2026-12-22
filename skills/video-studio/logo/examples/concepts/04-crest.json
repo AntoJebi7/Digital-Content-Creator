@@ -1,0 +1,73 @@
+{
+ "name": "Crest: badge with an emblem inside",
+ "style": "gold-reveal",
+ "mark": {
+  "elements": [
+   {
+    "type": "stroke",
+    "svg": "M 350 300 A 150 150 0 0 1 650 300 A 150 150 0 0 1 350 300",
+    "width": 10,
+    "color": "#7A1F2B",
+    "start": 0.3,
+    "dur": 1.1
+   },
+   {
+    "type": "fill",
+    "fill_rule": "evenodd",
+    "svg": "M 375 300 A 125 125 0 1 1 625 300 A 125 125 0 1 1 375 300 Z M 400 352 L 468 258 L 508 306 L 545 246 L 600 352 Z",
+    "color": "#7A1F2B",
+    "reveal": "wipe",
+    "direction": "up",
+    "start": 0.9,
+    "dur": 0.8
+   }
+  ],
+  "settle": {
+   "start": 1.7,
+   "dur": 0.85,
+   "from_scale": 1.14
+  }
+ },
+ "text": [
+  {
+   "text": "BRAND NAME",
+   "family": "Cinzel",
+   "weight": 700,
+   "cap_height": 48,
+   "baseline": 545,
+   "width": 520,
+   "color": "#7A1F2B",
+   "anim": "rise",
+   "start": 2.12,
+   "stagger": 0.05,
+   "dur": 0.6
+  },
+  {
+   "text": "YOUR TAGLINE HERE",
+   "family": "Cinzel",
+   "weight": 400,
+   "cap_height": 20,
+   "baseline": 592,
+   "width": 320,
+   "color": "#7A1F2B",
+   "anim": "track",
+   "start": 2.62,
+   "dur": 0.85
+  }
+ ],
+ "canvas": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 6.0
+ },
+ "fit": {
+  "max_w": 0.62,
+  "max_h": 0.49
+ },
+ "sheen": {
+  "start": 3.35,
+  "dur": 0.85
+ },
+ "push_in": 0.035
+}

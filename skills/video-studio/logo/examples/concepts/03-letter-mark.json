@@ -1,0 +1,133 @@
+{
+ "name": "Letter Mark: monogram built from shapes",
+ "style": "draftline",
+ "mark": {
+  "elements": [
+   {
+    "type": "fill",
+    "points": [
+     [
+      380,
+      180
+     ],
+     [
+      440,
+      180
+     ],
+     [
+      440,
+      420
+     ],
+     [
+      380,
+      420
+     ]
+    ],
+    "color": "#0F3D3E",
+    "reveal": "grow",
+    "anchor": "bottom",
+    "start": 0.3,
+    "dur": 0.6
+   },
+   {
+    "type": "fill",
+    "points": [
+     [
+      560,
+      180
+     ],
+     [
+      620,
+      180
+     ],
+     [
+      620,
+      420
+     ],
+     [
+      560,
+      420
+     ]
+    ],
+    "color": "#0F3D3E",
+    "reveal": "grow",
+    "anchor": "top",
+    "start": 0.5,
+    "dur": 0.6
+   },
+   {
+    "type": "fill",
+    "points": [
+     [
+      380,
+      180
+     ],
+     [
+      440,
+      180
+     ],
+     [
+      620,
+      420
+     ],
+     [
+      560,
+      420
+     ]
+    ],
+    "color": "#E0A526",
+    "reveal": "wipe",
+    "direction": "right",
+    "start": 0.8,
+    "dur": 0.6
+   }
+  ],
+  "settle": {
+   "start": 1.7,
+   "dur": 0.85,
+   "from_scale": 1.14
+  }
+ },
+ "text": [
+  {
+   "text": "BRAND NAME",
+   "family": "Raleway",
+   "weight": 700,
+   "cap_height": 52,
+   "baseline": 540,
+   "width": 560,
+   "color": "#0F3D3E",
+   "anim": "rise",
+   "start": 2.12,
+   "stagger": 0.05,
+   "dur": 0.6
+  },
+  {
+   "text": "YOUR TAGLINE HERE",
+   "family": "Raleway",
+   "weight": 500,
+   "cap_height": 20,
+   "baseline": 586,
+   "width": 320,
+   "color": "#0F3D3E",
+   "anim": "track",
+   "start": 2.62,
+   "dur": 0.85
+  }
+ ],
+ "canvas": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 6.0
+ },
+ "fit": {
+  "max_w": 0.62,
+  "max_h": 0.49
+ },
+ "sheen": {
+  "start": 3.35,
+  "dur": 0.85
+ },
+ "push_in": 0.035
+}

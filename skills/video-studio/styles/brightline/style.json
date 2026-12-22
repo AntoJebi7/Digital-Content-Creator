@@ -1,0 +1,12 @@
+{
+  "id": "brightline",
+  "name": "Brightline",
+  "family": "Promo video",
+  "fonts": [
+    {"family": "Inter", "weights": ["400", "500", "600", "700", "800"], "italic_weights": []}
+  ],
+  "font_specs": ["800 64px \"Inter\"", "700 28px \"Inter\"", "600 28px \"Inter\"", "500 24px \"Inter\"", "400 20px \"Inter\""],
+  "reference_duration": 32.4,
+  "reads_pixels": false,
+  "media": true
+}
