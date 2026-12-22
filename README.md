@@ -30,6 +30,9 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 <tr>
 <td colspan="3"><img src="showcase/footage-edit-2.jpg" alt="A baker talking to camera with captions"><br><b>Clean Footage Cut.</b> Pauses and slips removed, captions on the exact word.</td>
 </tr>
+<tr>
+<td colspan="3"><img src="showcase/brand-system-2.jpg" alt="Brand guidelines pages for a made-up bakery"><br><b>Full Brand System.</b> Logo, fonts and colours built together, with a guidelines PDF.</td>
+</tr>
 </table>
 
 | You want | Styles | Guide |
@@ -40,6 +43,7 @@ Every picture below was rendered by this repo. **[Open the full gallery](GALLERY
 | Logo intro with sound | Draftline, Neon Pulse, Pop Burst, Gold Reveal | [logo intro](skills/video-studio/references/logo-intro.md) |
 | Logo ideas | Fineline, Solid Geometry, Letter Mark, Crest, Pure Type, Hidden Shape | [logo concepts](skills/video-studio/references/logo-concepts.md) |
 | A full logo identity, tested and shown in use | Full Logo Identity | [logo design](skills/logo-design/SKILL.md) |
+| Logo, fonts and colours as one brand | Full Brand System | [brand identity](skills/brand-identity/SKILL.md) |
 | Real footage cut clean with captions | Clean Footage Cut | [video use](skills/video-use/SKILL.md) |
 
 ## Install

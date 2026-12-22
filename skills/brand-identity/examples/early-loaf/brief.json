@@ -1,0 +1,42 @@
+{
+  "schema": "brand-identity/brief@1",
+  "brand": "Early Loaf",
+  "tagline": "Bread by seven",
+  "site": null,
+  "languages": [
+    "en"
+  ],
+  "doc_lang": "en",
+  "numbers": true,
+  "components": {
+    "logo": "new",
+    "type": "new",
+    "palette": "new"
+  },
+  "sources": {},
+  "sets": 3,
+  "sector": "bakery",
+  "audience": "neighbours on the way to work",
+  "attributes": [
+    "punctual",
+    "warm",
+    "honest"
+  ],
+  "competitors": [
+    "Corner Oven",
+    "Hill and Daughter",
+    "Old Mill"
+  ],
+  "axes": [],
+  "copy": {
+    "sentence": {
+      "en": "The first loaves leave the oven at seven and the cinnamon ones never last past nine."
+    },
+    "nav": [
+      "Bread",
+      "Pastry",
+      "Hours"
+    ],
+    "cta": "Order for tomorrow"
+  }
+}

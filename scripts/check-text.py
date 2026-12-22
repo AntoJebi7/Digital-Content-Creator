@@ -33,10 +33,12 @@ def main():
     ext = {".js", ".html", ".css", ".json", ".md", ".txt", ".srt", ".vtt", ".ass"}
     files = [p for p in base.rglob("*") if p.suffix in ext and not SKIP & set(p.relative_to(base).parts)] if base.is_dir() else [base]
     rule = ROOT / "docs" / "brand-and-type.md"
+    # lists of every known font; the brand skill refuses to pick the curvy ones (precheck.py: type.curvy)
+    catalogues = {ROOT / "skills" / "brand-identity" / "assets" / "fonts" / "catalog.json"}
     readable = {ROOT / "README.md", ROOT / "GALLERY.md", ROOT / "styles" / "library.json"}
     for p in files:
         name = p.relative_to(base) if base.is_dir() else p.name
-        if p == rule: continue
+        if p == rule or p in catalogues: continue
         code = p.suffix in (".js", ".html", ".css", ".json", ".ass")
         if code:
             for n, line in enumerate(p.read_text(encoding="utf-8", errors="replace").split("\n"), 1):

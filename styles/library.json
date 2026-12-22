@@ -569,6 +569,29 @@
     "1:1"
    ],
    "prompt": "Edit the clips in [folder] into a [length] video for [platform]. Remove pauses, mistakes and repeated takes. Keep [the part that matters most]. Add captions and match our brand: [colours and font]. Show me the plan before you cut."
+  },
+  {
+   "id": "brand-system",
+   "name": "Full Brand System",
+   "kind": "logo-concept",
+   "skill": "brand-identity",
+   "source": "S-0015",
+   "ready": true,
+   "look": "Three complete brands side by side, each with its own logo, fonts and colours from one idea. The chosen one becomes a guidelines PDF with logo files and colour codes.",
+   "suits": [
+    "new brand",
+    "rebrand",
+    "brand kit for a client",
+    "before a video series"
+   ],
+   "not_for": [],
+   "formats": [
+    "PDF",
+    "PNG",
+    "SVG",
+    "CSS"
+   ],
+   "prompt": "Build a brand for [business name]. We sell [what] to [whom]. It should feel [three words] and never [two words]. We are compared with [names]. Our website is [link]. Show me three directions with a recommendation. After I choose, make the guidelines and use them in every video."
   }
  ]
 }

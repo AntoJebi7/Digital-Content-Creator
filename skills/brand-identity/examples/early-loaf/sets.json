@@ -1,0 +1,271 @@
+{
+ "schema": "brand-identity/sets@1",
+ "sets": [
+  {
+   "identity": {
+    "set": {
+     "id": "A",
+     "name": "Seven Sharp",
+     "recommended": true,
+     "mechanism": "A round loaf with one slice gone at the seven o'clock position: bread and time in the same cut, set in plain sturdy letters and dawn green.",
+     "expression_move": "The missing slice at seven.",
+     "differs_by": "Corner Oven, Hill and Daughter and Old Mill sell a place or a family. This one owns a time of day."
+    },
+    "axes": {
+     "playful_serious": 0,
+     "quiet_loud": 1,
+     "classic_contemporary": 2
+    },
+    "type": {
+     "pairing_mode": "single-family",
+     "display": {
+      "family": "Familjen Grotesk",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+       700
+      ],
+      "location": {
+       "wght": 700
+      }
+     },
+     "text": {
+      "family": "Familjen Grotesk",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+       400,
+       600
+      ],
+      "location": {
+       "wght": 400
+      }
+     }
+    },
+    "logo": {
+     "type": "symbol+wordmark",
+     "concept": "A round loaf cut at seven o'clock.",
+     "symbol": "logo/symbol.svg",
+     "wordmark": {
+      "text": "Early Loaf",
+      "case": "as-is",
+      "tracking": -15
+     },
+     "colors": {
+      "loaf": "primary"
+     },
+     "tags": [
+      "circle",
+      "negative-space"
+     ],
+     "defect": null,
+     "lockup": {
+      "symbol_scale": 1.35
+     },
+     "misuse": [
+      {
+       "do": "stretch"
+      },
+      {
+       "do": "recolour"
+      },
+      {
+       "do": "low-contrast"
+      },
+      {
+       "svg": "logo/misuse-1.svg",
+       "label": "Don't turn the slice away from seven"
+      },
+      {
+       "svg": "logo/misuse-2.svg",
+       "label": "Don't fill in the slice"
+      }
+     ]
+    },
+    "palette_build": {
+     "light_bg": "white",
+     "neutral_chroma": 0.012
+    },
+    "defaults_used": [
+     {
+      "id": "logo-negative-space",
+      "why": "The cut is the promise itself: it points at seven, the hour the bread is ready."
+     }
+    ]
+   },
+   "palette": {
+    "schema": "brand-identity/palette@1",
+    "name": "Seven Sharp",
+    "brand": [
+     {
+      "id": "brand-1",
+      "hex": "#0f4c43"
+     },
+     {
+      "id": "brand-2",
+      "hex": "#ffc53d"
+     }
+    ]
+   },
+   "symbol_svg": "<svg viewBox=\"0 0 100 100\"><circle id=\"loaf\" cx=\"50\" cy=\"50\" r=\"46\" data-color=\"primary\"/><polygon id=\"slice\" points=\"50,50 32.0,127.95 -8.51,104.56\" data-op=\"subtract\"/></svg>",
+   "misuse_svgs": {
+    "misuse-1": "<svg viewBox=\"0 0 100 100\"><path id=\"l\" data-color=\"primary\" d=\"M50 50 L83.64 18.63 A46 46 0 1 1 60.35 5.18 Z\"/></svg>",
+    "misuse-2": "<svg viewBox=\"0 0 100 100\"><circle id=\"l\" cx=\"50\" cy=\"50\" r=\"46\" data-color=\"primary\"/></svg>"
+   }
+  },
+  {
+   "identity": {
+    "set": {
+     "id": "B",
+     "name": "First Score",
+     "recommended": false,
+     "mechanism": "Every loaf is slashed before the oven. The same slanted cut runs through the name, a slab face as firm as crust and a cinnamon red.",
+     "expression_move": "The slash through the letters.",
+     "differs_by": "Old Mill uses a windmill drawing. This one uses the mark a baker really makes."
+    },
+    "axes": {
+     "warm_cool": -2,
+     "classic_contemporary": -2,
+     "playful_serious": 2,
+     "quiet_loud": -1
+    },
+    "type": {
+     "pairing_mode": "contrast",
+     "display": {
+      "family": "Zilla Slab",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+       700
+      ],
+      "location": {}
+     },
+     "text": {
+      "family": "IBM Plex Sans",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+       400,
+       600
+      ]
+     }
+    },
+    "logo": {
+     "type": "wordmark",
+     "concept": "The baker's slash cut through the name.",
+     "symbol": null,
+     "wordmark": {
+      "text": "Early Loaf",
+      "case": "as-is",
+      "tracking": -10
+     },
+     "tags": [],
+     "defect": null
+    },
+    "defaults_used": [
+     {
+      "id": "terracotta-clay",
+      "why": "The red is cinnamon, the pastry that sells out first in the brief."
+     }
+    ]
+   },
+   "palette": {
+    "schema": "brand-identity/palette@1",
+    "name": "First Score",
+    "brand": [
+     {
+      "id": "brand-1",
+      "hex": "#a9291b"
+     },
+     {
+      "id": "brand-2",
+      "hex": "#2a1712"
+     }
+    ]
+   },
+   "symbol_small_svg": "<svg viewBox=\"0 0 100 100\"><path id=\"loaf\" d=\"M8 78 V54 C8 30 26 22 50 22 C74 22 92 30 92 54 V78 Z\" data-color=\"primary\"/><polygon id=\"c1\" points=\"22,62 34,36 43,36 31,62\" data-op=\"subtract\"/><polygon id=\"c2\" points=\"44,62 56,36 65,36 53,62\" data-op=\"subtract\"/><polygon id=\"c3\" points=\"66,62 78,36 87,36 75,62\" data-op=\"subtract\"/></svg>",
+   "wordmark_detail_svg": "<svg viewBox=\"0 0 700 100\"><polygon data-op=\"subtract\" data-glyph=\"1\" points=\"3,70 41,38 51,38 13,70\"/><polygon data-op=\"subtract\" data-glyph=\"7\" points=\"377.69,70 415.69,38 425.69,38 387.69,70\"/></svg>"
+  },
+  {
+   "identity": {
+    "set": {
+     "id": "C",
+     "name": "Top Shelf",
+     "recommended": false,
+     "mechanism": "Three loaves stacked on a shelf make the first letter. Wide letters and bakery-box pink keep the same stacked, full look.",
+     "expression_move": "The loaf-shaped E.",
+     "differs_by": "The other three stay brown and green. This one is the pink box on the street."
+    },
+    "axes": {
+     "playful_serious": -2,
+     "quiet_loud": 2,
+     "classic_contemporary": 0,
+     "premium_accessible": 1
+    },
+    "type": {
+     "pairing_mode": "single-family",
+     "display": {
+      "family": "Archivo",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+       800
+      ],
+      "location": {
+       "wght": 800,
+       "wdth": 112
+      }
+     },
+     "text": {
+      "family": "Archivo",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+       400,
+       600
+      ],
+      "location": {
+       "wght": 400,
+       "wdth": 100
+      }
+     }
+    },
+    "logo": {
+     "type": "symbol+wordmark",
+     "concept": "An E built from three loaves on a shelf.",
+     "symbol": "logo/symbol.svg",
+     "wordmark": {
+      "text": "Early Loaf",
+      "case": "lower",
+      "tracking": -25
+     },
+     "colors": {
+      "e": "primary"
+     },
+     "tags": [
+      "initial"
+     ],
+     "defect": null,
+     "lockup": {
+      "symbol_scale": 1.3
+     }
+    }
+   },
+   "palette": {
+    "schema": "brand-identity/palette@1",
+    "name": "Top Shelf",
+    "brand": [
+     {
+      "id": "brand-1",
+      "hex": "#7c1230"
+     },
+     {
+      "id": "brand-2",
+      "hex": "#ff9fb2"
+     }
+    ]
+   },
+   "symbol_svg": "<svg viewBox=\"0 0 100 100\"><path id=\"e\" d=\"M10 6 H72 C84 6 92 11 92 19 C92 27 84 32 72 32 H10 Z M10 37 H60 C72 37 80 42 80 50 C80 58 72 63 60 63 H10 Z M10 68 H72 C84 68 92 73 92 81 C92 89 84 94 72 94 H10 Z\" data-color=\"primary\"/><rect id=\"shelf\" x=\"10\" y=\"6\" width=\"22\" height=\"88\" data-op=\"union\"/></svg>"
+  }
+ ]
+}

@@ -334,3 +334,17 @@ Design a logo for [business name], which sells [what] to [whom]. It should feel 
 ```
 
 **Credit:** [kaankiziltug, logo-design-skill (MIT)](https://github.com/kaankiziltug/logo-design-skill) (S-0014)
+
+### Full Brand System
+
+<img src="showcase/brand-system-1.jpg" width="48%" alt="Full Brand System preview 1"> <img src="showcase/brand-system-2.jpg" width="48%" alt="Full Brand System preview 2">
+
+Three complete brands side by side, each with its own logo, fonts and colours from one idea. The chosen one becomes a guidelines PDF with logo files and colour codes.
+
+**Good for:** new brand, rebrand, brand kit for a client, before a video series. **Sizes:** PDF, PNG, SVG, CSS.
+
+```text
+Build a brand for [business name]. We sell [what] to [whom]. It should feel [three words] and never [two words]. We are compared with [names]. Our website is [link]. Show me three directions with a recommendation. After I choose, make the guidelines and use them in every video.
+```
+
+**Credit:** [Fatih Aydost, brand-identity-skill (MIT)](https://github.com/fatihaydost/brand-identity-skill) (S-0015)

@@ -838,6 +838,209 @@
      "why_not_used": "We made and rendered our own example instead."
     }
    ]
+  },
+  {
+   "id": "S-0015",
+   "title": "brand-identity-skill",
+   "credit": "Fatih Aydost, brand-identity-skill (MIT)",
+   "url": "https://github.com/fatihaydost/brand-identity-skill",
+   "type": "GitHub repo",
+   "version": "commit 4639362",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Main guide: brief, three sets, checkpoint, kit",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/SKILL.md"
+     ]
+    },
+    {
+     "item": "Card: accessibility",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/references/accessibility.md"
+     ]
+    },
+    {
+     "item": "Card: ai defaults",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/references/ai-defaults.md"
+     ]
+    },
+    {
+     "item": "Card: cohesion",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/references/cohesion.md"
+     ]
+    },
+    {
+     "item": "Card: color",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/references/color.md"
+     ]
+    },
+    {
+     "item": "Card: critique",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/references/critique.md"
+     ]
+    },
+    {
+     "item": "Card: discovery brief",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/references/discovery-brief.md"
+     ]
+    },
+    {
+     "item": "Card: kit",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/references/kit.md"
+     ]
+    },
+    {
+     "item": "Card: logo",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/references/logo.md"
+     ]
+    },
+    {
+     "item": "Card: reproduction",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/references/reproduction.md"
+     ]
+    },
+    {
+     "item": "Card: site preview",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/references/site-preview.md"
+     ]
+    },
+    {
+     "item": "Card: tokens export",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/references/tokens-export.md"
+     ]
+    },
+    {
+     "item": "Card: type",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/references/type.md"
+     ]
+    },
+    {
+     "item": "Command line tool and its parts",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/scripts/brand.py",
+      "skills/brand-identity/scripts/browserlib.py",
+      "skills/brand-identity/scripts/build_catalog.py",
+      "skills/brand-identity/scripts/colorlib.py",
+      "skills/brand-identity/scripts/components.py",
+      "skills/brand-identity/scripts/draft_sync.py",
+      "skills/brand-identity/scripts/export_tokens.py",
+      "skills/brand-identity/scripts/font_audit.py",
+      "skills/brand-identity/scripts/freshness.py",
+      "skills/brand-identity/scripts/i18nlib.py",
+      "skills/brand-identity/scripts/identity_board.py",
+      "skills/brand-identity/scripts/identity_card.py",
+      "skills/brand-identity/scripts/identitylib.py",
+      "skills/brand-identity/scripts/kit_build.py",
+      "skills/brand-identity/scripts/logo_audit.py",
+      "skills/brand-identity/scripts/logolib.py",
+      "skills/brand-identity/scripts/palette_audit.py",
+      "skills/brand-identity/scripts/palette_board.py",
+      "skills/brand-identity/scripts/palette_build.py",
+      "skills/brand-identity/scripts/pipeline.py",
+      "skills/brand-identity/scripts/precheck.py",
+      "skills/brand-identity/scripts/presentlib.py",
+      "skills/brand-identity/scripts/pydeps.py",
+      "skills/brand-identity/scripts/render_png.py",
+      "skills/brand-identity/scripts/search_library.py",
+      "skills/brand-identity/scripts/sigterm.py",
+      "skills/brand-identity/scripts/site_palette.py",
+      "skills/brand-identity/scripts/site_preview.py",
+      "skills/brand-identity/scripts/targets.py",
+      "skills/brand-identity/scripts/typelib.py",
+      "skills/brand-identity/scripts/workflow.py"
+     ]
+    },
+    {
+     "item": "Live site preview engine",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/scripts/site/site_engine.js"
+     ]
+    },
+    {
+     "item": "List of AI-default fonts, colours and logo ideas",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/assets/ai-defaults.json"
+     ]
+    },
+    {
+     "item": "Font catalogue with measurements and licences",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/assets/fonts/catalog.json"
+     ]
+    },
+    {
+     "item": "Colour library by industry",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/assets/library/catalog.json",
+      "skills/brand-identity/assets/library/classifications.json"
+     ]
+    },
+    {
+     "item": "Board, card, kit and mock site templates",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/templates/board/board.html",
+      "skills/brand-identity/templates/board/review.html",
+      "skills/brand-identity/templates/card/card.html",
+      "skills/brand-identity/templates/kit/kit.html",
+      "skills/brand-identity/templates/kit/page.html",
+      "skills/brand-identity/templates/mock-sites/app.html",
+      "skills/brand-identity/templates/mock-sites/card.html",
+      "skills/brand-identity/templates/mock-sites/landing.html",
+      "skills/brand-identity/templates/mock-sites/product.html",
+      "skills/brand-identity/templates/mock-sites/social.html"
+     ]
+    },
+    {
+     "item": "Trademark and third-party notices",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/TRADEMARKS.md",
+      "skills/brand-identity/THIRD_PARTY_NOTICES.md"
+     ]
+    },
+    {
+     "item": "Test suites and build files",
+     "status": "verified",
+     "why_not_used": "Only needed to maintain the original repo."
+    },
+    {
+     "item": "README pictures",
+     "status": "verified",
+     "why_not_used": "We made and rendered our own example instead."
+    }
+   ]
   }
  ]
 }

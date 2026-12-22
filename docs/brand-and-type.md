@@ -2,6 +2,8 @@
 
 Read this before every video, logo or graphic. The goal is work that looks made for one business by a professional designer.
 
+**The client has no brand yet, or it looks weak?** Build one first with the [brand identity](../skills/brand-identity/SKILL.md) skill. It gives you measured colours, licensed fonts and logo files for every video after that.
+
 ## 1. Match the business first
 Fill in this card before choosing a style. Take it from the client's website, logo and past posts. Ask only for what is missing.
 
