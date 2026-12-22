@@ -1,0 +1,10 @@
+{"brand": {"name": "Spoke Yard", "accent": "#E4572E", "deep": "#B93E1A", "second": "#CFE4FF", "ink": "#17191F", "soft": "#69707D"},
+ "steps": [
+  {"show": "today", "say": ["Every bike in your shop, on one screen."]},
+  {"title": "Today", "say": [{"text": "Start with Today.", "point": "Today", "look": "Today", "zoom": 1.3}, {"text": "It shows what is ready and what is waiting.", "lift": ["$.card:nth-child(2)", "$#late"]}]},
+  {"title": "New repair", "say": [{"text": "A customer walks in. Click New repair.", "click": "New repair", "to": "new", "enter": ["$.drawer", "right"], "then": "$.drawer", "thenZoom": 1.28}, {"text": "Write what is wrong in their own words.", "type": ["$#work", "Clicks when pedalling uphill. Please check the chain."], "zoom": 1.6}, {"text": "Save it and it joins the list.", "click": "Save repair", "to": "saved", "then": "$tr:nth-child(2)", "thenZoom": 1.25}]},
+  {"title": "Repairs", "say": [{"text": "Open a job to see the work and the price.", "click": "Blue city bike", "to": "job", "then": "all"}, {"text": "Finished? Change the stage.", "click": "Change stage", "to": "stage", "enter": ["$.menu", "drop"]}, {"text": "The customer gets the message on their own.", "click": "Ready to collect", "to": "ready", "zoom": 1.6}, {"text": "No phone call needed.", "lift": "$.ready", "grow": 1.3, "sound": "ding"}]},
+  {"title": "Parts", "say": [{"text": "Parts warns you before the shelf is empty.", "click": "Parts", "to": "parts", "then": "all"}, {"text": "Two left. Time to order.", "lift": "$#low"}]},
+  {"title": "Takings", "say": [{"text": "And Takings shows how the week went.", "click": "Takings", "to": "takings", "then": "$#chart", "thenZoom": 1.35}]}
+ ],
+ "end": "Less paper. More riding.", "note": "Made-up shop and sample data"}

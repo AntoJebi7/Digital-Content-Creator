@@ -38,6 +38,9 @@ Every correction a client or user makes is written here the same day: what was w
 | Words lay over a phone or over each other | Measure the text in the largest state it reaches, not only at rest | Look at stills at the start, middle and end of each entrance |
 | A dark panel behind a phone in a white film | Keep the ground light unless the dark has a meaning, such as night | Look at all stills side by side |
 | A layer stayed visible or never appeared | Easing curves may never return exactly 0 or 1. Clamp the ends before using them to show or hide something | Still frames just before and after each cut |
+| A tilted or zoomed screen looked soft while the captions were sharp | Chrome draws a 3D layer at its layout size and then enlarges it. Lay the screen out at twice its size with `zoom: 2` and halve it in the 3D scale | Look at one close-up at full size and compare small text with a caption |
+| Parts of a scene with many large screens came out blank | Every layer needs graphics memory. Load only the screens a part needs and keep small ones at normal size | Check stills from the scenes with the most screens, not only the close-ups |
+| The finished file was smaller than planned | Read the real picture size of the file, never the setting | `ffprobe` shows width, height and frame rate |
 | A film stopped at the very end because one sound name did not exist | Check every sound name against the list in the sound kit before a long render | Make the sound first, it takes seconds |
 | A slide showed Arial in the check picture although the font was packed in the file | PowerPoint's picture export skips packed fonts. Its PDF export draws them | Check slides from the PDF |
 | One word stood alone on the last line of a title | Break earlier so the last line holds two words or more. Keep a highlighted pair together | Look at the overview of all slides |

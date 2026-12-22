@@ -2726,6 +2726,57 @@
      "why_not_used": "Its licence does not let us reuse it here, so it is linked only"
     }
    ]
+  },
+  {
+   "id": "S-0050",
+   "title": "Our own guided demo method",
+   "credit": "Digital Content Creator",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "own method",
+   "version": "2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Screens saved as living copies with real text, not as pictures",
+     "status": "verified",
+     "used_in": [
+      "skills/guided-demo/scripts/snap.mjs",
+      "skills/guided-demo/SKILL.md"
+     ]
+    },
+    {
+     "item": "Sharp close-ups: lay a 3D screen out at twice its size",
+     "status": "verified",
+     "used_in": [
+      "skills/guided-demo/kit/guide.js",
+      "docs/review-lessons.md"
+     ]
+    },
+    {
+     "item": "One line, one action: look, click, type, lift",
+     "status": "verified",
+     "used_in": [
+      "skills/guided-demo/kit/guide.js",
+      "skills/guided-demo/SKILL.md"
+     ]
+    },
+    {
+     "item": "Film first, voice second, then clicks and camera follow the voice",
+     "status": "verified",
+     "used_in": [
+      "skills/guided-demo/SKILL.md",
+      "skills/guided-demo/scripts/guide.mjs"
+     ]
+    },
+    {
+     "item": "Rendering on the graphics card with several parts at once",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/render.mjs"
+     ]
+    }
+   ]
   }
  ]
 }

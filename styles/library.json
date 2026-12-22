@@ -4938,6 +4938,49 @@
    ],
    "prompt": "Make a [3 second] shot with the Group Photo move, bringing back [parts] around [logo] with \"[line]\". Screenshots: [files]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
    "credit_note": "Our own code. The idea list we learned from is in the source"
+  },
+  {
+   "id": "guided-demo",
+   "name": "Guided Demo",
+   "kind": "promo",
+   "skill": "guided-demo",
+   "source": "S-0050",
+   "ready": true,
+   "look": "The pointer clicks, the next screen opens and a numbered caption says why.",
+   "suits": [
+    "dashboards",
+    "software",
+    "onboarding"
+   ],
+   "not_for": [
+    "products without a screen"
+   ],
+   "formats": [
+    "any size"
+   ],
+   "prompt": "Make a guided demo of [app or link] for [who]. Show how to [task 1], [task 2] and [task 3]. Use made-up data. Size [ratio].",
+   "credit_note": "Our own film of a made-up bicycle workshop"
+  },
+  {
+   "id": "guided-demo-lift",
+   "name": "Guided Demo, Raised Numbers",
+   "kind": "promo",
+   "skill": "guided-demo",
+   "source": "S-0050",
+   "ready": true,
+   "look": "The numbers that matter rise off the real screen while the rest fades.",
+   "suits": [
+    "reports",
+    "dashboards"
+   ],
+   "not_for": [
+    "screens with real customer data"
+   ],
+   "formats": [
+    "any size"
+   ],
+   "prompt": "In a guided demo of [app], explain [screen]. Raise [number 1] and [number 2] off the screen one after the other.",
+   "credit_note": "Our own film of a made-up bicycle workshop"
   }
  ]
 }

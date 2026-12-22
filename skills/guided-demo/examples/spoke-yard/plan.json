@@ -1,0 +1,10 @@
+{"file": "app/index.html", "viewport": [1280, 720], "states": [
+ {"name": "today"},
+ {"name": "new", "do": [["click", "New repair"]]},
+ {"name": "saved", "do": [["click", "Save repair"]]},
+ {"name": "job", "do": [["click", "Blue city bike"]]},
+ {"name": "stage", "do": [["click", "Change stage"]]},
+ {"name": "ready", "do": [["click", "Ready to collect"]]},
+ {"name": "parts", "do": [["click", "Parts"]]},
+ {"name": "takings", "do": [["click", "Takings"]]}
+]}

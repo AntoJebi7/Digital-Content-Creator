@@ -4,6 +4,7 @@
 //   node render.mjs explainer.html out.mp4 [--fps 30] [--start 0] [--end DURATION] [--no-audio]
 //       Frames are rendered in 5 second parts kept in OUT.parts/. Run the same command again after a stop
 //       and finished parts are reused. A changed page or frame rate starts clean. --part 5 sets the part length.
+//       Uses the graphics card and draws up to 3 parts at the same time. --workers 1 is gentler on a small PC, --no-gpu uses the processor only.
 //   node render.mjs explainer.html --stills 1.2,4.5,9.8 [--outdir stills]      # full-size key frames to check first
 //   node render.mjs explainer.html --fit                                      # only look for cut-off or overlapping text
 //       Stills and videos run the same check at the end. --no-fit skips it.
@@ -16,6 +17,7 @@
 import { spawn, execSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { pathToFileURL, fileURLToPath } from 'node:url';
@@ -23,7 +25,7 @@ import { pathToFileURL, fileURLToPath } from 'node:url';
 const argv = process.argv.slice(2);
 const flag = (n, d) => { const i = argv.indexOf('--' + n); return i < 0 ? d : argv[i + 1]; };
 const has = (n) => argv.includes('--' + n);
-const VALUED = ['--fps', '--start', '--end', '--stills', '--outdir', '--page', '--part', '--for'];
+const VALUED = ['--fps', '--start', '--end', '--stills', '--outdir', '--page', '--part', '--for', '--workers'];
 const pos = argv.filter((a, i) => !a.startsWith('--') && !(i > 0 && VALUED.includes(argv[i - 1])));
 const [htmlPath, outPath] = pos;
 if (!htmlPath) { console.error('usage: node render.mjs file.html out.mp4 | --stills t1,t2'); process.exit(2); }
@@ -56,7 +58,7 @@ async function openPage(asPage = false) {
   const args = ['--no-sandbox', '--autoplay-policy=no-user-gesture-required', '--force-color-profile=srgb', '--hide-scrollbars'];
   let browser, page;
   if (name.startsWith('playwright')) {
-    browser = await mod.chromium.launch({ executablePath: exe, args });
+    browser = await mod.chromium.launch({ executablePath: exe, args: [...args, ...GPU], ignoreDefaultArgs: GPU.length ? ['--disable-gpu', '--enable-unsafe-swiftshader'] : [] });
     page = await browser.newPage({ viewport: asPage ? { width: 1440, height: 900 } : { width: 1280, height: 720 }, deviceScaleFactor: 1 });
   } else {
     browser = await mod.launch({ executablePath: exe, args, headless: 'new' });
@@ -78,6 +80,8 @@ async function openPage(asPage = false) {
 }
 
 let SIZE = { w: 1280, h: 720 };   // the page's frame size (window.CANVAS_SIZE), read after load
+// The graphics card draws large, soft or 3D pages many times faster than the processor. Chrome goes back to the processor when there is none.
+const GPU = has('no-gpu') ? [] : { win32: ['--use-angle=d3d11'], darwin: ['--use-angle=metal'] }[process.platform]?.concat('--enable-gpu', '--ignore-gpu-blocklist', '--enable-gpu-rasterization', '--force-gpu-mem-available-mb=1600') || [];
 const shot = (page) => page.screenshot({ type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: SIZE.w, height: SIZE.h } });
 
 async function stills() {
@@ -112,6 +116,15 @@ function wav16(int16, sr) {
   return Buffer.concat([h, data]);
 }
 
+const sound = (page, D) => page.evaluate(async (DD) => {
+    const r = await SOUND.renderOffline(window.scoreSound, DD, 48000, { voiceover: false });
+    const g = r.peak > 0.98 ? 0.98 / r.peak : 1, out = new Int16Array(r.inter.length);
+    for (let i = 0; i < out.length; i++) out[i] = Math.max(-1, Math.min(1, r.inter[i] * g)) * 32767;
+    const u8 = new Uint8Array(out.buffer); let s = '';
+    for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000));
+    return { b64: btoa(s), sr: r.sr, peak: r.peak };
+  }, D);
+
 async function video() {
   if (!outPath) { console.error('need an output .mp4 path'); process.exit(2); }
   const { browser, page } = await openPage();
@@ -127,10 +140,15 @@ async function video() {
   const key = hash.digest('hex'), keyFile = path.join(partDir, 'key.txt');
   if (fs.existsSync(partDir) && (!fs.existsSync(keyFile) || fs.readFileSync(keyFile, 'utf8') !== key)) fs.rmSync(partDir, { recursive: true });
   fs.mkdirSync(partDir, { recursive: true }); fs.writeFileSync(keyFile, key);
-  const t0 = Date.now(); let made = 0; const parts = [];
-  for (let from = 0, k = 0; from < n; from += PART, k++) {
+  const jobs = []; for (let from = 0, k = 0; from < n; from += PART, k++) jobs.push([from, k]);
+  const audio = has('no-audio') ? null : await sound(page, D);   // first, because it takes seconds and a wrong sound name stops here
+  const t0 = Date.now(), parts = []; let made = 0, next = 0;
+  // Several pages draw different parts at the same time. Each one needs memory, so 2 to 4 is plenty.
+  const free = Math.floor(os.freemem() / 1.5e9), W = Math.max(1, Math.min(jobs.length, +flag('workers', Math.min(3, free, Math.floor(os.cpus().length / 4)))));
+  const work = async (page) => { while (next < jobs.length) {
+    const [from, k] = jobs[next++];
     const to = Math.min(n, from + PART), file = path.join(partDir, `part_${String(k).padStart(4, '0')}.mp4`);
-    parts.push(file);
+    parts[k] = file;
     if (fs.existsSync(file)) continue;
     const tmp = file.replace('.mp4', '.tmp.mp4');
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
@@ -142,26 +160,20 @@ async function video() {
       await page.evaluate((tt) => window.seek(tt), start + i / FPS);
       const buf = await shot(page); made++;
       if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r));
-      if (i % 60 === 0) process.stdout.write(`\rframe ${i}/${n}`);
+      if (made % 60 === 0) process.stdout.write(`\rframe ${made}/${n}`);
     }
     ff.stdin.end();
     if ((await done) !== 0) { console.error('ffmpeg failed'); process.exit(1); }
     fs.renameSync(tmp, file);
-  }
+  } };
+  await Promise.all([work(page), ...Array.from({ length: W - 1 }, async () => { const o = await openPage(); await work(o.page); await o.browser.close(); })]);
   const list = path.join(partDir, 'list.txt');
   fs.writeFileSync(list, parts.map((f) => `file '${path.basename(f)}'`).join('\n'));
   execSync(`ffmpeg -y -loglevel error -f concat -safe 0 -i "${list}" -c copy -movflags +faststart "${tmpV}"`);
   console.log(`\r${n} frames, ${made} rendered now, ${n - made} reused, ${((Date.now() - t0) / 1000).toFixed(1)} s`);
 
   if (has('no-audio')) { if (!has('no-fit')) await fit(page, moments(D)); fs.renameSync(tmpV, outPath); fs.rmSync(partDir, { recursive: true }); await browser.close(); console.log('wrote', outPath); return; }
-  const a = await page.evaluate(async (DD) => {
-    const r = await SOUND.renderOffline(window.scoreSound, DD, 48000, { voiceover: false });
-    const g = r.peak > 0.98 ? 0.98 / r.peak : 1, out = new Int16Array(r.inter.length);
-    for (let i = 0; i < out.length; i++) out[i] = Math.max(-1, Math.min(1, r.inter[i] * g)) * 32767;
-    const u8 = new Uint8Array(out.buffer); let s = '';
-    for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000));
-    return { b64: btoa(s), sr: r.sr, peak: r.peak };
-  }, D);
+  const a = audio;
   if (!has('no-fit')) await fit(page, moments(D));
   await browser.close();
   const raw = Buffer.from(a.b64, 'base64');
@@ -182,4 +194,6 @@ async function fullPage() {
 
 async function onlyFit() { const { browser, page } = await openPage(), n = await fit(page, moments(await page.evaluate(() => window.DURATION || 1))); await browser.close(); if (n) process.exitCode = 1; }
 
-(has('fit') ? onlyFit() : has('page') ? fullPage() : has('stills') ? stills() : video()).catch((e) => { console.error(e); process.exit(1); });
+async function lines() { const { browser, page } = await openPage(); console.log(JSON.stringify(await page.evaluate(() => window.LINES || []), null, 1)); await browser.close(); }
+
+(has('lines') ? lines() : has('fit') ? onlyFit() : has('page') ? fullPage() : has('stills') ? stills() : video()).catch((e) => { console.error(e); process.exit(1); });

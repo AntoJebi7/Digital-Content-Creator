@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="245 styles: 16 promo videos and edits, 33 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 17 skills, 12 business types, 166 moving previews, 34 credited sources, 402 linked resources, 40 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="247 styles: 18 promo videos and edits, 33 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 18 skills, 12 business types, 168 moving previews, 35 credited sources, 402 linked resources, 40 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -46,6 +46,19 @@ Every preview below was made by this repo from its own sample apps. No After Eff
 **Any size:** `16:9`, `9:16`, `1:1`, `4:5`, `21:9` or exact pixels such as `1200x628`. Each size gets its own layout.
 
 **Where the ideas come from:** measured Apple films, Atlassian's published motion timings and more than 20 open skills, all [linked and credited](docs/promo-research.md).
+
+## Guided demos
+
+Show people how to use your app: where to click, what opens and what each part is for. The screens are living copies of the real ones, so the text stays sharp when the camera moves in.
+
+<table>
+<tr>
+<td width="50%"><img src="showcase/guided-demo-live.webp" alt="Guided demo of a bicycle workshop app"><br><b>Guided Demo.</b> The pointer clicks, the next screen opens and a numbered caption says why.</td>
+<td width="50%"><img src="showcase/guided-demo-lift-live.webp" alt="Numbers rising off a dashboard"><br><b>Raised Numbers.</b> The numbers that matter rise off the screen while the rest fades.</td>
+</tr>
+</table>
+
+Works from a website, your own app or only screenshots. How it works: [guided demo](skills/guided-demo/SKILL.md).
 
 ## Camera and motion moves
 
@@ -274,6 +287,7 @@ Hotel systems, sales, billing, support, stock and reports. Most screens have two
 | You want | Styles | Guide |
 |---|---|---|
 | Product promo from recordings, screenshots or a link | White Keynote, White Tiles, White Board, White Chat, One Shape, White Laptop, Clean Window, Tilted Screen, Big Words, Through the Title | [promo video](skills/promo-video/SKILL.md) |
+| A guided demo of an app or dashboard | Guided Demo, Raised Numbers | [guided demo](skills/guided-demo/SKILL.md) |
 | Animated explainer | Cosmo Pop, Sketchbook Bloom, Lantern Shadows | [explainer](skills/video-studio/references/explainer.md) |
 | Short explainer or story, tall or wide | Cut Paper, Ink Crosshatch, Riso Print, Pencil Sketchbook, Math Board, Pixel Game, Isometric Line | [animate](skills/animate/SKILL.md) |
 | Promo with footage, voice and captions | Brightline | [promo video](skills/video-studio/references/promo-video.md) |

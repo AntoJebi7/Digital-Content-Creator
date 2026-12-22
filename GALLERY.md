@@ -321,6 +321,48 @@ details]. Headline: [headline]. Size
 </details>
 
 </td>
+<td width="33%" valign="top">
+
+<a href="showcase/guided-demo-live.webp"><img src="showcase/guided-demo-live.webp" width="100%" alt="Guided Demo"></a>
+
+**Guided Demo**<br>The pointer clicks, the next screen opens and a numbered caption says why.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a guided demo of [app or link]
+for [who]. Show how to [task 1],
+[task 2] and [task 3]. Use made-up
+data. Size [ratio].
+```
+
+<b>Good for:</b> dashboards, software, onboarding.<br><b>Sizes:</b> any size.<br><b>Credit:</b> <a href="https://github.com/AntoJebi7/Digital-Content-Creator">Digital Content Creator</a> (S-0050). Our own film of a made-up bicycle workshop.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/guided-demo-lift-live.webp"><img src="showcase/guided-demo-lift-live.webp" width="100%" alt="Guided Demo, Raised Numbers"></a>
+
+**Guided Demo, Raised Numbers**<br>The numbers that matter rise off the real screen while the rest fades.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+In a guided demo of [app], explain
+[screen]. Raise [number 1] and
+[number 2] off the screen one after
+the other.
+```
+
+<b>Good for:</b> reports, dashboards.<br><b>Sizes:</b> any size.<br><b>Credit:</b> <a href="https://github.com/AntoJebi7/Digital-Content-Creator">Digital Content Creator</a> (S-0050). Our own film of a made-up bicycle workshop.
+
+</details>
+
+</td>
 </tr>
 </table>
 
