@@ -1,0 +1,132 @@
+---
+name: promo-video
+description: Turns screen recordings, screenshots, clips or plain facts into a finished promo or product demo video with planned camera moves, angles, captions, sound and brand colours in any size. White, clean product films by default, other looks on request. Use when the user wants a promo, launch video, product demo, app ad or feature clip.
+---
+
+# Promo videos from recordings and screenshots
+
+**Start white.** Unless the user or the brand asks for something else, use a white ground, one accent colour and the real product. Everything runs on this repo and Claude Code. No After Effects, Remotion or paid editor.
+
+## The order of work
+
+1. **Brand.** Given a link or files, run [brand-from-link](../brand-from-link/SKILL.md).
+2. **Material.** No recordings yet? Use [screen-capture](../screen-capture/SKILL.md). Already have files? Put them in `inbox/` and run its `project.py sort`.
+3. **Ask once:** what it does in one sentence, who watches, the one thing to show, where it goes (this sets size and length), look, voice or captions only, the last line. Show two or three styles from the [gallery](../../GALLERY.md).
+4. **Shot list.** Write one sentence per shot. Get a yes before rendering.
+5. **Stills, then video, then check.**
+
+```bash
+python ../screen-capture/scripts/project.py draft PROJECT      # first scene order
+python scripts/polish.py PROJECT --style angle --stills 1,4,8  # look first
+python scripts/polish.py PROJECT --style angle --format 9:16
+```
+
+For the six white films, fill in a job file and name the style:
+
+```bash
+node scripts/white.mjs JOB.json --style keynote --stills 0,2,4,6   # look first
+node scripts/white.mjs JOB.json --style keynote --format 9:16
+```
+
+`white.mjs` needs Node, FFmpeg, Chrome and `npm i -g playwright`. `polish.py` needs FFmpeg and `pip install numpy skia-python fonttools brotli`. A 10 to 18 second film takes about a minute.
+
+## Six white films, from screenshots and words
+
+| Style | What happens | Best for |
+|---|---|---|
+| `keynote` | One object in the middle changes shape into the next, a short line above it, one large number | Launches, new features |
+| `bento` | A tidy wall of tiles builds itself, the camera enters one and comes back out | Showing range in one shot |
+| `board` | Named pointers pick up cards and drop them, the camera follows the work | Team, task and planning tools |
+| `chat` | Messages stack up, then turn into the finished result | Messaging, support, booking, AI agents |
+| `flow` | One shape from start to end: typed words become the answer, the answer becomes a tick | AI products, search, one clear action |
+| `laptop` | A plain laptop opens and the camera goes into its screen | Websites, web apps, dashboards |
+
+Copy [white-slotted.json](examples/white-slotted.json) (screens, parts, number, prompt) or [white-team.json](examples/white-team.json) (board, chat) and replace the content. `box` is the part of the screenshot to show: left, top, width, height in its own pixels. Put stars around the one word that takes the accent colour.
+
+Simplify what is on screen. Show the three or four things that matter and not the whole menu. Use real screenshots when they read well at that size.
+
+## Four looks for recordings
+
+| Style | What you see | Best for |
+|---|---|---|
+| `window` | The app in a clean frame, camera gliding to each action, words below | Tutorials, help pages, feature clips |
+| `angle` | The screen lies tilted in space, turns slowly and blurs at the far edge | Launches, software, premium feel |
+| `split` | Very large words on one side, the screen running off the other | Ads, sound-off feeds, one benefit per shot |
+| `dive` | The app is seen inside the title's letters, then the camera flies through them | Openings, teasers |
+
+Pick by the job. Do not use the same one twice in a row for one client. For logos, paper, pixel, 3D and other full styles see [video-studio](../video-studio/SKILL.md) and [animate](../animate/SKILL.md).
+
+## Any size
+
+`--format` takes any ratio or exact pixels, up to 4 to 1 either way: `16:9`, `9:16`, `1:1`, `4:5`, `21:9`, `2:3`, `1200x628`, `1080x1920`. Each size gets its own layout. It is never one video with the sides cut off.
+
+| Where | Size | Length |
+|---|---|---|
+| Reels, Shorts, TikTok, Status | `9:16` | 10 to 30 s |
+| Instagram and Facebook feed | `4:5` | 10 to 30 s |
+| YouTube, website | `16:9` | 30 to 90 s |
+| LinkedIn, X | `1:1` or `16:9` | 15 to 45 s |
+| Link ads | `1200x628` | 6 to 15 s |
+| Website banner | `21:9` | 6 to 12 s, loops |
+
+## Story
+
+**Problem** (3 to 8 s) **> the moment it is solved > proof > next step.** Show one task, not a tour. By second five a person with the sound off must know what it is. Frame one is already a finished picture. Never open on a logo.
+
+## Camera moves
+
+Name the move for every shot in the shot list. One kind of move leads the video and the others support it.
+
+| Move | How it goes | Use it to |
+|---|---|---|
+| Push | Moves in to 1.3 to 2.4 times, arrives just before the click and holds until the result shows | Point at one control |
+| Pull back | Starts on a detail, opens to the whole screen in about 1.2 s | Reveal what it was part of |
+| Track | Slides beside a list or a form at one distance | Follow a process |
+| Slow turn | Screen tilted 12 to 34 degrees, turning a little all the way through | Give depth to a still screen |
+| Crane | Rises from the lower edge to look down | Open or close a launch film |
+| Low glide | Skims close to the surface with the far edge blurred | Texture and pace |
+| Fly through | Goes through a letter, a logo or a button into the next scene | Change scene |
+| Lift | One part rises off the screen while the rest dims | Name a feature |
+| Wall | One screen, then dozens as the camera backs away | Show how much there is |
+| Match | The same shape stays in the same place across a cut | Join two scenes with no effect |
+
+**Timing.** Moves 0.3 to 0.8 s. Reading pauses 1 to 2.5 s. Something new at least every 2 s. Action, response, result, short hold.
+
+**Do not** move and turn quickly at once, zoom in and straight back out, let the camera drift for no reason, or tilt text people need to read by more than about 35 degrees.
+
+## Scene file
+
+`edit.json` holds the order. `brand/brand.json` holds the colours.
+
+```json
+{"style": "split", "formats": ["16:9", "9:16"], "scenes": [
+  {"type": "title", "text": "Book a call without the emails", "seconds": 1.8},
+  {"type": "recording", "file": "raw/recordings/01-book-a-call.mp4"},
+  {"type": "shot", "file": "raw/screenshots/02-booked.png", "text": "Done in four taps", "seconds": 2},
+  {"type": "end", "text": "Slotted", "link": "slotted.example", "seconds": 2.4}]}
+```
+
+Captions, zooms and the pointer come from the recording plan. A plain video from a phone or another recorder works too, without the drawn pointer.
+
+**Sound.** Clicks, keys and transitions are made by the script, so there is nothing to license. Add `audio/voice.*` or `audio/music.*`. Music drops under the voice and the mix is set to -14 LUFS.
+
+## Motion that feels expensive
+
+- Things change shape or slide. They do not fade into each other.
+- Words rise out of their own baseline, one after the other, 0.05 s apart.
+- One movement at a time carries the meaning. Everything else waits.
+- Large things arrive in 0.5 to 0.7 s and settle softly. Buttons react in 0.05 to 0.15 s. Leaving is faster than arriving.
+- Hold a result long enough to read: at least 0.8 s, about 2 s for a full line.
+- One line of one to five words at a time. White space is part of the design.
+- Bounce only on something small and happy, such as a tick.
+
+## Check before showing anyone
+
+- First frame is a real picture. No empty frame anywhere.
+- Every word can be read on a phone. Nothing important is under app buttons at the bottom of a 9:16 video.
+- The pointer lands on the thing it clicks.
+- Colours match the brand sheet. Logo is the real one.
+- No real customer names, numbers or addresses. No claims the product cannot prove.
+- Length, size and sound are right: `ffprobe FILE`.
+
+Links to every guide behind these rules: [promo research](../../docs/promo-research.md).

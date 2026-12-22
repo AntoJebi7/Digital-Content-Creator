@@ -3,7 +3,174 @@
 Every style this skill can make: what it looks like in motion, the prompt to use and who the idea came from.
 This repo rendered the pictures unless the credit line says otherwise. Click a picture to see it large. Open *Copy the prompt*, press the copy button and replace the words in [brackets].
 
-**Jump to:** [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Screen recording and screenshots](#screen-recording-and-screenshots) · [Animated explainers](#animated-explainers) · [Promo videos](#promo-videos) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
+**Jump to:** [Promo videos](#promo-videos) · [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Screen recording and screenshots](#screen-recording-and-screenshots) · [Animated explainers](#animated-explainers) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
+
+## Promo videos
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/brightline-live.webp"><img src="showcase/brightline-live.webp" width="100%" alt="Brightline"></a>
+
+**Brightline**<br>Clean white template: real footage in panels, white cards with soft shadows, one accent colour, line icons, charts and an end card.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a 30 second vertical promo for
+[brand] in the Brightline style. Use
+my photos and clips, these facts:
+[facts], a voiceover in English,
+captions and an end card with
+[contact].
+```
+
+<b>Good for:</b> promo, business, real estate, data, clean, corporate.<br><b>Sizes:</b> 16:9, 9:16, 1:1.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/promo-keynote-live.webp"><img src="showcase/promo-keynote-live.webp" width="100%" alt="White Keynote"></a>
+
+**White Keynote**<br>One object in the middle changes shape into the next, with a short line above it.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a white product film for
+[product] in the White Keynote
+style. Use my screenshots. Open with
+[headline], show these three parts:
+[parts], then the number [number]
+and end on the logo and [link]. Size
+[ratio].
+```
+
+<b>Good for:</b> launches, software, apps, websites, new features.<br><b>Sizes:</b> any size, 16:9, 9:16, 1:1.<br><b>Credit:</b> <a href="https://atlassian.design/foundations/motion">Makers named in each item</a> (S-0034). Our own film, scenes and sample brand.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/promo-bento-live.webp"><img src="showcase/promo-bento-live.webp" width="100%" alt="White Tiles"></a>
+
+**White Tiles**<br>A wall of tiles builds itself, the camera enters one and comes back out.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a White Tiles promo for
+[product]. Tiles: headline, main
+screen, two close-ups, the number
+[number] and the line [line]. Go
+into the main screen to show [task],
+then come back out and end on the
+logo. Size [ratio].
+```
+
+<b>Good for:</b> launches, software, apps, websites, showing many features.<br><b>Sizes:</b> any size, 16:9, 9:16, 1:1.<br><b>Credit:</b> <a href="https://atlassian.design/foundations/motion">Makers named in each item</a> (S-0034). Our own film, scenes and sample brand.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/promo-board-live.webp"><img src="showcase/promo-board-live.webp" width="100%" alt="White Board"></a>
+
+**White Board**<br>Named pointers move cards across a board while the camera follows the work.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a White Board promo for
+[product]. Columns: [columns].
+Tasks: [tasks]. Let [names] move the
+cards until everything is done, then
+show [closing line] and the logo.
+Size [ratio].
+```
+
+<b>Good for:</b> team tools, task and project apps, planning, agencies.<br><b>Sizes:</b> any size, 16:9, 9:16, 1:1.<br><b>Credit:</b> <a href="https://atlassian.design/foundations/motion">Makers named in each item</a> (S-0034). Our own film, scenes and sample brand.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/promo-chat-live.webp"><img src="showcase/promo-chat-live.webp" width="100%" alt="White Chat"></a>
+
+**White Chat**<br>Messages stack up, then turn into one finished result.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a White Chat promo for
+[product]. Show this conversation:
+[messages]. Turn it into the result
+[result], then end on the logo and
+[link]. Use made-up names. Size
+[ratio].
+```
+
+<b>Good for:</b> messaging apps, AI agents, support, booking.<br><b>Sizes:</b> any size, 16:9, 9:16, 1:1.<br><b>Credit:</b> <a href="https://atlassian.design/foundations/motion">Makers named in each item</a> (S-0034). Our own film, scenes and sample brand.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/promo-flow-live.webp"><img src="showcase/promo-flow-live.webp" width="100%" alt="One Shape"></a>
+
+**One Shape**<br>What you type becomes the answer and the answer becomes a tick, all in one moving shape.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a One Shape promo for
+[product]. The person types
+[request]. Show the answer [answer]
+with these rows: [rows]. Pick [row],
+show [done line] and end on the
+logo. Size [ratio].
+```
+
+<b>Good for:</b> AI products, search, booking, one clear action.<br><b>Sizes:</b> any size, 16:9, 9:16, 1:1.<br><b>Credit:</b> <a href="https://atlassian.design/foundations/motion">Makers named in each item</a> (S-0034). Our own film, scenes and sample brand.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/promo-laptop-live.webp"><img src="showcase/promo-laptop-live.webp" width="100%" alt="White Laptop"></a>
+
+**White Laptop**<br>A plain laptop opens and the camera goes into the real product on its screen.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a White Laptop promo for
+[website or app] from my
+screenshots. Go close on these
+parts: [parts] with one short line
+each, then pull back and end on the
+logo and [link]. Size [ratio].
+```
+
+<b>Good for:</b> websites, web apps, dashboards.<br><b>Sizes:</b> any size, 16:9, 9:16, 1:1.<br><b>Credit:</b> <a href="https://atlassian.design/foundations/motion">Makers named in each item</a> (S-0034). Our own film, scenes and sample brand.
+
+</details>
+
+</td>
+</tr>
+</table>
 
 ## Brand packs from a link
 
@@ -331,35 +498,6 @@ matters in [brand colour].
 ```
 
 <b>Good for:</b> product, software, hardware, infrastructure, process, business.<br><b>Sizes:</b> 9:16, 1:1, 4:5, 16:9.<br><b>Credit:</b> <a href="https://github.com/cth9191/animate">cth9191, animate (MIT)</a> (S-0007).
-
-</details>
-
-</td>
-</tr>
-</table>
-
-## Promo videos
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-<a href="showcase/brightline-live.webp"><img src="showcase/brightline-live.webp" width="100%" alt="Brightline"></a>
-
-**Brightline**<br>Clean white template: real footage in panels, white cards with soft shadows, one accent colour, line icons, charts and an end card.
-
-<details><summary>Copy the prompt</summary>
-
-```text
-Make a 30 second vertical promo for
-[brand] in the Brightline style. Use
-my photos and clips, these facts:
-[facts], a voiceover in English,
-captions and an end card with
-[contact].
-```
-
-<b>Good for:</b> promo, business, real estate, data, clean, corporate.<br><b>Sizes:</b> 16:9, 9:16, 1:1.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
 
 </details>
 

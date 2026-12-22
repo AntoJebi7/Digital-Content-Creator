@@ -1,0 +1,30 @@
+{
+  "brand": {"name": "Handover", "ink": "#14213D", "accent": "#2457E6"},
+  "headline": "Work that moves without a *meeting*",
+  "ending": "Everyone sees what is next",
+  "link": "handover.example",
+  "note": "Launch day is ready",
+  "board": {
+    "columns": ["To do", "In progress", "Done"],
+    "tasks": [
+      {"title": "Write the launch email", "who": "Ines", "color": "#C2410C", "from": 0},
+      {"title": "Check the price page", "who": "Theo", "color": "#0B7A53", "from": 0},
+      {"title": "Film the demo", "who": "Mara", "color": "#7A3E9D", "from": 1},
+      {"title": "Pick the cover photo", "who": "Theo", "color": "#0B7A53", "from": 2}
+    ],
+    "moves": [
+      {"task": 2, "to": 2, "by": "Mara", "color": "#7A3E9D"},
+      {"task": 0, "to": 1, "by": "Ines", "color": "#C2410C"},
+      {"task": 1, "to": 2, "by": "Theo", "color": "#0B7A53"},
+      {"task": 0, "to": 2, "by": "Ines", "color": "#C2410C"}
+    ]
+  },
+  "chat": {
+    "messages": [
+      {"who": "Mara", "time": "9:41", "text": "Is the demo ready for Friday?", "color": "#7A3E9D"},
+      {"who": "Theo", "time": "9:42", "text": "Final cut is up. Price page is checked too.", "color": "#0B7A53", "reaction": "3"},
+      {"who": "Ines", "time": "9:42", "text": "Email is written. Send it all at noon?", "color": "#C2410C", "reaction": "2"}
+    ],
+    "result": {"title": "Launch set for Friday", "text": "Demo, price page and email go out at 12:00."}
+  }
+}

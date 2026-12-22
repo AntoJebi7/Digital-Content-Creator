@@ -1,10 +1,39 @@
 # Digital Content Creator
 
-A video editing and content creation brain for Claude. Tell it what you want in plain words. It picks a style that fits, builds the video, adds sound and checks its own work before showing you.
+Turns a website, a screen recording or a few screenshots into a finished promo video. Tell Claude what you want in plain words. It reads the brand, records the product, plans the camera moves, adds sound and checks its own work before showing you.
+
+It starts white and clean by default. Ask for any other look, colour or size and you get that instead.
 
 It grows one source at a time. Everything listed here works today.
 
-## What it can do
+## Promo videos
+
+Every preview below was made by this repo from its own sample apps. No After Effects and no paid editor.
+
+<table>
+<tr>
+<td width="33%"><img src="showcase/promo-keynote-live.webp" alt="White Keynote promo"><br><b>White Keynote.</b> One object, one line, one number.</td>
+<td width="33%"><img src="showcase/promo-laptop-live.webp" alt="White Laptop promo"><br><b>White Laptop.</b> Opens, then the camera goes in.</td>
+<td width="33%"><img src="showcase/promo-bento-live.webp" alt="White Tiles promo"><br><b>White Tiles.</b> A wall of features in one shot.</td>
+</tr>
+<tr>
+<td width="33%"><img src="showcase/promo-flow-live.webp" alt="One Shape promo"><br><b>One Shape.</b> Typed words become the answer.</td>
+<td width="33%"><img src="showcase/promo-board-live.webp" alt="White Board promo"><br><b>White Board.</b> The camera follows the work.</td>
+<td width="33%"><img src="showcase/promo-chat-live.webp" alt="White Chat promo"><br><b>White Chat.</b> A conversation becomes a result.</td>
+</tr>
+</table>
+
+| You have | What happens | Guide |
+|---|---|---|
+| Only a link | Real logo, colours, fonts and words are collected, with Firecrawl or Apify or without them | [brand from link](skills/brand-from-link/SKILL.md) |
+| A website or an app | Claude records it and takes sharp screenshots | [screen capture](skills/screen-capture/SKILL.md) |
+| Recordings or screenshots | They become a promo with planned camera moves, words and sound | [promo video](skills/promo-video/SKILL.md) |
+
+**Any size:** `16:9`, `9:16`, `1:1`, `4:5`, `21:9` or exact pixels such as `1200x628`. Each size gets its own layout.
+
+**Where the ideas come from:** measured Apple films, Atlassian's published motion timings and more than 20 open skills, all [linked and credited](docs/promo-research.md).
+
+## What else it can do
 
 **[Open the full gallery](GALLERY.md)** for all styles, each with a moving preview or picture, its prompt and credit.
 
@@ -53,6 +82,7 @@ It grows one source at a time. Everything listed here works today.
 
 | You want | Styles | Guide |
 |---|---|---|
+| Product promo from recordings, screenshots or a link | White Keynote, White Tiles, White Board, White Chat, One Shape, White Laptop | [promo video](skills/promo-video/SKILL.md) |
 | Animated explainer | Cosmo Pop, Sketchbook Bloom, Lantern Shadows | [explainer](skills/video-studio/references/explainer.md) |
 | Short explainer or story, tall or wide | Cut Paper, Ink Crosshatch, Riso Print, Pencil Sketchbook, Math Board, Pixel Game, Isometric Line | [animate](skills/animate/SKILL.md) |
 | Promo with footage, voice and captions | Brightline | [promo video](skills/video-studio/references/promo-video.md) |

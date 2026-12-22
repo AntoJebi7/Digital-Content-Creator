@@ -1756,6 +1756,164 @@
    ],
    "prompt": "Record [website or app] doing this one task: [task]. Hide [private details], use made-up names and take screenshots of the start, the best moment and the result. Sort everything into a project folder and tell me what is missing.",
    "credit_note": "Our own recorder. Ideas from 16 demo skills listed in the source"
+  },
+  {
+   "id": "promo-keynote",
+   "name": "White Keynote",
+   "kind": "promo",
+   "skill": "promo-video",
+   "source": "S-0034",
+   "ready": true,
+   "look": "One object in the middle changes shape into the next, with a short line above it.",
+   "suits": [
+    "launches",
+    "software",
+    "apps",
+    "websites",
+    "new features"
+   ],
+   "not_for": [
+    "long tutorials"
+   ],
+   "formats": [
+    "any size",
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Make a white product film for [product] in the White Keynote style. Use my screenshots. Open with [headline], show these three parts: [parts], then the number [number] and end on the logo and [link]. Size [ratio].",
+   "credit_note": "Our own film, scenes and sample brand"
+  },
+  {
+   "id": "promo-bento",
+   "name": "White Tiles",
+   "kind": "promo",
+   "skill": "promo-video",
+   "source": "S-0034",
+   "ready": true,
+   "look": "A wall of tiles builds itself, the camera enters one and comes back out.",
+   "suits": [
+    "launches",
+    "software",
+    "apps",
+    "websites",
+    "showing many features"
+   ],
+   "not_for": [
+    "one single feature"
+   ],
+   "formats": [
+    "any size",
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Make a White Tiles promo for [product]. Tiles: headline, main screen, two close-ups, the number [number] and the line [line]. Go into the main screen to show [task], then come back out and end on the logo. Size [ratio].",
+   "credit_note": "Our own film, scenes and sample brand"
+  },
+  {
+   "id": "promo-board",
+   "name": "White Board",
+   "kind": "promo",
+   "skill": "promo-video",
+   "source": "S-0034",
+   "ready": true,
+   "look": "Named pointers move cards across a board while the camera follows the work.",
+   "suits": [
+    "team tools",
+    "task and project apps",
+    "planning",
+    "agencies"
+   ],
+   "not_for": [
+    "shops",
+    "places and food"
+   ],
+   "formats": [
+    "any size",
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Make a White Board promo for [product]. Columns: [columns]. Tasks: [tasks]. Let [names] move the cards until everything is done, then show [closing line] and the logo. Size [ratio].",
+   "credit_note": "Our own film, scenes and sample brand"
+  },
+  {
+   "id": "promo-chat",
+   "name": "White Chat",
+   "kind": "promo",
+   "skill": "promo-video",
+   "source": "S-0034",
+   "ready": true,
+   "look": "Messages stack up, then turn into one finished result.",
+   "suits": [
+    "messaging apps",
+    "AI agents",
+    "support",
+    "booking"
+   ],
+   "not_for": [
+    "products with no conversation"
+   ],
+   "formats": [
+    "any size",
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Make a White Chat promo for [product]. Show this conversation: [messages]. Turn it into the result [result], then end on the logo and [link]. Use made-up names. Size [ratio].",
+   "credit_note": "Our own film, scenes and sample brand"
+  },
+  {
+   "id": "promo-flow",
+   "name": "One Shape",
+   "kind": "promo",
+   "skill": "promo-video",
+   "source": "S-0034",
+   "ready": true,
+   "look": "What you type becomes the answer and the answer becomes a tick, all in one moving shape.",
+   "suits": [
+    "AI products",
+    "search",
+    "booking",
+    "one clear action"
+   ],
+   "not_for": [
+    "showing many features"
+   ],
+   "formats": [
+    "any size",
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Make a One Shape promo for [product]. The person types [request]. Show the answer [answer] with these rows: [rows]. Pick [row], show [done line] and end on the logo. Size [ratio].",
+   "credit_note": "Our own film, scenes and sample brand"
+  },
+  {
+   "id": "promo-laptop",
+   "name": "White Laptop",
+   "kind": "promo",
+   "skill": "promo-video",
+   "source": "S-0034",
+   "ready": true,
+   "look": "A plain laptop opens and the camera goes into the real product on its screen.",
+   "suits": [
+    "websites",
+    "web apps",
+    "dashboards"
+   ],
+   "not_for": [
+    "phone-only apps"
+   ],
+   "formats": [
+    "any size",
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Make a White Laptop promo for [website or app] from my screenshots. Go close on these parts: [parts] with one short line each, then pull back and end on the logo and [link]. Size [ratio].",
+   "credit_note": "Our own film, scenes and sample brand"
   }
  ]
 }

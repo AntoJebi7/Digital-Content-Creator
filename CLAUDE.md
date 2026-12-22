@@ -7,7 +7,14 @@ Read [docs/brand-and-type.md](docs/brand-and-type.md) before every job. Match th
 
 ## Choosing a style
 1. A style the user names always wins.
-2. Otherwise keep only the styles whose `suits` fit the job and whose `not_for` does not, then vary between them. Do not use the same style for every video.
+2. If they name none, start white: a white ground, real product screens, one accent colour from the brand and top-grade motion. For promos that means the white films in [promo-video](skills/promo-video/SKILL.md). Offer darker, coloured or illustrated styles when the user asks or the brand needs them.
+3. For every other kind of job keep only the styles whose `suits` fit the job and whose `not_for` does not, then vary between them. Do not use the same style for every video.
+
+## Promo videos come first
+Promos made from recordings and screenshots are the main job here. Order: brand, capture, shot list, stills, film, checks. Use [promo-video](skills/promo-video/SKILL.md).
+
+## Any size
+Every video, poster, post and advert can be made in any ratio or exact pixel size. Ask where it will be shown, lay it out again for each size and never crop one version into another. If a script has a fixed list of sizes, say so and add the size.
 
 ## Starting from a link
 When the user gives a website, social page, business name or files, run [brand-from-link](skills/brand-from-link/SKILL.md) first. Use the real logo, colours, fonts and facts it finds. It works without Firecrawl or Apify.

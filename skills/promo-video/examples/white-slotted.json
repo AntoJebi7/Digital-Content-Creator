@@ -1,0 +1,21 @@
+{
+  "brand": {"name": "Slotted", "ink": "#17142B", "accent": "#E8461F"},
+  "headline": "Book a call without the *emails*",
+  "ending": "Share one link and be done",
+  "link": "slotted.example",
+  "note": "One link does it all",
+  "number": {"value": "4", "label": "taps from link to booked"},
+  "screens": ["screens/calendar.png", "screens/times.png", "screens/ready.png", "screens/booked.png"],
+  "parts": [
+    {"title": "Pick a day", "screen": 0, "box": [720, 60, 1240, 860]},
+    {"title": "Pick a time", "screen": 1, "box": [2040, 70, 500, 590]},
+    {"title": "Add your name", "screen": 2, "box": [2040, 660, 500, 310]}
+  ],
+  "prompt": {
+    "question": "When can we *talk?*",
+    "text": "Half an hour with Mara on Thursday",
+    "answer": "Three times that *work*",
+    "result": {"title": "Thursday 11 February", "pick": 1, "rows": [["9:30", "30 minutes"], ["14:30", "30 minutes"], ["16:00", "30 minutes"]]},
+    "done": "Booked for *14:30*"
+  }
+}

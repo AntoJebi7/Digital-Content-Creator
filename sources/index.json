@@ -1646,6 +1646,194 @@
      "why_not_used": "Terminal programs only. Not needed for apps and sites"
     }
    ]
+  },
+  {
+   "id": "S-0028",
+   "title": "Promo video skills made from recordings and screenshots",
+   "credit": "Makers named in each item",
+   "url": "https://github.com/topics/claude-skills",
+   "type": "GitHub repos",
+   "version": "read 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "echris6/motion-video-kit (e4b1c00): one object kept alive through the film",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/SKILL.md",
+      "skills/promo-video/white/films.js"
+     ]
+    },
+    {
+     "item": "pritamux/ui-perspective-shots (907a4b5): a real screen tilted in space",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/scripts/polish.py"
+     ]
+    },
+    {
+     "item": "AbubakrChan/product-launch-motion (edbfb10): push and turn kept apart, hold on the result",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/SKILL.md",
+      "skills/promo-video/scripts/polish.py"
+     ]
+    },
+    {
+     "item": "Vincentwei1021/video-shotcraft (ea1eaab): names for shots",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/SKILL.md"
+     ]
+    },
+    {
+     "item": "liyupi/ai-promo-video-maker (279ba51): style samples first",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/SKILL.md"
+     ]
+    },
+    {
+     "item": "bangtutorial/bang-motion (c1aa65e)",
+     "status": "verified",
+     "used_in": [
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "charlie947/motion-graphics-skills (229022e)",
+     "status": "verified",
+     "used_in": [
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "talsiach/take-one (501b38e)",
+     "status": "verified",
+     "used_in": [
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "krisyangdev/motionboard (c9bbe62)",
+     "status": "verified",
+     "used_in": [
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "acooldora/launch-video-skills (2e66e14)",
+     "status": "verified",
+     "used_in": [
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "kengomatsuo/product-video (b71612b)",
+     "status": "verified",
+     "used_in": [
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "abundantbeing/matchcut (5824f2b)",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/SKILL.md"
+     ]
+    },
+    {
+     "item": "Malik1942/product-film (5da62e1)",
+     "status": "verified",
+     "used_in": [
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "Creators Suite launch video guide: problem, moment, proof, next step",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/SKILL.md"
+     ]
+    },
+    {
+     "item": "Nine more promo skills listed as links",
+     "status": "unverified",
+     "used_in": [
+      "docs/promo-research.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0034",
+   "title": "How Apple, Atlassian and Slack style product films move",
+   "credit": "Makers named in each item",
+   "url": "https://atlassian.design/foundations/motion",
+   "type": "GitHub repos and web pages",
+   "version": "read 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "IskakovDamir/apple-motion (d0a9c10): six Apple films measured",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/white/films.js",
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "renthelautomations/app-launch-video (6d0776b): shapes that change instead of fading",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/white/films.js",
+      "skills/promo-video/SKILL.md"
+     ]
+    },
+    {
+     "item": "seoddhh/apple-style-promo-video-skills (5657d27): ten product scenes",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/white/films.js",
+      "skills/promo-video/SKILL.md"
+     ]
+    },
+    {
+     "item": "timscheuerai/launch-video-kit (7e2629c): beats on the spoken word",
+     "status": "verified",
+     "used_in": [
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "Atlassian motion guide: timings and curves",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/white/engine.js"
+     ]
+    },
+    {
+     "item": "Slack Studio Team article",
+     "status": "verified",
+     "used_in": [
+      "docs/promo-research.md"
+     ]
+    },
+    {
+     "item": "Apple, animate with springs (WWDC23): only the idea of duration and bounce, taken from app-launch-video",
+     "status": "unverified",
+     "used_in": [
+      "skills/promo-video/white/engine.js"
+     ]
+    },
+    {
+     "item": "Official breakdown of a Slack or Jira promo",
+     "status": "unreadable",
+     "why_not_used": "None was found. The board and chat films are our own design"
+    }
+   ]
   }
  ]
 }
