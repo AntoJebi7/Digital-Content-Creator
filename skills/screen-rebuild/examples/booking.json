@@ -1,0 +1,23 @@
+{
+  "app": "my-ui",
+  "brand": { "name": "Slotted", "ink": "#17142B", "soft": "#6A6679", "accent": "#F0532D" },
+  "headline": "A booking in *three* *taps*",
+  "camera": "auto",
+  "ending": false,
+  "content": {
+    "page": "booking.html",
+    "steps": [
+      { "do": "hide", "part": "empty", "at": 1.5 },
+      { "do": "tap", "part": "day-11", "at": 1.4 },
+      { "do": "change", "part": "day-11", "at": 1.42, "before": { "background-color": "#ffffff" } },
+      { "do": "show", "part": "times", "at": 1.65, "how": "fade" },
+      { "do": "show", "part": "time-*", "at": 1.75, "how": "side" },
+      { "do": "read", "part": "times", "at": 1.9, "for": 1.0 },
+      { "do": "tap", "part": "time-1430", "at": 3.0 },
+      { "do": "change", "part": "time-1430", "at": 3.02, "before": { "background-color": "#ffffff", "color": "#17142B", "border-top-color": "#D9D5C9", "border-bottom-color": "#D9D5C9", "border-left-color": "#D9D5C9", "border-right-color": "#D9D5C9" } },
+      { "do": "show", "part": "form", "at": 3.3 },
+      { "do": "type", "part": "name", "at": 4.0, "for": 0.9 },
+      { "do": "tap", "part": "book", "at": 5.8 }
+    ]
+  }
+}

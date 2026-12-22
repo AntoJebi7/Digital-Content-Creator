@@ -25,6 +25,9 @@ No word, logo, price or face may be cut by an edge, lie on another word or sit u
 ## The right screen
 Ask whether the product runs on iPhone, Android, tablet, Windows, Mac or the web and show that one. Bars, arrows, keyboards and window buttons must match the system. See [app-screens](skills/app-screens/SKILL.md).
 
+## A screenshot and no recording
+Rebuild the screen exactly with [screen-rebuild](skills/screen-rebuild/SKILL.md) and let it move inside the film. This is a must in promos. The rebuild counts only when `compare.mjs` says Good.
+
 ## Starting from a link
 When the user gives a website, social page, business name or files, run [brand-from-link](skills/brand-from-link/SKILL.md) first. Use the real logo, colours, fonts and facts it finds. It works without Firecrawl or Apify.
 

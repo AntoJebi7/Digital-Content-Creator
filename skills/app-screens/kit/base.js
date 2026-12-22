@@ -1,6 +1,6 @@
 // A phone, its status bar and the small motions every app shares. Sizes are iPhone points (393 by 852), scaled to the film.
 // Desktop screens are 1280 by 800 instead.
-const DESK = !!JOB.desk, PW = DESK ? 1280 : JOB.media?.wide ?? 393, PH = JOB.media?.high ?? (DESK ? 800 : 852), dark = JOB.dark ?? null, D = JOB.content, LOOK = JOB.look || {};
+const DESK = !!JOB.desk, PW = JOB.media?.wide ?? (DESK ? 1280 : 393), PH = JOB.media?.high ?? (DESK ? 800 : 852), dark = JOB.dark ?? null, D = JOB.content, LOOK = JOB.look || {};
 // Android has its own bars, arrows and keyboard. Windows has its buttons on the right. A tablet is a plain rounded frame.
 const AND = JOB.device === 'android', TAB = JOB.device === 'tablet', WIN = JOB.os === 'windows', SWAP = AND ? { 'chevron-left': 'arrow-left', share: 'share-2' } : {};
 const lights = (n = 12) => WIN ? '' : ['#FF5F57', '#FEBC2E', '#28C840'].map((c) => `<i style="width:${n}px;height:${n}px;border-radius:50%;background:${c}"></i>`).join('');

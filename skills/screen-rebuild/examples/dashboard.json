@@ -1,0 +1,20 @@
+{
+  "app": "my-ui",
+  "brand": { "name": "Reports", "ink": "#16181F", "soft": "#696D79", "accent": "#2456C5" },
+  "headline": "Every order in *one* *look*",
+  "camera": "auto",
+  "ending": false,
+  "content": {
+    "page": "dashboard.html",
+    "steps": [
+      { "do": "change", "part": "own", "at": 0.92, "before": { "background-color": "#ffffff", "color": "#16181F", "border-top-color": "#D5D8E0", "border-bottom-color": "#D5D8E0", "border-left-color": "#D5D8E0", "border-right-color": "#D5D8E0" } },
+      { "do": "tap", "part": "own", "at": 0.9 },
+      { "do": "count", "part": "number-*", "at": 1.1, "for": 1.2 },
+      { "do": "read", "part": "card-2", "at": 1.4, "for": 1.2 },
+      { "do": "grow", "part": "bar-*", "at": 2.3, "gap": 0.1 },
+      { "do": "read", "part": "chart", "at": 2.4, "for": 1.6 },
+      { "do": "grow", "part": "fill-*", "at": 4.0, "way": "right", "gap": 0.12 },
+      { "do": "count", "part": "share-*", "at": 4.0, "gap": 0.12 }
+    ]
+  }
+}

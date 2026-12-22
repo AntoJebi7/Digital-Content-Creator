@@ -7,7 +7,7 @@ description: Builds accurate moving screens of popular apps, websites and softwa
 
 Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md): brand, text, sizes, safe areas and checks.
 
-Use this when a video needs a known app and there is no recording of it. If the user has a real recording or screenshot, use that instead. The `my-screen` app puts it in a phone or window with zooms and angles: see [camera.md](references/camera.md). For full promo films see [promo-video](../promo-video/SKILL.md) and for still pictures [screenshot-styles](../screenshot-styles/SKILL.md).
+Use this when a video needs a known app and there is no recording of it. For a screenshot of the user's own product use [screen-rebuild](../screen-rebuild/SKILL.md). If the user has a real recording or screenshot, use that instead. The `my-screen` app puts it in a phone or window with zooms and angles: see [camera.md](references/camera.md). For full promo films see [promo-video](../promo-video/SKILL.md) and for still pictures [screenshot-styles](../screenshot-styles/SKILL.md).
 
 A copied screen fails in two ways. It looks slightly wrong, or it behaves wrongly. Check both.
 

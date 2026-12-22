@@ -602,6 +602,54 @@ After: [picture]. Label them [label
 </details>
 
 </td>
+<td width="33%" valign="top">
+
+<a href="showcase/screen-rebuild-booking-live.webp"><img src="showcase/screen-rebuild-booking-live.webp" width="100%" alt="Rebuilt Screen: Taps and Typing"></a>
+
+**Rebuilt Screen: Taps and Typing**<br>One screenshot, rebuilt to the pixel. A day is picked, times slide in and a name is typed.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Here is a screenshot of [product]. I
+have no recording. Rebuild the
+screen exactly and show someone
+doing [task] in it: tap [part], type
+[words] and press [button]. End on
+the screen as it is in the
+screenshot. Size [ratio].
+```
+
+<b>Good for:</b> web apps, booking tools, forms, promos without a recording.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/AntoJebi7/Digital-Content-Creator">Our own method, asked for by the people who use this repo</a> (S-0046). Our own method, pages and sample products.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/screen-rebuild-dashboard-live.webp"><img src="showcase/screen-rebuild-dashboard-live.webp" width="100%" alt="Rebuilt Screen: Numbers and Charts"></a>
+
+**Rebuilt Screen: Numbers and Charts**<br>One dashboard screenshot. Numbers count up, bars grow and shares fill to their real values.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Here is a screenshot of my
+dashboard. Rebuild it exactly and
+bring it to life: tap [filter],
+count the numbers up, grow the chart
+to its real shape and pull back at
+the end. Change no numbers. Size
+[ratio].
+```
+
+<b>Good for:</b> dashboards, reports, business software, monthly updates.<br><b>Sizes:</b> any size, screen only.<br><b>Credit:</b> <a href="https://github.com/AntoJebi7/Digital-Content-Creator">Our own method, asked for by the people who use this repo</a> (S-0046). Our own method, pages and sample products.
+
+</details>
+
+</td>
 </tr>
 </table>
 

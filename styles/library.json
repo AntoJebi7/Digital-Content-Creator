@@ -3865,6 +3865,54 @@
    ],
    "prompt": "Show my tablet screenshot [file] in a tablet. Move in on [place]. Headline: [headline]. Size [ratio].",
    "credit_note": "Our own frames and sample screens"
+  },
+  {
+   "id": "screen-rebuild-booking",
+   "name": "Rebuilt Screen: Taps and Typing",
+   "look": "One screenshot, rebuilt to the pixel. A day is picked, times slide in and a name is typed.",
+   "suits": [
+    "web apps",
+    "booking tools",
+    "forms",
+    "promos without a recording"
+   ],
+   "prompt": "Here is a screenshot of [product]. I have no recording. Rebuild the screen exactly and show someone doing [task] in it: tap [part], type [words] and press [button]. End on the screen as it is in the screenshot. Size [ratio].",
+   "kind": "screenshot",
+   "skill": "screen-rebuild",
+   "source": "S-0046",
+   "ready": true,
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "not_for": [
+    "a product you may not show"
+   ],
+   "credit_note": "Our own method, pages and sample products"
+  },
+  {
+   "id": "screen-rebuild-dashboard",
+   "name": "Rebuilt Screen: Numbers and Charts",
+   "look": "One dashboard screenshot. Numbers count up, bars grow and shares fill to their real values.",
+   "suits": [
+    "dashboards",
+    "reports",
+    "business software",
+    "monthly updates"
+   ],
+   "prompt": "Here is a screenshot of my dashboard. Rebuild it exactly and bring it to life: tap [filter], count the numbers up, grow the chart to its real shape and pull back at the end. Change no numbers. Size [ratio].",
+   "kind": "screenshot",
+   "skill": "screen-rebuild",
+   "source": "S-0046",
+   "ready": true,
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "not_for": [
+    "a product you may not show"
+   ],
+   "credit_note": "Our own method, pages and sample products"
   }
  ]
 }

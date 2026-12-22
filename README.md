@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="200 styles: 16 promo videos and edits, 10 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 10 categories, 14 skills, 12 business types, 121 moving previews, 30 credited sources, 267 linked resources, 22 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="202 styles: 16 promo videos and edits, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 10 categories, 15 skills, 12 business types, 123 moving previews, 31 credited sources, 268 linked resources, 22 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -39,6 +39,7 @@ Every preview below was made by this repo from its own sample apps. No After Eff
 | Only a link | Real logo, colours, fonts and words are collected, with Firecrawl or Apify or without them | [brand from link](skills/brand-from-link/SKILL.md) |
 | A website or an app | Claude records it and takes sharp screenshots | [screen capture](skills/screen-capture/SKILL.md) |
 | One screenshot | It is explained in one of eight designs, as a picture or a short clip | [screenshot styles](skills/screenshot-styles/SKILL.md) |
+| One screenshot and no recording | The screen is rebuilt exactly, then tapped, typed in and filled with moving numbers | [screen rebuild](skills/screen-rebuild/SKILL.md) |
 | Nothing but the name of an app | The app screen is drawn for you and moves like the real one: chats, posts, mail, maps, rides, music | [app screens](skills/app-screens/SKILL.md) |
 | Recordings or screenshots | They become a promo with planned camera moves, words and sound | [promo video](skills/promo-video/SKILL.md) |
 
@@ -113,6 +114,17 @@ The same story on the screen your customers use. Frames, bars, arrows and keyboa
 <td width="33%"><img src="showcase/screen-android-live.webp" alt="Android"><br><b>Android.</b> Its own bars and keyboard.</td>
 <td width="33%"><img src="showcase/screen-windows-live.webp" alt="Windows"><br><b>Windows.</b> Buttons on the right.</td>
 <td width="33%"><img src="showcase/screen-tablet-live.webp" alt="Tablet"><br><b>Tablet.</b> Your own tablet picture.</td>
+</tr>
+</table>
+
+### One screenshot becomes a moving screen
+
+No recording needed. Share a screenshot of your product. The screen is rebuilt to the pixel and checked against your picture, then it is tapped, typed in and filled with its own numbers. See the [guide](skills/screen-rebuild/SKILL.md).
+
+<table>
+<tr>
+<td width="50%"><img src="showcase/screen-rebuild-booking-live.webp" alt="A rebuilt booking page"><br><b>Taps and typing.</b> Pick a day, a time and a name.</td>
+<td width="50%"><img src="showcase/screen-rebuild-dashboard-live.webp" alt="A rebuilt dashboard"><br><b>Numbers and charts.</b> Every value ends where your screenshot has it.</td>
 </tr>
 </table>
 

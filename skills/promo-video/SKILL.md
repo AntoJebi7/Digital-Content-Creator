@@ -12,7 +12,7 @@ Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md): brand, tex
 ## The order of work
 
 1. **Brand.** Given a link or files, run [brand-from-link](../brand-from-link/SKILL.md).
-2. **Material.** No recordings yet? Use [screen-capture](../screen-capture/SKILL.md). Already have files? Put them in `inbox/` and run its `project.py sort`.
+2. **Material.** No recordings yet? Use [screen-capture](../screen-capture/SKILL.md). Already have files? Put them in `inbox/` and run its `project.py sort`. Only screenshots? Rebuild the ones that must move with [screen-rebuild](../screen-rebuild/SKILL.md).
 3. **Ask once:** what it does in one sentence, who watches, the one thing to show, where it goes (this sets size and length), look, voice or captions only, the last line. Show two or three styles from the [gallery](../../GALLERY.md).
 4. **Shot list.** Write one sentence per shot. Get a yes before rendering.
 5. **Stills, then video, then check.**
@@ -39,7 +39,7 @@ node scripts/white.mjs JOB.json --style keynote --format 9:16
 | `keynote` | One object in the middle changes shape into the next, a short line above it, one large number | Launches, new features |
 | `bento` | A tidy wall of tiles builds itself, the camera enters one and comes back out | Showing range in one shot |
 | `board` | Named pointers pick up cards and drop them, the camera follows the work | Team, task and planning tools |
-| `chat` | Messages stack up, then turn into the finished result | Messaging, support, booking, AI agents |
+| `chat` | Messages stack up, then turn into the finished result | Messaging, support, team tools |
 | `flow` | One shape from start to end: typed words become the answer, the answer becomes a tick | AI products, search, one clear action |
 | `laptop` | A plain laptop opens and the camera goes into its screen | Websites, web apps, dashboards |
 

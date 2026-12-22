@@ -2515,6 +2515,47 @@
      "why_not_used": "Its pages refuse automated reading. Search results show CC0 on the pack pages, so the guide asks to look at the page first"
     }
    ]
+  },
+  {
+   "id": "S-0046",
+   "title": "From a screenshot to a moving screen",
+   "credit": "Our own method, asked for by the people who use this repo",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "Own method",
+   "version": "made 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Measure sizes, colours and text lines in a screenshot",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-rebuild/scripts/measure.mjs"
+     ]
+    },
+    {
+     "item": "Find the font of a line",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-rebuild/scripts/match-font.mjs"
+     ]
+    },
+    {
+     "item": "Compare the rebuilt page with the screenshot",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-rebuild/scripts/compare.mjs"
+     ]
+    },
+    {
+     "item": "Move the rebuilt screen by named parts",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/kit/my-ui.js",
+      "skills/screen-rebuild/references/steps.md"
+     ]
+    }
+   ]
   }
  ]
 }
