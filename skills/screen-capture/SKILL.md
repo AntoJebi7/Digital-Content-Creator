@@ -5,6 +5,8 @@ description: Records videos and takes screenshots of websites, web apps, signed-
 
 # Record a screen, take a screenshot
 
+Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md): brand, text, sizes, safe areas and checks.
+
 Sharp material first. A promo can fix pace and colour. It cannot fix a blurry or messy recording.
 
 ## 1. Ask once, then start the folder

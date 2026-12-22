@@ -5,6 +5,8 @@ description: Generates designer-grade posters, campaign key visuals, festival/ho
 
 # Poster Generator
 
+Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md): brand, text, sizes, safe areas and checks.
+
 Generates production-ready, designer-grade posters using **Pure Text-Only De-Themed Visual Grammar Cards** (`references/styles/<style>.md`) and **any image-generation skill, MCP tool, or built-in renderer available to the host agent**.
 
 ## House rules (added by Digital Content Creator)

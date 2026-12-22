@@ -5,6 +5,8 @@ description: Presents and explains a screenshot in eight designed styles, as a p
 
 # Present a screenshot, do not just post it
 
+Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md): brand, text, sizes, safe areas and checks.
+
 White by default. Use other colours when the brand or the user asks.
 
 A bare screenshot asks the viewer to find the point. Each style here finds it for them.

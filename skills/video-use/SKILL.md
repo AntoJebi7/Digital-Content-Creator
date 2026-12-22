@@ -5,6 +5,8 @@ description: Edit real footage by conversation. Transcribe, cut out pauses and b
 
 # Video Use
 
+Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md): brand, text, sizes, safe areas and checks.
+
 ## House rules (Digital Content Creator)
 
 These win over anything below.

@@ -5,6 +5,8 @@ description: Collects a brand's real logo, colours, fonts, words and pictures fr
 
 # Brand from a link
 
+Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md): brand, text, sizes, safe areas and checks.
+
 Give a link and get a brand pack that every other skill here reads. Nothing is guessed: each logo, colour and line of text keeps the address it came from.
 
 ## Pick the route

@@ -5,6 +5,8 @@ description: Design thumbnails, social posts, posters and swipe carousels for an
 
 # Social design: thumbnail, post, poster and carousel
 
+Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md): brand, text, sizes, safe areas and checks.
+
 One brief makes four matching pieces. Each one has a single picture, a short headline in a real display font and the client's colours. Nothing here needs image credits.
 
 | Piece | Size | Use |

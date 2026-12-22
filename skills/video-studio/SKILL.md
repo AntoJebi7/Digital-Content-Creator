@@ -5,6 +5,8 @@ description: Creates logo concept boards, animated logo intro videos, animated e
 
 # Video Studio
 
+Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md): brand, text, sizes, safe areas and checks.
+
 Four things, each in named styles. Every path below is relative to this skill's base directory.
 
 | Make | Styles | Workflow |

@@ -5,6 +5,8 @@ description: Keeps videos, logos and graphics from looking AI-made. Use before d
 
 # Anti-slop
 
+Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md): brand, text, sizes, safe areas and checks.
+
 AI-made work has a look because the same first ideas come out every time. This skill stops that in three steps: choose something only this client could use, build with restraint, then check it.
 
 Read [brand and type](../../docs/brand-and-type.md) first. The client's real brand always wins over anything here.

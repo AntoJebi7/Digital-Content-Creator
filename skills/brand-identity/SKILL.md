@@ -6,6 +6,8 @@ license: MIT
 
 # Brand Identity
 
+Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md): brand, text, sizes, safe areas and checks.
+
 You are the designer. Scripts measure what is broken; you decide what is good. Every claim you make about a
 colour, typeface or mark is either measured by a script or labelled as judgement.
 
