@@ -40,8 +40,9 @@ def anchor(title):
     return re.sub(r"[^a-z0-9 -]", "", title.lower()).replace(" ", "-")
 
 
-SHORT = {"promo": "Promo videos", "brand-pack": "Brand packs", "effect": "Talking video effects", "edit-style": "Full video edits", "caption": "Caption styles", "capture": "Screen recording",
-         "screenshot": "Screenshot designs", "explainer": "Animated explainers", "social-set": "Matching social sets", "ad": "Ads and posts"}
+PANEL = [("Promo videos and edits", {"promo", "edit-style"}), ("Screens and recordings", {"capture", "screenshot", "brand-pack"}), ("App screens", {"app-screen"}), ("Animated explainers", {"explainer"}),
+         ("Logo designs and intros", {"logo-intro", "logo-concept"}), ("Talking video looks", {"effect", "caption"}), ("Social sets", {"social-set"}), ("Carousels and ads", {"carousel", "thumbnail", "ad"}), ("Posters", {"poster"})]
+FEWEST = 10                       # a line on the README panel needs at least this many designs
 
 
 def shipped():
@@ -59,7 +60,7 @@ def links():
 
 def numbers(lib, src):
     """The panel at the top of README.md, counted from the files so it is never out of date. Returns the text and the pictures."""
-    files = shipped(); ready = [s for s in lib if s["ready"]]; per = [(SHORT.get(k, t), sum(s["kind"] == k for s in ready)) for k, t in KINDS]
+    files = shipped(); ready = [s for s in lib if s["ready"]]; per = [(t, sum(s["kind"] in k for s in ready)) for t, k in PANEL]
     holiday = len(set(re.findall(r"\b(?:xmas|ny|cny|val)-[a-z0-9-]+", (ROOT / "skills/poster-generator/references/festivals/index.md").read_text(encoding="utf-8"))))
     per = [(t, n) for t, n in per if n] + [("Holiday posters", holiday)]; total = len(ready) + holiday
     stats = [(len(per), "categories"), (sum(bool(re.fullmatch(r"skills/[^/]+/SKILL\.md", f)) for f in files), "skills"), (sum(s["kind"] == "social-set" for s in ready), "business types"),
@@ -67,6 +68,7 @@ def numbers(lib, src):
              (len(links()), "linked resources"), (len({re.sub(r"[^a-z]", "", re.split(r"-\d|-latin|-var|\.", f.split("/")[-1].lower())[0]) for f in files if f.endswith((".woff2", ".ttf", ".otf"))}), "bundled fonts"), ("Any", "ratio or size")]
     apps = ROOT / "skills/app-screens/references/apps.json"
     if "skills/app-screens/references/apps.json" in files: stats[7] = (sum(map(len, json.loads(apps.read_text(encoding="utf-8"))["apps"].values())), "app guides")
+    thin = [t for t, n in per if n < FEWEST]; assert not thin, f"too few designs to show on the panel: {thin}"
     pics = {f"docs/numbers-{t}.svg": panel(t, total, f"{len(ready)} with a preview and a prompt", stats, per) for t in THEMES}
     alt = f"{total} styles: " + ", ".join(f"{n} {t.lower()}" for t, n in per) + ". " + ", ".join(f"{n} {t}" for n, t in stats if n != "Any")
     return (f'{MARK[0]}\n<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg">'
