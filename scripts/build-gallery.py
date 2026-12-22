@@ -10,7 +10,7 @@ from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KINDS = [("brand-pack", "Brand packs from a link"), ("effect", "Effects for talking videos"), ("edit-style", "Whole-video editing styles"), ("caption", "Caption styles"),
-         ("explainer", "Animated explainers"), ("promo", "Promo videos"), ("logo-intro", "Logo intros"), ("logo-concept", "Logo concepts"), ("carousel", "Carousels"), ("poster", "Posters"), ("thumbnail", "Thumbnails"), ("social-set", "Matching sets: thumbnail, post, poster and carousel"), ("ad", "Ads and social posts")]
+         ("capture", "Screen recording and screenshots"), ("explainer", "Animated explainers"), ("promo", "Promo videos"), ("logo-intro", "Logo intros"), ("logo-concept", "Logo concepts"), ("carousel", "Carousels"), ("poster", "Posters"), ("thumbnail", "Thumbnails"), ("social-set", "Matching sets: thumbnail, post, poster and carousel"), ("ad", "Ads and social posts")]
 
 FOUR = {"poster"}                 # four cards in a row; every other kind gets three
 PAIRS = {"social-set"}            # kinds where the second picture matters too

@@ -1498,6 +1498,154 @@
      "why_not_used": "Not needed here"
     }
    ]
+  },
+  {
+   "id": "S-0026",
+   "title": "OpenScreen, a free screen recorder",
+   "credit": "siddharthvaddem, OpenScreen (MIT)",
+   "url": "https://github.com/siddharthvaddem/openscreen",
+   "type": "GitHub repo",
+   "version": "commit ca8104c",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Free recorder for Windows, Mac and Linux",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/SKILL.md"
+     ]
+    },
+    {
+     "item": "Zoom and polish after recording",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/SKILL.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0027",
+   "title": "Sixteen product demo and screen recording skills",
+   "credit": "Makers named in each item",
+   "url": "https://github.com/topics/claude-skills",
+   "type": "GitHub repos",
+   "version": "read 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "dxdleady/playwright-demo-video (54ff139): record a web page by script",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/scripts/capture.mjs"
+     ]
+    },
+    {
+     "item": "AntonioSanFer/proof-skill (f899b1d): show the action, then the result",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/SKILL.md"
+     ]
+    },
+    {
+     "item": "preston176/screen-demo-skill (4e72d20): plan steps before recording. No licence file, link only",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/SKILL.md"
+     ]
+    },
+    {
+     "item": "surajshetty3416/demo-video-skill (ebcaa98)",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/SKILL.md"
+     ]
+    },
+    {
+     "item": "oil-oil/oil-studio-skill (665c2b9)",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/SKILL.md"
+     ]
+    },
+    {
+     "item": "tandryukha/aidemo (b67235a)",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/SKILL.md"
+     ]
+    },
+    {
+     "item": "OrrrGE/autoRecording (4df00e0): save clicks beside the video",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/scripts/capture.mjs"
+     ]
+    },
+    {
+     "item": "vitalets/playwright-presenter (f4a7517)",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/scripts/capture.mjs"
+     ]
+    },
+    {
+     "item": "HeyRenan/showreel (964246e)",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/SKILL.md"
+     ]
+    },
+    {
+     "item": "noamdorr/saas-product-demo-video (c93c00f): one task, clean data",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/SKILL.md"
+     ]
+    },
+    {
+     "item": "precious112/demo-director (97a7ca9)",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/SKILL.md"
+     ]
+    },
+    {
+     "item": "anirdeepm/product-demo-video (d37cc19)",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/SKILL.md"
+     ]
+    },
+    {
+     "item": "felipeelopes/video-app-recorder (04e30d1)",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/SKILL.md"
+     ]
+    },
+    {
+     "item": "simonw/shot-scraper: screenshots from a written plan",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/scripts/capture.mjs"
+     ]
+    },
+    {
+     "item": "vercel-labs/webreel: scripted browser videos",
+     "status": "verified",
+     "used_in": [
+      "skills/screen-capture/scripts/capture.mjs"
+     ]
+    },
+    {
+     "item": "charmbracelet/vhs: terminal recordings",
+     "status": "verified",
+     "why_not_used": "Terminal programs only. Not needed for apps and sites"
+    }
+   ]
   }
  ]
 }

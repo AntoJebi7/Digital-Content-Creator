@@ -3,7 +3,7 @@
 Every style this skill can make: what it looks like in motion, the prompt to use and who the idea came from.
 This repo rendered the pictures unless the credit line says otherwise. Click a picture to see it large. Open *Copy the prompt*, press the copy button and replace the words in [brackets].
 
-**Jump to:** [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Animated explainers](#animated-explainers) · [Promo videos](#promo-videos) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
+**Jump to:** [Brand packs from a link](#brand-packs-from-a-link) · [Whole-video editing styles](#whole-video-editing-styles) · [Screen recording and screenshots](#screen-recording-and-screenshots) · [Animated explainers](#animated-explainers) · [Promo videos](#promo-videos) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
 
 ## Brand packs from a link
 
@@ -75,6 +75,36 @@ Keep our colours [colours] and font [font].
 ```
 
 <b>Good for:</b> any video, any logo or graphic, a video that looks AI-made, final check.<br><b>Sizes:</b> 9:16, 16:9, 1:1.<br><b>Credit:</b> <a href="https://github.com/heydamir/unslop">Damir Sokolovsky (@heydamir), unslop, CC BY 4.0</a> (S-0016). Own guide and checker. Studied: unslop by Damir Sokolovsky (CC BY 4.0), antialgorithm by mankidev, unslop-ui by Felipe Basurto, unslop-anything by Erkam Yaman and Hallmark (all MIT)..
+
+</details>
+
+</td>
+</tr>
+</table>
+
+## Screen recording and screenshots
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/screen-recording-live.webp"><img src="showcase/screen-recording-live.webp" width="100%" alt="Sharp Screen Recording"></a>
+
+**Sharp Screen Recording**<br>A real app used step by step at double size, before any editing.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Record [website or app] doing this
+one task: [task]. Hide [private
+details], use made-up names and take
+screenshots of the start, the best
+moment and the result. Sort
+everything into a project folder and
+tell me what is missing.
+```
+
+<b>Good for:</b> apps, websites, dashboards, raw material for promos.<br><b>Sizes:</b> any size, up to 4K wide.<br><b>Credit:</b> <a href="https://github.com/topics/claude-skills">Makers named in each item</a> (S-0027). Our own recorder. Ideas from 16 demo skills listed in the source.
 
 </details>
 

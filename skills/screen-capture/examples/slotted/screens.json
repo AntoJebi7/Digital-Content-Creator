@@ -1,0 +1,16 @@
+{
+ "name": "screens", "url": "app.html", "viewport": [1280, 720], "scale": 2, "record": false,
+ "steps": [
+  {"do": "shot", "name": "calendar"},
+  {"do": "click", "on": "#d11", "hold": 500},
+  {"do": "shot", "name": "times"},
+  {"do": "click", "on": ".t:nth-child(3)"},
+  {"do": "type", "on": "#n", "text": "Theo Lind"},
+  {"do": "shot", "name": "ready", "parts": [
+   {"on": "#g", "title": "Only free days", "text": "Green days come straight from your own calendar."},
+   {"on": "#ts", "title": "Four clear times", "text": "Shown in the visitor's time zone, so nobody has to count hours."},
+   {"on": "#f", "title": "One field", "text": "A name is all it takes. No account and no password."}]},
+  {"do": "click", "on": ".go", "wait": "#done.show", "hold": 900},
+  {"do": "shot", "name": "booked"}
+ ]
+}

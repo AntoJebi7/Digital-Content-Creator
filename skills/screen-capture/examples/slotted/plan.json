@@ -1,0 +1,16 @@
+{
+ "name": "book a call",
+ "url": "app.html",
+ "viewport": [1280, 720],
+ "scale": 2,
+ "steps": [
+  {"do": "shot", "name": "empty calendar"},
+  {"do": "point", "on": "#d11", "say": "Clients see only the days you are free", "zoom": 1},
+  {"do": "click", "on": "#d11", "focus": "main", "zoom": 1.35, "hold": 700},
+  {"do": "click", "on": ".t:nth-child(3)", "focus": "section", "say": "They pick a time"},
+  {"do": "type", "on": "#n", "focus": "form", "text": "Theo Lind", "say": "Add a name"},
+  {"do": "click", "on": ".go", "focus": "form", "wait": "#done.show", "hold": 900},
+  {"do": "wait", "say": "Done in four taps", "zoom": 1, "hold": 1700},
+  {"do": "shot", "name": "booked"}
+ ]
+}

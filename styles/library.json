@@ -1732,6 +1732,30 @@
    ],
    "prompt": "Read [website or link] and build a brand pack: the exact logo, colours, fonts, main words and pictures, each with where it came from. Show me the brand sheet and wait for my yes before making anything.",
    "credit_note": "Our own reader. The brand shown is made up"
+  },
+  {
+   "id": "screen-recording",
+   "name": "Sharp Screen Recording",
+   "kind": "capture",
+   "skill": "screen-capture",
+   "source": "S-0027",
+   "ready": true,
+   "look": "A real app used step by step at double size, before any editing.",
+   "suits": [
+    "apps",
+    "websites",
+    "dashboards",
+    "raw material for promos"
+   ],
+   "not_for": [
+    "posting without editing"
+   ],
+   "formats": [
+    "any size",
+    "up to 4K wide"
+   ],
+   "prompt": "Record [website or app] doing this one task: [task]. Hide [private details], use made-up names and take screenshots of the start, the best moment and the result. Sort everything into a project folder and tell me what is missing.",
+   "credit_note": "Our own recorder. Ideas from 16 demo skills listed in the source"
   }
  ]
 }
