@@ -4,13 +4,16 @@
     python scripts/build-gallery.py          # write GALLERY.md
     python scripts/build-gallery.py --check  # fail if a ready style lacks a preview, prompt or credit, or the page is out of date
 """
-import json, pathlib, sys
+import html, json, pathlib, re, sys, textwrap
 
 from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KINDS = [("effect", "Effects for talking videos"), ("edit-style", "Whole-video editing styles"), ("caption", "Caption styles"),
          ("explainer", "Animated explainers"), ("promo", "Promo videos"), ("logo-intro", "Logo intros"), ("logo-concept", "Logo concepts"), ("carousel", "Carousels"), ("poster", "Posters"), ("thumbnail", "Thumbnails"), ("social-set", "Matching sets: thumbnail, post, poster and carousel"), ("ad", "Ads and social posts")]
+
+FOUR = {"poster"}                 # four cards in a row; every other kind gets three
+PAIRS = {"social-set"}            # kinds where the second picture matters too
 
 
 def previews(sid):
@@ -21,11 +24,15 @@ def previews(sid):
     return [live, still[0] if sid.startswith("set-") else still[-1]] if live.exists() and still else still
 
 
-def row(pics, name):
-    """Give the pictures the same height side by side."""
-    shape = [w / h for w, h in (Image.open(p).size for p in pics)]
-    width = [round(96 * r / sum(shape)) for r in shape] if len(pics) > 1 else [36]
-    return " ".join(f'<img src="showcase/{p.name}" width="{w}%" alt="{name} {"moving preview" if p.stem.endswith("-live") else f"preview {i}"}">' for i, (p, w) in enumerate(zip(pics, width), 1))
+def card(s, pics, credit, share, chars):
+    """One table cell: the moving preview (or the picture), the name, and the prompt behind a click."""
+    link = f'<a href="{credit["url"]}">{html.escape(credit["credit"])}</a>' if credit.get("url") else html.escape(credit["credit"])
+    note = f" {html.escape(s['credit_note'])}." if s.get("credit_note") else ""
+    prompt = "\n".join(textwrap.wrap(s["prompt"], chars, break_long_words=False))
+    return "\n".join([f'<td width="{share}%" valign="top">', "", f'<a href="showcase/{pics[0].name}"><img src="showcase/{pics[0].name}" width="100%" alt="{html.escape(s["name"])}"></a>'
+                      + "".join(f'<br><a href="showcase/{q.name}"><img src="showcase/{q.name}" width="100%" alt="{html.escape(s["name"])}, second picture"></a>' for q in pics[1:2] if s["kind"] in PAIRS), "",
+                      f"**{s['name']}**<br>{s['look']}", "", f"<details><summary>Copy the prompt</summary>", "", "```text", prompt, "```", "",
+                      f"<b>Good for:</b> {html.escape(', '.join(s['suits']))}.<br><b>Sizes:</b> {', '.join(s['formats'])}.<br><b>Credit:</b> {link} ({s['source']}).{note}", "", "</details>", "", "</td>"])
 
 
 def main():
@@ -35,21 +42,24 @@ def main():
     bad += [f"{i}: listed twice" for i in set(ids) if ids.count(i) > 1]
     known = {k for k, _ in KINDS}
     out = ["# Gallery", "", "Every style this skill can make: what it looks like in motion, the prompt to use and who the idea came from.",
-           "This repo rendered the pictures unless the credit line says otherwise. Replace the words in [brackets] with your own.", ""]
+           "This repo rendered the pictures unless the credit line says otherwise. Click a picture to see it large. Open *Copy the prompt*, press the copy button and replace the words in [brackets].", "",
+           "**Jump to:** " + " · ".join(f"[{t}](#{re.sub(r'[^a-z0-9 -]', '', t.lower()).replace(' ', '-')})" for k, t in KINDS if any(s["kind"] == k and s["ready"] for s in lib)), ""]
     for kind, title in KINDS:
         group = [s for s in lib if s["kind"] == kind and s["ready"]]
         if not group:
             continue
-        out += [f"## {title}", ""]
+        n = 4 if kind in FOUR else 2 if len(group) == 2 else 3
+        cells = []
         for s in group:
             pics, credit = previews(s["id"]), src.get(s["source"])
-            if not pics: bad.append(f"{s['id']}: no preview picture in showcase/")
-            if not s.get("prompt"): bad.append(f"{s['id']}: no prompt")
+            if not pics: bad.append(f"{s['id']}: no preview picture in showcase/"); continue
+            if not s.get("prompt"): bad.append(f"{s['id']}: no prompt"); continue
             if not credit or not credit.get("credit"): bad.append(f"{s['id']}: source {s['source']} has no credit"); continue
-            link = f"[{credit['credit']}]({credit['url']})" if credit.get("url") else credit["credit"]
-            out += [f"### {s['name']}", "", row(pics, s["name"]), "",
-                    s["look"], "", f"**Good for:** {', '.join(s['suits'])}. **Sizes:** {', '.join(s['formats'])}.", "",
-                    "```text", s["prompt"], "```", "", f"**Credit:** {link} ({s['source']})" + (f". {s['credit_note']}" if s.get("credit_note") else ""), ""]
+            cells.append(card(s, pics, credit, 100 // n, {4: 27, 3: 36, 2: 56}[n]))
+        out += [f"## {title}", "", "<table>"]
+        for i in range(0, len(cells), n):
+            out += ["<tr>", *cells[i:i + n], "</tr>"]
+        out += ["</table>", ""]
     bad += [f"{s['id']}: unknown kind {s['kind']}" for s in lib if s["kind"] not in known]
     page, f = "\n".join(out).rstrip() + "\n", ROOT / "GALLERY.md"
     if "--check" in sys.argv:

@@ -1,956 +1,1655 @@
 # Gallery
 
 Every style this skill can make: what it looks like in motion, the prompt to use and who the idea came from.
-This repo rendered the pictures unless the credit line says otherwise. Replace the words in [brackets] with your own.
+This repo rendered the pictures unless the credit line says otherwise. Click a picture to see it large. Open *Copy the prompt*, press the copy button and replace the words in [brackets].
+
+**Jump to:** [Whole-video editing styles](#whole-video-editing-styles) · [Animated explainers](#animated-explainers) · [Promo videos](#promo-videos) · [Logo intros](#logo-intros) · [Logo concepts](#logo-concepts) · [Posters](#posters) · [Matching sets: thumbnail, post, poster and carousel](#matching-sets-thumbnail-post-poster-and-carousel)
 
 ## Whole-video editing styles
 
-### Clean Footage Cut
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="showcase/footage-edit-live.webp" width="32%" alt="Clean Footage Cut moving preview"> <img src="showcase/footage-edit-2.jpg" width="64%" alt="Clean Footage Cut preview 2">
+<a href="showcase/footage-edit-live.webp"><img src="showcase/footage-edit-live.webp" width="100%" alt="Clean Footage Cut"></a>
 
-Real footage with the pauses, slips and bad takes cut out, light colour correction and two-word captions on the exact word.
+**Clean Footage Cut**<br>Real footage with the pauses, slips and bad takes cut out, light colour correction and two-word captions on the exact word.
 
-**Good for:** talking head, interview, podcast, tutorial, testimonial, travel. **Sizes:** 16:9, 9:16, 1:1.
-
-```text
-Edit the clips in [folder] into a [length] video for [platform]. Remove pauses, mistakes and repeated takes. Keep [the part that matters most]. Add captions and match our brand: [colours and font]. Show me the plan before you cut.
-```
-
-**Credit:** [Browser Use, video-use (MIT)](https://github.com/browser-use/video-use) (S-0009)
-
-### Anti-Slop Check
-
-<img src="showcase/anti-slop-live.webp" width="25%" alt="Anti-Slop Check moving preview"> <img src="showcase/anti-slop-2.jpg" width="71%" alt="Anti-Slop Check preview 2">
-
-The same advert before and after. A plan that finds something only this business could use, then a checker that reads the code, the captions and the finished video.
-
-**Good for:** any video, any logo or graphic, a video that looks AI-made, final check. **Sizes:** 9:16, 16:9, 1:1.
+<details><summary>Copy the prompt</summary>
 
 ```text
-This [video or graphic] looks AI-made. Find every sign of it, tell me what you would change and why, then rebuild it around something only [business name] has. Keep our colours [colours] and font [font].
+Edit the clips in [folder] into a [length] video for
+[platform]. Remove pauses, mistakes and repeated takes.
+Keep [the part that matters most]. Add captions and
+match our brand: [colours and font]. Show me the plan
+before you cut.
 ```
 
-**Credit:** [Damir Sokolovsky (@heydamir), unslop, CC BY 4.0](https://github.com/heydamir/unslop) (S-0016). Own guide and checker. Studied: unslop by Damir Sokolovsky (CC BY 4.0), antialgorithm by mankidev, unslop-ui by Felipe Basurto, unslop-anything by Erkam Yaman and Hallmark (all MIT).
+<b>Good for:</b> talking head, interview, podcast, tutorial, testimonial, travel.<br><b>Sizes:</b> 16:9, 9:16, 1:1.<br><b>Credit:</b> <a href="https://github.com/browser-use/video-use">Browser Use, video-use (MIT)</a> (S-0009).
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="showcase/anti-slop-live.webp"><img src="showcase/anti-slop-live.webp" width="100%" alt="Anti-Slop Check"></a>
+
+**Anti-Slop Check**<br>The same advert before and after. A plan that finds something only this business could use, then a checker that reads the code, the captions and the finished video.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+This [video or graphic] looks AI-made. Find every sign
+of it, tell me what you would change and why, then
+rebuild it around something only [business name] has.
+Keep our colours [colours] and font [font].
+```
+
+<b>Good for:</b> any video, any logo or graphic, a video that looks AI-made, final check.<br><b>Sizes:</b> 9:16, 16:9, 1:1.<br><b>Credit:</b> <a href="https://github.com/heydamir/unslop">Damir Sokolovsky (@heydamir), unslop, CC BY 4.0</a> (S-0016). Own guide and checker. Studied: unslop by Damir Sokolovsky (CC BY 4.0), antialgorithm by mankidev, unslop-ui by Felipe Basurto, unslop-anything by Erkam Yaman and Hallmark (all MIT)..
+
+</details>
+
+</td>
+</tr>
+</table>
 
 ## Animated explainers
 
-### Cosmo Pop
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<img src="showcase/cosmo-pop-live.webp" width="48%" alt="Cosmo Pop moving preview"> <img src="showcase/cosmo-pop-2.jpg" width="48%" alt="Cosmo Pop preview 2">
+<a href="showcase/cosmo-pop-live.webp"><img src="showcase/cosmo-pop-live.webp" width="100%" alt="Cosmo Pop"></a>
 
-Flat cartoon space: navy and violet gradients, glowing planets, round characters, big rounded numbers.
+**Cosmo Pop**<br>Flat cartoon space: navy and violet gradients, glowing planets, round characters, big rounded numbers.
 
-**Good for:** explainer, education, kids, tech, fun. **Sizes:** 16:9.
-
-```text
-Make a 20 second explainer about [topic] in the Cosmo Pop style. Give the idea a small round hero character, one big number and three steps. Show me the storyboard first.
-```
-
-**Credit:** AntoJebi7, video-studio (S-0001)
-
-### Sketchbook Bloom
-
-<img src="showcase/sketchbook-bloom-live.webp" width="48%" alt="Sketchbook Bloom moving preview"> <img src="showcase/sketchbook-bloom-2.jpg" width="48%" alt="Sketchbook Bloom preview 2">
-
-Watercolour on a long sketchbook sheet: pooled washes, pencil lines and a clean book serif.
-
-**Good for:** explainer, education, wellness, travel, warm, story. **Sizes:** 16:9.
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a 20 second explainer about [topic] in the Sketchbook Bloom style. Paint each step onto one long sheet, with the camera travelling along it. End on one painted line.
+Make a 20 second explainer about
+[topic] in the Cosmo Pop style. Give
+the idea a small round hero
+character, one big number and three
+steps. Show me the storyboard first.
 ```
 
-**Credit:** AntoJebi7, video-studio (S-0001)
+<b>Good for:</b> explainer, education, kids, tech, fun.<br><b>Sizes:</b> 16:9.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
 
-### Lantern Shadows
+</details>
 
-<img src="showcase/lantern-shadows-live.webp" width="48%" alt="Lantern Shadows moving preview"> <img src="showcase/lantern-shadows-2.jpg" width="48%" alt="Lantern Shadows preview 2">
+</td>
+<td width="33%" valign="top">
 
-Shadow-puppet stage: black cut-out puppets on rods against lamp-lit amber cloth, punched-paper labels.
+<a href="showcase/sketchbook-bloom-live.webp"><img src="showcase/sketchbook-bloom-live.webp" width="100%" alt="Sketchbook Bloom"></a>
 
-**Good for:** explainer, story, history, culture, moody. **Sizes:** 16:9.
+**Sketchbook Bloom**<br>Watercolour on a long sketchbook sheet: pooled washes, pencil lines and a clean book serif.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a 25 second explainer about [topic] in the Lantern Shadows style. Tell it as a puppet play with one main puppet and hang the numbers from rods.
+Make a 20 second explainer about
+[topic] in the Sketchbook Bloom
+style. Paint each step onto one long
+sheet, with the camera travelling
+along it. End on one painted line.
 ```
 
-**Credit:** AntoJebi7, video-studio (S-0001)
+<b>Good for:</b> explainer, education, wellness, travel, warm, story.<br><b>Sizes:</b> 16:9.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
 
-### Cut Paper
+</details>
 
-<img src="showcase/cut-paper-live.webp" width="48%" alt="Cut Paper moving preview"> <img src="showcase/cut-paper-2.jpg" width="48%" alt="Cut Paper preview 2">
+</td>
+<td width="33%" valign="top">
 
-Torn paper shapes with soft shadows, paper grain and full colour worlds. Small characters move at 12 frames a second like real stop motion.
+<a href="showcase/lantern-shadows-live.webp"><img src="showcase/lantern-shadows-live.webp" width="100%" alt="Lantern Shadows"></a>
 
-**Good for:** story, history, explainer, family, food, education. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+**Lantern Shadows**<br>Shadow-puppet stage: black cut-out puppets on rods against lamp-lit amber cloth, punched-paper labels.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a 30 second story about [topic] in the Cut Paper style with [brand name]'s colours. Follow one small character through three places. Turn each scene into the next with one shape. Show me the storyboard first.
+Make a 25 second explainer about
+[topic] in the Lantern Shadows
+style. Tell it as a puppet play with
+one main puppet and hang the numbers
+from rods.
 ```
 
-**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
+<b>Good for:</b> explainer, story, history, culture, moody.<br><b>Sizes:</b> 16:9.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
 
-### Ink Crosshatch
+</details>
 
-<img src="showcase/crosshatch-live.webp" width="48%" alt="Ink Crosshatch moving preview"> <img src="showcase/crosshatch-2.jpg" width="48%" alt="Ink Crosshatch preview 2">
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 
-Ink outlines with crosshatch and pencil shading. Warm desks by day and dark blue worlds inside the machine.
+<a href="showcase/cut-paper-live.webp"><img src="showcase/cut-paper-live.webp" width="100%" alt="Cut Paper"></a>
 
-**Good for:** how it works, software, behind the scenes, education. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+**Cut Paper**<br>Torn paper shapes with soft shadows, paper grain and full colour worlds. Small characters move at 12 frames a second like real stop motion.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a 30 second explainer of how [product] works in the Ink Crosshatch style. Start on a real desk, then go inside the machine to show the steps. Finish back at the desk with the result.
+Make a 30 second story about [topic]
+in the Cut Paper style with [brand
+name]'s colours. Follow one small
+character through three places. Turn
+each scene into the next with one
+shape. Show me the storyboard first.
 ```
 
-**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
+<b>Good for:</b> story, history, explainer, family, food, education.<br><b>Sizes:</b> 9:16, 1:1, 4:5, 16:9.<br><b>Credit:</b> <a href="https://github.com/cth9191/animate">cth9191, animate (MIT)</a> (S-0007).
 
-### Riso Print
+</details>
 
-<img src="showcase/riso-print-live.webp" width="48%" alt="Riso Print moving preview"> <img src="showcase/riso-print-2.jpg" width="48%" alt="Riso Print preview 2">
+</td>
+<td width="33%" valign="top">
 
-A three-ink print look: dot screens, overprinted colour and plates slightly out of line. Bright, flat and warm.
+<a href="showcase/crosshatch-live.webp"><img src="showcase/crosshatch-live.webp" width="100%" alt="Ink Crosshatch"></a>
 
-**Good for:** events, food, music, retail, launch, social post. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+**Ink Crosshatch**<br>Ink outlines with crosshatch and pencil shading. Warm desks by day and dark blue worlds inside the machine.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a 15 second announcement for [event or offer] in the Riso Print style. Use three inks picked from [brand name]'s colours. Two scenes and one short line in each.
+Make a 30 second explainer of how
+[product] works in the Ink
+Crosshatch style. Start on a real
+desk, then go inside the machine to
+show the steps. Finish back at the
+desk with the result.
 ```
 
-**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
+<b>Good for:</b> how it works, software, behind the scenes, education.<br><b>Sizes:</b> 9:16, 1:1, 4:5, 16:9.<br><b>Credit:</b> <a href="https://github.com/cth9191/animate">cth9191, animate (MIT)</a> (S-0007).
 
-### Pencil Sketchbook
+</details>
 
-<img src="showcase/pencil-sketchbook-live.webp" width="48%" alt="Pencil Sketchbook moving preview"> <img src="showcase/pencil-sketchbook-2.jpg" width="48%" alt="Pencil Sketchbook preview 2">
+</td>
+<td width="33%" valign="top">
 
-Pencil and one accent colour on a sketchbook page. Objects are drawn, inked and then coloured while the camera moves over the page.
+<a href="showcase/riso-print-live.webp"><img src="showcase/riso-print-live.webp" width="100%" alt="Riso Print"></a>
 
-**Good for:** idea, startup, education, story, coaching. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+**Riso Print**<br>A three-ink print look: dot screens, overprinted colour and plates slightly out of line. Bright, flat and warm.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a 20 second video about how [idea] grew into [result] in the Pencil Sketchbook style. Keep everything black and grey except one object in [brand colour].
+Make a 15 second announcement for
+[event or offer] in the Riso Print
+style. Use three inks picked from
+[brand name]'s colours. Two scenes
+and one short line in each.
 ```
 
-**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
+<b>Good for:</b> events, food, music, retail, launch, social post.<br><b>Sizes:</b> 9:16, 1:1, 4:5, 16:9.<br><b>Credit:</b> <a href="https://github.com/cth9191/animate">cth9191, animate (MIT)</a> (S-0007).
 
-### Math Board
+</details>
 
-<img src="showcase/math-board-live.webp" width="48%" alt="Math Board moving preview"> <img src="showcase/math-board-2.jpg" width="48%" alt="Math Board preview 2">
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 
-Formulas, graphs and shapes on a near-black stage. Every colour stands for one value and the numbers update as things move.
+<a href="showcase/pencil-sketchbook-live.webp"><img src="showcase/pencil-sketchbook-live.webp" width="100%" alt="Pencil Sketchbook"></a>
 
-**Good for:** numbers, science, finance, pricing, data, education. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+**Pencil Sketchbook**<br>Pencil and one accent colour on a sketchbook page. Objects are drawn, inked and then coloured while the camera moves over the page.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Explain [formula, price or trend] in 30 seconds in the Math Board style. Give each value its own colour and keep that colour in the graph. Check every number before you draw it.
+Make a 20 second video about how
+[idea] grew into [result] in the
+Pencil Sketchbook style. Keep
+everything black and grey except one
+object in [brand colour].
 ```
 
-**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
+<b>Good for:</b> idea, startup, education, story, coaching.<br><b>Sizes:</b> 9:16, 1:1, 4:5, 16:9.<br><b>Credit:</b> <a href="https://github.com/cth9191/animate">cth9191, animate (MIT)</a> (S-0007).
 
-### Pixel Game
+</details>
 
-<img src="showcase/pixel-game-live.webp" width="48%" alt="Pixel Game moving preview"> <img src="showcase/pixel-game-2.jpg" width="48%" alt="Pixel Game preview 2">
+</td>
+<td width="33%" valign="top">
 
-Real low-resolution pixel art, from a four-colour handheld screen to a bright arcade city with coins and a score.
+<a href="showcase/math-board-live.webp"><img src="showcase/math-board-live.webp" width="100%" alt="Math Board"></a>
 
-**Good for:** games, tech, history, fun, launch. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+**Math Board**<br>Formulas, graphs and shapes on a near-black stage. Every colour stands for one value and the numbers update as things move.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a 20 second video in the Pixel Game style where [customer] collects [three benefits] like coins. Start on a green handheld screen, then level up to full colour for the offer.
+Explain [formula, price or trend] in
+30 seconds in the Math Board style.
+Give each value its own colour and
+keep that colour in the graph. Check
+every number before you draw it.
 ```
 
-**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
+<b>Good for:</b> numbers, science, finance, pricing, data, education.<br><b>Sizes:</b> 9:16, 1:1, 4:5, 16:9.<br><b>Credit:</b> <a href="https://github.com/cth9191/animate">cth9191, animate (MIT)</a> (S-0007).
 
-### Isometric Line
+</details>
 
-<img src="showcase/isometric-line-live.webp" width="48%" alt="Isometric Line moving preview"> <img src="showcase/isometric-line-2.jpg" width="48%" alt="Isometric Line preview 2">
+</td>
+<td width="33%" valign="top">
 
-Thin grey line drawings of products seen from above at an angle, on white, with one dark accent.
+<a href="showcase/pixel-game-live.webp"><img src="showcase/pixel-game-live.webp" width="100%" alt="Pixel Game"></a>
 
-**Good for:** product, software, hardware, infrastructure, process, business. **Sizes:** 9:16, 1:1, 4:5, 16:9.
+**Pixel Game**<br>Real low-resolution pixel art, from a four-colour handheld screen to a bright arcade city with coins and a score.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Show how [product] works in 20 seconds in the Isometric Line style. Draw the real parts, open them layer by layer and mark the one part that matters in [brand colour].
+Make a 20 second video in the Pixel
+Game style where [customer] collects
+[three benefits] like coins. Start
+on a green handheld screen, then
+level up to full colour for the
+offer.
 ```
 
-**Credit:** [cth9191, animate (MIT)](https://github.com/cth9191/animate) (S-0007)
+<b>Good for:</b> games, tech, history, fun, launch.<br><b>Sizes:</b> 9:16, 1:1, 4:5, 16:9.<br><b>Credit:</b> <a href="https://github.com/cth9191/animate">cth9191, animate (MIT)</a> (S-0007).
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/isometric-line-live.webp"><img src="showcase/isometric-line-live.webp" width="100%" alt="Isometric Line"></a>
+
+**Isometric Line**<br>Thin grey line drawings of products seen from above at an angle, on white, with one dark accent.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show how [product] works in 20
+seconds in the Isometric Line style.
+Draw the real parts, open them layer
+by layer and mark the one part that
+matters in [brand colour].
+```
+
+<b>Good for:</b> product, software, hardware, infrastructure, process, business.<br><b>Sizes:</b> 9:16, 1:1, 4:5, 16:9.<br><b>Credit:</b> <a href="https://github.com/cth9191/animate">cth9191, animate (MIT)</a> (S-0007).
+
+</details>
+
+</td>
+</tr>
+</table>
 
 ## Promo videos
 
-### Brightline
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<img src="showcase/brightline-live.webp" width="48%" alt="Brightline moving preview"> <img src="showcase/brightline-2.jpg" width="48%" alt="Brightline preview 2">
+<a href="showcase/brightline-live.webp"><img src="showcase/brightline-live.webp" width="100%" alt="Brightline"></a>
 
-Clean white template: real footage in panels, white cards with soft shadows, one accent colour, line icons, charts and an end card.
+**Brightline**<br>Clean white template: real footage in panels, white cards with soft shadows, one accent colour, line icons, charts and an end card.
 
-**Good for:** promo, business, real estate, data, clean, corporate. **Sizes:** 16:9, 9:16, 1:1.
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a 30 second vertical promo for [brand] in the Brightline style. Use my photos and clips, these facts: [facts], a voiceover in English, captions and an end card with [contact].
+Make a 30 second vertical promo for
+[brand] in the Brightline style. Use
+my photos and clips, these facts:
+[facts], a voiceover in English,
+captions and an end card with
+[contact].
 ```
 
-**Credit:** AntoJebi7, video-studio (S-0001)
+<b>Good for:</b> promo, business, real estate, data, clean, corporate.<br><b>Sizes:</b> 16:9, 9:16, 1:1.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
+
+</details>
+
+</td>
+</tr>
+</table>
 
 ## Logo intros
 
-### Draftline
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<img src="showcase/draftline-live.webp" width="48%" alt="Draftline moving preview"> <img src="showcase/draftline-2.jpg" width="48%" alt="Draftline preview 2">
+<a href="showcase/draftline-live.webp"><img src="showcase/draftline-live.webp" width="100%" alt="Draftline"></a>
 
-Light drafting grid tinted with the brand's colour, shapes grow into place on a baseline and letters rise from it.
+**Draftline**<br>Light drafting grid tinted with the brand's colour, shapes grow into place on a baseline and letters rise from it.
 
-**Good for:** logo, architecture, engineering, clean, corporate. **Sizes:** 16:9, 9:16, 1:1.
-
-```text
-Turn the attached logo into a 6 second intro in the Draftline style, with sound.
-```
-
-**Credit:** AntoJebi7, video-studio (S-0001)
-
-### Panel Cut
-
-<img src="showcase/panel-cut-live.webp" width="48%" alt="Panel Cut moving preview"> <img src="showcase/panel-cut-2.jpg" width="48%" alt="Panel Cut preview 2">
-
-Flat panels in the brand's colours, each showing a close crop of the logo. The panels change on a beat, then one fills the frame and the name slides out.
-
-**Good for:** logo, tech, creative, retail, events, bold. **Sizes:** 16:9, 9:16, 1:1.
+<details><summary>Copy the prompt</summary>
 
 ```text
-Turn the attached logo into a 5 second intro in the Panel Cut style, with sound. Use our colours [colours].
+Turn the attached logo into a 6
+second intro in the Draftline style,
+with sound.
 ```
 
-**Credit:** AntoJebi7, video-studio (S-0001)
+<b>Good for:</b> logo, architecture, engineering, clean, corporate.<br><b>Sizes:</b> 16:9, 9:16, 1:1.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
 
-### Pop Burst
+</details>
 
-<img src="showcase/pop-burst-live.webp" width="48%" alt="Pop Burst moving preview"> <img src="showcase/pop-burst-2.jpg" width="48%" alt="Pop Burst preview 2">
+</td>
+<td width="33%" valign="top">
 
-Bright tint, shapes pop with a bounce and confetti, springy letters, a clap and a chord.
+<a href="showcase/panel-cut-live.webp"><img src="showcase/panel-cut-live.webp" width="100%" alt="Panel Cut"></a>
 
-**Good for:** logo, kids, food, retail, fun. **Sizes:** 16:9, 9:16, 1:1.
+**Panel Cut**<br>Flat panels in the brand's colours, each showing a close crop of the logo. The panels change on a beat, then one fills the frame and the name slides out.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Turn the attached logo into a 5 second intro in the Pop Burst style, with sound.
+Turn the attached logo into a 5
+second intro in the Panel Cut style,
+with sound. Use our colours
+[colours].
 ```
 
-**Credit:** AntoJebi7, video-studio (S-0001)
+<b>Good for:</b> logo, tech, creative, retail, events, bold.<br><b>Sizes:</b> 16:9, 9:16, 1:1.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
 
-### Close-Up
+</details>
 
-<img src="showcase/close-up-live.webp" width="48%" alt="Close-Up moving preview"> <img src="showcase/close-up-2.jpg" width="48%" alt="Close-Up preview 2">
+</td>
+<td width="33%" valign="top">
 
-Starts inside the logo on one flat brand colour, pulls back in a single move, then the name slides out and the ground turns over to the full-colour logo.
+<a href="showcase/pop-burst-live.webp"><img src="showcase/pop-burst-live.webp" width="100%" alt="Pop Burst"></a>
 
-**Good for:** logo, premium, hospitality, corporate, tech, clean. **Sizes:** 16:9, 9:16, 1:1.
+**Pop Burst**<br>Bright tint, shapes pop with a bounce and confetti, springy letters, a clap and a chord.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Turn the attached logo into a 5 second intro in the Close-Up style, with sound. Use our main colour [colour] for the ground.
+Turn the attached logo into a 5
+second intro in the Pop Burst style,
+with sound.
 ```
 
-**Credit:** AntoJebi7, video-studio (S-0001)
+<b>Good for:</b> logo, kids, food, retail, fun.<br><b>Sizes:</b> 16:9, 9:16, 1:1.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/close-up-live.webp"><img src="showcase/close-up-live.webp" width="100%" alt="Close-Up"></a>
+
+**Close-Up**<br>Starts inside the logo on one flat brand colour, pulls back in a single move, then the name slides out and the ground turns over to the full-colour logo.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Turn the attached logo into a 5
+second intro in the Close-Up style,
+with sound. Use our main colour
+[colour] for the ground.
+```
+
+<b>Good for:</b> logo, premium, hospitality, corporate, tech, clean.<br><b>Sizes:</b> 16:9, 9:16, 1:1.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
+
+</details>
+
+</td>
+</tr>
+</table>
 
 ## Logo concepts
 
-### Fineline
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<img src="showcase/fineline-1.png" width="36%" alt="Fineline preview 1">
+<a href="showcase/fineline-1.png"><img src="showcase/fineline-1.png" width="100%" alt="Fineline"></a>
 
-Single-weight outline mark with open line ends. Architectural and calm.
+**Fineline**<br>Single-weight outline mark with open line ends. Architectural and calm.
 
-**Good for:** logo design, architecture, wellness, clean. **Sizes:** PNG, SVG.
-
-```text
-Design a logo concept for [brand], [what it does], in the Fineline style.
-```
-
-**Credit:** AntoJebi7, video-studio (S-0001)
-
-### Solid Geometry
-
-<img src="showcase/solid-geometry-1.png" width="36%" alt="Solid Geometry preview 1">
-
-Bold flat shapes composed into one mark.
-
-**Good for:** logo design, tech, creative, bold. **Sizes:** PNG, SVG.
+<details><summary>Copy the prompt</summary>
 
 ```text
-Design a logo concept for [brand], [what it does], in the Solid Geometry style.
+Design a logo concept for [brand],
+[what it does], in the Fineline
+style.
 ```
 
-**Credit:** AntoJebi7, video-studio (S-0001)
+<b>Good for:</b> logo design, architecture, wellness, clean.<br><b>Sizes:</b> PNG, SVG.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
 
-### Letter Mark
+</details>
 
-<img src="showcase/letter-mark-1.png" width="36%" alt="Letter Mark preview 1">
+</td>
+<td width="33%" valign="top">
 
-The brand's initials built from geometric pieces.
+<a href="showcase/solid-geometry-1.png"><img src="showcase/solid-geometry-1.png" width="100%" alt="Solid Geometry"></a>
 
-**Good for:** logo design, corporate, finance, clean. **Sizes:** PNG, SVG.
+**Solid Geometry**<br>Bold flat shapes composed into one mark.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Design a logo concept for [brand] from its initials, in the Letter Mark style.
+Design a logo concept for [brand],
+[what it does], in the Solid
+Geometry style.
 ```
 
-**Credit:** AntoJebi7, video-studio (S-0001)
+<b>Good for:</b> logo design, tech, creative, bold.<br><b>Sizes:</b> PNG, SVG.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
 
-### Crest
+</details>
 
-<img src="showcase/crest-1.png" width="36%" alt="Crest preview 1">
+</td>
+<td width="33%" valign="top">
 
-A badge or seal: ring, emblem and classic serif type.
+<a href="showcase/letter-mark-1.png"><img src="showcase/letter-mark-1.png" width="100%" alt="Letter Mark"></a>
 
-**Good for:** logo design, hospitality, food, heritage, premium. **Sizes:** PNG, SVG.
+**Letter Mark**<br>The brand's initials built from geometric pieces.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Design a logo concept for [brand], founded [year], in the Crest style.
+Design a logo concept for [brand]
+from its initials, in the Letter
+Mark style.
 ```
 
-**Credit:** AntoJebi7, video-studio (S-0001)
+<b>Good for:</b> logo design, corporate, finance, clean.<br><b>Sizes:</b> PNG, SVG.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
 
-### Pure Type
+</details>
 
-<img src="showcase/pure-type-1.png" width="36%" alt="Pure Type preview 1">
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 
-Wordmark only, carefully spaced, with one accent.
+<a href="showcase/crest-1.png"><img src="showcase/crest-1.png" width="100%" alt="Crest"></a>
 
-**Good for:** logo design, fashion, media, clean. **Sizes:** PNG, SVG.
+**Crest**<br>A badge or seal: ring, emblem and classic serif type.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Design a wordmark for [brand] in the Pure Type style, with one accent colour.
+Design a logo concept for [brand],
+founded [year], in the Crest style.
 ```
 
-**Credit:** AntoJebi7, video-studio (S-0001)
+<b>Good for:</b> logo design, hospitality, food, heritage, premium.<br><b>Sizes:</b> PNG, SVG.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
 
-### Hidden Shape
+</details>
 
-<img src="showcase/hidden-shape-1.png" width="36%" alt="Hidden Shape preview 1">
+</td>
+<td width="33%" valign="top">
 
-A second shape hidden in the empty space of the first.
+<a href="showcase/pure-type-1.png"><img src="showcase/pure-type-1.png" width="100%" alt="Pure Type"></a>
 
-**Good for:** logo design, creative, logistics, clever. **Sizes:** PNG, SVG.
+**Pure Type**<br>Wordmark only, carefully spaced, with one accent.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Design a logo concept for [brand] in the Hidden Shape style, hiding a [shape] inside the mark.
+Design a wordmark for [brand] in the
+Pure Type style, with one accent
+colour.
 ```
 
-**Credit:** AntoJebi7, video-studio (S-0001)
+<b>Good for:</b> logo design, fashion, media, clean.<br><b>Sizes:</b> PNG, SVG.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
 
-### Full Logo Identity
+</details>
 
-<img src="showcase/logo-identity-1.jpg" width="48%" alt="Full Logo Identity preview 1"> <img src="showcase/logo-identity-2.jpg" width="48%" alt="Full Logo Identity preview 2">
+</td>
+<td width="33%" valign="top">
 
-Three black-and-white ideas tested down to 16 pixels, then the chosen one on packaging, signs, an app icon, a website and cards.
+<a href="showcase/hidden-shape-1.png"><img src="showcase/hidden-shape-1.png" width="100%" alt="Hidden Shape"></a>
 
-**Good for:** new brand, rebrand, startup, shop, service, app. **Sizes:** SVG, PNG, HTML.
+**Hidden Shape**<br>A second shape hidden in the empty space of the first.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Design a logo for [business name], which sells [what] to [whom]. It should feel [three words]. Our rivals are [names]. Show me three different ideas in black first with a recommendation. After I choose, make the full kit with colours, app icon and a one-page guide.
+Design a logo concept for [brand] in
+the Hidden Shape style, hiding a
+[shape] inside the mark.
 ```
 
-**Credit:** [kaankiziltug, logo-design-skill (MIT)](https://github.com/kaankiziltug/logo-design-skill) (S-0014)
+<b>Good for:</b> logo design, creative, logistics, clever.<br><b>Sizes:</b> PNG, SVG.<br><b>Credit:</b> AntoJebi7, video-studio (S-0001).
 
-### Full Brand System
+</details>
 
-<img src="showcase/brand-system-1.jpg" width="54%" alt="Full Brand System preview 1"> <img src="showcase/brand-system-2.jpg" width="42%" alt="Full Brand System preview 2">
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 
-Three complete brands side by side, each with its own logo, fonts and colours from one idea. The chosen one becomes a guidelines PDF with logo files and colour codes.
+<a href="showcase/logo-identity-1.jpg"><img src="showcase/logo-identity-1.jpg" width="100%" alt="Full Logo Identity"></a>
 
-**Good for:** new brand, rebrand, brand kit for a client, before a video series. **Sizes:** PDF, PNG, SVG, CSS.
+**Full Logo Identity**<br>Three black-and-white ideas tested down to 16 pixels, then the chosen one on packaging, signs, an app icon, a website and cards.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Build a brand for [business name]. We sell [what] to [whom]. It should feel [three words] and never [two words]. We are compared with [names]. Our website is [link]. Show me three directions with a recommendation. After I choose, make the guidelines and use them in every video.
+Design a logo for [business name],
+which sells [what] to [whom]. It
+should feel [three words]. Our
+rivals are [names]. Show me three
+different ideas in black first with
+a recommendation. After I choose,
+make the full kit with colours, app
+icon and a one-page guide.
 ```
 
-**Credit:** [Fatih Aydost, brand-identity-skill (MIT)](https://github.com/fatihaydost/brand-identity-skill) (S-0015)
+<b>Good for:</b> new brand, rebrand, startup, shop, service, app.<br><b>Sizes:</b> SVG, PNG, HTML.<br><b>Credit:</b> <a href="https://github.com/kaankiziltug/logo-design-skill">kaankiziltug, logo-design-skill (MIT)</a> (S-0014).
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/brand-system-1.jpg"><img src="showcase/brand-system-1.jpg" width="100%" alt="Full Brand System"></a>
+
+**Full Brand System**<br>Three complete brands side by side, each with its own logo, fonts and colours from one idea. The chosen one becomes a guidelines PDF with logo files and colour codes.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Build a brand for [business name].
+We sell [what] to [whom]. It should
+feel [three words] and never [two
+words]. We are compared with
+[names]. Our website is [link]. Show
+me three directions with a
+recommendation. After I choose, make
+the guidelines and use them in every
+video.
+```
+
+<b>Good for:</b> new brand, rebrand, brand kit for a client, before a video series.<br><b>Sizes:</b> PDF, PNG, SVG, CSS.<br><b>Credit:</b> <a href="https://github.com/fatihaydost/brand-identity-skill">Fatih Aydost, brand-identity-skill (MIT)</a> (S-0015).
+
+</details>
+
+</td>
+</tr>
+</table>
 
 ## Posters
 
-### Dark Brush Impact
+<table>
+<tr>
+<td width="25%" valign="top">
 
-<img src="showcase/dark-brush-impact-1.jpg" width="36%" alt="Dark Brush Impact preview 1">
+<a href="showcase/dark-brush-impact-1.jpg"><img src="showcase/dark-brush-impact-1.jpg" width="100%" alt="Dark Brush Impact"></a>
 
-One product lit hard from the side on near-black, with dry brush strokes in one bright colour and worn condensed capitals.
+**Dark Brush Impact**<br>One product lit hard from the side on near-black, with dry brush strokes in one bright colour and worn condensed capitals.
 
-**Good for:** restaurants, gyms, sportswear, concerts, product launches. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
-
-```text
-Make a poster in the Dark Brush Impact style (dark-brush-impact) for [business]: [running shoe launch]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
-```
-
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
-
-### Action Type
-
-<img src="showcase/kinetic-action-type-1.jpg" width="36%" alt="Action Type preview 1">
-
-A moving athlete, dancer or car caught sharp in front of giant wall-sized letters.
-
-**Good for:** gyms, sports events, concerts, fashion, cars. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Action Type style (kinetic-action-type) for [business]: [dance night on 28 November]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Dark
+Brush Impact style (dark-
+brush-impact) for
+[business]: [running shoe
+launch]. Use only these
+words: [headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> restaurants, gyms, sportswear, concerts, product launches.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Editorial Hero Photo
+</details>
 
-<img src="showcase/editorial-hero-photo-1.jpg" width="36%" alt="Editorial Hero Photo preview 1">
+</td>
+<td width="25%" valign="top">
 
-One very large close-up of the product with a headline that touches its edge.
+<a href="showcase/kinetic-action-type-1.jpg"><img src="showcase/kinetic-action-type-1.jpg" width="100%" alt="Action Type"></a>
 
-**Good for:** restaurants, bakeries, beauty, shops, home goods. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Action Type**<br>A moving athlete, dancer or car caught sharp in front of giant wall-sized letters.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Editorial Hero Photo style (editorial-hero-photo) for [business]: [butter croissant, 4.50 each]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Action
+Type style (kinetic-action-
+type) for [business]:
+[dance night on 28
+November]. Use only these
+words: [headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> gyms, sports events, concerts, fashion, cars.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Quiet Window Light
+</details>
 
-<img src="showcase/quiet-window-luxury-1.jpg" width="36%" alt="Quiet Window Light preview 1">
+</td>
+<td width="25%" valign="top">
 
-Soft window light, matt surfaces and lots of calm space around one object.
+<a href="showcase/editorial-hero-photo-1.jpg"><img src="showcase/editorial-hero-photo-1.jpg" width="100%" alt="Editorial Hero Photo"></a>
 
-**Good for:** hotels, spas, perfume, interiors, real estate. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Editorial Hero Photo**<br>One very large close-up of the product with a headline that touches its edge.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Quiet Window Light style (quiet-window-luxury) for [business]: [winter perfume, 50 ml]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the
+Editorial Hero Photo style
+(editorial-hero-photo) for
+[business]: [butter
+croissant, 4.50 each]. Use
+only these words:
+[headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> restaurants, bakeries, beauty, shops, home goods.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Magazine Cover
+</details>
 
-<img src="showcase/magazine-type-layer-1.jpg" width="36%" alt="Magazine Cover preview 1">
+</td>
+<td width="25%" valign="top">
 
-A strong portrait with oversized type passing behind and in front of the person.
+<a href="showcase/quiet-window-luxury-1.jpg"><img src="showcase/quiet-window-luxury-1.jpg" width="100%" alt="Quiet Window Light"></a>
 
-**Good for:** personal brands, fashion, interviews, talks. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Quiet Window Light**<br>Soft window light, matt surfaces and lots of calm space around one object.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Magazine Cover style (magazine-type-layer) for [business]: [talk by an architect]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Quiet
+Window Light style (quiet-
+window-luxury) for
+[business]: [winter
+perfume, 50 ml]. Use only
+these words: [headline],
+[date or price], [place].
+Use our colours [colours]
+and our logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> hotels, spas, perfume, interiors, real estate.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Fine Editorial
+</details>
 
-<img src="showcase/luxury-editorial-1.jpg" width="36%" alt="Fine Editorial preview 1">
+</td>
+</tr>
+<tr>
+<td width="25%" valign="top">
 
-Fine high-contrast serif type, one deep colour shape and a black and white cut-out.
+<a href="showcase/magazine-type-layer-1.jpg"><img src="showcase/magazine-type-layer-1.jpg" width="100%" alt="Magazine Cover"></a>
 
-**Good for:** galleries, architects, reports, premium brands. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Magazine Cover**<br>A strong portrait with oversized type passing behind and in front of the person.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Fine Editorial style (luxury-editorial) for [business]: [architecture exhibition]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the
+Magazine Cover style
+(magazine-type-layer) for
+[business]: [talk by an
+architect]. Use only these
+words: [headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> personal brands, fashion, interviews, talks.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Raw Black Type
+</details>
 
-<img src="showcase/graphic-brutalism-1.jpg" width="36%" alt="Raw Black Type preview 1">
+</td>
+<td width="25%" valign="top">
 
-Full-width ink-black type with torn, dotted black and white photos and one fluorescent strip.
+<a href="showcase/luxury-editorial-1.jpg"><img src="showcase/luxury-editorial-1.jpg" width="100%" alt="Fine Editorial"></a>
 
-**Good for:** events, creative studios, streetwear, hackathons. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Fine Editorial**<br>Fine high-contrast serif type, one deep colour shape and a black and white cut-out.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Raw Black Type style (graphic-brutalism) for [business]: [48 hour design sprint]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Fine
+Editorial style (luxury-
+editorial) for [business]:
+[architecture exhibition].
+Use only these words:
+[headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> galleries, architects, reports, premium brands.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Three-Ink Zine
+</details>
 
-<img src="showcase/risograph-zine-1.jpg" width="36%" alt="Three-Ink Zine preview 1">
+</td>
+<td width="25%" valign="top">
 
-Three spot inks printed slightly off register on cream paper.
+<a href="showcase/graphic-brutalism-1.jpg"><img src="showcase/graphic-brutalism-1.jpg" width="100%" alt="Raw Black Type"></a>
 
-**Good for:** cafes, book fairs, music, community events. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Raw Black Type**<br>Full-width ink-black type with torn, dotted black and white photos and one fluorescent strip.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Three-Ink Zine style (risograph-zine) for [business]: [coffee and zine fair]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Raw
+Black Type style (graphic-
+brutalism) for [business]:
+[48 hour design sprint].
+Use only these words:
+[headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> events, creative studios, streetwear, hackathons.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Pop Comic Burst
+</details>
 
-<img src="showcase/pop-burst-commercial-1.jpg" width="36%" alt="Pop Comic Burst preview 1">
+</td>
+<td width="25%" valign="top">
 
-Comic speed lines, dots and bold outlined capitals on one loud colour.
+<a href="showcase/risograph-zine-1.jpg"><img src="showcase/risograph-zine-1.jpg" width="100%" alt="Three-Ink Zine"></a>
 
-**Good for:** hiring, sales, store openings, offers. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Three-Ink Zine**<br>Three spot inks printed slightly off register on cream paper.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Pop Comic Burst style (pop-burst-commercial) for [business]: [we are hiring designers]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Three-
+Ink Zine style (risograph-
+zine) for [business]:
+[coffee and zine fair]. Use
+only these words:
+[headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> cafes, book fairs, music, community events.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Clear Inflatable
+</details>
 
-<img src="showcase/inflatable-transparent-pop-1.jpg" width="36%" alt="Clear Inflatable preview 1">
+</td>
+</tr>
+<tr>
+<td width="25%" valign="top">
 
-A see-through inflated shape floating over huge black type on one bright colour.
+<a href="showcase/pop-burst-commercial-1.jpg"><img src="showcase/pop-burst-commercial-1.jpg" width="100%" alt="Pop Comic Burst"></a>
 
-**Good for:** exhibitions, toys, pop-up shops, youth events. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Pop Comic Burst**<br>Comic speed lines, dots and bold outlined capitals on one loud colour.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Clear Inflatable style (inflatable-transparent-pop) for [business]: [summer art show]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Pop
+Comic Burst style (pop-
+burst-commercial) for
+[business]: [we are hiring
+designers]. Use only these
+words: [headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> hiring, sales, store openings, offers.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Liquid Dark Tech
+</details>
 
-<img src="showcase/liquid-mineral-tech-1.jpg" width="36%" alt="Liquid Dark Tech preview 1">
+</td>
+<td width="25%" valign="top">
 
-Dark, quiet space with sculpted light on metal or liquid and minimal type.
+<a href="showcase/inflatable-transparent-pop-1.jpg"><img src="showcase/inflatable-transparent-pop-1.jpg" width="100%" alt="Clear Inflatable"></a>
 
-**Good for:** electronics, cars, AI, conferences. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Clear Inflatable**<br>A see-through inflated shape floating over huge black type on one bright colour.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Liquid Dark Tech style (liquid-mineral-tech) for [business]: [wireless headphones]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Clear
+Inflatable style
+(inflatable-transparent-
+pop) for [business]:
+[summer art show]. Use only
+these words: [headline],
+[date or price], [place].
+Use our colours [colours]
+and our logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> exhibitions, toys, pop-up shops, youth events.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Frosted Glass
+</details>
 
-<img src="showcase/glassmorphism-ui-1.jpg" width="36%" alt="Frosted Glass preview 1">
+</td>
+<td width="25%" valign="top">
 
-Frosted glass panels with soft light behind them and clean type.
+<a href="showcase/liquid-mineral-tech-1.jpg"><img src="showcase/liquid-mineral-tech-1.jpg" width="100%" alt="Liquid Dark Tech"></a>
 
-**Good for:** apps, software, AI products. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Liquid Dark Tech**<br>Dark, quiet space with sculpted light on metal or liquid and minimal type.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Frosted Glass style (glassmorphism-ui) for [business]: [app update, public beta]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Liquid
+Dark Tech style (liquid-
+mineral-tech) for
+[business]: [wireless
+headphones]. Use only these
+words: [headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> electronics, cars, AI, conferences.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Space Age Print
+</details>
 
-<img src="showcase/retro-futurism-1.jpg" width="36%" alt="Space Age Print preview 1">
+</td>
+<td width="25%" valign="top">
 
-1950s space age print in teal, orange and cream.
+<a href="showcase/glassmorphism-ui-1.jpg"><img src="showcase/glassmorphism-ui-1.jpg" width="100%" alt="Frosted Glass"></a>
 
-**Good for:** electronic music, science events, film nights. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Frosted Glass**<br>Frosted glass panels with soft light behind them and clean type.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Space Age Print style (retro-futurism) for [business]: [synth weekend]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the
+Frosted Glass style
+(glassmorphism-ui) for
+[business]: [app update,
+public beta]. Use only
+these words: [headline],
+[date or price], [place].
+Use our colours [colours]
+and our logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> apps, software, AI products.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Film Poster
+</details>
 
-<img src="showcase/cinematic-contrast-1.jpg" width="36%" alt="Film Poster preview 1">
+</td>
+</tr>
+<tr>
+<td width="25%" valign="top">
 
-Two opposite moods of light with one person at the border, set like a film poster.
+<a href="showcase/retro-futurism-1.jpg"><img src="showcase/retro-futurism-1.jpg" width="100%" alt="Space Age Print"></a>
 
-**Good for:** films, theatre, causes, big launches. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Space Age Print**<br>1950s space age print in teal, orange and cream.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Film Poster style (cinematic-contrast) for [business]: [documentary premiere]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Space
+Age Print style (retro-
+futurism) for [business]:
+[synth weekend]. Use only
+these words: [headline],
+[date or price], [place].
+Use our colours [colours]
+and our logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> electronic music, science events, film nights.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Letters as Windows
+</details>
 
-<img src="showcase/masked-letter-window-1.jpg" width="36%" alt="Letters as Windows preview 1">
+</td>
+<td width="25%" valign="top">
 
-Huge letters act as windows onto a photo, with a second subject below that answers it.
+<a href="showcase/cinematic-contrast-1.jpg"><img src="showcase/cinematic-contrast-1.jpg" width="100%" alt="Film Poster"></a>
 
-**Good for:** causes, city and nature exhibitions, statements. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Film Poster**<br>Two opposite moods of light with one person at the border, set like a film poster.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Letters as Windows style (masked-letter-window) for [business]: [protect our glaciers]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Film
+Poster style (cinematic-
+contrast) for [business]:
+[documentary premiere]. Use
+only these words:
+[headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> films, theatre, causes, big launches.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Screenprint Silhouette
+</details>
 
-<img src="showcase/screenprint-silhouette-1.jpg" width="36%" alt="Screenprint Silhouette preview 1">
+</td>
+<td width="25%" valign="top">
 
-Four flat inks and one big silhouette holding a second picture inside it.
+<a href="showcase/masked-letter-window-1.jpg"><img src="showcase/masked-letter-window-1.jpg" width="100%" alt="Letters as Windows"></a>
 
-**Good for:** causes, museums, theatre. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Letters as Windows**<br>Huge letters act as windows onto a photo, with a second subject below that answers it.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Screenprint Silhouette style (screenprint-silhouette) for [business]: [lights out for birds]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the
+Letters as Windows style
+(masked-letter-window) for
+[business]: [protect our
+glaciers]. Use only these
+words: [headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> causes, city and nature exhibitions, statements.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Tiny People, Huge Object
+</details>
 
-<img src="showcase/surreal-macro-scale-1.jpg" width="36%" alt="Tiny People, Huge Object preview 1">
+</td>
+<td width="25%" valign="top">
 
-Tiny people do one clear action on a giant everyday object.
+<a href="showcase/screenprint-silhouette-1.jpg"><img src="showcase/screenprint-silhouette-1.jpg" width="100%" alt="Screenprint Silhouette"></a>
 
-**Good for:** causes, education, books, clever product ads. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Screenprint Silhouette**<br>Four flat inks and one big silhouette holding a second picture inside it.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Tiny People, Huge Object style (surreal-macro-scale) for [business]: [neighbourhood book swap]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the
+Screenprint Silhouette
+style (screenprint-
+silhouette) for [business]:
+[lights out for birds]. Use
+only these words:
+[headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> causes, museums, theatre.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Torn Horizons
+</details>
 
-<img src="showcase/torn-horizon-travel-1.jpg" width="36%" alt="Torn Horizons preview 1">
+</td>
+</tr>
+<tr>
+<td width="25%" valign="top">
 
-Strips of real landscape torn and stacked into one horizon.
+<a href="showcase/surreal-macro-scale-1.jpg"><img src="showcase/surreal-macro-scale-1.jpg" width="100%" alt="Tiny People, Huge Object"></a>
 
-**Good for:** travel, tours, resorts, wineries. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Tiny People, Huge Object**<br>Tiny people do one clear action on a giant everyday object.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Torn Horizons style (torn-horizon-travel) for [business]: [6 day mountain loop]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Tiny
+People, Huge Object style
+(surreal-macro-scale) for
+[business]: [neighbourhood
+book swap]. Use only these
+words: [headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> causes, education, books, clever product ads.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Watercolour Field Notes
+</details>
 
-<img src="showcase/watercolor-field-notes-1.jpg" width="36%" alt="Watercolour Field Notes preview 1">
+</td>
+<td width="25%" valign="top">
 
-Clear watercolour washes with fine labels, like a naturalist's notebook.
+<a href="showcase/torn-horizon-travel-1.jpg"><img src="showcase/torn-horizon-travel-1.jpg" width="100%" alt="Torn Horizons"></a>
 
-**Good for:** resorts, nature, museums, publishing. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Torn Horizons**<br>Strips of real landscape torn and stacked into one horizon.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Watercolour Field Notes style (watercolor-field-notes) for [business]: [coast exhibition]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Torn
+Horizons style (torn-
+horizon-travel) for
+[business]: [6 day mountain
+loop]. Use only these
+words: [headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> travel, tours, resorts, wineries.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Quiet Space
+</details>
 
-<img src="showcase/japanese-ma-minimal-1.jpg" width="36%" alt="Quiet Space preview 1">
+</td>
+<td width="25%" valign="top">
 
-Mostly empty paper with one small ink subject and a single colour accent.
+<a href="showcase/watercolor-field-notes-1.jpg"><img src="showcase/watercolor-field-notes-1.jpg" width="100%" alt="Watercolour Field Notes"></a>
 
-**Good for:** tea, spas, guesthouses, books. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Watercolour Field Notes**<br>Clear watercolour washes with fine labels, like a naturalist's notebook.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Quiet Space style (japanese-ma-minimal) for [business]: [winter tea evening]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the
+Watercolour Field Notes
+style (watercolor-field-
+notes) for [business]:
+[coast exhibition]. Use
+only these words:
+[headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> resorts, nature, museums, publishing.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Ink Wash
+</details>
 
-<img src="showcase/ink-wash-editorial-1.jpg" width="36%" alt="Ink Wash preview 1">
+</td>
+<td width="25%" valign="top">
 
-Layered grey ink mountains on rice paper with an elegant serif title.
+<a href="showcase/japanese-ma-minimal-1.jpg"><img src="showcase/japanese-ma-minimal-1.jpg" width="100%" alt="Quiet Space"></a>
 
-**Good for:** tea, festivals, heritage hotels, culture. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Quiet Space**<br>Mostly empty paper with one small ink subject and a single colour accent.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Ink Wash style (ink-wash-editorial) for [business]: [winter solstice tea]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Quiet
+Space style (japanese-ma-
+minimal) for [business]:
+[winter tea evening]. Use
+only these words:
+[headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> tea, spas, guesthouses, books.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Painted Scroll
+</details>
 
-<img src="showcase/narrative-scroll-paint-1.jpg" width="36%" alt="Painted Scroll preview 1">
+</td>
+</tr>
+<tr>
+<td width="25%" valign="top">
 
-Landmarks along a winding mineral-coloured painted scroll.
+<a href="showcase/ink-wash-editorial-1.jpg"><img src="showcase/ink-wash-editorial-1.jpg" width="100%" alt="Ink Wash"></a>
 
-**Good for:** city tourism, festivals, heritage. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Ink Wash**<br>Layered grey ink mountains on rice paper with an elegant serif title.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Painted Scroll style (narrative-scroll-paint) for [business]: [old city walking route]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Ink
+Wash style (ink-wash-
+editorial) for [business]:
+[winter solstice tea]. Use
+only these words:
+[headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> tea, festivals, heritage hotels, culture.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Cut Paper Reveal
+</details>
 
-<img src="showcase/cutout-layer-reveal-1.jpg" width="36%" alt="Cut Paper Reveal preview 1">
+</td>
+<td width="25%" valign="top">
 
-Thick paper letters folded open to show a painted world inside.
+<a href="showcase/narrative-scroll-paint-1.jpg"><img src="showcase/narrative-scroll-paint-1.jpg" width="100%" alt="Painted Scroll"></a>
 
-**Good for:** festivals, concerts, big reveals. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Painted Scroll**<br>Landmarks along a winding mineral-coloured painted scroll.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Cut Paper Reveal style (cutout-layer-reveal) for [business]: [new year concert]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the
+Painted Scroll style
+(narrative-scroll-paint)
+for [business]: [old city
+walking route]. Use only
+these words: [headline],
+[date or price], [place].
+Use our colours [colours]
+and our logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> city tourism, festivals, heritage.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Formal Invitation
+</details>
 
-<img src="showcase/envelope-card-suite-1.jpg" width="36%" alt="Formal Invitation preview 1">
+</td>
+<td width="25%" valign="top">
 
-A paper envelope and card with gold lines and a formal layout.
+<a href="showcase/cutout-layer-reveal-1.jpg"><img src="showcase/cutout-layer-reveal-1.jpg" width="100%" alt="Cut Paper Reveal"></a>
 
-**Good for:** weddings, dinners, openings, ceremonies. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Cut Paper Reveal**<br>Thick paper letters folded open to show a painted world inside.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Formal Invitation style (envelope-card-suite) for [business]: [winter chamber recital]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Cut
+Paper Reveal style (cutout-
+layer-reveal) for
+[business]: [new year
+concert]. Use only these
+words: [headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> festivals, concerts, big reveals.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Printed Leaves
+</details>
 
-<img src="showcase/botanical-stamp-pun-1.jpg" width="36%" alt="Printed Leaves preview 1">
+</td>
+<td width="25%" valign="top">
 
-Small prints build one outline, then one part turns into a real object.
+<a href="showcase/envelope-card-suite-1.jpg"><img src="showcase/envelope-card-suite-1.jpg" width="100%" alt="Formal Invitation"></a>
 
-**Good for:** sustainable brands, causes, craft. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Formal Invitation**<br>A paper envelope and card with gold lines and a formal layout.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Printed Leaves style (botanical-stamp-pun) for [business]: [clothes repair campaign]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Formal
+Invitation style (envelope-
+card-suite) for [business]:
+[winter chamber recital].
+Use only these words:
+[headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> weddings, dinners, openings, ceremonies.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Kraft Collage
+</details>
 
-<img src="showcase/retro-kraft-collage-1.jpg" width="36%" alt="Kraft Collage preview 1">
+</td>
+</tr>
+<tr>
+<td width="25%" valign="top">
 
-Old kraft paper, pressed slab type and real objects half hidden by torn edges.
+<a href="showcase/botanical-stamp-pun-1.jpg"><img src="showcase/botanical-stamp-pun-1.jpg" width="100%" alt="Printed Leaves"></a>
 
-**Good for:** markets, craft, cafes, vintage shops. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Printed Leaves**<br>Small prints build one outline, then one part turns into a real object.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Kraft Collage style (retro-kraft-collage) for [business]: [vinyl and rare book market]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the
+Printed Leaves style
+(botanical-stamp-pun) for
+[business]: [clothes repair
+campaign]. Use only these
+words: [headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> sustainable brands, causes, craft.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Object as a Map
+</details>
 
-<img src="showcase/object-map-route-1.jpg" width="36%" alt="Object as a Map preview 1">
+</td>
+<td width="25%" valign="top">
 
-One giant bright object becomes the page and carries the steps on it. It uses hand-lettered type, so choose it only when you ask for that look.
+<a href="showcase/retro-kraft-collage-1.jpg"><img src="showcase/retro-kraft-collage-1.jpg" width="100%" alt="Kraft Collage"></a>
 
-**Good for:** recipes, workshops, menus, event guides. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Kraft Collage**<br>Old kraft paper, pressed slab type and real objects half hidden by torn edges.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Object as a Map style (object-map-route) for [business]: [make your own jam day]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Kraft
+Collage style (retro-kraft-
+collage) for [business]:
+[vinyl and rare book
+market]. Use only these
+words: [headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> markets, craft, cafes, vintage shops.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Doodle Sticker Board
+</details>
 
-<img src="showcase/doodle-sticker-board-1.jpg" width="36%" alt="Doodle Sticker Board preview 1">
+</td>
+<td width="25%" valign="top">
 
-Thick marker lettering, stickers and simple characters on a clean colour. It uses hand-lettered type, so choose it only when you ask for that look.
+<a href="showcase/object-map-route-1.jpg"><img src="showcase/object-map-route-1.jpg" width="100%" alt="Object as a Map"></a>
 
-**Good for:** clubs, schools, community groups. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Object as a Map**<br>One giant bright object becomes the page and carries the steps on it. It uses hand-lettered type, so choose it only when you ask for that look.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Doodle Sticker Board style (doodle-sticker-board) for [business]: [weekend run club]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Object
+as a Map style (object-map-
+route) for [business]:
+[make your own jam day].
+Use only these words:
+[headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> recipes, workshops, menus, event guides.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Painted Storybook
+</details>
 
-<img src="showcase/gouache-storybook-1.jpg" width="36%" alt="Painted Storybook preview 1">
+</td>
+<td width="25%" valign="top">
 
-Bright gouache scene full of small life with a painted title. It uses hand-lettered type, so choose it only when you ask for that look.
+<a href="showcase/doodle-sticker-board-1.jpg"><img src="showcase/doodle-sticker-board-1.jpg" width="100%" alt="Doodle Sticker Board"></a>
 
-**Good for:** schools, family events, farms, bakeries. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Doodle Sticker Board**<br>Thick marker lettering, stickers and simple characters on a clean colour. It uses hand-lettered type, so choose it only when you ask for that look.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Painted Storybook style (gouache-storybook) for [business]: [autumn bakery weekend]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the Doodle
+Sticker Board style
+(doodle-sticker-board) for
+[business]: [weekend run
+club]. Use only these
+words: [headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> clubs, schools, community groups.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
 
-### Clay World
+</details>
 
-<img src="showcase/tactile-clay-diorama-1.jpg" width="36%" alt="Clay World preview 1">
+</td>
+</tr>
+<tr>
+<td width="25%" valign="top">
 
-A small clay and card scene with soft shadows and rounded letters. It uses hand-lettered type, so choose it only when you ask for that look.
+<a href="showcase/gouache-storybook-1.jpg"><img src="showcase/gouache-storybook-1.jpg" width="100%" alt="Painted Storybook"></a>
 
-**Good for:** children, schools, craft, gift sets. **Sizes:** 9:16, 3:4, 4:5, 1:1, 16:9.
+**Painted Storybook**<br>Bright gouache scene full of small life with a painted title. It uses hand-lettered type, so choose it only when you ask for that look.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a poster in the Clay World style (tactile-clay-diorama) for [business]: [sweater mending club]. Use only these words: [headline], [date or price], [place]. Use our colours [colours] and our logo.
+Make a poster in the
+Painted Storybook style
+(gouache-storybook) for
+[business]: [autumn bakery
+weekend]. Use only these
+words: [headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
 ```
 
-**Credit:** [yinnhao (howardz27), Poster Generator (MIT)](https://github.com/howardz27/poster-generator-skill) (S-0021). Sample picture from that project, made with GPT-Image
+<b>Good for:</b> schools, family events, farms, bakeries.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
+
+</details>
+
+</td>
+<td width="25%" valign="top">
+
+<a href="showcase/tactile-clay-diorama-1.jpg"><img src="showcase/tactile-clay-diorama-1.jpg" width="100%" alt="Clay World"></a>
+
+**Clay World**<br>A small clay and card scene with soft shadows and rounded letters. It uses hand-lettered type, so choose it only when you ask for that look.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a poster in the Clay
+World style (tactile-clay-
+diorama) for [business]:
+[sweater mending club]. Use
+only these words:
+[headline], [date or
+price], [place]. Use our
+colours [colours] and our
+logo.
+```
+
+<b>Good for:</b> children, schools, craft, gift sets.<br><b>Sizes:</b> 9:16, 3:4, 4:5, 1:1, 16:9.<br><b>Credit:</b> <a href="https://github.com/howardz27/poster-generator-skill">yinnhao (howardz27), Poster Generator (MIT)</a> (S-0021). Sample picture from that project, made with GPT-Image.
+
+</details>
+
+</td>
+</tr>
+</table>
 
 ## Matching sets: thumbnail, post, poster and carousel
 
-### Seafood restaurant set
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<img src="showcase/set-restaurant-live.webp" width="19%" alt="Seafood restaurant set moving preview"> <img src="showcase/set-restaurant-1.jpg" width="77%" alt="Seafood restaurant set preview 2">
+<a href="showcase/set-restaurant-live.webp"><img src="showcase/set-restaurant-live.webp" width="100%" alt="Seafood restaurant set"></a><br><a href="showcase/set-restaurant-1.jpg"><img src="showcase/set-restaurant-1.jpg" width="100%" alt="Seafood restaurant set, second picture"></a>
 
-Sardines in a tin on sunny yellow, with a sharp warm serif.
+**Seafood restaurant set**<br>Sardines in a tin on sunny yellow, with a sharp warm serif.
 
-**Good for:** restaurants, food delivery, markets. **Sizes:** 16:9, 4:5, 3:4.
-
-```text
-Make a matching set in the Seafood restaurant set look (set-restaurant) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].
-```
-
-**Credit:** [Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)](https://github.com/social-media-skills/instagram-carousel-skill) (S-0022). Drawn and laid out by this repo. The business is made up
-
-### Coffee bar set
-
-<img src="showcase/set-cafe-live.webp" width="19%" alt="Coffee bar set moving preview"> <img src="showcase/set-cafe-1.jpg" width="77%" alt="Coffee bar set preview 2">
-
-One cup from above on soft green, with a sturdy friendly headline.
-
-**Good for:** cafes, bakeries, tea shops. **Sizes:** 16:9, 4:5, 3:4.
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a matching set in the Coffee bar set look (set-cafe) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].
+Make a matching set in the Seafood
+restaurant set look (set-restaurant)
+for [business]: a YouTube thumbnail,
+one post, one poster and a 4-slide
+carousel. The one thing to say is
+[true fact]. People should [book,
+visit, buy or save]. Use our colours
+[colours], our logo and this photo
+if it is good enough: [photo].
 ```
 
-**Credit:** [Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)](https://github.com/social-media-skills/instagram-carousel-skill) (S-0022). Drawn and laid out by this repo. The business is made up
+<b>Good for:</b> restaurants, food delivery, markets.<br><b>Sizes:</b> 16:9, 4:5, 3:4.<br><b>Credit:</b> <a href="https://github.com/social-media-skills/instagram-carousel-skill">Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)</a> (S-0022). Drawn and laid out by this repo. The business is made up.
 
-### Hotel set
+</details>
 
-<img src="showcase/set-hotel-live.webp" width="19%" alt="Hotel set moving preview"> <img src="showcase/set-hotel-1.jpg" width="77%" alt="Hotel set preview 2">
+</td>
+<td width="33%" valign="top">
 
-The view through an arch, with a tall light serif and lots of white.
+<a href="showcase/set-cafe-live.webp"><img src="showcase/set-cafe-live.webp" width="100%" alt="Coffee bar set"></a><br><a href="showcase/set-cafe-1.jpg"><img src="showcase/set-cafe-1.jpg" width="100%" alt="Coffee bar set, second picture"></a>
 
-**Good for:** hotels, resorts, holiday homes. **Sizes:** 16:9, 4:5, 3:4.
+**Coffee bar set**<br>One cup from above on soft green, with a sturdy friendly headline.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a matching set in the Hotel set look (set-hotel) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].
+Make a matching set in the Coffee
+bar set look (set-cafe) for
+[business]: a YouTube thumbnail, one
+post, one poster and a 4-slide
+carousel. The one thing to say is
+[true fact]. People should [book,
+visit, buy or save]. Use our colours
+[colours], our logo and this photo
+if it is good enough: [photo].
 ```
 
-**Credit:** [Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)](https://github.com/social-media-skills/instagram-carousel-skill) (S-0022). Drawn and laid out by this repo. The business is made up
+<b>Good for:</b> cafes, bakeries, tea shops.<br><b>Sizes:</b> 16:9, 4:5, 3:4.<br><b>Credit:</b> <a href="https://github.com/social-media-skills/instagram-carousel-skill">Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)</a> (S-0022). Drawn and laid out by this repo. The business is made up.
 
-### Real estate set
+</details>
 
-<img src="showcase/set-real-estate-live.webp" width="19%" alt="Real estate set moving preview"> <img src="showcase/set-real-estate-1.jpg" width="77%" alt="Real estate set preview 2">
+</td>
+<td width="33%" valign="top">
 
-A white house in daylight, with plain sturdy type.
+<a href="showcase/set-hotel-live.webp"><img src="showcase/set-hotel-live.webp" width="100%" alt="Hotel set"></a><br><a href="showcase/set-hotel-1.jpg"><img src="showcase/set-hotel-1.jpg" width="100%" alt="Hotel set, second picture"></a>
 
-**Good for:** estate agents, builders, interior firms. **Sizes:** 16:9, 4:5, 3:4.
+**Hotel set**<br>The view through an arch, with a tall light serif and lots of white.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a matching set in the Real estate set look (set-real-estate) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].
+Make a matching set in the Hotel set
+look (set-hotel) for [business]: a
+YouTube thumbnail, one post, one
+poster and a 4-slide carousel. The
+one thing to say is [true fact].
+People should [book, visit, buy or
+save]. Use our colours [colours],
+our logo and this photo if it is
+good enough: [photo].
 ```
 
-**Credit:** [Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)](https://github.com/social-media-skills/instagram-carousel-skill) (S-0022). Drawn and laid out by this repo. The business is made up
+<b>Good for:</b> hotels, resorts, holiday homes.<br><b>Sizes:</b> 16:9, 4:5, 3:4.<br><b>Credit:</b> <a href="https://github.com/social-media-skills/instagram-carousel-skill">Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)</a> (S-0022). Drawn and laid out by this repo. The business is made up.
 
-### Gym set
+</details>
 
-<img src="showcase/set-gym-live.webp" width="19%" alt="Gym set moving preview"> <img src="showcase/set-gym-1.jpg" width="77%" alt="Gym set preview 2">
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 
-A weight plate larger than the frame on acid green, with condensed capitals.
+<a href="showcase/set-real-estate-live.webp"><img src="showcase/set-real-estate-live.webp" width="100%" alt="Real estate set"></a><br><a href="showcase/set-real-estate-1.jpg"><img src="showcase/set-real-estate-1.jpg" width="100%" alt="Real estate set, second picture"></a>
 
-**Good for:** gyms, sports clubs, trainers. **Sizes:** 16:9, 4:5, 3:4.
+**Real estate set**<br>A white house in daylight, with plain sturdy type.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a matching set in the Gym set look (set-gym) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].
+Make a matching set in the Real
+estate set look (set-real-estate)
+for [business]: a YouTube thumbnail,
+one post, one poster and a 4-slide
+carousel. The one thing to say is
+[true fact]. People should [book,
+visit, buy or save]. Use our colours
+[colours], our logo and this photo
+if it is good enough: [photo].
 ```
 
-**Credit:** [Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)](https://github.com/social-media-skills/instagram-carousel-skill) (S-0022). Drawn and laid out by this repo. The business is made up
+<b>Good for:</b> estate agents, builders, interior firms.<br><b>Sizes:</b> 16:9, 4:5, 3:4.<br><b>Credit:</b> <a href="https://github.com/social-media-skills/instagram-carousel-skill">Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)</a> (S-0022). Drawn and laid out by this repo. The business is made up.
 
-### Salon set
+</details>
 
-<img src="showcase/set-salon-live.webp" width="19%" alt="Salon set moving preview"> <img src="showcase/set-salon-1.jpg" width="77%" alt="Salon set preview 2">
+</td>
+<td width="33%" valign="top">
 
-Waves of red hair and a comb, with a high-contrast serif.
+<a href="showcase/set-gym-live.webp"><img src="showcase/set-gym-live.webp" width="100%" alt="Gym set"></a><br><a href="showcase/set-gym-1.jpg"><img src="showcase/set-gym-1.jpg" width="100%" alt="Gym set, second picture"></a>
 
-**Good for:** salons, beauty, spas. **Sizes:** 16:9, 4:5, 3:4.
+**Gym set**<br>A weight plate larger than the frame on acid green, with condensed capitals.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a matching set in the Salon set look (set-salon) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].
+Make a matching set in the Gym set
+look (set-gym) for [business]: a
+YouTube thumbnail, one post, one
+poster and a 4-slide carousel. The
+one thing to say is [true fact].
+People should [book, visit, buy or
+save]. Use our colours [colours],
+our logo and this photo if it is
+good enough: [photo].
 ```
 
-**Credit:** [Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)](https://github.com/social-media-skills/instagram-carousel-skill) (S-0022). Drawn and laid out by this repo. The business is made up
+<b>Good for:</b> gyms, sports clubs, trainers.<br><b>Sizes:</b> 16:9, 4:5, 3:4.<br><b>Credit:</b> <a href="https://github.com/social-media-skills/instagram-carousel-skill">Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)</a> (S-0022). Drawn and laid out by this repo. The business is made up.
 
-### Dental clinic set
+</details>
 
-<img src="showcase/set-clinic-live.webp" width="19%" alt="Dental clinic set moving preview"> <img src="showcase/set-clinic-1.jpg" width="77%" alt="Dental clinic set preview 2">
+</td>
+<td width="33%" valign="top">
 
-A clean tooth and mirror on pale blue, with calm clear type.
+<a href="showcase/set-salon-live.webp"><img src="showcase/set-salon-live.webp" width="100%" alt="Salon set"></a><br><a href="showcase/set-salon-1.jpg"><img src="showcase/set-salon-1.jpg" width="100%" alt="Salon set, second picture"></a>
 
-**Good for:** dentists, clinics, pharmacies. **Sizes:** 16:9, 4:5, 3:4.
+**Salon set**<br>Waves of red hair and a comb, with a high-contrast serif.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a matching set in the Dental clinic set look (set-clinic) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].
+Make a matching set in the Salon set
+look (set-salon) for [business]: a
+YouTube thumbnail, one post, one
+poster and a 4-slide carousel. The
+one thing to say is [true fact].
+People should [book, visit, buy or
+save]. Use our colours [colours],
+our logo and this photo if it is
+good enough: [photo].
 ```
 
-**Credit:** [Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)](https://github.com/social-media-skills/instagram-carousel-skill) (S-0022). Drawn and laid out by this repo. The business is made up
+<b>Good for:</b> salons, beauty, spas.<br><b>Sizes:</b> 16:9, 4:5, 3:4.<br><b>Credit:</b> <a href="https://github.com/social-media-skills/instagram-carousel-skill">Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)</a> (S-0022). Drawn and laid out by this repo. The business is made up.
 
-### Craft shop set
+</details>
 
-<img src="showcase/set-shop-live.webp" width="19%" alt="Craft shop set moving preview"> <img src="showcase/set-shop-1.jpg" width="77%" alt="Craft shop set preview 2">
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 
-Three pots on a shelf in clay colours, with a serif that has character.
+<a href="showcase/set-clinic-live.webp"><img src="showcase/set-clinic-live.webp" width="100%" alt="Dental clinic set"></a><br><a href="showcase/set-clinic-1.jpg"><img src="showcase/set-clinic-1.jpg" width="100%" alt="Dental clinic set, second picture"></a>
 
-**Good for:** shops, makers, home goods. **Sizes:** 16:9, 4:5, 3:4.
+**Dental clinic set**<br>A clean tooth and mirror on pale blue, with calm clear type.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a matching set in the Craft shop set look (set-shop) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].
+Make a matching set in the Dental
+clinic set look (set-clinic) for
+[business]: a YouTube thumbnail, one
+post, one poster and a 4-slide
+carousel. The one thing to say is
+[true fact]. People should [book,
+visit, buy or save]. Use our colours
+[colours], our logo and this photo
+if it is good enough: [photo].
 ```
 
-**Credit:** [Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)](https://github.com/social-media-skills/instagram-carousel-skill) (S-0022). Drawn and laid out by this repo. The business is made up
+<b>Good for:</b> dentists, clinics, pharmacies.<br><b>Sizes:</b> 16:9, 4:5, 3:4.<br><b>Credit:</b> <a href="https://github.com/social-media-skills/instagram-carousel-skill">Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)</a> (S-0022). Drawn and laid out by this repo. The business is made up.
 
-### Tutoring set
+</details>
 
-<img src="showcase/set-school-live.webp" width="19%" alt="Tutoring set moving preview"> <img src="showcase/set-school-1.jpg" width="77%" alt="Tutoring set preview 2">
+</td>
+<td width="33%" valign="top">
 
-A pencil and set square on yellow, with open simple type.
+<a href="showcase/set-shop-live.webp"><img src="showcase/set-shop-live.webp" width="100%" alt="Craft shop set"></a><br><a href="showcase/set-shop-1.jpg"><img src="showcase/set-shop-1.jpg" width="100%" alt="Craft shop set, second picture"></a>
 
-**Good for:** schools, tutors, courses. **Sizes:** 16:9, 4:5, 3:4.
+**Craft shop set**<br>Three pots on a shelf in clay colours, with a serif that has character.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a matching set in the Tutoring set look (set-school) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].
+Make a matching set in the Craft
+shop set look (set-shop) for
+[business]: a YouTube thumbnail, one
+post, one poster and a 4-slide
+carousel. The one thing to say is
+[true fact]. People should [book,
+visit, buy or save]. Use our colours
+[colours], our logo and this photo
+if it is good enough: [photo].
 ```
 
-**Credit:** [Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)](https://github.com/social-media-skills/instagram-carousel-skill) (S-0022). Drawn and laid out by this repo. The business is made up
+<b>Good for:</b> shops, makers, home goods.<br><b>Sizes:</b> 16:9, 4:5, 3:4.<br><b>Credit:</b> <a href="https://github.com/social-media-skills/instagram-carousel-skill">Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)</a> (S-0022). Drawn and laid out by this repo. The business is made up.
 
-### Event set
+</details>
 
-<img src="showcase/set-event-live.webp" width="19%" alt="Event set moving preview"> <img src="showcase/set-event-1.jpg" width="77%" alt="Event set preview 2">
+</td>
+<td width="33%" valign="top">
 
-A vinyl record on bright orange, with loud poster capitals.
+<a href="showcase/set-school-live.webp"><img src="showcase/set-school-live.webp" width="100%" alt="Tutoring set"></a><br><a href="showcase/set-school-1.jpg"><img src="showcase/set-school-1.jpg" width="100%" alt="Tutoring set, second picture"></a>
 
-**Good for:** events, music, clubs. **Sizes:** 16:9, 4:5, 3:4.
+**Tutoring set**<br>A pencil and set square on yellow, with open simple type.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a matching set in the Event set look (set-event) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].
+Make a matching set in the Tutoring
+set look (set-school) for
+[business]: a YouTube thumbnail, one
+post, one poster and a 4-slide
+carousel. The one thing to say is
+[true fact]. People should [book,
+visit, buy or save]. Use our colours
+[colours], our logo and this photo
+if it is good enough: [photo].
 ```
 
-**Credit:** [Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)](https://github.com/social-media-skills/instagram-carousel-skill) (S-0022). Drawn and laid out by this repo. The business is made up
+<b>Good for:</b> schools, tutors, courses.<br><b>Sizes:</b> 16:9, 4:5, 3:4.<br><b>Credit:</b> <a href="https://github.com/social-media-skills/instagram-carousel-skill">Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)</a> (S-0022). Drawn and laid out by this repo. The business is made up.
 
-### Garage set
+</details>
 
-<img src="showcase/set-garage-live.webp" width="19%" alt="Garage set moving preview"> <img src="showcase/set-garage-1.jpg" width="77%" alt="Garage set preview 2">
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 
-A wheel filling the frame on amber, with wide heavy type.
+<a href="showcase/set-event-live.webp"><img src="showcase/set-event-live.webp" width="100%" alt="Event set"></a><br><a href="showcase/set-event-1.jpg"><img src="showcase/set-event-1.jpg" width="100%" alt="Event set, second picture"></a>
 
-**Good for:** garages, car dealers, trades. **Sizes:** 16:9, 4:5, 3:4.
+**Event set**<br>A vinyl record on bright orange, with loud poster capitals.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a matching set in the Garage set look (set-garage) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].
+Make a matching set in the Event set
+look (set-event) for [business]: a
+YouTube thumbnail, one post, one
+poster and a 4-slide carousel. The
+one thing to say is [true fact].
+People should [book, visit, buy or
+save]. Use our colours [colours],
+our logo and this photo if it is
+good enough: [photo].
 ```
 
-**Credit:** [Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)](https://github.com/social-media-skills/instagram-carousel-skill) (S-0022). Drawn and laid out by this repo. The business is made up
+<b>Good for:</b> events, music, clubs.<br><b>Sizes:</b> 16:9, 4:5, 3:4.<br><b>Credit:</b> <a href="https://github.com/social-media-skills/instagram-carousel-skill">Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)</a> (S-0022). Drawn and laid out by this repo. The business is made up.
 
-### Software set
+</details>
 
-<img src="showcase/set-software-live.webp" width="19%" alt="Software set moving preview"> <img src="showcase/set-software-1.jpg" width="77%" alt="Software set preview 2">
+</td>
+<td width="33%" valign="top">
 
-A calendar with one day ticked, with clean geometric type.
+<a href="showcase/set-garage-live.webp"><img src="showcase/set-garage-live.webp" width="100%" alt="Garage set"></a><br><a href="showcase/set-garage-1.jpg"><img src="showcase/set-garage-1.jpg" width="100%" alt="Garage set, second picture"></a>
 
-**Good for:** apps, software, online services. **Sizes:** 16:9, 4:5, 3:4.
+**Garage set**<br>A wheel filling the frame on amber, with wide heavy type.
+
+<details><summary>Copy the prompt</summary>
 
 ```text
-Make a matching set in the Software set look (set-software) for [business]: a YouTube thumbnail, one post, one poster and a 4-slide carousel. The one thing to say is [true fact]. People should [book, visit, buy or save]. Use our colours [colours], our logo and this photo if it is good enough: [photo].
+Make a matching set in the Garage
+set look (set-garage) for
+[business]: a YouTube thumbnail, one
+post, one poster and a 4-slide
+carousel. The one thing to say is
+[true fact]. People should [book,
+visit, buy or save]. Use our colours
+[colours], our logo and this photo
+if it is good enough: [photo].
 ```
 
-**Credit:** [Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)](https://github.com/social-media-skills/instagram-carousel-skill) (S-0022). Drawn and laid out by this repo. The business is made up
+<b>Good for:</b> garages, car dealers, trades.<br><b>Sizes:</b> 16:9, 4:5, 3:4.<br><b>Credit:</b> <a href="https://github.com/social-media-skills/instagram-carousel-skill">Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)</a> (S-0022). Drawn and laid out by this repo. The business is made up.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/set-software-live.webp"><img src="showcase/set-software-live.webp" width="100%" alt="Software set"></a><br><a href="showcase/set-software-1.jpg"><img src="showcase/set-software-1.jpg" width="100%" alt="Software set, second picture"></a>
+
+**Software set**<br>A calendar with one day ticked, with clean geometric type.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a matching set in the Software
+set look (set-software) for
+[business]: a YouTube thumbnail, one
+post, one poster and a 4-slide
+carousel. The one thing to say is
+[true fact]. People should [book,
+visit, buy or save]. Use our colours
+[colours], our logo and this photo
+if it is good enough: [photo].
+```
+
+<b>Good for:</b> apps, software, online services.<br><b>Sizes:</b> 16:9, 4:5, 3:4.<br><b>Credit:</b> <a href="https://github.com/social-media-skills/instagram-carousel-skill">Frank Heijdenrijk (social-media-skills), Instagram Carousel Skill (MIT)</a> (S-0022). Drawn and laid out by this repo. The business is made up.
+
+</details>
+
+</td>
+</tr>
+</table>

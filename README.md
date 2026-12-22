@@ -65,6 +65,42 @@ It grows one source at a time. Everything listed here works today.
 | Thumbnail, post, poster and carousel that match | 12 business types: restaurant, cafe, hotel, real estate, gym, salon, clinic, shop, school, event, garage, software | [social design](skills/social-design/SKILL.md) |
 | Work that does not look AI-made | Anti-Slop Check | [anti-slop](skills/anti-slop/SKILL.md) |
 
+## Built with
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="https://claude.com/product/claude-code"><img src="docs/logos/claude.svg" height="40" alt="Claude logo"></a><br><b>Claude</b><br>Plans the work and runs every skill</td>
+<td align="center" width="25%"><a href="https://www.python.org"><img src="docs/logos/python.svg" height="40" alt="Python logo"></a><br><b>Python</b><br>Logo, colour, sound and check scripts</td>
+<td align="center" width="25%"><a href="https://nodejs.org"><img src="docs/logos/nodejs.svg" height="40" alt="Node.js logo"></a><br><b>Node.js</b><br>Runs the renderers</td>
+<td align="center" width="25%"><a href="https://ffmpeg.org"><img src="docs/logos/ffmpeg.svg" height="40" alt="FFmpeg logo"></a><br><b>FFmpeg</b><br>Cuts, joins, mixes and exports video</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="https://playwright.dev"><img src="docs/logos/playwright.svg" height="40" alt="Playwright logo"></a><br><b>Playwright</b><br>Drives the browser, frame by frame</td>
+<td align="center" width="25%"><a href="https://www.google.com/chrome/"><img src="docs/logos/chrome.svg" height="40" alt="Google Chrome logo"></a><br><b>Google Chrome</b><br>Draws every scene</td>
+<td align="center" width="25%"><a href="https://developer.mozilla.org/docs/Web/HTML"><img src="docs/logos/html5.svg" height="40" alt="HTML logo"></a><br><b>HTML</b><br>Scenes, posters and carousels</td>
+<td align="center" width="25%"><a href="https://developer.mozilla.org/docs/Web/CSS"><img src="docs/logos/css.svg" height="40" alt="CSS logo"></a><br><b>CSS</b><br>Layout and type</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="docs/logos/javascript.svg" height="40" alt="JavaScript logo"></a><br><b>JavaScript</b><br>Motion, timed to the frame</td>
+<td align="center" width="25%"><a href="https://numpy.org"><img src="docs/logos/numpy.svg" height="40" alt="NumPy logo"></a><br><b>NumPy</b><br>Makes sound effects and music</td>
+<td align="center" width="25%"><a href="https://python-pillow.github.io"><img src="docs/logos/pillow.png" height="40" alt="Pillow logo"></a><br><b>Pillow</b><br>Picture checks and previews</td>
+<td align="center" width="25%"><a href="https://fonts.google.com"><img src="docs/logos/googlefonts.svg" height="40" alt="Google Fonts logo"></a><br><b>Google Fonts</b><br>Every bundled font</td>
+</tr>
+</table>
+
+It also uses [Skia](https://skia.org) through skia-python to draw logo intros, [fontTools](https://github.com/fonttools/fonttools) and [HarfBuzz](https://harfbuzz.github.io) to shape type.
+
+**Optional.** Everything works without these:
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="https://elevenlabs.io"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/elevenlabs-white.svg"><img src="docs/logos/elevenlabs.svg" height="40" alt="ElevenLabs logo"></picture></a><br><b>ElevenLabs</b><br>Best voice-over and word timing, when you have credits</td>
+<td align="center" width="25%"><a href="https://www.manim.community"><img src="docs/logos/manim.png" height="40" alt="Manim logo"></a><br><b>Manim</b><br>Maths and diagram animation</td>
+</tr>
+</table>
+
+Names and logos belong to their owners. They are shown only to say what this repo runs on.
+
 ## Install
 
 **Claude Code (terminal):**
