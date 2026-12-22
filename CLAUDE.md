@@ -5,6 +5,9 @@ Read this first. `styles/library.json` lists every style, `GALLERY.md` shows the
 ## Brand, type and text
 Read [docs/brand-and-type.md](docs/brand-and-type.md) before every job. Match the client's colours, fonts and words. No curvy fonts, no long dashes, no comma before "and", nothing that looks AI-made.
 
+## Current and neat
+Nothing dated and nothing sloppy leaves this repo. No coloured stripe on the edge of a card, no icon tiles, no neon or gold shine, no floating mock-ups over a gradient. Before every design look at new work from the last twelve months and note the links. Then check the stills against [anti-slop](skills/anti-slop/references/tells.md). This also counts for the styles already here: when one looks old, update it.
+
 ## Choosing a style
 1. A style the user names always wins.
 2. If they name none, start white: a white ground, real product screens, one accent colour from the brand and top-grade motion. For promos that means the white films in [promo-video](skills/promo-video/SKILL.md). Offer darker, coloured or illustrated styles when the user asks or the brand needs them.

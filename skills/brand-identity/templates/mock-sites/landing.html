@@ -226,12 +226,11 @@ h1, h2, h3, .brand-word { font-family: var(--bi-font-display); font-variation-se
 
 /* stats band */
 .band { background: var(--bi-primary); color: var(--bi-on-primary); }
-.band-in { display: grid; grid-template-columns: 1.3fr repeat(3, 1fr); gap: 0; padding-block: 72px; }
+.band-in { display: grid; grid-template-columns: 1.3fr repeat(3, 1fr); gap: 48px; padding-block: 72px; }
 .band h2 { font-size: clamp(28px, 2.6vw, 38px); line-height: 1.08; letter-spacing: -0.03em; padding-right: 40px; }
-.stat { padding: 4px 32px; border-left: 1px solid color-mix(in oklab, var(--bi-on-primary) 24%, var(--bi-primary)); }
+.stat { padding: 4px 0; }
 .stat b { display: block; font-size: clamp(44px, 4.4vw, 64px); font-weight: 640; font-stretch: 80%; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
 .stat b + span { display: block; margin-top: 12px; font-size: 15.5px; color: color-mix(in oklab, var(--bi-on-primary) 80%, var(--bi-primary)); max-width: 15em; }
-.stat .acc { display: inline-block; width: 28px; height: 4px; border-radius: 2px; background: var(--bi-accent); margin-bottom: 18px; }
 
 /* final cta */
 .final { margin: 104px 0; border-radius: var(--r-panel); background: var(--bi-surface-alt); padding: clamp(32px, 5vw, 72px); display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: end; }
@@ -259,7 +258,6 @@ footer { border-top: 1px solid var(--bi-border); padding: 64px 0 40px; font-size
   .nav-links { display: none; }
   .band-in { grid-template-columns: repeat(3, 1fr); row-gap: 40px; }
   .band h2 { grid-column: 1 / -1; }
-  .stat:nth-of-type(1) { border-left: 0; padding-left: 0; }
 }
 @media (max-width: 860px) {
   body { font-size: 16px; }
@@ -285,8 +283,7 @@ footer { border-top: 1px solid var(--bi-border); padding: 64px 0 40px; font-size
   .steps { grid-template-columns: repeat(2, 1fr); row-gap: 20px; }
   .testi { grid-template-columns: 1fr; gap: 32px; padding: 72px 0; }
   .band-in { grid-template-columns: 1fr; padding-block: 56px; row-gap: 28px; }
-  .stat { border-left: 0; padding: 20px 0 0; border-top: 1px solid color-mix(in oklab, var(--bi-on-primary) 24%, var(--bi-primary)); }
-  .stat:nth-of-type(1) { padding-top: 20px; }
+  .stat { padding: 0; }
   .final { grid-template-columns: 1fr; margin: 72px 0; gap: 28px; }
   .field-row { flex-direction: column; }
   .foot { grid-template-columns: 1fr 1fr; }
@@ -438,9 +435,9 @@ footer { border-top: 1px solid var(--bi-border); padding: 64px 0 40px; font-size
   <section class="band">
     <div class="wrap band-in">
       <h2 data-copy="landing.band.title">A few things we are proud of</h2>
-      <div class="stat"><span class="acc"></span><b data-copy="landing.band.1.value">12 years</b><span data-copy="landing.band.1.label">independent, with the same founders</span></div>
-      <div class="stat"><span class="acc"></span><b data-copy="landing.band.2.value">9 in 10</b><span data-copy="landing.band.2.label">customers say they would recommend us</span></div>
-      <div class="stat"><span class="acc"></span><b data-copy="landing.band.3.value">2 in 3</b><span data-copy="landing.band.3.label">new customers come through a friend</span></div>
+      <div class="stat"><b data-copy="landing.band.1.value">12 years</b><span data-copy="landing.band.1.label">independent, with the same founders</span></div>
+      <div class="stat"><b data-copy="landing.band.2.value">9 in 10</b><span data-copy="landing.band.2.label">customers say they would recommend us</span></div>
+      <div class="stat"><b data-copy="landing.band.3.value">2 in 3</b><span data-copy="landing.band.3.label">new customers come through a friend</span></div>
     </div>
   </section>
 

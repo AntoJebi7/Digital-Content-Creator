@@ -1,6 +1,6 @@
 ---
 name: anti-slop
-description: Keeps videos, logos and graphics from looking AI-made. Use before designing any video, reel, advert, explainer, logo or thumbnail and again before showing it to anyone. Also use when the user says something looks AI, generic, cheap, templated or sloppy, or asks to clean up a video, captions, fonts, colours, movement or wording.
+description: Keeps videos, logos and graphics from looking AI-made. Use before designing any video, reel, advert, explainer, logo or thumbnail and again before showing it to anyone. Also use when the user says something looks AI, generic, cheap, old, dated, templated or sloppy, or asks to clean up a video, captions, fonts, colours, movement or wording.
 ---
 
 # Anti-slop
@@ -24,7 +24,8 @@ Read [brand and type](../../docs/brand-and-type.md) first. The client's real bra
 | Sound | Two or three sounds that belong to that world |
 
 4. **Ask why for each choice.** Every colour, font and movement needs a reason from this project, in one sentence. "It looks modern" is not a reason.
-5. **Look at the last two videos.** Change the layout, the ground colour and the main move if they match.
+5. **Look at new work.** Three or more pieces from the last twelve months, with links and dates. The places to look and the list of dated looks are in [references/tells.md](references/tells.md).
+6. **Look at the last two videos.** Change the layout, the ground colour and the main move if they match.
 
 ## 2. While building
 
@@ -56,6 +57,7 @@ The checker cannot judge taste, so answer these yourself while looking at the st
 4. **Squint.** Does one thing stand out?
 5. **Mute it, then close your eyes.** Does it work without sound? Does the sound work without the picture?
 6. **Read every word aloud.** Cut what you stumble on.
+7. **Would a good studio ship this today?** If it looked new some years ago, change it.
 
 ## How much to change
 

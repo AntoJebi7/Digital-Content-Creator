@@ -50,7 +50,12 @@ Each row is the sign and what to do instead. **Bold** rows are always wrong for 
 | Three equal cards with icon, title and line | One thing, shown large |
 | 01 02 03 on things that are not steps | No numbers |
 | Everything centred and evenly spaced | One strong edge and one large empty area |
-| Coloured stripe on the side of a card | Remove it |
+| **Coloured stripe on the left or top edge of a card, quote or alert** | Remove it. Use space, type size or a tint over the whole surface |
+| **Icon in a tinted rounded square above every heading** | A real picture, a number that matters or nothing |
+| Card inside a card inside a card | One surface and more space |
+| A large soft shadow under everything | Shadow only on what moves or opens |
+| Pill badge with a glowing dot above the headline | Start with the headline |
+| Thick frames and boxes around every part | Line things up and leave space |
 | Fake app windows and dashboards | A real screen recording |
 | Robots, glowing brains, circuits, globes | What the product really produces |
 | Perfect smooth shapes with the same finish everywhere | Marks from one real method such as print, cut paper or camera |
@@ -100,6 +105,42 @@ Each row is the sign and what to do instead. **Bold** rows are always wrong for 
 | Music fighting the voice | Lower the music while someone speaks |
 | No sound at all | At least room tone and one or two real sounds |
 | Too quiet or clipping | Near -14 LUFS with peaks at -1 dB or lower |
+
+## Dated looks
+
+A design can be free of every sign above and still look old. These had their time. Use one only when the brief asks for that period.
+
+| Dated | Instead |
+|---|---|
+| Neon logo on black, shiny gold letters, lens flare | The mark in one flat colour, moved well |
+| Glossy buttons, bevels and reflections under objects | Flat surfaces with one real light |
+| Lower third with sliding coloured bars | Name and role in clean type, placed with intent |
+| Laptop and phone floating at an angle over a gradient | The real screen, large, with a camera that moves to the point |
+| Flat office characters with long arms | The client's own people, product or place |
+| Particles joining into a logo | A move that comes from the shape of the logo |
+| Slide after slide with a title and bullets | One idea in one picture |
+
+## Neat, every time
+
+- One left edge. One spacing scale. Three corner sizes at most, the inner one smaller than the outer one.
+- Nothing is cut by accident. Text never touches a line, a picture detail or other text in any ratio.
+- No single word alone on a last line.
+- Look at full size stills of every scene in every ratio before showing them.
+
+## Look at new work first
+
+Before the plan, look at three or more pieces from the last twelve months, from different places. Note the link and the date in the project folder. Take the thinking, never the design.
+
+| Need | Where |
+|---|---|
+| Product and promo films | [Apple on YouTube](https://www.youtube.com/apple), [Vimeo Staff Picks](https://vimeo.com/channels/staffpicks) |
+| Motion design | [Motionographer](https://motionographer.com), [Stash](https://www.stashmedia.tv) |
+| Brand and identity | [Brand New](https://www.underconsideration.com/brandnew/), [BP&O](https://bpando.org) |
+| Posters and layouts | [Typo/graphic posters](https://www.typographicposters.com), [Fonts In Use](https://fontsinuse.com) |
+| Real app screens | [Mobbin](https://mobbin.com) and the app itself |
+| Newest sites | [Recent](https://recent.design), [Land-book](https://land-book.com) |
+
+If a style in this repo starts to look old next to them, say so and offer a newer one.
 
 ## The second default
 
