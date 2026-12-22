@@ -1,0 +1,13 @@
+{
+ "film": "film.mp4",
+ "title": "How the Slotted film was built",
+ "accent": "#E8461F",
+ "sections": [
+  {"name": "Hook", "start": 0, "beats": [[0, "text", "Book a call without emails"]]},
+  {"name": "Pick a day", "start": 1.9, "beats": [[0, "cards", "Pick a day"]]},
+  {"name": "Pick a time", "start": 3.9, "beats": [[0, "list", "9:30|11:00|14:30|16:00"]]},
+  {"name": "Add your name", "start": 5.9, "beats": [[0, "input", "Theo Lind", {"title": "Add your name"}]]},
+  {"name": "Proof", "start": 7.8, "beats": [[0, "number", "4", {"label": "taps from link to booked"}]]},
+  {"name": "End card", "start": 9.7, "beats": [[0, "logo", "Slotted", {"sub": "slotted.example"}]]}
+ ]
+}

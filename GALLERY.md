@@ -363,6 +363,51 @@ the other.
 </details>
 
 </td>
+<td width="33%" valign="top">
+
+<a href="showcase/film-drafts-live.webp"><img src="showcase/film-drafts-live.webp" width="100%" alt="Film and Drafts"></a>
+
+**Film and Drafts**<br>The finished film on top and its rough black and white drafts below, in sync.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Show how my film was built. Put the
+finished film on top and one rough
+black and white draft per part below
+it. The draft for the part on screen
+follows the film and gets an outline
+in my brand colour. Keep the sound
+of the film.
+```
+
+<b>Good for:</b> making-of posts, pitches, case studies.<br><b>Sizes:</b> 16:9, 9:16, 1:1, 4:5.<br><b>Credit:</b> <a href="https://github.com/blixvip/NullMotion">blixvip and contributors, MIT</a> (S-0042).
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/moving-storyboard-live.webp"><img src="showcase/moving-storyboard-live.webp" width="100%" alt="Moving Storyboard"></a>
+
+**Moving Storyboard**<br>The whole idea as plain moving drafts, before anything is designed.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Before you design anything make a
+moving storyboard of my film: one
+plain black and white draft per
+part, Arial type, one simple move
+each and the real words and timing.
+Show it to me and wait for my yes.
+```
+
+<b>Good for:</b> planning a film, client approval, testing the timing.<br><b>Sizes:</b> 16:9, 9:16, 1:1, 4:5.<br><b>Credit:</b> <a href="https://github.com/blixvip/NullMotion">blixvip and contributors, MIT</a> (S-0042).
+
+</details>
+
+</td>
 </tr>
 </table>
 

@@ -2517,6 +2517,69 @@
    ]
   },
   {
+   "id": "S-0042",
+   "title": "Null Motion",
+   "credit": "blixvip and contributors, MIT",
+   "url": "https://github.com/blixvip/NullMotion",
+   "type": "GitHub repo",
+   "version": "eca79b1",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Finished film on top, one rough draft per section below, in sync",
+     "status": "verified",
+     "used_in": [
+      "skills/film-drafts/scripts/drafts.mjs"
+     ]
+    },
+    {
+     "item": "Export of the whole breakdown as one MP4 with the sound of the film",
+     "status": "verified",
+     "used_in": [
+      "skills/film-drafts/scripts/drafts.mjs"
+     ]
+    },
+    {
+     "item": "Sections planned from the real scene changes, with a sheet of pictures",
+     "status": "verified",
+     "used_in": [
+      "skills/film-drafts/scripts/drafts.mjs"
+     ]
+    },
+    {
+     "item": "Kinds of draft: text, logo, input, chat, window, phone, cards, list, chart, notify, icons, hub, cloud, collage, logos, shape, burst, grid, split, face",
+     "status": "verified",
+     "used_in": [
+      "skills/film-drafts/kit/drafts.js"
+     ]
+    },
+    {
+     "item": "Two ideas in one draft switch where the film cuts",
+     "status": "verified",
+     "used_in": [
+      "skills/film-drafts/SKILL.md",
+      "skills/film-drafts/scripts/drafts.mjs"
+     ]
+    },
+    {
+     "item": "26 HTML templates such as three steps, bar chart, phone showcase and notification",
+     "status": "verified",
+     "why_not_used": "The same jobs are covered by our own promo-video, shot-moves and app-screens skills. The templates also show app marks that belong to others"
+    },
+    {
+     "item": "Three sample ads that ship with it",
+     "status": "verified",
+     "why_not_used": "They belong to their brands. We show our own made-up film instead"
+    },
+    {
+     "item": "GSAP and mp4-muxer files inside it",
+     "status": "verified",
+     "why_not_used": "Not needed. Our drafts are drawn from the time alone and FFmpeg writes the file"
+    }
+   ]
+  },
+  {
    "id": "S-0044",
    "title": "Video Shotcraft: shot cards for product films",
    "credit": "Vincentwei1021",

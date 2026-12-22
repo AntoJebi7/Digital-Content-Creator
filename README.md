@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="247 styles: 18 promo videos and edits, 33 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 18 skills, 12 business types, 168 moving previews, 35 credited sources, 402 linked resources, 40 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="249 styles: 20 promo videos and edits, 33 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 19 skills, 12 business types, 170 moving previews, 36 credited sources, 403 linked resources, 40 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -59,6 +59,17 @@ Show people how to use your app: where to click, what opens and what each part i
 </table>
 
 Works from a website, your own app or only screenshots. How it works: [guided demo](skills/guided-demo/SKILL.md).
+
+## Film and drafts
+
+<table>
+<tr>
+<td width="50%"><img src="showcase/film-drafts-live.webp" alt="A finished film with its rough drafts below"><br><b>Film and Drafts.</b> The finished film on top and its rough drafts below, in sync.</td>
+<td width="50%"><img src="showcase/moving-storyboard-live.webp" alt="A plain black and white storyboard that moves"><br><b>Moving Storyboard.</b> Agree on the idea and the timing before anything is designed.</td>
+</tr>
+</table>
+
+23 kinds of draft, any size, no account and no server. How it works: [film and drafts](skills/film-drafts/SKILL.md).
 
 ## Camera and motion moves
 
@@ -288,6 +299,7 @@ Hotel systems, sales, billing, support, stock and reports. Most screens have two
 |---|---|---|
 | Product promo from recordings, screenshots or a link | White Keynote, White Tiles, White Board, White Chat, One Shape, White Laptop, Clean Window, Tilted Screen, Big Words, Through the Title | [promo video](skills/promo-video/SKILL.md) |
 | A guided demo of an app or dashboard | Guided Demo, Raised Numbers | [guided demo](skills/guided-demo/SKILL.md) |
+| A making-of, a breakdown or a storyboard that moves | Film and Drafts, Moving Storyboard | [film and drafts](skills/film-drafts/SKILL.md) |
 | Animated explainer | Cosmo Pop, Sketchbook Bloom, Lantern Shadows | [explainer](skills/video-studio/references/explainer.md) |
 | Short explainer or story, tall or wide | Cut Paper, Ink Crosshatch, Riso Print, Pencil Sketchbook, Math Board, Pixel Game, Isometric Line | [animate](skills/animate/SKILL.md) |
 | Promo with footage, voice and captions | Brightline | [promo video](skills/video-studio/references/promo-video.md) |

@@ -19,6 +19,7 @@ These rules are for any AI tool: Claude, Codex, Cursor, Copilot, Gemini, Windsur
 | [screen-rebuild](skills/screen-rebuild/SKILL.md) | Rebuilds a screenshot as an exact live page and animates it with taps, typing, counting numbers and growing charts. |
 | [screen-capture](skills/screen-capture/SKILL.md) | Records videos and takes screenshots of websites, web apps, signed-in dashboards and desktop windows such as WhatsApp, then sorts every file into a clean project folder with private data hidden. |
 | [guided-demo](skills/guided-demo/SKILL.md) | Guided demo of an app, dashboard or website: where to click, what opens and what it is for. |
+| [film-drafts](skills/film-drafts/SKILL.md) | A finished film with its rough drafts below it, in sync, or the drafts alone as a moving storyboard. |
 | [shot-moves](skills/shot-moves/SKILL.md) | 33 camera, type and transition moves for product films, plus an index of 124 shot ideas. |
 | [slide-deck](skills/slide-deck/SKILL.md) | Makes professional presentations as editable PowerPoint files and PDF in ten looks. |
 | [screenshot-styles](skills/screenshot-styles/SKILL.md) | Presents and explains a screenshot in eight designed styles, as a picture or a short moving clip, instead of posting it plain. |

@@ -4981,6 +4981,54 @@
    ],
    "prompt": "In a guided demo of [app], explain [screen]. Raise [number 1] and [number 2] off the screen one after the other.",
    "credit_note": "Our own film of a made-up bicycle workshop"
+  },
+  {
+   "id": "film-drafts",
+   "name": "Film and Drafts",
+   "kind": "promo",
+   "skill": "film-drafts",
+   "source": "S-0042",
+   "ready": true,
+   "look": "The finished film on top and its rough black and white drafts below, in sync.",
+   "suits": [
+    "making-of posts",
+    "pitches",
+    "case studies"
+   ],
+   "not_for": [
+    "films you may not show"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:5"
+   ],
+   "prompt": "Show how my film was built. Put the finished film on top and one rough black and white draft per part below it. The draft for the part on screen follows the film and gets an outline in my brand colour. Keep the sound of the film."
+  },
+  {
+   "id": "moving-storyboard",
+   "name": "Moving Storyboard",
+   "kind": "promo",
+   "skill": "film-drafts",
+   "source": "S-0042",
+   "ready": true,
+   "look": "The whole idea as plain moving drafts, before anything is designed.",
+   "suits": [
+    "planning a film",
+    "client approval",
+    "testing the timing"
+   ],
+   "not_for": [
+    "the final video"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:5"
+   ],
+   "prompt": "Before you design anything make a moving storyboard of my film: one plain black and white draft per part, Arial type, one simple move each and the real words and timing. Show it to me and wait for my yes."
   }
  ]
 }
