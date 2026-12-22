@@ -1,60 +1,61 @@
 {
-  "app": "telegram",
-  "headline": "Order news, *as it happens*",
-  "content": {
-    "name": "Olive & Rye",
-    "messages": [
-      {
-        "from": "them",
-        "text": "Thank you for your order! Two lasagnes and a green salad.",
-        "time": "9:12",
-        "before": true
-      },
-      {
-        "from": "them",
-        "text": "We start cooking at 9:20.",
-        "time": "9:12",
-        "before": true
-      },
-      {
-        "from": "me",
-        "text": "Perfect. I will pick it up",
-        "time": "9:14",
-        "before": true
-      },
-      {
-        "from": "them",
-        "text": "See you soon. Our door is on Garden Street.",
-        "time": "9:15",
-        "before": true
-      },
-      {
-        "from": "me",
-        "text": "Is my order ready?",
-        "time": "9:40"
-      },
-      {
-        "from": "them",
-        "text": "Almost. It is in the oven now.",
-        "time": "9:40"
-      },
-      {
-        "from": "me",
-        "text": "Great, on my way",
-        "time": "9:41"
-      },
-      {
-        "from": "them",
-        "text": "We will keep it warm for you.",
-        "time": "9:41"
-      }
-    ]
-  },
-  "brand": {
-    "name": "Olive & Rye",
-    "ink": "#1E2420",
-    "soft": "#5C645E",
-    "accent": "#1F7A4D"
-  },
-  "ending": false
+ "app": "telegram",
+ "headline": "Order news, *as it happens*",
+ "content": {
+  "name": "Olive & Rye",
+  "messages": [
+   {
+    "from": "them",
+    "text": "Thank you for your order! Two lasagnes and a green salad.",
+    "time": "9:12",
+    "before": true
+   },
+   {
+    "from": "them",
+    "text": "We start cooking at 9:20.",
+    "time": "9:12",
+    "before": true
+   },
+   {
+    "from": "me",
+    "text": "Perfect. I will pick it up",
+    "time": "9:14",
+    "before": true
+   },
+   {
+    "from": "them",
+    "text": "See you soon. Our door is on Garden Street.",
+    "time": "9:15",
+    "before": true
+   },
+   {
+    "from": "me",
+    "text": "Is my order ready?",
+    "time": "9:40"
+   },
+   {
+    "from": "them",
+    "text": "Almost. It is in the oven now.",
+    "time": "9:40"
+   },
+   {
+    "from": "me",
+    "text": "Great, on my way",
+    "time": "9:41"
+   },
+   {
+    "from": "them",
+    "text": "We will keep it warm for you.",
+    "time": "9:41"
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
 }

@@ -1,58 +1,59 @@
 {
-  "app": "instagram-dm",
-  "headline": "Turn a message into a *booking*",
-  "content": {
-    "name": "olive.and.rye",
-    "status": "Active now",
-    "messages": [
-      {
-        "from": "me",
-        "text": "Hi! Where are you based?",
-        "before": true
-      },
-      {
-        "from": "them",
-        "text": "Garden Street, next to the old station",
-        "before": true
-      },
-      {
-        "from": "me",
-        "text": "Oh nice, that is close to me",
-        "before": true
-      },
-      {
-        "from": "them",
-        "text": "Come and say hello any time",
-        "before": true
-      },
-      {
-        "from": "them",
-        "text": "Hey! Saw you liked our brunch post",
-        "before": true
-      },
-      {
-        "from": "me",
-        "text": "Looks so good. Is it on this Sunday?"
-      },
-      {
-        "from": "them",
-        "text": "It is, from 10 to 2"
-      },
-      {
-        "from": "them",
-        "text": "Want me to save you a table?"
-      },
-      {
-        "from": "me",
-        "text": "Yes please, for two"
-      }
-    ]
-  },
-  "brand": {
-    "name": "Olive & Rye",
-    "ink": "#1E2420",
-    "soft": "#5C645E",
-    "accent": "#1F7A4D"
-  },
-  "ending": false
+ "app": "instagram-dm",
+ "headline": "Turn a message into a *booking*",
+ "content": {
+  "name": "olive.and.rye",
+  "status": "Active now",
+  "messages": [
+   {
+    "from": "me",
+    "text": "Hi! Where are you based?",
+    "before": true
+   },
+   {
+    "from": "them",
+    "text": "Garden Street, next to the old station",
+    "before": true
+   },
+   {
+    "from": "me",
+    "text": "Oh nice, that is close to me",
+    "before": true
+   },
+   {
+    "from": "them",
+    "text": "Come and say hello any time",
+    "before": true
+   },
+   {
+    "from": "them",
+    "text": "Hey! Saw you liked our brunch post",
+    "before": true
+   },
+   {
+    "from": "me",
+    "text": "Looks so good. Is it on this Sunday?"
+   },
+   {
+    "from": "them",
+    "text": "It is, from 10 to 2"
+   },
+   {
+    "from": "them",
+    "text": "Want me to save you a table?"
+   },
+   {
+    "from": "me",
+    "text": "Yes please, for two"
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
 }

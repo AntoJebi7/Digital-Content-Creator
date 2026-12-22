@@ -1,52 +1,53 @@
 {
-  "app": "messenger",
-  "headline": "Answers while they are *still hungry*",
-  "content": {
-    "name": "Olive & Rye",
-    "messages": [
-      {
-        "from": "me",
-        "text": "Hello! Are you open today?",
-        "before": true
-      },
-      {
-        "from": "them",
-        "text": "Hi! Yes, until 11 pm.",
-        "before": true
-      },
-      {
-        "from": "me",
-        "text": "Great. Can I bring my dog?",
-        "before": true
-      },
-      {
-        "from": "them",
-        "text": "Of course. We have a warm corner by the window.",
-        "before": true
-      },
-      {
-        "from": "me",
-        "text": "Do you have gluten free pasta?"
-      },
-      {
-        "from": "them",
-        "text": "We do. Three dishes tonight."
-      },
-      {
-        "from": "me",
-        "text": "Perfect. See you at 8"
-      },
-      {
-        "from": "them",
-        "text": "We will have it ready."
-      }
-    ]
-  },
-  "brand": {
-    "name": "Olive & Rye",
-    "ink": "#1E2420",
-    "soft": "#5C645E",
-    "accent": "#1F7A4D"
-  },
-  "ending": false
+ "app": "messenger",
+ "headline": "Answers while they are *still hungry*",
+ "content": {
+  "name": "Olive & Rye",
+  "messages": [
+   {
+    "from": "me",
+    "text": "Hello! Are you open today?",
+    "before": true
+   },
+   {
+    "from": "them",
+    "text": "Hi! Yes, until 11 pm.",
+    "before": true
+   },
+   {
+    "from": "me",
+    "text": "Great. Can I bring my dog?",
+    "before": true
+   },
+   {
+    "from": "them",
+    "text": "Of course. We have a warm corner by the window.",
+    "before": true
+   },
+   {
+    "from": "me",
+    "text": "Do you have gluten free pasta?"
+   },
+   {
+    "from": "them",
+    "text": "We do. Three dishes tonight."
+   },
+   {
+    "from": "me",
+    "text": "Perfect. See you at 8"
+   },
+   {
+    "from": "them",
+    "text": "We will have it ready."
+   }
+  ]
+ },
+ "brand": {
+  "name": "Olive & Rye",
+  "ink": "#1E2420",
+  "soft": "#5C645E",
+  "accent": "#1F7A4D"
+ },
+ "ending": false,
+ "camera": "auto"
 }
