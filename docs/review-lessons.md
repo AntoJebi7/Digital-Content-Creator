@@ -9,6 +9,7 @@ Every correction a client or user makes is written here the same day: what was w
 | A demo showed a typing mistake being corrected. Viewers thought the product makes mistakes | Never show an error, a typo or a failure inside a product demo, not even one the product fixes. Show the clean question and the good answer | Read every message on screen as a stranger would. Could one still frame be misread? |
 | The film began in the middle of the story | Open with a short logo intro of 1 to 2.5 seconds that moves from its first frames, then go straight into the problem. Skip it only for feed adverts or when the user says so | Is the logo complete before second 2? |
 | A corrected version and a new version were both wanted | Keep every version as its own file and never overwrite one the user has seen | List the files with their length in the message |
+| A payment went from the button straight to done | Show every handover. When a button opens a page, show that page in the app's own browser with its link in the address bar, then the action, then the result. Hold the page for at least 2 seconds | Can a viewer say where the payment happened? Use a sample link that ends in `.example` |
 | Slow, even pace | An energetic cut changes its picture every 1 to 2 seconds, lands its big moments on the beat and stays under the length asked for. A faster cut needs a new edit, not the old one sped up | Note the start of each scene. Any scene over 5 seconds needs a reason |
 
 ## Brand
