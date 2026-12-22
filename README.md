@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="127 styles: 11 promo videos, 1 brand packs, 2 full video edits, 1 screen recording, 8 screenshot designs, 10 animated explainers, 4 logo intros, 8 logo concepts, 30 posters, 12 matching social sets, 40 holiday posters. 11 categories, 12 skills, 12 business types, 48 moving previews, 24 credited sources"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="127 styles: 11 promo videos, 1 brand packs, 2 full video edits, 1 screen recording, 8 screenshot designs, 10 animated explainers, 4 logo intros, 8 logo concepts, 30 posters, 12 matching social sets, 40 holiday posters. 11 categories, 12 skills, 12 business types, 48 moving previews, 24 credited sources, 189 linked resources, 21 bundled fonts"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->

@@ -4,7 +4,7 @@
     python scripts/build-gallery.py          # write GALLERY.md and the numbers at the top of README.md
     python scripts/build-gallery.py --check  # fail if a ready style lacks a preview, prompt or credit, or the page is out of date
 """
-import html, json, pathlib, re, sys, textwrap
+import html, json, pathlib, re, subprocess, sys, textwrap
 
 from numbers_panel import THEMES, panel
 
@@ -44,15 +44,31 @@ SHORT = {"promo": "Promo videos", "brand-pack": "Brand packs", "effect": "Talkin
          "screenshot": "Screenshot designs", "explainer": "Animated explainers", "social-set": "Matching social sets", "ad": "Ads and posts"}
 
 
+def shipped():
+    """Paths that are in the repo. Files only on this computer are not counted, so the page matches GitHub. Stage new files first."""
+    r = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    return r.stdout.splitlines() if r.returncode == 0 and r.stdout else [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*") if p.is_file()]
+
+
+def links():
+    """Every different outside page or repo this repo points to in its guides and source list."""
+    files = [ROOT / "README.md", ROOT / "sources/index.json", *(ROOT / "docs").glob("*.md"), *(ROOT / "skills").glob("*/SKILL.md"), *(ROOT / "skills").glob("*/references/*.md")]
+    found = {u.rstrip("/.,").split("#")[0].lower() for f in files for u in re.findall(r"https?://[^\s\"'<>)\]`]+", f.read_text(encoding="utf-8"))}
+    return {u for u in found if "." in u.split("/")[2] and not re.search(r"localhost|127\.0|example\.|w3\.org|yoursite|\{|\$|…", u)}
+
+
 def numbers(lib, src):
     """The panel at the top of README.md, counted from the files so it is never out of date. Returns the text and the pictures."""
-    ready = [s for s in lib if s["ready"]]; per = [(SHORT.get(k, t), sum(s["kind"] == k for s in ready)) for k, t in KINDS]
+    files = shipped(); ready = [s for s in lib if s["ready"]]; per = [(SHORT.get(k, t), sum(s["kind"] == k for s in ready)) for k, t in KINDS]
     holiday = len(set(re.findall(r"\b(?:xmas|ny|cny|val)-[a-z0-9-]+", (ROOT / "skills/poster-generator/references/festivals/index.md").read_text(encoding="utf-8"))))
     per = [(t, n) for t, n in per if n] + [("Holiday posters", holiday)]; total = len(ready) + holiday
-    stats = [(len(per), "categories"), (len(list((ROOT / "skills").glob("*/SKILL.md"))), "skills"), (sum(s["kind"] == "social-set" for s in ready), "business types"),
-             (sum((ROOT / "showcase" / f"{s['id']}-live.webp").exists() for s in ready), "moving previews"), (len(src), "credited sources"), ("Any", "ratio or size")]
+    stats = [(len(per), "categories"), (sum(bool(re.fullmatch(r"skills/[^/]+/SKILL\.md", f)) for f in files), "skills"), (sum(s["kind"] == "social-set" for s in ready), "business types"),
+             (sum((ROOT / "showcase" / f"{s['id']}-live.webp").exists() for s in ready), "moving previews"), (len(src), "credited sources"),
+             (len(links()), "linked resources"), (len({re.sub(r"[^a-z]", "", re.split(r"-\d|-latin|-var|\.", f.split("/")[-1].lower())[0]) for f in files if f.endswith((".woff2", ".ttf", ".otf"))}), "bundled fonts"), ("Any", "ratio or size")]
+    apps = ROOT / "skills/app-screens/references/apps.json"
+    if "skills/app-screens/references/apps.json" in files: stats[7] = (sum(map(len, json.loads(apps.read_text(encoding="utf-8"))["apps"].values())), "app guides")
     pics = {f"docs/numbers-{t}.svg": panel(t, total, f"{len(ready)} with a preview and a prompt", stats, per) for t in THEMES}
-    alt = f"{total} styles: " + ", ".join(f"{n} {t.lower()}" for t, n in per) + ". " + ", ".join(f"{n} {t}" for n, t in stats[:-1])
+    alt = f"{total} styles: " + ", ".join(f"{n} {t.lower()}" for t, n in per) + ". " + ", ".join(f"{n} {t}" for n, t in stats if n != "Any")
     return (f'{MARK[0]}\n<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg">'
             f'<img src="docs/numbers-light.svg" width="100%" alt="{alt}"></picture></a>\n\n**[See every style moving](GALLERY.md)**\n{MARK[1]}'), pics
 

@@ -25,13 +25,13 @@ class Face:
 
 
 def panel(theme, total, note, stats, groups):
-    """total and note on the left, six smaller numbers on the right, every category below."""
+    """total and note on the left, nine smaller numbers on the right, every category below."""
     ink, soft, line, accent = THEMES[theme]; big, mid = Face("Onest-800.woff2"), Face("Hanken_Grotesk-600.woff2"); out = []
-    out += [big.draw(str(total), -6, 134, 172, accent, track=-7), mid.draw("styles, ready to use", 0, 184, 30, ink), mid.draw(note, 0, 216, 20, soft)]
+    out += [big.draw(str(total), -6, 146, 180, accent, track=-2), mid.draw("styles, ready to use", 0, 204, 32, ink), mid.draw(note, 0, 238, 20, soft)]
     for i, (n, t) in enumerate(stats):
-        x, y = 420 + (i % 3) * 168, 56 + (i // 3) * 118
-        out += [big.draw(str(n), x, y, 56, ink, track=-1.5), mid.draw(t, x, y + 32, 20, soft)]
-    rows = -(-len(groups) // 3); top = 264; out.append(f'<path stroke="{line}" stroke-width="2" d="M0 {top}H{W}"/>')
+        x, y = 420 + (i % 3) * 168, 48 + (i // 3) * 100
+        out += [big.draw(str(n), x, y, 50, ink, track=-1.5), mid.draw(t, x, y + 28, 19, soft)]
+    rows = -(-len(groups) // 3); top = 312; out.append(f'<path stroke="{line}" stroke-width="2" d="M0 {top}H{W}"/>')
     for i, (t, n) in enumerate(groups):
         x, y = (i // rows) * 312, top + 44 + (i % rows) * 38
         out += [mid.draw(t, x, y, 21, ink), mid.draw(str(n), x + 276, y, 21, accent, right=True)]

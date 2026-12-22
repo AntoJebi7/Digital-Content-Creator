@@ -39,3 +39,6 @@ python scripts/build-gallery.py --check
 python scripts/check-text.py
 ```
 Then search the changes for client names, private addresses and keys. This repo is public. Commits carry no AI co-author line.
+
+## The numbers in the README
+The panel at the top of the README is counted from the files. Never type a number into it. After adding a style, skill, source, link or font, stage the new files with git, run `python scripts/build-gallery.py`, then the same with `--check`, before every push. A total may only count things that work today.
