@@ -1,6 +1,6 @@
 # Digital Content Creator: rules for the agent
 
-Read this first. `styles/library.json` lists every style, `GALLERY.md` shows them, `sources/index.json` says where each came from.
+Read this first, then [docs/review-lessons.md](docs/review-lessons.md): every mistake already corrected once. `styles/library.json` lists every style, `GALLERY.md` shows them, `sources/index.json` says where each came from.
 
 ## Brand, type and text
 Read [docs/brand-and-type.md](docs/brand-and-type.md) before every job. Match the client's colours, fonts and words. No curvy fonts, no long dashes, no comma before "and", nothing that looks AI-made.
@@ -41,6 +41,9 @@ When the user gives a website, social page, business name or files, run [brand-f
 2. Render still frames first and look at them. Render the full video only when the stills are right.
 3. After the render, check it: picture size, length, sound present, no blank or broken frames and a clean fit check.
 4. Long renders are saved in parts, so a stopped render continues where it left off.
+
+## Corrections
+When the user corrects something, fix the job and add the lesson to [docs/review-lessons.md](docs/review-lessons.md) the same day, in general words with no client names. Before showing any video, go through that list. The ones that come up most: exact logo file, short logo intro, natural voice at a lively pace, music made for the film and never an error on screen.
 
 ## Sound and free assets
 Use [sound-and-assets](skills/sound-and-assets/SKILL.md) for effects, music, footage and voices. Only files whose licence allows paid work, with the licence record kept. Compare paid credits with the whole script before starting and switch to the free route if they do not cover it.

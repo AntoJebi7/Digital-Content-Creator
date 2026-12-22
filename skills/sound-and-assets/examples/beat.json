@@ -1,0 +1,9 @@
+{
+  "bpm": 124, "key": "A", "seed": 3, "bars": 16,
+  "music": [
+    {"from": 0, "to": 1, "mode": "intro"}, {"from": 1, "to": 3, "mode": "tense"}, {"from": 3, "to": 4, "mode": "build"},
+    {"from": 4, "to": 8, "mode": "full"}, {"from": 8, "to": 10, "mode": "groove"}, {"from": 10, "to": 12, "mode": "build"},
+    {"from": 12, "to": 16, "mode": "full"}
+  ],
+  "drops": [4, 12], "risers": [[4, 1], [12, 2]], "cuts": [[11.75, 12]], "end": 16
+}

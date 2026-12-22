@@ -73,7 +73,22 @@ Pick by the job. Do not use the same one twice in a row for one client. For logo
 
 ## Story
 
-**Problem** (3 to 8 s) **> the moment it is solved > proof > next step.** Show one task, not a tour. By second five a person with the sound off must know what it is. Frame one is already a finished picture. Never open on a logo.
+**Problem** (3 to 8 s) **> the moment it is solved > proof > next step.** Show one task, not a tour. By second five a person with the sound off must know what it is. Demos and launch films open with a logo intro of 1 to 2.5 seconds that moves at once, then go straight to the problem. Feed adverts skip it and open on a finished picture. Never show a typo, an error or a failure, not even one the product fixes.
+
+## Calm cut or fast cut
+
+| | Guided demo | Fast cut |
+|---|---|---|
+| Length | 90 to 120 s | 45 to 75 s |
+| Picture | The product stays in view and works from start to end | Full-frame words, close-ups and objects. The product appears where it proves something |
+| Scene | As long as its sentence | 1 to 3 s |
+| Change of scene | Panel changes shape beside the product | Hard cut, circle or push with a new ground colour, on the beat |
+| Voice | 165 to 185 words a minute | 180 to 200 words a minute, short lines, one small reaction |
+| Music | Steady beat, drop at the turning point | Drop every 4 to 8 bars, one full stop before the biggest moment |
+
+Write the fast cut as a new film. Speeding up the slow one only makes it hard to follow. Plan it in bars: put the largest word, the reveal and the final button exactly on a drop.
+
+**Sound for both.** Make the track with [make_beat.py](../sound-and-assets/scripts/make_beat.py) from the same plan, then lay the voice with [voice_mix.py](../sound-and-assets/scripts/voice_mix.py).
 
 ## Camera moves
 
@@ -126,12 +141,12 @@ Captions, zooms and the pointer come from the recording plan. A plain video from
 
 ## Check before showing anyone
 
-First ask three things. Could this film belong to another product? Does it have a hook, a burst, a stop, a peak and a landing? Is any part just a slide? (From [huashu-motion](https://github.com/alchaincyf/huashu-motion).)
+Go through [the review lessons](../../docs/review-lessons.md). Then ask three things. Could this film belong to another product? Does it have a hook, a burst, a stop, a peak and a landing? Is any part just a slide? (From [huashu-motion](https://github.com/alchaincyf/huashu-motion).)
 
 - First frame is a real picture. No empty frame anywhere.
 - Every word can be read on a phone. Nothing important is under app buttons at the bottom of a 9:16 video.
 - The pointer lands on the thing it clicks.
-- Colours match the brand sheet. Logo is the real one.
+- Colours match the brand sheet. The logo is the exact file the user gave, compared side by side.
 - No real customer names, numbers or addresses. No claims the product cannot prove.
 - Length, size and sound are right: `ffprobe FILE`.
 

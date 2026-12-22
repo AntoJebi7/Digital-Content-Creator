@@ -34,6 +34,25 @@ If the user has not said it, ask with the other questions: music or no music, a 
    [cues.json](examples/cues.json) lists the effects, the music and the voice. The picture is copied untouched. Music drops while someone speaks. The result sits near -14 LUFS, which suits YouTube and social media.
 4. **Listen twice.** Once with headphones and once on a phone speaker. A sound that you notice as a sound is too loud.
 
+## Music made for one film
+
+Stock tracks sound like stock. `make_beat.py` writes an original dance track that follows the film: where it is quiet, where it builds, where it drops and where it stops. Nothing is sampled, so there is nothing to license.
+
+```bash
+python scripts/make_beat.py examples/beat.json music.wav            # the plan sets tempo, key and sections
+python scripts/make_beat.py examples/beat.json music.wav --seed 12  # same plan, another tune
+```
+
+[beat.json](examples/beat.json) counts in bars. Modes: `intro`, `tense`, `build`, `stop`, `groove`, `full`. One bar lasts 240 divided by the tempo, in seconds. Put scene changes on the same bars.
+
+`voice_mix.py` places each voice phrase at its own second, lowers the music under it and checks that the sound is as long as the picture:
+
+```bash
+python scripts/voice_mix.py voice.mp3 phrases.json music.wav mix.wav --effects effects.wav
+```
+
+[phrases.json](examples/phrases.json) lists start and end in the recording and the second in the film. It prints the levels. The voice should sit 6 to 8 dB above the music. Claude can measure sound but not hear it, so ask the user to listen.
+
 ## Which sound source
 
 | Need | First | Then |

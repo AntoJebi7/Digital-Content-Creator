@@ -1,0 +1,43 @@
+# Lessons from reviews
+
+Every correction a client or user makes is written here the same day: what was wrong, the rule and how to check it. Read this list before starting a video and go through it again before showing one.
+
+## Story and message
+
+| What was wrong | Rule | Check |
+|---|---|---|
+| A demo showed a typing mistake being corrected. Viewers thought the product makes mistakes | Never show an error, a typo or a failure inside a product demo, not even one the product fixes. Show the clean question and the good answer | Read every message on screen as a stranger would. Could one still frame be misread? |
+| The film began in the middle of the story | Open with a short logo intro of 1 to 2.5 seconds that moves from its first frames, then go straight into the problem. Skip it only for feed adverts or when the user says so | Is the logo complete before second 2? |
+| A corrected version and a new version were both wanted | Keep every version as its own file and never overwrite one the user has seen | List the files with their length in the message |
+| Slow, even pace | An energetic cut changes its picture every 1 to 2 seconds, lands its big moments on the beat and stays under the length asked for. A faster cut needs a new edit, not the old one sped up | Note the start of each scene. Any scene over 5 seconds needs a reason |
+
+## Brand
+
+| What was wrong | Rule | Check |
+|---|---|---|
+| The end screen used another file of the same logo and its letters did not match | Use the exact logo file the user gave. A second file, a white version or a redraw can have different letters | Put the logo in the film beside the original at the same size. Letters, spacing and colours must match |
+| A small logo looked soft when enlarged | Cut it into clean pieces at a larger size and compare them with the original. Never type the name in a similar font | Measure the difference between the two pictures |
+| Colours looked slightly green after export | Check that white is still white in the finished file | Read a white pixel from the video |
+
+## Voice and music
+
+| What was wrong | Rule | Check |
+|---|---|---|
+| The voice sounded slow and like a machine | Choose a natural, conversational voice and not an announcer. Write short spoken sentences with small reactions. Aim for 165 to 190 words a minute, less when the film explains steps | Divide the words by the minutes. Listen to one short sample before paying for the whole script |
+| The music was slow, lazy and like any other stock track | Make music for this film: its own hook, 118 to 128 beats a minute for energy, drops on the big moments and a stop before the largest one. See [make_beat.py](../skills/sound-and-assets/scripts/make_beat.py) | Would this track fit ten other videos? Then change it |
+| Music covered the voice | Keep the voice 6 to 8 dB above the music | [voice_mix.py](../skills/sound-and-assets/scripts/voice_mix.py) prints the levels |
+| The sound stopped before the picture ended | Sound and picture must have the same length | Compare both with `ffprobe` and turn the finished sound back into text to find missing words |
+
+## Picture
+
+| What was wrong | Rule | Check |
+|---|---|---|
+| A bare screenshot on a plain slide | Move the camera, let the screen work and add one clear line of text | Is anything on screen just a slide? |
+| Words lay over a phone or over each other | Measure the text in the largest state it reaches, not only at rest | Look at stills at the start, middle and end of each entrance |
+| A dark panel behind a phone in a white film | Keep the ground light unless the dark has a meaning, such as night | Look at all stills side by side |
+| A layer stayed visible or never appeared | Easing curves may never return exactly 0 or 1. Clamp the ends before using them to show or hide something | Still frames just before and after each cut |
+| Curvy fonts, long dashes, cards with a coloured edge, gold or neon shine | Not used here. See [brand-and-type.md](brand-and-type.md) | `python scripts/check-text.py` and the anti-slop check |
+
+## Adding a lesson
+
+Add one row in the matching table. No client names, no product names. If a script can test it, add the test. If the same mistake happens twice, move the rule into [CLAUDE.md](../CLAUDE.md).

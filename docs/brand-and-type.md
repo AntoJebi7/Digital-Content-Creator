@@ -17,6 +17,8 @@ Fill in this card before choosing a style. Take it from the client's website, lo
 | World | The real place, material or object the business belongs to. Pictures and textures come from here |
 | Never | Anything the client dislikes or a rival already owns |
 
+**Logo.** Use the exact file the client gave. Brands often have several files and the letters can differ between them, so compare any second version with the first before using it. Never retype the name in a similar font.
+
 Then recolour the style with the brand's colours, set its text in the brand's font and write in the brand's words. A style's own palette is only a starting point. The logo, colours and fonts stay the same from the first frame to the last and from video to video.
 
 ## 2. Type
