@@ -40,7 +40,7 @@ def anchor(title):
     return re.sub(r"[^a-z0-9 -]", "", title.lower()).replace(" ", "-")
 
 
-PANEL = [("Promo videos and edits", {"promo", "edit-style"}), ("Camera and motion moves", {"move"}), ("Screens and recordings", {"capture", "screenshot", "brand-pack"}), ("App screens", {"app-screen"}), ("WhatsApp messages", {"wa-message"}), ("Business software", {"business-app"}), ("Presentations", {"deck"}), ("Animated explainers", {"explainer"}),
+PANEL = [("Promo videos and edits", {"promo", "edit-style"}), ("Camera moves", {"move"}), ("Screens and recordings", {"capture", "screenshot", "brand-pack"}), ("App screens", {"app-screen"}), ("WhatsApp messages", {"wa-message"}), ("Business software", {"business-app"}), ("Presentations", {"deck"}), ("Animated explainers", {"explainer"}),
          ("Logo designs and intros", {"logo-intro", "logo-concept"}), ("Talking video looks", {"effect", "caption"}), ("Social sets", {"social-set"}), ("Carousels and ads", {"carousel", "thumbnail", "ad"}), ("Posters", {"poster"})]
 FEWEST = 10                       # a line on the README panel needs at least this many designs
 
