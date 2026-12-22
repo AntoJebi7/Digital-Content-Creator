@@ -1,0 +1,17 @@
+{
+  "app": "linkedin",
+  "headline": "Share the story *behind* the work",
+  "content": {
+    "name": "Mira Holt",
+    "role": "Head Chef at Olive & Rye",
+    "text": "Two years ago we threw away nine kilos of food a week. Today it is under one.\n\nWe did three things. We cut the menu in half, we cook to bookings and staff lunch comes first from what is left.\n\nSmall changes, done every day.",
+    "likes": 128
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

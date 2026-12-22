@@ -1,0 +1,15 @@
+{
+  "app": "chatgpt",
+  "headline": "Ask once. Get the *whole plan*",
+  "content": {
+    "question": "Plan a 3 course vegetarian dinner for 12",
+    "answer": "Here is a simple menu that you can mostly cook the day before.\n\n**Starter**\nRoasted tomato soup with basil oil\n\n**Main**\nMushroom and spinach lasagne with a green salad\n\n**Dessert**\nLemon olive oil cake with berries\n\nMake the soup, lasagne and cake on Thursday. On Friday you only heat, dress the salad and serve."
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

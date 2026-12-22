@@ -2201,6 +2201,310 @@
    ],
    "prompt": "Edit my recording in the Big Words look with [brand colour] as the ground. One benefit per shot in five words or fewer: [benefits]. Size [ratio].",
    "credit_note": "Our own editor and sample app"
+  },
+  {
+   "id": "app-whatsapp",
+   "name": "WhatsApp Chat",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "Typing, ticks that turn blue and replies that land one by one.",
+   "suits": [
+    "booking by chat",
+    "customer service",
+    "chat assistants"
+   ],
+   "not_for": [
+    "proof that a real chat took place"
+   ],
+   "formats": [
+    "any size",
+    "dark or light where the app has both",
+    "screen only"
+   ],
+   "prompt": "Make a WhatsApp chat for [business]. The customer asks [question]. We answer [answer]. End with [result]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-telegram",
+   "name": "Telegram Chat",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "Glass buttons, a green wall and quick replies.",
+   "suits": [
+    "order updates",
+    "communities",
+    "bots"
+   ],
+   "not_for": [
+    "proof that a real chat took place"
+   ],
+   "formats": [
+    "any size",
+    "dark or light where the app has both",
+    "screen only"
+   ],
+   "prompt": "Make a Telegram chat for [business] about [topic]. End with [result]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-instagram",
+   "name": "Instagram Post",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "Stories on top, a double tap and a big white heart.",
+   "suits": [
+    "food",
+    "fashion",
+    "new products"
+   ],
+   "not_for": [
+    "reported results that are not real"
+   ],
+   "formats": [
+    "any size",
+    "dark or light where the app has both",
+    "screen only"
+   ],
+   "prompt": "Show an Instagram post from [account] with my picture [file] and the caption [caption]. Someone double taps it. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-instagram-dm",
+   "name": "Instagram Messages",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A quick chat with moving dots and \"Seen\".",
+   "suits": [
+    "small shops",
+    "creators",
+    "bookings"
+   ],
+   "not_for": [
+    "proof that a real chat took place"
+   ],
+   "formats": [
+    "any size",
+    "dark or light where the app has both",
+    "screen only"
+   ],
+   "prompt": "Make an Instagram message chat with [account]. The customer asks [question]. We answer [answer]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-messenger",
+   "name": "Messenger Chat",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "Blue bubbles and a small picture that shows what was read.",
+   "suits": [
+    "local business",
+    "customer service"
+   ],
+   "not_for": [
+    "proof that a real chat took place"
+   ],
+   "formats": [
+    "any size",
+    "dark or light where the app has both",
+    "screen only"
+   ],
+   "prompt": "Make a Messenger chat with [business]. The customer asks [question]. We answer [answer]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-gmail",
+   "name": "Gmail Reply",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A suggested reply is picked, sent and can still be undone.",
+   "suits": [
+    "software",
+    "office tools",
+    "email helpers"
+   ],
+   "not_for": [
+    "proof that a real chat took place"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show an email from [name] about [subject] in Gmail. Reply with [reply] and send it. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-chatgpt",
+   "name": "ChatGPT Answer",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "The question goes up and the answer writes itself.",
+   "suits": [
+    "tutorials",
+    "prompt tips",
+    "AI tools"
+   ],
+   "not_for": [
+    "invented praise for a product"
+   ],
+   "formats": [
+    "any size",
+    "dark or light where the app has both",
+    "screen only"
+   ],
+   "prompt": "Show ChatGPT answering this prompt: [prompt]. Use this real answer: [answer]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-google-maps",
+   "name": "Google Maps Drive",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "The map turns, the minutes fall and the pin comes closer.",
+   "suits": [
+    "shops",
+    "hotels",
+    "events"
+   ],
+   "not_for": [
+    "real directions"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a Google Maps drive to [place]. [minutes] minutes, [distance] away. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-uber",
+   "name": "Uber Ride",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "The route draws itself, a ride is picked and the price is clear.",
+   "suits": [
+    "travel",
+    "events",
+    "apps with prices"
+   ],
+   "not_for": [
+    "real fares"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show an Uber ride from [start] to [place] with these rides and prices: [rides]. Pick [ride]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-spotify",
+   "name": "Spotify Playlist",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A song turns green and the small player slides in.",
+   "suits": [
+    "music",
+    "podcasts",
+    "brand playlists"
+   ],
+   "not_for": [
+    "using songs without permission"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a Spotify playlist called [title] with these songs: [songs]. Play [song]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-linkedin",
+   "name": "LinkedIn Post",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "The post opens with \"see more\" and gets a like.",
+   "suits": [
+    "hiring",
+    "company news",
+    "founders"
+   ],
+   "not_for": [
+    "reported results that are not real"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a LinkedIn post by [name], [role]: [text]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-x",
+   "name": "X Post",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A dark post gets a green repost and a pink like.",
+   "suits": [
+    "launches",
+    "quick news",
+    "opinions"
+   ],
+   "not_for": [
+    "words a real person did not say"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show an X post from [account]: [text]. Add one reply: [reply]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-slack",
+   "name": "Slack Channel",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A team talks, someone is typing and a reaction lands.",
+   "suits": [
+    "team tools",
+    "work software",
+    "internal news"
+   ],
+   "not_for": [
+    "proof that a real chat took place"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a Slack channel called [channel] where the team [story]. End with a reaction. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
   }
  ]
 }

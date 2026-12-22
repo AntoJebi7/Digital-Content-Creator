@@ -2098,6 +2098,120 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0036",
+   "title": "How popular apps look and behave",
+   "credit": "Makers named in each item",
+   "url": "https://github.com/Meliwat/awesome-ios-design-md",
+   "type": "research",
+   "version": "read 2026-12-22",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Meliwat/awesome-ios-design-md (5d3aeca): written guides for 200 apps, MIT",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/apps.json",
+      "skills/app-screens/references/research.md"
+     ]
+    },
+    {
+     "item": "albertirgi/replica (5842b8d): measure and compare with the original, MIT",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/SKILL.md",
+      "skills/app-screens/references/research.md"
+     ]
+    },
+    {
+     "item": "komako-workshop/stringers (b15986e): iOS styles and motions, MIT",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/research.md"
+     ]
+    },
+    {
+     "item": "Jane-xiaoer/claude-skill-web-clone (0269e0e): rebuilding web pages, MIT",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/research.md"
+     ]
+    },
+    {
+     "item": "present-day/device (c371855): phone sizes, MIT",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/kit/base.js",
+      "skills/app-screens/references/research.md"
+     ]
+    },
+    {
+     "item": "jhildenbiddle/css-device-frames (7a89fc9): window frames, MIT",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/research.md"
+     ]
+    },
+    {
+     "item": "sujin-sreekumaran/mockify (7922a5a): chat mockups, MIT",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/research.md"
+     ]
+    },
+    {
+     "item": "voidmatcha/ui-clone-skills, Apache 2.0",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/research.md"
+     ]
+    },
+    {
+     "item": "selzerey/clone-anything, MIT",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/research.md"
+     ]
+    },
+    {
+     "item": "AmirPhenomenal/fake-chat (0942acb): no licence, link only",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/research.md"
+     ]
+    },
+    {
+     "item": "fischbrot330/mockup-studio (40e0914): no licence, link only",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/research.md"
+     ]
+    },
+    {
+     "item": "Lucide 1.95.0 icons, ISC",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/kit/icons.js",
+      "skills/app-screens/references/research.md"
+     ]
+    },
+    {
+     "item": "App Store pages of 25 apps: version, date and official pictures, looked at and not published",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/SKILL.md"
+     ]
+    },
+    {
+     "item": "Official brand pages of the apps",
+     "status": "verified",
+     "used_in": [
+      "skills/app-screens/references/research.md"
+     ]
+    }
+   ]
   }
  ]
 }

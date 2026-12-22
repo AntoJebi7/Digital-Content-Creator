@@ -43,7 +43,7 @@ node scripts/white.mjs JOB.json --style keynote --format 9:16
 
 Copy [white-slotted.json](examples/white-slotted.json) (screens, parts, number, prompt) or [white-team.json](examples/white-team.json) (board, chat) and replace the content. `box` is the part of the screenshot to show: left, top, width, height in its own pixels. Put stars around the one word that takes the accent colour.
 
-Simplify what is on screen. Show the three or four things that matter and not the whole menu. Use real screenshots when they read well at that size. To explain one screenshot use [screenshot-styles](../screenshot-styles/SKILL.md).
+Simplify what is on screen. Show the three or four things that matter and not the whole menu. Use real screenshots when they read well at that size. No screenshot of a known app? Use [app-screens](../app-screens/SKILL.md). To explain one screenshot use [screenshot-styles](../screenshot-styles/SKILL.md).
 
 ## Four looks for recordings
 

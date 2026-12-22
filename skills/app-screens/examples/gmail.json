@@ -1,0 +1,24 @@
+{
+  "app": "gmail",
+  "headline": "Reply in *one tap*",
+  "content": {
+    "name": "Mira Holt",
+    "subject": "Menu for Friday dinner",
+    "time": "9:24 AM",
+    "text": "Hi,\n\nHere is the menu for Friday. We have twelve guests and two of them are vegetarian.\n\nIs this fine with your team?\n\nMira",
+    "file": "Friday menu",
+    "replies": [
+      "Looks good, thank you!",
+      "One small change",
+      "Can we talk?"
+    ],
+    "pick": 0
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

@@ -1,0 +1,17 @@
+{
+  "app": "google-maps",
+  "headline": "Easy to find. *Easy to reach*",
+  "content": {
+    "place": "Olive & Rye",
+    "minutes": 6,
+    "distance": 2.4,
+    "arrive": "9:47 AM"
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

@@ -1,0 +1,25 @@
+{
+  "app": "x",
+  "headline": "Say it *short*. Say it first",
+  "content": {
+    "name": "Olive & Rye",
+    "handle": "oliveandrye",
+    "text": "New winter menu is live. The lasagne is back.",
+    "likes": 4812,
+    "reposts": 612,
+    "replies": [
+      {
+        "name": "Tomas V",
+        "handle": "tomasv",
+        "text": "Finally. See you Friday."
+      }
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

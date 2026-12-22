@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="127 styles: 13 promo videos and edits, 10 screens and recordings, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 7 categories, 12 skills, 12 business types, 48 moving previews, 24 credited sources, 189 linked resources, 21 bundled fonts"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="140 styles: 13 promo videos and edits, 10 screens and recordings, 13 app screens, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 8 categories, 13 skills, 12 business types, 61 moving previews, 25 credited sources, 215 linked resources, 21 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -39,6 +39,7 @@ Every preview below was made by this repo from its own sample apps. No After Eff
 | Only a link | Real logo, colours, fonts and words are collected, with Firecrawl or Apify or without them | [brand from link](skills/brand-from-link/SKILL.md) |
 | A website or an app | Claude records it and takes sharp screenshots | [screen capture](skills/screen-capture/SKILL.md) |
 | One screenshot | It is explained in one of eight designs, as a picture or a short clip | [screenshot styles](skills/screenshot-styles/SKILL.md) |
+| Nothing but the name of an app | The app screen is drawn for you and moves like the real one: chats, posts, mail, maps, rides, music | [app screens](skills/app-screens/SKILL.md) |
 | Recordings or screenshots | They become a promo with planned camera moves, words and sound | [promo video](skills/promo-video/SKILL.md) |
 
 **Any size:** `16:9`, `9:16`, `1:1`, `4:5`, `21:9` or exact pixels such as `1200x628`. Each size gets its own layout.
@@ -58,6 +59,25 @@ A plain screenshot makes people search for the point. These show it to them.
 </table>
 
 Five more are in the [gallery](GALLERY.md#screenshots-presented).
+
+## Popular apps, drawn for you
+
+No screenshots? Name the app. The screen is drawn from how the app looks today and follows its rules, such as ticks that turn blue only after a message is read.
+
+<table>
+<tr>
+<td width="33%"><img src="showcase/app-whatsapp-live.webp" alt="WhatsApp"><br><b>WhatsApp.</b> Typing, ticks and replies.</td>
+<td width="33%"><img src="showcase/app-instagram-live.webp" alt="Instagram"><br><b>Instagram.</b> Double tap and the heart.</td>
+<td width="33%"><img src="showcase/app-chatgpt-live.webp" alt="ChatGPT"><br><b>ChatGPT.</b> The answer writes itself.</td>
+</tr>
+<tr>
+<td width="33%"><img src="showcase/app-google-maps-live.webp" alt="Google Maps"><br><b>Google Maps.</b> The map turns with the drive.</td>
+<td width="33%"><img src="showcase/app-uber-live.webp" alt="Uber"><br><b>Uber.</b> Price first, then the ride.</td>
+<td width="33%"><img src="showcase/app-spotify-live.webp" alt="Spotify"><br><b>Spotify.</b> The song turns green.</td>
+</tr>
+</table>
+
+Telegram, Instagram messages, Messenger, Gmail, LinkedIn, X and Slack are in the [gallery](GALLERY.md#popular-app-screens). Written guides for 200 apps help with the rest. Screens use made-up names. Each app belongs to its owner.
 
 ## What else it can do
 
@@ -114,6 +134,7 @@ Five more are in the [gallery](GALLERY.md#screenshots-presented).
 | Promo with footage, voice and captions | Brightline | [promo video](skills/video-studio/references/promo-video.md) |
 | Logo intro with sound | Close-Up, Panel Cut, Draftline, Pop Burst | [logo intro](skills/video-studio/references/logo-intro.md) |
 | A screenshot, explained | Spotlight Tour, Magnifier, Raised Parts, Big Detail, Drawing Sheet, Colour Blocks, Card Stack, Before and After | [screenshot styles](skills/screenshot-styles/SKILL.md) |
+| A popular app on screen | WhatsApp, Instagram, Instagram messages, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack | [app screens](skills/app-screens/SKILL.md) |
 | Logo ideas | Fineline, Solid Geometry, Letter Mark, Crest, Pure Type, Hidden Shape | [logo concepts](skills/video-studio/references/logo-concepts.md) |
 | A full logo identity, tested and shown in use | Full Logo Identity | [logo design](skills/logo-design/SKILL.md) |
 | Logo, fonts and colours as one brand | Full Brand System | [brand identity](skills/brand-identity/SKILL.md) |

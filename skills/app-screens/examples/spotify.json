@@ -1,0 +1,41 @@
+{
+  "app": "spotify",
+  "headline": "The sound of *Sunday lunch*",
+  "look": {
+    "cover": "#4E7A5D"
+  },
+  "content": {
+    "title": "Sunday Kitchen",
+    "about": "Warm, slow songs for a long lunch. Made by Olive & Rye.",
+    "pick": 1,
+    "songs": [
+      {
+        "name": "Butter and Salt",
+        "by": "The Long Table"
+      },
+      {
+        "name": "Slow Tomatoes",
+        "by": "Juno Vale"
+      },
+      {
+        "name": "Window Seat",
+        "by": "Marlow Street"
+      },
+      {
+        "name": "Second Helping",
+        "by": "Nora Finch"
+      },
+      {
+        "name": "Last Light",
+        "by": "The Long Table"
+      }
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

@@ -10,7 +10,7 @@ from numbers_panel import THEMES, panel
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KINDS = [("promo", "Promo videos"), ("brand-pack", "Brand packs from a link"), ("effect", "Effects for talking videos"), ("edit-style", "Whole-video editing styles"), ("caption", "Caption styles"),
-         ("capture", "Screen recording and screenshots"), ("screenshot", "Screenshots, presented"), ("explainer", "Animated explainers"), ("logo-intro", "Logo intros"), ("logo-concept", "Logo concepts"), ("carousel", "Carousels"), ("poster", "Posters"), ("thumbnail", "Thumbnails"), ("social-set", "Matching sets: thumbnail, post, poster and carousel"), ("ad", "Ads and social posts")]
+         ("capture", "Screen recording and screenshots"), ("screenshot", "Screenshots, presented"), ("app-screen", "Popular app screens"), ("explainer", "Animated explainers"), ("logo-intro", "Logo intros"), ("logo-concept", "Logo concepts"), ("carousel", "Carousels"), ("poster", "Posters"), ("thumbnail", "Thumbnails"), ("social-set", "Matching sets: thumbnail, post, poster and carousel"), ("ad", "Ads and social posts")]
 
 MARK = ("<!-- numbers: written by scripts/build-gallery.py -->", "<!-- end of numbers -->")
 FOUR = {"poster"}                 # four cards in a row; every other kind gets three

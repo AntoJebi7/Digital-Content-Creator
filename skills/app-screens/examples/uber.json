@@ -1,0 +1,34 @@
+{
+  "app": "uber",
+  "headline": "The price, *before* you go",
+  "content": {
+    "from": "Home",
+    "to": "Olive & Rye",
+    "rides": [
+      {
+        "name": "UberX",
+        "eta": "9:47 · 2 min away",
+        "price": "$10.85"
+      },
+      {
+        "name": "Comfort",
+        "eta": "9:48 · 3 min away",
+        "price": "$14.24"
+      },
+      {
+        "name": "UberXL",
+        "eta": "9:49 · 4 min away",
+        "price": "$16.50",
+        "seats": 6
+      }
+    ],
+    "pick": 1
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

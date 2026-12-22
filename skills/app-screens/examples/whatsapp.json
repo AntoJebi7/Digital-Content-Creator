@@ -1,0 +1,48 @@
+{
+  "app": "whatsapp",
+  "headline": "Book a table in *one* chat",
+  "content": {
+    "name": "Olive & Rye",
+    "messages": [
+      {
+        "from": "me",
+        "text": "Hello, is this Olive & Rye?",
+        "time": "9:36",
+        "before": true
+      },
+      {
+        "from": "them",
+        "text": "Hi, welcome to Olive & Rye. How can we help?",
+        "time": "9:38",
+        "before": true
+      },
+      {
+        "from": "me",
+        "text": "Hi! Do you have a table for 4 tonight?",
+        "time": "9:41"
+      },
+      {
+        "from": "them",
+        "text": "Yes, we do. 7:30 or 8:15 pm?",
+        "time": "9:41"
+      },
+      {
+        "from": "me",
+        "text": "7:30 please",
+        "time": "9:41"
+      },
+      {
+        "from": "them",
+        "text": "Done. Table for 4 at 7:30 pm. See you tonight!",
+        "time": "9:42"
+      }
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

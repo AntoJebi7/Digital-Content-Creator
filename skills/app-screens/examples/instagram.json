@@ -1,0 +1,16 @@
+{
+  "app": "instagram",
+  "headline": "The plate everyone *saves*",
+  "content": {
+    "user": "olive.and.rye",
+    "caption": "Sunday plate: slow tomatoes, basil and warm focaccia.",
+    "likes": 1284
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}
