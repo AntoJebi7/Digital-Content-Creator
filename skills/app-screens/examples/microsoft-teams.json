@@ -1,0 +1,59 @@
+{
+  "app": "microsoft-teams",
+  "headline": "The right message, *on top*",
+  "content": {
+    "unread": 2,
+    "arrives": {
+      "name": "Tomas Vale",
+      "text": "The Friday menu is ready to print"
+    },
+    "chats": [
+      {
+        "name": "Mira Holt",
+        "text": "Can you check the guest list?",
+        "time": "9:32",
+        "unread": true
+      },
+      {
+        "name": "Friday dinner",
+        "group": true,
+        "text": "Juno: Flowers are ordered",
+        "time": "9:20",
+        "unread": true
+      },
+      {
+        "name": "Juno Kim",
+        "text": "Thank you!",
+        "time": "8:58"
+      },
+      {
+        "name": "Tomas Vale",
+        "text": "I will send it before noon",
+        "time": "8:41"
+      },
+      {
+        "name": "Nora Finch",
+        "text": "See you on Thursday",
+        "time": "Mon"
+      },
+      {
+        "name": "Suppliers",
+        "group": true,
+        "text": "Leo: Tomatoes come at seven",
+        "time": "Mon"
+      },
+      {
+        "name": "Leo Marsh",
+        "text": "All good from my side",
+        "time": "Sun"
+      }
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

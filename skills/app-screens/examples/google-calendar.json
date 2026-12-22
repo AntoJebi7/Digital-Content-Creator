@@ -1,0 +1,47 @@
+{
+  "app": "google-calendar",
+  "headline": "Pick a time. *Done*",
+  "content": {
+    "month": "January",
+    "weekday": "FRI",
+    "date": 8,
+    "when_text": "Friday, 8 January · 12:00 to 1:30 PM",
+    "event": {
+      "name": "Lunch with Mira",
+      "start": 12,
+      "end": 13.5,
+      "place": "Olive & Rye",
+      "guests": "Mira Holt"
+    },
+    "events": [
+      {
+        "name": "Team meeting",
+        "start": 9.5,
+        "end": 10.5,
+        "color": "#3F51B5",
+        "column": 0,
+        "columns": 2
+      },
+      {
+        "name": "Supplier call",
+        "start": 9.5,
+        "end": 10.5,
+        "color": "#E67C73",
+        "column": 1,
+        "columns": 2
+      },
+      {
+        "name": "Shop opening",
+        "start": 15,
+        "end": 16.5
+      }
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}

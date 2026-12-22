@@ -70,6 +70,17 @@ A viewer who uses an app every day notices wrong behaviour before a wrong colour
 - A payment shows the amount, who gets it and a check such as a face scan or a code before "Paid". Never show a real card number.
 - A sold out room or item cannot be booked in the next scene.
 
+## Batch two in short
+
+| App | What must be right |
+|---|---|
+| TikTok | The heart turns red and the count goes up by one. A swipe up brings the next video, the tabs stay |
+| YouTube | The red line only moves forward. Subscribe is black, then grey and says Subscribed |
+| Microsoft Teams | A new message moves its chat to the top, in bold with a dot. The number on the chat tab goes up |
+| Airbnb | The price is for the whole stay. Saving turns the heart red and shows a short message |
+| Google Calendar | A new time is an outline first and solid after Save. Events at the same time stand side by side |
+| Threads | Poll results stay hidden until you vote. The shares add up to 100 |
+
 ## Websites and desktop apps
 
 - A page needs its address bar with the right address. Do not show another company's address on a page it did not make.

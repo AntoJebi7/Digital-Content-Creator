@@ -1,6 +1,6 @@
 ---
 name: app-screens
-description: Builds accurate moving screens of popular apps, websites and desktop apps when the user has no screenshots or recordings. Covers WhatsApp, Instagram, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X and Slack out of the box, with reference guides for 200 apps. Use when a video needs a chat, post, email, map, ride, song or any known app on screen, or when the user names an app and gives no pictures of it.
+description: Builds accurate moving screens of popular apps, websites and desktop apps when the user has no screenshots or recordings. Covers WhatsApp, Instagram, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Microsoft Teams, Airbnb, Google Calendar and Threads, plus a browser window for any website, with reference guides for 200 apps. Use when a video needs a chat, post, email, map, ride, song or any known app on screen, or when the user names an app and gives no pictures of it.
 ---
 
 # App screens
@@ -51,6 +51,17 @@ Compared by eye with the store pictures of these versions on 2026-12-22.
 | `linkedin` | 9.1.598 | `name`, `role`, `text` |
 | `x` | 12.53 | `name`, `handle`, `text` |
 | `slack` | 26.12.30 | `channel`, `messages` |
+| `tiktok` | 48.3.0 | `user`, `caption` |
+| `youtube` | 21.51.1 | `title`, `channel` |
+| `microsoft-teams` | 8.22.2 | `chats`, `arrives` |
+| `airbnb` | 26.51.1 | `places` |
+| `google-calendar` | 26.48.0 | `event` |
+| `threads` | 460.0 | `user`, `text`, `poll` |
+
+| Computer screen | Needs in `content` | Note |
+|---|---|---|
+| `browser` | `address` | A plain browser window for any website. Put a tall picture of the real page in `photos.main` |
+| `slack-desktop` | `workspace`, `channel`, `messages` | **Not** compared with the real computer app yet. Open Slack and compare before client work |
 
 Known differences: text is set in Inter, because the apps' own fonts are not free to share. Icons are from Lucide and close, not identical. Names such as Instagram are typed, not drawn as the logo.
 
@@ -59,7 +70,7 @@ Messages with `"before": true` are already on screen when the film starts. Give 
 ## An app that is not in the list
 
 1. Run `reference.mjs` for it. `node scripts/reference.mjs --list` shows the 200 apps with a written guide.
-2. Pick the closest screen in [kit/apps.js](kit/apps.js) or [kit/chats.js](kit/chats.js) as a base. Chats only need a new colour table.
+2. Pick the closest screen in [kit/apps.js](kit/apps.js), [kit/more.js](kit/more.js) or [kit/chats.js](kit/chats.js) as a base. Chats only need a new colour table.
 3. Take colours from the store picture itself, not from the guide. The guide for WhatsApp still had an older green.
 4. Add its rules to [app-rules.md](references/app-rules.md), an example file and a line in the table above.
 

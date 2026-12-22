@@ -2505,6 +2505,188 @@
    ],
    "prompt": "Show a Slack channel called [channel] where the team [story]. End with a reaction. Check how the app looks today first. Headline: [headline]. Size [ratio].",
    "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-tiktok",
+   "name": "TikTok Feed",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A full screen video, a red heart and a swipe to the next one.",
+   "suits": [
+    "food",
+    "fashion",
+    "creators"
+   ],
+   "not_for": [
+    "reported results that are not real"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a TikTok from [account] with my picture [file], the words [words] and the caption [caption]. Someone likes it and swipes to the next one. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-youtube",
+   "name": "YouTube Video",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A like, then Subscribe turns into Subscribed.",
+   "suits": [
+    "channels",
+    "tutorials",
+    "launches"
+   ],
+   "not_for": [
+    "reported results that are not real"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a YouTube video called [title] from [channel] with my picture [file]. Someone likes it and subscribes. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-microsoft-teams",
+   "name": "Microsoft Teams Chats",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A new message jumps to the top of the list.",
+   "suits": [
+    "office tools",
+    "internal news"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show Microsoft Teams with these chats: [chats]. A new message from [name] says [text]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-airbnb",
+   "name": "Airbnb Search",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A place is saved, the heart turns red.",
+   "suits": [
+    "travel",
+    "homes",
+    "holiday lets"
+   ],
+   "not_for": [
+    "real prices of another host"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show Airbnb with these places and prices: [places]. Save [place] to [list name]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-google-calendar",
+   "name": "Google Calendar Event",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "A time is picked, named and saved.",
+   "suits": [
+    "booking tools",
+    "clinics",
+    "consulting"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show Google Calendar on [date]. Add [event] from [time] to [time] at [place]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-threads",
+   "name": "Threads Poll",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "One tap and the answers fill up.",
+   "suits": [
+    "communities",
+    "questions",
+    "launches"
+   ],
+   "not_for": [
+    "invented survey results"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show a Threads post from [account] asking [question] with these answers: [answers]. Someone votes for [answer]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-browser",
+   "name": "Website in a Browser",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "The address is typed, the page loads and scrolls.",
+   "suits": [
+    "any website",
+    "launches",
+    "online shops"
+   ],
+   "not_for": [
+    "the website of another company without permission"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show my website [address] in a browser window. Use a full page picture of the real page. Scroll to [section]. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
+  },
+  {
+   "id": "app-slack-desktop",
+   "name": "Slack on a Computer",
+   "kind": "app-screen",
+   "skill": "app-screens",
+   "source": "S-0036",
+   "ready": true,
+   "look": "Channels on the left, a team at work on the right.",
+   "suits": [
+    "team tools",
+    "work software"
+   ],
+   "not_for": [
+    "proof that something really happened"
+   ],
+   "formats": [
+    "any size",
+    "screen only"
+   ],
+   "prompt": "Show the Slack computer app for [team] in the channel [channel]. The team [story]. End with a reaction. Check how the app looks today first. Headline: [headline]. Size [ratio].",
+   "credit_note": "Our own drawing with made-up names. The app and its name belong to their owner"
   }
  ]
 }

@@ -1,0 +1,41 @@
+{
+  "app": "threads",
+  "headline": "Ask a small question. Get a *big answer*",
+  "content": {
+    "user": "olive.and.rye",
+    "text": "Let us settle it. What goes first on a Sunday table?",
+    "votes": 255,
+    "poll": [
+      {
+        "name": "Warm bread",
+        "share": 52
+      },
+      {
+        "name": "Olives",
+        "share": 31
+      },
+      {
+        "name": "Soup",
+        "share": 17
+      }
+    ],
+    "replies": [
+      {
+        "user": "mira.cooks",
+        "text": "Bread. Always bread."
+      },
+      {
+        "user": "tomasv",
+        "when": "9m",
+        "text": "Olives, then bread, then more olives."
+      }
+    ]
+  },
+  "brand": {
+    "name": "Olive & Rye",
+    "ink": "#1E2420",
+    "soft": "#5C645E",
+    "accent": "#1F7A4D"
+  },
+  "ending": false
+}
