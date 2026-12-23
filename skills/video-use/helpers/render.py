@@ -10,7 +10,7 @@ Implements the HEURISTICS render pipeline in the correct order:
 
 Optionally builds a master SRT from the per-source transcripts + EDL
 output-timeline offsets, applies the proven force_style (2-word
-UPPERCASE chunks, Helvetica 18 Bold, MarginV=35).
+UPPERCASE chunks in Archivo Bold, size and height set by the shape of the video).
 
 Usage:
     python helpers/render.py <edl.json> -o final.mp4
@@ -39,22 +39,29 @@ except Exception:
         return "eq=contrast=1.03:saturation=0.98", {}
 
 
-# -------- Subtitle style (bold-overlay, proven at 1920×1080 and 1080×1920) --
+# -------- Subtitle style (bold-overlay) --------------------------------------
 #
-# MarginV is NOT taste — it is a platform safe-zone rule.
-# TikTok / IG Reels / Shorts UI (caption, username, music, right-rail actions)
-# covers roughly the bottom ~25–30% of a 1080×1920 frame. Captions placed near
-# the bottom edge get clipped or obscured by the UI. libass auto-scales the
-# render canvas relative to PlayResY=288, so MarginV=90 lands the caption
-# baseline roughly 30% up from the bottom on any aspect — clear of the UI on
-# every major vertical-video platform. Do not drop this below ~75 without a
-# specific reason.
+# Size and height follow the shape of the video, because one size is too large on a tall frame
+# and too small on a wide one. The numbers count in libass units: the frame is 288 high and 384 wide.
+# On tall video the apps cover the lowest 672 of 1920 pixels (skills/video-studio/references/safe-areas.md),
+# so captions start above that line. This is a safe area rule, not taste.
 SUB_FORCE_STYLE = (
     "FontName=Archivo,FontSize=18,Bold=1,"
     "PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BackColour=&H00000000,"
     "BorderStyle=1,Outline=2,Shadow=0,"
-    "Alignment=2,MarginV=90"
+    "Alignment=2,MarginV=22"
 )
+
+
+def caption_style(width: int, height: int) -> str:
+    """The caption style for one frame size."""
+    shape = width / height
+    if shape < 0.7: size, up, side = 15, 105, 57      # 9:16 and taller
+    elif shape < 0.95: size, up, side = 17, 29, 30    # 4:5
+    elif shape < 1.2: size, up, side = 20, 29, 30     # square
+    else: size, up, side = 18, 22, 48                 # wide
+    return SUB_FORCE_STYLE.replace("FontSize=18", f"FontSize={size}").replace("MarginV=22", f"MarginV={up},MarginL={side},MarginR={side}")
+
 
 # Windows consoles default to cp1252, which cannot print the arrows below
 for _s in (sys.stdout, sys.stderr):
@@ -151,8 +158,8 @@ def is_hdr_source(video: Path) -> bool:
         return False
 
 
-def is_portrait_source(video: Path) -> bool:
-    """Return True if the displayed video is portrait, including rotation."""
+def display_size(video: Path) -> tuple[int, int] | None:
+    """Width and height as shown, including rotation. None if the file cannot be read."""
     try:
         out = subprocess.run(
             ["ffprobe", "-v", "error", "-select_streams", "v:0",
@@ -163,7 +170,7 @@ def is_portrait_source(video: Path) -> bool:
         )
         streams = json.loads(out.stdout).get("streams") or []
         if not streams:
-            return False
+            return None
         stream = streams[0]
         w, h = int(stream["width"]), int(stream["height"])
 
@@ -178,7 +185,7 @@ def is_portrait_source(video: Path) -> bool:
                 break
         if int(round(float(rotation))) % 360 in (90, 270):
             w, h = h, w
-        return h > w
+        return w, h
     except (
         subprocess.CalledProcessError,
         json.JSONDecodeError,
@@ -188,7 +195,13 @@ def is_portrait_source(video: Path) -> bool:
         TypeError,
         ValueError,
     ):
-        return False
+        return None
+
+
+def is_portrait_source(video: Path) -> bool:
+    """Return True if the displayed video is portrait, including rotation."""
+    size = display_size(video)
+    return bool(size) and size[1] > size[0]
 
 
 def parse_fps(value: str) -> str:
@@ -687,8 +700,8 @@ def build_final_composite(
     # Subtitles LAST — Rule 1
     if has_subs:
         esc = lambda p: p.resolve().as_posix().replace(":", r"\:").replace("'", r"\'")
-        # Phone apps cover the bottom of a tall frame. A wide video has no such cover, so captions go lower, off the face.
-        style = SUB_FORCE_STYLE if is_portrait_source(base_path) else SUB_FORCE_STYLE.replace("MarginV=90", "MarginV=22")
+        # Phone apps cover the bottom of a tall frame. A wide video has no such cover, so captions go lower.
+        style = caption_style(*(display_size(base_path) or (1920, 1080)))
         subs_abs, fonts = esc(subtitles_path), esc(Path(__file__).resolve().parent.parent / "assets" / "fonts")
         filter_parts.append(
             f"{current}subtitles='{subs_abs}':fontsdir='{fonts}':force_style='{style}'[outv]"

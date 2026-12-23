@@ -1,0 +1,53 @@
+---
+name: film-craft
+description: Plans and checks any film of any length and shape so viewers understand it the first time - understanding the project, a purpose for every shot, hooks, pace and reading time, 27 editing styles, captions in many languages, transitions chosen by meaning, prompts, AI labels, rights, a test with viewers and a gate before posting. Use together with the skill that builds the film, when a video feels too fast, too slow, generic or confusing, when the user asks for a better hook, captions, transitions or editing style, and before any film is shown or posted.
+---
+
+# Film craft
+
+Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md). Another skill builds the film. This one makes sure it is worth watching.
+
+The three that matter most: the hook, the story and the sound.
+
+## Steps
+
+1. **Understand.** Fill the sheet in [purpose.md](references/purpose.md) from the real site, store page, reviews and product. No style before that.
+2. **Idea.** Twelve ideas, one survives. It must break when a rival's name is put on it.
+3. **Hook.** Write 8 to 12, build the best three as real clips and compare them without sound. See [hooks.md](references/hooks.md).
+4. **Shots.** Each one gets a purpose line. If removing it loses nothing, remove it.
+5. **Style and pace.** One card from [editing-styles.md](references/editing-styles.md). Then plan the time with [pace.md](references/pace.md) and check the plan before rendering:
+
+   ```bash
+   python scripts/check_pace.py examples/pace-good.json
+   ```
+
+6. **Joins.** A plain cut unless something changes. Choose by meaning in [transitions.md](references/transitions.md).
+7. **Captions.** Size, place, timing and languages in [captions.md](references/captions.md).
+8. **Sound.** [sound-and-assets](../sound-and-assets/SKILL.md): choose the music before the pictures.
+9. **Stills, then the film.** A new session or another agent judges them with the table in [purpose.md](references/purpose.md#6-judge-it).
+10. **Finished file.**
+
+    ```bash
+    python scripts/check_film.py film.mp4               # stray frames, flashes, stillness, silence, loudness
+    python scripts/gate.py new film.mp4 gate.json       # what is still open before posting
+    ```
+
+    [publish.md](references/publish.md) explains each line, the AI labels, the rights and the test with two or three people.
+
+The scripts measure. They do not know whether a film is good. Say that to the user and ask them to watch and listen.
+
+## What to open
+
+| The user says | Open |
+|---|---|
+| "Too fast", "I could not read it", "boring", "too long" | [pace.md](references/pace.md) |
+| "It looks generic", "Why is this here?" | [purpose.md](references/purpose.md) |
+| "Nobody keeps watching" | [hooks.md](references/hooks.md), then [pace.md](references/pace.md) |
+| "Make it like a trailer, a vlog, an explainer" | [editing-styles.md](references/editing-styles.md) |
+| "The captions are too big, too low, wrong language" | [captions.md](references/captions.md) |
+| "The changes feel cheap" | [transitions.md](references/transitions.md) |
+| "Use AI video" | [ai-footage.md](references/ai-footage.md) |
+| "Can I post this?" | [publish.md](references/publish.md) |
+| "Give me the prompts" | [prompts.md](references/prompts.md) |
+
+The scripts need Python 3.10 or newer. `check_film.py` and `gate.py` also need FFmpeg and `pip install numpy`. No account and no key.

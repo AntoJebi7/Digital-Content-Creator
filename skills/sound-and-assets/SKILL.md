@@ -1,6 +1,6 @@
 ---
 name: sound-and-assets
-description: Finds and adds sound effects, music, stock video, photos, icons and fonts that are free to use in paid work, with a licence record for each file. Includes 36 built-in sounds, a search that only returns sounds needing no credit, a guide for which sound fits which motion and a mixer that places effects, lowers music under a voice and sets the loudness. Use when a video needs sound, music, a whoosh, a click or background footage, when paid voice or sound credits run out, or when the user asks where to get free assets.
+description: Finds and adds sound effects, music, stock video, photos, icons and fonts that are free to use in paid work, with a licence record for each file. Includes 36 built-in sounds, an offline search over more than 8,000 real effects and 1,700 finished songs without any account, a guide for which sound fits which motion and a mixer that places effects, lowers music under a voice and sets the loudness. Use when a video needs sound, music, a whoosh, a click or background footage, when paid voice or sound credits run out, or when the user asks where to get free assets.
 ---
 
 # Sound and assets
@@ -16,23 +16,30 @@ If the user has not said it, ask with the other questions: music or no music, a 
 ## Steps
 
 1. **Plan on the timeline.** List each motion that deserves a sound, with its second. Use [sound-map.md](references/sound-map.md). Fewer is better: one sound for the main motion of a scene, silence for small ones.
-2. **Find.** The built-in library first, then online.
+2. **Find.** One search covers the built-in sounds and more than 8,000 recorded ones: film sound libraries, a Hollywood archive and open packs. It works offline and downloads only what you pick.
 
    ```bash
    python scripts/find_sound.py --list
-   python scripts/find_sound.py whoosh
-   python scripts/find_sound.py whoosh --get 2 --out audio/
+   python scripts/find_sound.py "deep whoosh" --max-seconds 6
+   python scripts/find_sound.py "deep whoosh" --max-seconds 6 --get 2 --out audio/
+   python scripts/find_music.py "dark driving" --bpm 100-130
    ```
 
-   Results are CC0 only. Each download is written to `audio/licences.csv`. Listen before using it: the title is written by a stranger and may be wrong.
+   No effect needs a credit. Sonniss sounds may be used in any film but never handed on as files, so add `--share` when the user wants the sound files too. Some songs need a credit: the script writes the exact line to `audio/credits.txt`. Each download is checked for faults and written to `audio/licences.csv`. Ask the user to listen: a title may be wrong.
+
+   Take effects from the real world of the film before a synthetic one. Never use the same whoosh twice in a row.
 3. **Mix.**
 
    ```bash
    python scripts/add_sound.py video.mp4 cues.json with-sound.mp4
    ```
 
-   [cues.json](examples/cues.json) lists the effects, the music and the voice. The picture is copied untouched. Music drops while someone speaks. The result sits near -14 LUFS, which suits YouTube and social media.
+   [cues.json](examples/cues.json) lists the effects, the music and the voice. Give each effect a `hit`: the second when its loudest part must be heard. The mixer finds that point in the file and starts it earlier, because a whoosh peaks about half a second in and a riser peaks at its end. Use `at` only for long sounds such as typing or rain. The picture is copied untouched. Music drops while someone speaks. The result sits near -14 LUFS, which suits YouTube and social media.
 4. **Listen twice.** Once with headphones and once on a phone speaker. A sound that you notice as a sound is too loud.
+
+## Music
+
+Choose it before the pictures. [music.md](references/music.md) says where the songs come from, how to pick one that does not sound like stock, how to cut it to the film and how to avoid claims.
 
 ## Music made for one film
 
@@ -63,7 +70,7 @@ python scripts/check_voices.py MODEL_FOLDER song1.mp3 song2.mp3
 
 It prints `clean` or the seconds where it hears a voice. The first lines of the script say where the free model comes from.
 
-If the user finds the made-up music plain, move to a produced track from [sources.md](references/sources.md). Measure tempo, brightness and hits per second for about 20 tracks, drop the ones with voices, then join two tracks of the same tempo and notes on the beat when one is too short. Hand over one or two other options as well, because Claude cannot hear them.
+If the user finds the made-up music plain, move to a produced track with `find_music.py`. Measure tempo, brightness and hits per second for about 20 tracks, drop the ones with voices, then join two tracks of the same tempo and notes on the beat when one is too short. Hand over one or two other options as well, because Claude cannot hear them.
 
 ## Cut a film on a real song
 
@@ -81,8 +88,8 @@ python scripts/find_beats.py song.mp3 beats.json --snap 2.1,4.8,7.6
 | Need | First | Then |
 |---|---|---|
 | Effects and simple music for a drawn film | The film's own sound kit in [sound.js](../video-studio/kit/sound.js) | The library here |
-| Effects for real footage | The library here | `find_sound.py` online, then the sites in [sources.md](references/sources.md) |
-| Music with real instruments | [sources.md](references/sources.md) | The four music beds here |
+| Effects for real footage | `find_sound.py`, recorded sounds first | The library here |
+| Music with real instruments | `find_music.py` | [music.md](references/music.md) for making one |
 | Voice | ElevenLabs, see [sources.md](references/sources.md#voice) | The user's own recording, or captions with music. Never a computer voice |
 | Footage, photos, icons, fonts | [sources.md](references/sources.md#pictures-and-footage) | Draw it in code |
 

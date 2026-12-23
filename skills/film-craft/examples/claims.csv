@@ -1,0 +1,2 @@
+id,exact_words,where_in_film,type,source_url,source_quote,date_read,free_or_paid,status,approved_by
+1,"Example: Free for 7 days",end card,price,https://example.com/pricing,"Try it free for 7 days",2026-12-23,paid,proved,

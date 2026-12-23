@@ -30,6 +30,16 @@ def texts(chunks):
     return [" ".join(x["text"] for x in c) for c in chunks]
 
 
+class CaptionStyleTests(unittest.TestCase):
+    def test_tall_captions_stay_above_the_app_buttons(self):
+        up = int(render.caption_style(1080, 1920).split("MarginV=")[1].split(",")[0])
+        self.assertGreaterEqual(up / 288 * 1920, 672)
+
+    def test_each_shape_has_its_own_size(self):
+        sizes = [render.caption_style(*s).split("FontSize=")[1].split(",")[0] for s in ((1080, 1920), (1080, 1350), (1080, 1080), (1920, 1080))]
+        self.assertEqual(len(set(sizes)), 4)
+
+
 class ChunkWordsTests(unittest.TestCase):
     def test_real_take(self):
         self.assertEqual(

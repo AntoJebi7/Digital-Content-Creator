@@ -2840,6 +2840,277 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0051",
+   "title": "GameAudioGDC sound bundles",
+   "credit": "Sonniss and the named sound libraries",
+   "url": "https://sonniss.com/gdc-bundle-license/",
+   "type": "Libraries and licence pages",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "File lists of the 2026, 2024 and 2023 bundles, one sound read out of a pack",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/catalog/effects.tsv",
+      "skills/sound-and-assets/scripts/find_sound.py"
+     ]
+    },
+    {
+     "item": "The sounds themselves",
+     "status": "verified",
+     "why_not_used": "The licence forbids passing them on as files"
+    }
+   ]
+  },
+  {
+   "id": "S-0052",
+   "title": "USC Optical Sound Effects Library",
+   "credit": "University of Southern California, Internet Archive",
+   "url": "https://archive.org/details/usc-sound-effect-archive",
+   "type": "Libraries and licence pages",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "3,803 CC0 film recordings",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/catalog/effects.tsv",
+      "skills/sound-and-assets/scripts/find_sound.py"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0053",
+   "title": "Free SFX Library",
+   "credit": "Robj1925 and 13 open packs",
+   "url": "https://github.com/Robj1925/free-sfx-library",
+   "type": "GitHub repo",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "2,842 CC0 and public domain effects",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/catalog/effects.tsv",
+      "skills/sound-and-assets/scripts/find_sound.py"
+     ]
+    },
+    {
+     "item": "Game voices, loops and arcade packs",
+     "status": "verified",
+     "why_not_used": "They do not suit films"
+    }
+   ]
+  },
+  {
+   "id": "S-0054",
+   "title": "Universal Category System",
+   "credit": "Tim Nielsen, Justin Drury and Kai Paquin",
+   "url": "https://universalcategorysystem.com",
+   "type": "List and public guides",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "Category names for sounds",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/catalog/effects.tsv",
+      "skills/sound-and-assets/scripts/find_sound.py"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0055",
+   "title": "Free music by named artists",
+   "credit": "Scott Buckley, Shane Ivers, Kevin MacLeod, Mixkit artists, Loyalty Freak Music, Komiku, Kimiko Ishizaka, Broke For Free, Tours, Lee Rosevere, Josh Woodward, Jason Shaw, Chris Zabriskie, The PRIME8s",
+   "url": "https://www.scottbuckley.com.au/library/using-this-music/",
+   "type": "Libraries and licence pages",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "1,707 songs that download without an account",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/catalog/music.tsv",
+      "skills/sound-and-assets/scripts/find_music.py",
+      "skills/sound-and-assets/references/music.md"
+     ]
+    },
+    {
+     "item": "Jamendo, Free Music Archive, YouTube Audio Library, StreamBeats",
+     "status": "needs-login",
+     "why_not_used": "An account, key or email is needed"
+    },
+    {
+     "item": "FreePD",
+     "status": "dead",
+     "why_not_used": "The site has closed"
+    }
+   ]
+  },
+  {
+   "id": "S-0056",
+   "title": "Making music and sound with open tools",
+   "credit": "ACE-Step, sfizz, FluidSynth, VSCO 2, VCSL, sfzinstruments",
+   "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+   "type": "GitHub repos and web pages",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "Which open models and instruments allow paid work",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/music.md"
+     ]
+    },
+    {
+     "item": "Speed on a small graphics card",
+     "status": "unverified",
+     "why_not_used": "Not tested on our computer"
+    }
+   ]
+  },
+  {
+   "id": "S-0057",
+   "title": "Reading speed, pace and attention",
+   "credit": "Netflix, BBC and the linked studies",
+   "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360051554394-Timed-Text-Style-Guide-Subtitle-Timing-Guidelines",
+   "type": "research",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "Time to read, look and understand",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/pace.md",
+      "skills/film-craft/scripts/check_pace.py"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0058",
+   "title": "Hooks, captions and transitions",
+   "credit": "TikTok, YouTube, BBC, gl-transitions and the linked guides",
+   "url": "https://github.com/gl-transitions/gl-transitions",
+   "type": "research",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "Hook types and scoring",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/hooks.md"
+     ]
+    },
+    {
+     "item": "Caption sizes, timing and languages",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/captions.md",
+      "skills/video-use/helpers/render.py"
+     ]
+    },
+    {
+     "item": "Transitions by meaning",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/transitions.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0059",
+   "title": "Purpose, ideas and critique",
+   "credit": "IPA, Ordinary Folk, Made by Loop, Pixar and the linked studies",
+   "url": "https://ipa.co.uk/media/12104/better-briefs-booklet_10_single-pages.pdf",
+   "type": "research",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "Understanding a project, purpose lines and the judging table",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/purpose.md",
+      "skills/film-craft/references/prompts.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0060",
+   "title": "AI labels, rights and file sizes",
+   "credit": "YouTube, Meta, EU, ASCI and the linked pages",
+   "url": "https://support.google.com/youtube/answer/14328491",
+   "type": "Official guides",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "When to label, what to prove, how to post",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/publish.md",
+      "skills/film-craft/references/ai-footage.md",
+      "skills/film-craft/scripts/gate.py"
+     ]
+    },
+    {
+     "item": "TikTok's own page about AI labels",
+     "status": "unreadable",
+     "why_not_used": "It did not open, so its rule comes from other reports"
+    }
+   ]
+  },
+  {
+   "id": "S-0061",
+   "title": "Our own editing styles",
+   "credit": "Digital Content Creator",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "own method",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "27 editing styles with timings, sound offsets and a style card",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/editing-styles.md"
+     ]
+    },
+    {
+     "item": "A check for stray frames, flashes and stillness",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/scripts/check_film.py"
+     ]
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,90 @@
+{
+ "checked": "2026-12-23",
+ "usc": {
+  "name": "USC Optical Sound Effects Library, Internet Archive",
+  "kind": "real film recordings, 1930s to 1980s",
+  "base": "https://archive.org/download/",
+  "page": "https://archive.org/details/usc-sound-effect-archive",
+  "licence": "CC0 1.0",
+  "share": true
+ },
+ "sfxlib": {
+  "name": "Free SFX Library",
+  "kind": "open packs, some recorded and some made in code",
+  "base": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/813cc8a0956de622a273504a2d173e1462894e3b/",
+  "page": "https://github.com/Robj1925/free-sfx-library",
+  "licence": "CC0 1.0 or public domain",
+  "share": true
+ },
+ "sonniss": {
+  "name": "Sonniss GameAudioGDC",
+  "kind": "professional film and game libraries",
+  "base": "https://downloads.sonniss.com/Sonniss.com-GDC{year}-GameAudioBundle{part}of{parts}.zip",
+  "parts": {
+   "2026": 5,
+   "2024": 9,
+   "2023": 14
+  },
+  "page": "https://sonniss.com/gdc-bundle-license/",
+  "licence": "Sonniss GDC licence, royalty-free, no credit",
+  "share": false
+ },
+ "music": {
+  "incompetech": {
+   "name": "Incompetech, Kevin MacLeod",
+   "base": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/",
+   "page": "https://incompetech.com/music/royalty-free/licenses/",
+   "licence": "CC BY 4.0, credit needed",
+   "credit": "\"{title}\" {by} (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "buckley": {
+   "name": "Scott Buckley",
+   "base": "https://www.scottbuckley.com.au/library/wp-content/uploads/",
+   "page": "https://www.scottbuckley.com.au/library/using-this-music/",
+   "licence": "CC BY 4.0, credit needed",
+   "credit": "{title} by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+   "warn": "The credit must be in the description before the video goes online or the video gets a copyright claim. A paid advert that cannot show a credit needs a paid licence."
+  },
+  "silverman": {
+   "name": "Silverman Sound",
+   "base": "https://www.silvermansound.com/wp-content/uploads/",
+   "page": "https://www.silvermansound.com/licenses",
+   "licence": "CC BY 4.0, credit needed",
+   "credit": "Music: {title} by Shane Ivers - https://www.silvermansound.com",
+   "warn": "The credit must be in the description or the video gets a copyright claim."
+  },
+  "mixkit": {
+   "name": "Mixkit",
+   "base": "https://assets.mixkit.co/music/",
+   "page": "https://mixkit.co/license/modal/musicFree/",
+   "licence": "Mixkit free licence, no credit",
+   "warn": "For the web, podcasts and online adverts. Not for television, radio or games. Cut it and change its level, but do not remix it. Never pass the file on."
+  },
+  "archive-cc0": {
+   "base": "https://archive.org/download/",
+   "page": "https://archive.org/details/{item}",
+   "name": "Internet Archive",
+   "licence": "CC0 1.0"
+  },
+  "archive-pd": {
+   "base": "https://archive.org/download/",
+   "page": "https://archive.org/details/{item}",
+   "name": "Internet Archive",
+   "licence": "Public domain"
+  },
+  "archive-by3": {
+   "base": "https://archive.org/download/",
+   "page": "https://archive.org/details/{item}",
+   "name": "Internet Archive",
+   "licence": "CC BY 3.0, credit needed",
+   "credit": "\"{title}\" by {by}, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/, source: {page}, edited"
+  },
+  "archive-by4": {
+   "base": "https://archive.org/download/",
+   "page": "https://archive.org/details/{item}",
+   "name": "Internet Archive",
+   "licence": "CC BY 4.0, credit needed",
+   "credit": "\"{title}\" by {by}, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, source: {page}, edited"
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Where to get free assets
 
-Checked on December 22, 2026. Licences change, so open the licence page again before a paid job and save the link with the file.
+Checked on December 23, 2026. Licences change, so open the licence page again before a paid job and save the link with the file.
 
 **Finding beats:** [librosa](https://github.com/librosa/librosa) by Brian McFee and the librosa team, ISC licence. Used by [find_beats.py](../scripts/find_beats.py).
 
@@ -8,17 +8,20 @@ Checked on December 22, 2026. Licences change, so open the licence page again be
 
 | Source | Credit | Good for | Watch out |
 |---|---|---|---|
+| **`find_sound.py`**: [Sonniss](https://sonniss.com/gdc-bundle-license/) | No | 1,800 professional film and game sounds: braams, whooshes, magic, crowds, glitches | Only inside a finished film. Never as files, never in a repo, never to train AI |
+| **`find_sound.py`**: [USC archive](https://archive.org/details/usc-sound-effect-archive) | No, CC0 | 3,800 recordings from old Hollywood films: places, doors, cars, crowds, weather | Old, some with noise. Good for warmth |
+| **`find_sound.py`**: [Free SFX Library](https://github.com/Robj1925/free-sfx-library) | No, CC0 or public domain | 2,800 files: interface, motion, foley, paper, money | Some are made in code. May be passed on |
+| **`find_music.py`** | Some songs, it says which | 1,700 finished songs | See [music.md](music.md) |
 | [Built-in library](../library/README.md) | No | Interface sounds, whooshes, weather, short beds | Synthetic |
 | [Freesound](https://freesound.org) | Only choose Creative Commons 0 | Real recordings | Other files ask for credit or forbid paid use. The full file needs an account, `find_sound.py` gets the preview quality |
 | [Pixabay](https://pixabay.com/service/license-summary/) | No | Music and effects | Never pass the file on by itself. Some music is registered with Content ID, so keep the download page |
 | [Mixkit music](https://mixkit.co/license/modal/musicFree/) | No | Web videos, adverts, podcasts | Not for CDs, video games, television or radio |
-| [YouTube Audio Library](https://support.google.com/youtube/answer/3376882) | Filter by "Attribution not required" | Videos on YouTube | Needs a YouTube account. Creative Commons tracks there still need credit |
 | [Kenney](https://kenney.nl/assets/category:Audio) | No, CC0 on each pack page | Clicks, game and interface sounds | We could not open the page automatically, so read it first |
-| [Openverse](https://openverse.org) | Filter by CC0 | Searching many libraries at once | Check the page of the file too |
+| [Openverse](https://openverse.org) | Filter by CC0 | Searching many libraries at once | Ten searches a day without an account. Check the page of the file too |
 | [Bombo Library](https://github.com/krechkry/bombo-library) | No, CC0 or public domain | Hand-picked music and effects with proof for each file | Built for one video editor. Its published list came back empty when we tested it |
 | [huashu-motion music](https://github.com/alchaincyf/huashu-motion/blob/master/music/LICENSE.md) | No | Ready instrumental tracks | Made with AI by its author, who gives no promise about Content ID |
 
-**Read twice before use:** Free Music Archive, ccMixter and Wikimedia Commons, because every track has its own licence. Jamendo, the free plans of Uppbeat and Bensound, and Kevin MacLeod's free tracks ask for credit or limit paid use.
+**Not used here,** because they need an account or a key: Free Music Archive, Jamendo, YouTube Audio Library, ZapSplat, Freesound's full files. **Not for paid work:** BBC Sound Effects, NCS. On ccMixter and Wikimedia Commons every file has its own licence, so read each one.
 
 ## Voice
 

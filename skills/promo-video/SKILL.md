@@ -109,7 +109,7 @@ Name the move for every shot in the shot list. One kind of move leads the video 
 | Wall | One screen, then dozens as the camera backs away | Show how much there is |
 | Match | The same shape stays in the same place across a cut | Join two scenes with no effect |
 
-**Timing.** Moves 0.3 to 0.8 s. Reading pauses 1 to 2.5 s. Something new at least every 2 s. Action, response, result, short hold.
+**Timing.** Moves 0.3 to 0.8 s. Reading pauses 1 to 2.5 s. Something moves with meaning every 2 to 3 s and a new idea gets 4 s or more ([pace](../film-craft/references/pace.md)). Action, response, result, short hold.
 
 **Do not** move and turn quickly at once, zoom in and straight back out, let the camera drift for no reason, or tilt text people need to read by more than about 35 degrees.
 
@@ -135,7 +135,7 @@ Captions, zooms and the pointer come from the recording plan. A plain video from
 - Words rise out of their own baseline, one after the other, 0.05 s apart.
 - One movement at a time carries the meaning. Everything else waits.
 - Large things arrive in 0.5 to 0.7 s and settle softly. Buttons react in 0.05 to 0.15 s. Leaving is faster than arriving.
-- Hold a result long enough to read: at least 0.8 s, about 2 s for a full line.
+- Hold a result long enough to read: at least 0.8 s for a tick or a colour, and half a second plus 0.3 s a word when it has words.
 - One line of one to five words at a time. White space is part of the design.
 - Bounce only on something small and happy, such as a tick.
 

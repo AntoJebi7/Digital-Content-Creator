@@ -1,0 +1,53 @@
+{
+ "duration": 15,
+ "width": 1080,
+ "height": 1920,
+ "type": "promo",
+ "audience": "first",
+ "events": [
+  {
+   "in": 0,
+   "settled": 0.3,
+   "leave": 1.5,
+   "kind": "text",
+   "text": "Every booking, every bill and every guest in one place",
+   "px": 96,
+   "idea": "all"
+  },
+  {
+   "in": 1.6,
+   "settled": 1.9,
+   "leave": 4.2,
+   "kind": "text",
+   "text": "Built for small teams",
+   "px": 30,
+   "idea": "who"
+  },
+  {
+   "in": 1.6,
+   "settled": 1.9,
+   "leave": 4.2,
+   "kind": "text",
+   "text": "Works on any phone you own",
+   "px": 96,
+   "idea": "phone"
+  },
+  {
+   "in": 4.3,
+   "settled": 4.6,
+   "leave": 11,
+   "kind": "picture",
+   "id": "logo wall",
+   "idea": "proof"
+  },
+  {
+   "in": 11.2,
+   "settled": 14.2,
+   "leave": 15,
+   "kind": "cta",
+   "text": "Try it free today",
+   "px": 110,
+   "idea": "start"
+  }
+ ]
+}

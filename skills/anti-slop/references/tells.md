@@ -137,7 +137,7 @@ Before the plan, look at three or more pieces from the last twelve months, from 
 | Motion design | [Motionographer](https://motionographer.com), [Stash](https://www.stashmedia.tv) |
 | Brand and identity | [Brand New](https://www.underconsideration.com/brandnew/), [BP&O](https://bpando.org) |
 | Posters and layouts | [Typo/graphic posters](https://www.typographicposters.com), [Fonts In Use](https://fontsinuse.com) |
-| Real app screens | [Mobbin](https://mobbin.com) and the app itself |
+| Real app screens | The app itself and its own store page |
 | Newest sites | [Recent](https://recent.design), [Land-book](https://land-book.com) |
 
 If a style in this repo starts to look old next to them, say so and offer a newer one.

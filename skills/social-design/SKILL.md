@@ -11,7 +11,7 @@ One brief makes four matching pieces. Each one has a single picture, a short hea
 
 | Piece | Size | Use |
 |---|---|---|
-| Thumbnail | 1280 x 720 | YouTube, video covers |
+| Thumbnail | 1280 x 720, saved at 3840 x 2160 | YouTube, video covers |
 | Post | 1080 x 1350 | Instagram and Facebook feed |
 | Poster | 1080 x 1440 | Print, WhatsApp, stories with margins |
 | Carousel | 4 slides, 1080 x 1350 each | Instagram and LinkedIn swipe posts |

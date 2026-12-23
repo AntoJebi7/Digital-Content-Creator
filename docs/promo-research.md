@@ -6,7 +6,7 @@ What we read on 22 December 2026, who made it and what we took from it. Everythi
 
 | Source | Licence | What it taught us |
 |---|---|---|
-| [motion-video-kit](https://github.com/echris6/motion-video-kit) by echris6, `e4b1c00` | MIT | Let something in the foreground become the cut. Keep one object alive through the film. Fill 60 to 85% of the frame. No still stretch over 0.6 s. A 30 s film has 12 to 15 pictures |
+| [motion-video-kit](https://github.com/echris6/motion-video-kit) by echris6, `e4b1c00` | MIT | Let something in the foreground become the cut. Keep one object alive through the film. Fill 60 to 85% of the frame. No still stretch over 0.6 s, but words themselves stay still while they are read. A 30 s film has 12 to 15 pictures |
 | [ui-perspective-shots](https://github.com/pritamux/ui-perspective-shots) by pritamux, `907a4b5` | MIT | How to tilt a real screen in space. One family of moves per video. Let the screen run past at least three edges |
 | [product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) by AbubakrChan, `edbfb10` | MIT | Separate the push from the turn. Arrive before the click and hold until the result. Draw the pointer larger than life |
 | [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) by Vincentwei1021, `ea1eaab` | Apache-2.0 | Names for shots, so a plan can be agreed in words. 124 recipes to browse |

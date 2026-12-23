@@ -3,11 +3,13 @@
 
   python add_sound.py video.mp4 cues.json out.mp4
 
-cues.json: { "effects": [ { "at": 1.2, "sound": "whoosh", "db": -13 } ],
+cues.json: { "effects": [ { "hit": 1.2, "sound": "whoosh", "db": -13 } ],
              "music": { "sound": "calm", "db": -26 }, "voice": "voice.wav", "keep_sound": true }
+"hit" is the second when the loudest part of the sound must be heard, so a whoosh peaks on the fast frame and a riser ends on the reveal.
+"at" starts the file at that second instead. Use one of the two.
 "sound" is a name from the built-in library or a file next to cues.json. "db" is the peak for an effect and the loudness for music. Both are optional. Add "until" to cut a sound short.
 Needs Python 3.10 or newer and FFmpeg."""
-import json, pathlib, re, subprocess, sys
+import array, json, pathlib, re, subprocess, sys
 LIB = pathlib.Path(__file__).resolve().parent.parent / "library"
 LEVEL = {"whoosh": -13, "riser": -15, "impact": -9, "pop": -18, "click": -18, "tick": -22, "typing": -20, "success": -15, "notification": -15}
 def die(m): sys.exit("add_sound: " + m)
@@ -19,6 +21,17 @@ def measure(f, what):
     v = re.findall(r"max_volume: (-?[\d.]+) dB" if what == "peak" else r"I:\s+(-?[\d.]+) LUFS", r)
     if not v: die(f"cannot read the sound in {f}")
     return float(v[-1])
+def loudest(f):
+    # Seconds from the start of the file to its loudest 10 ms. A sound that rises to the end, such as a riser,
+    # stays loud for a while, so there the moment is where the loud part stops.
+    r = subprocess.run(["ffmpeg", "-v", "error", "-t", "120", "-i", str(f), "-vn", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True)
+    a = array.array("h", r.stdout[:len(r.stdout) // 2 * 2])
+    if not a: die(f"cannot read the sound in {f}")
+    if sys.byteorder == "big": a.byteswap()
+    power = [sum(x * x for x in a[i:i + 160]) for i in range(0, len(a), 160)]
+    top = power.index(max(power))
+    if top > len(power) * .85: top = max(i for i, p in enumerate(power) if p > max(power) * .25)
+    return top * .01
 def main():
     if len(sys.argv) != 4: die("use: add_sound.py video.mp4 cues.json out.mp4")
     video, cues, out = map(pathlib.Path, sys.argv[1:]); job = json.loads(cues.read_text(encoding="utf-8")); D = float(probe(video, "format=duration") or 0)
@@ -31,9 +44,14 @@ def main():
     args, parts, buses, k = ["-i", str(video)], [], [], 1; fmt = "aresample=48000,aformat=channel_layouts=stereo"
     fx = []
     for e in job.get("effects", []):
-        if not 0 <= e["at"] < D: die(f"{e['sound']} at {e['at']} s is outside the video ({D:.1f} s)")
-        f = find(e["sound"]); args += ["-i", str(f)]; cut = f",atrim=0:{e['until'] - e['at']}" if "until" in e else ""
-        parts.append(f"[{k}:a]{fmt}{cut},volume={e.get('db', LEVEL.get(e['sound'], -16)) - measure(f, 'peak'):.1f}dB,adelay={int(e['at'] * 1000)}:all=1[e{k}]"); fx.append(f"[e{k}]"); k += 1
+        if ("at" in e) == ("hit" in e): die(f"{e['sound']}: give either hit or at")
+        when = e.get("hit", e.get("at"))
+        if not 0 <= when < D: die(f"{e['sound']} at {when} s is outside the video ({D:.1f} s)")
+        f = find(e["sound"]); args += ["-i", str(f)]; start = when - loudest(f) if "hit" in e else when
+        skip = max(0, -start); start = max(0, start)  # a hit near the first frame loses the quiet part before its peak
+        if "until" in e and e["until"] <= start: die(f"{e['sound']}: until is before the sound starts")
+        cut = f",atrim={skip:.3f}" + (f":{skip + e['until'] - start:.3f}" if "until" in e else "") + ",asetpts=PTS-STARTPTS" + (",afade=t=in:d=0.005" if skip else "")
+        parts.append(f"[{k}:a]{fmt}{cut},volume={e.get('db', LEVEL.get(e['sound'], -16)) - measure(f, 'peak'):.1f}dB,adelay={round(start * 1000)}:all=1[e{k}]"); fx.append(f"[e{k}]"); k += 1
     if fx: parts.append("".join(fx) + f"amix=inputs={len(fx)}:normalize=0:duration=longest[fx]"); buses.append("[fx]")
     voice = None
     if job.get("voice"): f = find(job["voice"]); args += ["-i", str(f)]; parts.append(f"[{k}:a]{fmt},volume={-16 - measure(f, 'loud'):.1f}dB,asplit=2[vo][key]"); voice = "[vo]"; k += 1

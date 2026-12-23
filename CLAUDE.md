@@ -31,6 +31,9 @@ Rebuild the screen exactly with [screen-rebuild](skills/screen-rebuild/SKILL.md)
 ## Starting from a link
 When the user gives a website, social page, business name or files, run [brand-from-link](skills/brand-from-link/SKILL.md) first. Use the real logo, colours, fonts and facts it finds. It works without Firecrawl or Apify.
 
+## Understood the first time
+Every film goes through [film-craft](skills/film-craft/SKILL.md): understand the project, one purpose for each shot, a hook made for this subject, enough time to read and the gate before posting. A visual without a purpose is removed. Never offer a tool or source that needs a sign-up as the only way: people who use this repo have no accounts. ElevenLabs for the voice is the one exception.
+
 ## Making a video
 1. Settle these before building. Ask once, in one short message, and skip whatever the user already said:
    - **Captions:** with or without words on screen that follow the speech? If with, which style and language?

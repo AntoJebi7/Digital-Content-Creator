@@ -1,0 +1,53 @@
+{
+ "duration": 15,
+ "width": 1080,
+ "height": 1920,
+ "type": "promo",
+ "audience": "first",
+ "events": [
+  {
+   "in": 0,
+   "settled": 0.3,
+   "leave": 2.3,
+   "kind": "text",
+   "text": "Still planning by hand?",
+   "px": 96,
+   "idea": "problem"
+  },
+  {
+   "in": 2.4,
+   "settled": 2.8,
+   "leave": 5.6,
+   "kind": "screen",
+   "id": "week view",
+   "idea": "plan",
+   "main": true
+  },
+  {
+   "in": 5.7,
+   "settled": 6.0,
+   "leave": 8.6,
+   "kind": "text",
+   "text": "A full week in one tap",
+   "px": 96,
+   "idea": "plan"
+  },
+  {
+   "in": 8.7,
+   "settled": 9.0,
+   "leave": 11.2,
+   "kind": "result",
+   "text": "5 shifts filled",
+   "idea": "plan"
+  },
+  {
+   "in": 11.4,
+   "settled": 11.8,
+   "leave": 15,
+   "kind": "cta",
+   "text": "Try it free today",
+   "px": 110,
+   "idea": "start"
+  }
+ ]
+}

@@ -1,1 +1,1 @@
-{"effects":[{"at":0.1,"sound":"whoosh"},{"at":2.0,"sound":"click"},{"at":2.2,"sound":"pop"},{"at":3.0,"sound":"typing","until":4.4}],"music":{"sound":"calm"}}
+{"effects":[{"hit":0.6,"sound":"whoosh"},{"hit":2.0,"sound":"click"},{"hit":2.2,"sound":"pop"},{"at":3.0,"sound":"typing","until":4.4}],"music":{"sound":"calm"}}

@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="249 styles: 20 promo videos and edits, 33 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 19 skills, 12 business types, 170 moving previews, 36 credited sources, 403 linked resources, 40 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="249 styles: 20 promo videos and edits, 33 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 20 skills, 12 business types, 170 moving previews, 47 credited sources, 469 linked resources, 40 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -314,14 +314,21 @@ Hotel systems, sales, billing, support, stock and reports. Most screens have two
 | Real footage cut clean with captions | Clean Footage Cut | [video use](skills/video-use/SKILL.md) |
 | Posters and flyers | 30 styles, from Editorial Hero Photo to Torn Horizons, plus 40 for holidays | [poster generator](skills/poster-generator/SKILL.md) |
 | Thumbnail, post, poster and carousel that match | 12 business types: restaurant, cafe, hotel, real estate, gym, salon, clinic, shop, school, event, garage, software | [social design](skills/social-design/SKILL.md) |
-| Sound effects, music, footage and other free assets | 36 built-in sounds, a search for sounds that need no credit and a mixer | [sound and assets](skills/sound-and-assets/SKILL.md) |
+| Sound effects, music, footage and other free assets | A search over more than 8,000 real effects and 1,700 finished songs without an account, 36 built-in sounds and a mixer | [sound and assets](skills/sound-and-assets/SKILL.md) |
+| A film that is clear, well paced and ready to post | 32 hooks, 27 editing styles, captions, 35 transitions, checks and a gate | [film craft](skills/film-craft/SKILL.md) |
 | Work that does not look AI-made | Anti-Slop Check | [anti-slop](skills/anti-slop/SKILL.md) |
 
 **Need something else?** [Video tools](docs/video-tools.md) lists 14 checked repos by job, with links and licences.
 
 ### Sound and free assets
 
-36 built-in sounds, a guide for which sound fits which motion and a list of safe places for music, footage, icons and voices. Every download keeps its licence record.
+Search more than 8,000 recorded effects and 1,700 finished songs by mood, genre and tempo. No account, no key. Only the sound you pick is downloaded, checked for faults and written to a licence record. No effect needs a credit and songs that do come with the exact line to show.
+
+There are also 36 built-in sounds, a guide for which sound fits which motion and a list of safe places for footage, icons and voices.
+
+### Understood the first time
+
+Before a film is built, [film craft](skills/film-craft/SKILL.md) gives every shot a purpose, writes and compares hooks, plans the time to read and look and picks one of 27 editing styles. Afterwards it looks for stray frames, flashes and silence. A gate keeps the film back until facts, rights and AI labels are settled. It works for any length, any shape and any AI agent.
 
 <img src="showcase/sound-library.jpg" width="100%" alt="The 36 built-in sounds drawn as waves: effects, places and music">
 
