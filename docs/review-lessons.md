@@ -67,6 +67,12 @@ Every correction a client or user makes is written here the same day: what was w
 | Curvy fonts, long dashes, cards with a coloured edge, gold or neon shine | Not used here. See [brand-and-type.md](brand-and-type.md) | `python scripts/check-text.py` and the anti-slop check |
 | A cinematic one-shot film was good but the user wanted fast, sleek interface motion | Ask for one or two films they like before choosing the category. Learn how those move and make an original one | [sleek-ui](../skills/promo-video/references/sleek-ui.md). Put the new film beside the reference |
 | A soft glow on a pale ground showed rings after compression | Keep pale grounds flat. Use glows on dark or strong colours | Look at a frame of the finished file, not the still |
+| Two 3D worlds dissolved into each other and the hero showed twice for a moment | Both cameras aim straight at the hero before the dissolve starts, so it sits on the same spot in both | Look at ten pictures across each join |
+| Small lights were built but never added to the scene, so the film looked poorer and nobody noticed | After building a part, look for it in a still at full size. Missing things give no error | One still for each thing on the list of parts |
+| A light dropped in one picture of a slow fade | One fade for each light. Two fades that overlap cut each other short | Compare every picture with the one before it. A single high value outside a cut is a fault |
+| An endless zoom jumped where one world became the next | Every world uses the same camera and opens through a flat hole at the same depth. Restart each world's clock when the loop turns | Compare the last picture with the first |
+| Sugar and glitter made from square cells looked like pixels | Use round dots or smooth noise | A full-size crop of the finished file |
+| The end card stood still for ten seconds | Keep the last picture alive: light that travels, sparks, sky, a slow camera | No stretch of five seconds without a new movement |
 
 ## Adding a lesson
 
