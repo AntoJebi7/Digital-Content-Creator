@@ -51,7 +51,7 @@ python scripts/make_beat.py examples/beat.json music.wav --seed 12  # same plan,
 python scripts/voice_mix.py voice.mp3 phrases.json music.wav mix.wav --effects effects.wav
 ```
 
-[phrases.json](examples/phrases.json) lists start and end in the recording and the second in the film. It prints the levels. The voice should sit 6 to 8 dB above the music. Claude can measure sound but not hear it, so ask the user to listen.
+[phrases.json](examples/phrases.json) lists start and end in the recording and the second in the film. It prints the levels. The voice should sit 12 to 14 dB above the music while someone speaks. Claude can measure sound but not hear it, so ask the user to listen.
 
 ## Check a song for voices
 

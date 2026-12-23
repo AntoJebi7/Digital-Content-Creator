@@ -28,7 +28,7 @@ Every correction a client or user makes is written here the same day: what was w
 |---|---|---|
 | The voice sounded slow and like a machine | Choose a natural, conversational voice and not an announcer. Write short spoken sentences with small reactions. Aim for 165 to 190 words a minute, less when the film explains steps | Divide the words by the minutes. Listen to one short sample before paying for the whole script |
 | The music was slow, lazy and like any other stock track | Make music for this film: its own hook, 118 to 128 beats a minute for energy, drops on the big moments and a stop before the largest one. See [make_beat.py](../skills/sound-and-assets/scripts/make_beat.py) | Would this track fit ten other videos? Then change it |
-| Music covered the voice | Keep the voice 6 to 8 dB above the music | [voice_mix.py](../skills/sound-and-assets/scripts/voice_mix.py) prints the levels |
+| Music covered the voice | Keep the voice 12 to 14 dB above the music while someone speaks | [voice_mix.py](../skills/sound-and-assets/scripts/voice_mix.py) prints the levels |
 | The sound stopped before the picture ended | Sound and picture must have the same length | Compare both with `ffprobe` and turn the finished sound back into text to find missing words |
 
 ## Picture

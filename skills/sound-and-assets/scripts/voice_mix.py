@@ -29,7 +29,7 @@ def fit(x, n):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('voice'); p.add_argument('phrases'); p.add_argument('music'); p.add_argument('out')
-    p.add_argument('--effects'); p.add_argument('--above', type=float, default=7, help='voice above music in dB')
+    p.add_argument('--effects'); p.add_argument('--above', type=float, default=13, help='voice above music in dB, measured while someone speaks')
     p.add_argument('--loudness', type=float, default=-14)
     a = p.parse_args()
     plan = json.load(open(a.phrases, encoding='utf8')); n = round(plan['length'] * SR)
@@ -48,7 +48,10 @@ def main():
     g, line = 1.0, np.zeros(len(talk))
     for i, on in enumerate(talk): goal = .63 if on else 1.0; g += (goal - g) * (.45 if goal < g else .05); line[i] = g
     music *= np.interp(np.arange(n), np.arange(len(line)) * hop, line)[:, None].astype('f4')
-    v = lufs(voice); music *= 10 ** ((v - a.above - lufs(music)) / 20); mix = voice + music
+    # Compare the two only where someone speaks. Pauses would make the music look louder than it is under the voice.
+    said = np.repeat(talk, hop)[:n]; under = (lambda x: lufs(x[said])) if said.sum() > SR else lufs
+    v = lufs(voice); music *= 10 ** ((under(voice) - a.above - under(music)) / 20); mix = voice + music
+    print(f'voice {under(voice) - under(music):.1f} dB above the music while someone speaks')
     if a.effects:
         fx = fit(read(a.effects), n); mix += fx; print(f'effects {lufs(fx):.1f} LUFS')
     gain = a.loudness - lufs(mix)
