@@ -8,13 +8,15 @@
 //   node render.mjs explainer.html --stills 1.2,4.5,9.8 [--outdir stills]      # full-size key frames to check first
 //   node render.mjs explainer.html --fit                                      # only look for cut-off or overlapping text
 //       Stills and videos run the same check at the end. --no-fit skips it.
+//       They are also searched for empty pictures, one flat colour with nothing on it. A video is searched frame by frame,
+//       --fit looks ten times a second. --no-blank skips it when an empty moment is wanted.
 //       Tall videos are also checked against the parts that Reels, Stories, Shorts and TikTok cover with buttons.
 //       --for reels|stories|shorts|tiktok picks one app, --for none turns this part off.
 //   node render.mjs storyboard.html --page storyboard.png                      # full-page screenshot of any page
 //
 // Needs Node, ffmpeg, Chrome/Chromium and playwright (or puppeteer). Fonts come embedded in the HTML,
 // so nothing is fetched from the network.
-import { spawn, execSync } from 'node:child_process';
+import { spawn, spawnSync, execSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -88,13 +90,15 @@ async function stills() {
   const times = flag('stills').split(',').map(Number);
   const outdir = flag('outdir', 'stills');
   fs.mkdirSync(outdir, { recursive: true });
-  const { browser, page } = await openPage();
+  const { browser, page } = await openPage(), flat = [];
   for (const t of times) {
     await page.evaluate((tt) => window.seek(tt), t);
     const f = path.join(outdir, `frame_${t.toFixed(2).padStart(6, '0')}.jpg`);
     fs.writeFileSync(f, await shot(page)); console.log(f);
+    if (!has('no-blank')) flat.push(flats(['-i', f])[0]);
   }
   if (!has('no-fit')) await fit(page, times);
+  if (!has('no-blank')) flat.some(Boolean) ? times.forEach((t, i) => flat[i] && blank([true], () => t)) : blank([]);
   await browser.close();
 }
 
@@ -105,6 +109,18 @@ async function fit(page, times) {
   const found = await page.evaluate(([times, s, where]) => { const all = new Map(), at = (t) => { window.seek(t); return window.FIT(s.w, s.h, { where }); }, key = (q) => q.kind + '|' + q.what; for (const t of times) { const b = new Map(at(t + .12).map((q) => [key(q), q])); for (const q of at(t)) { const p = b.get(key(q)); if (p && Math.abs(p.x - q.x) < 2 && Math.abs(p.y - q.y) < 2) { const k = q.kind + '|' + q.what.slice(0, 12); if (all.has(k)) all.get(k).n++; else all.set(k, { ...q, t, n: 1 }); } } } return [...all.values()]; }, [times, SIZE, where]);
   if (!found.length) console.log(`fit ok: nothing cut off, nothing overlapping${where === 'none' ? '' : `, clear of the app buttons (${where})`}`); else { console.log(`FIT: ${found.length} to fix. Mark a wanted one with data-fit="off"`); found.slice(0, 25).forEach((q) => console.log(`  ${q.t.toFixed(1)} s  ${q.kind}: "${q.what}" at ${q.x},${q.y}`)); }
   return found.length;
+}
+// Finds empty pictures: one flat colour from edge to edge. The fit check cannot see them, because nothing on screen means nothing to report.
+const FLAT = 12, STATS = `scale=320:-2:flags=area,format=yuv444p,signalstats,metadata=mode=print:file=-`;
+function flats(input, stdin) {
+  const r = spawnSync('ffmpeg', ['-v', 'error', ...input, '-an', '-vf', STATS, '-f', 'null', '-'], { input: stdin, encoding: 'utf8', maxBuffer: 1 << 30 });
+  if (r.status !== 0) throw new Error('empty picture check: ' + (r.stderr || r.error));
+  return r.stdout.split(/^frame:/m).slice(1).map((f) => { const v = (k) => +new RegExp(`signalstats\\.${k}=([\\d.]+)`).exec(f)[1]; return ['Y', 'U', 'V'].every((c) => v(c + 'MAX') - v(c + 'MIN') <= FLAT); });
+}
+function blank(flat, time, step) {
+  const runs = []; flat.forEach((f, i) => { if (!f) return; const l = runs.at(-1); if (l && l[1] === i - 1) l[1] = i; else runs.push([i, i]); });
+  if (!runs.length) console.log('blank ok: no empty picture'); else { console.log(`BLANK: ${runs.length} empty moment${runs.length > 1 ? 's' : ''}. Let the next thing arrive before the last one has left. --no-blank if it is wanted`); runs.slice(0, 25).forEach(([a, b]) => console.log(`  ${time(a).toFixed(2)} s${step ? `  for ${((b - a + 1) * step).toFixed(2)} s` : ''}`)); }
+  return runs.length;
 }
 const moments = (D, step = .5) => Array.from({ length: Math.max(1, Math.floor((D - .2) / step)) }, (_, i) => +(i * step + .3).toFixed(2)).filter((t) => t < D - .12).filter((_, i, a) => a.length < 160 || i % Math.ceil(a.length / 160) === 0);
 
@@ -171,6 +187,7 @@ async function video() {
   fs.writeFileSync(list, parts.map((f) => `file '${path.basename(f)}'`).join('\n'));
   execSync(`ffmpeg -y -loglevel error -f concat -safe 0 -i "${list}" -c copy -movflags +faststart "${tmpV}"`);
   console.log(`\r${n} frames, ${made} rendered now, ${n - made} reused, ${((Date.now() - t0) / 1000).toFixed(1)} s`);
+  if (!has('no-blank')) blank(flats(['-i', tmpV]), (i) => start + i / FPS, 1 / FPS);
 
   if (has('no-audio')) { if (!has('no-fit')) await fit(page, moments(D)); fs.renameSync(tmpV, outPath); fs.rmSync(partDir, { recursive: true }); await browser.close(); console.log('wrote', outPath); return; }
   const a = audio;
@@ -192,7 +209,11 @@ async function fullPage() {
   await browser.close(); console.log('wrote', flag('page'));
 }
 
-async function onlyFit() { const { browser, page } = await openPage(), n = await fit(page, moments(await page.evaluate(() => window.DURATION || 1))); await browser.close(); if (n) process.exitCode = 1; }
+async function onlyFit() {
+  const { browser, page } = await openPage(), D = await page.evaluate(() => window.DURATION || 1); let n = await fit(page, moments(D));
+  if (!has('no-blank')) { const step = Math.max(.1, D / 400), pics = []; for (let t = 0; t < D; t += step) { await page.evaluate((tt) => window.seek(tt), t); pics.push(await shot(page)); } n += blank(flats(['-f', 'image2pipe', '-c:v', 'mjpeg', '-i', '-'], Buffer.concat(pics)), (i) => i * step, step); }
+  await browser.close(); if (n) process.exitCode = 1;
+}
 
 async function lines() { const { browser, page } = await openPage(); console.log(JSON.stringify(await page.evaluate(() => window.LINES || []), null, 1)); await browser.close(); }
 

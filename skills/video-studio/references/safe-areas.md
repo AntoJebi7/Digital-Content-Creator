@@ -21,6 +21,7 @@ node kit/fit-page.mjs story.html 1080x1920 --for stories   # one app only
 | under the app buttons | Move into the safe area below |
 | under the time label | Keep the bottom right corner of a thumbnail free |
 | picture stretched, missing or too small | Use `object-fit: cover`, check the file or get a larger one |
+| BLANK, an empty moment | Let the next thing arrive before the last one has left. Films only. `--no-blank` when it is wanted |
 
 Something cut on purpose, such as a giant word running off the page, gets `data-fit="off"`. The check reads text and pictures. It cannot judge whether a face or a product is cropped badly, so always look at the stills too. A flat PNG from an image tool cannot be measured: look at it at full size and at phone size.
 
