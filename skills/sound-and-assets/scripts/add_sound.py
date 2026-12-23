@@ -60,18 +60,24 @@ def main():
         else: parts.append(f"[0:a]{fmt},asplit=2[vo][key]"); voice = "[vo]"
     m = job.get("music")
     if m:
-        f = find(m["sound"]); args += ["-stream_loop", "-1", "-i", str(f)]; parts.append(f"[{k}:a]{fmt},atrim=0:{D},volume={m.get('db', -26 if voice else -18) - measure(f, 'loud'):.1f}dB,afade=t=in:d=0.4,afade=t=out:st={max(0, D - 1.2)}:d=1.2[mu]"); k += 1
+        # Looping a song that already fits can keep FFmpeg waiting at the end.
+        f = find(m["sound"]); long = float(probe(f, "format=duration") or 0) >= D - .05; args += ([] if long else ["-stream_loop", "-1"]) + ["-i", str(f)]
+        parts.append(f"[{k}:a]{fmt},atrim=0:{D},volume={m.get('db', -26 if voice else -18) - measure(f, 'loud'):.1f}dB,afade=t=in:d=0.4,afade=t=out:st={max(0, D - 1.2)}:d=1.2[mu]"); k += 1
         if voice: parts.append("[key]apad[side];[mu][side]sidechaincompress=threshold=.03:ratio=6:attack=25:release=450[bed]"); buses.append("[bed]")
         else: buses.append("[mu]")
     elif voice: parts.append("[key]anullsink")
     if voice: buses.append(voice)
     if not buses: die("nothing to add")
-    parts.append("".join(buses) + f"amix=inputs={len(buses)}:normalize=0:duration=longest,apad,atrim=0:{D}[mix]")
+    parts.append("".join(buses) + f"amix=inputs={len(buses)}:normalize=0:duration=longest,apad=whole_dur={D},atrim=0:{D}[mix]")
     # Measured first, then set to -14 LUFS in one straight gain, so the balance stays as mixed.
     r = subprocess.run(["ffmpeg", "-hide_banner", *args, "-filter_complex", ";".join(parts + ["[mix]ebur128=peak=true[o]"]), "-map", "[o]", "-f", "null", "-"], capture_output=True, text=True)
     if r.returncode: die(r.stderr[-900:])
     lufs = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)[-1]); gain = max(-20, min(20, -14 - lufs))
-    r = subprocess.run(["ffmpeg", "-y", "-v", "error", *args, "-filter_complex", ";".join(parts + [f"[mix]volume={gain:.2f}dB,alimiter=limit=.84:level=false:attack=3:release=60[o]"]), "-map", "0:v", "-map", "[o]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(out)], capture_output=True, text=True)
+    # The sound is written first and joined after.
+    wav = out.with_name(out.stem + ".mix.wav")
+    r = subprocess.run(["ffmpeg", "-y", "-v", "error", *args, "-filter_complex", ";".join(parts + [f"[mix]volume={gain:.2f}dB,alimiter=limit=.84:level=false:attack=3:release=60,apad=whole_dur={D},atrim=0:{D}[o]"]), "-map", "[o]", "-ar", "48000", "-t", str(D), str(wav)], capture_output=True, text=True)
+    if not r.returncode: r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-i", str(wav), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)], capture_output=True, text=True)
+    wav.unlink(missing_ok=True)
     if r.returncode: die(r.stderr[-900:])
     print(f"{out}  {len(fx)} effects" + (", music" if m else "") + (", voice" if voice else ""))
 main()

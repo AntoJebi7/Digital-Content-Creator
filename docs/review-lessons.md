@@ -73,6 +73,13 @@ Every correction a client or user makes is written here the same day: what was w
 | An endless zoom jumped where one world became the next | Every world uses the same camera and opens through a flat hole at the same depth. Restart each world's clock when the loop turns | Compare the last picture with the first |
 | Sugar and glitter made from square cells looked like pixels | Use round dots or smooth noise | A full-size crop of the finished file |
 | The end card stood still for ten seconds | Keep the last picture alive: light that travels, sparks, sky, a slow camera | No stretch of five seconds without a new movement |
+| The picture was liked and the song was not. Older stock music sounded dated | Choose modern music first. When the music carries the film, offer three different songs under the same picture and let the user pick | Three files with the same picture, one for each song |
+| A new song had another tempo, so the changes missed the beat | Bend the film's clock to the new tempo and cut the song on its bar lines. Do not stretch the song | Each big moment lands within one picture of its beat |
+| The sound step stopped near the end of a long mix and never finished | Write the mix to its own sound file with a fixed length. Then join it to the picture | Sound and picture have the same length |
+| A white flash turned the picture grey | A flash brightens the background only. It never lies over the subject as a veil | One still at the middle of the flash |
+| Cards that flew back to the screen vanished before they landed | Hide a card only after its copy on the screen is back | Three stills across each landing |
+| 3D words on a coloured set looked dull and brown | Give letters a little light of their own and a soft light from the camera side | Words read clearly in a small picture |
+| Loose objects flew in front of the screen and hid the words | Keep loose objects behind the phone and the text. Only the hero may pass in front | Read every word in the stills |
 
 ## Adding a lesson
 
