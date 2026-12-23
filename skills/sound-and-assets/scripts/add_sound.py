@@ -68,14 +68,16 @@ def main():
     elif voice: parts.append("[key]anullsink")
     if voice: buses.append(voice)
     if not buses: die("nothing to add")
-    parts.append("".join(buses) + f"amix=inputs={len(buses)}:normalize=0:duration=longest,apad=whole_dur={D},atrim=0:{D}[mix]")
+    # A silent track of the exact length holds the mix open. FFmpeg 9.1 can end or freeze when apad follows amix.
+    parts.append(f"anullsrc=r=48000:cl=stereo,atrim=0:{D}[base]"); buses.insert(0, "[base]")
+    parts.append("".join(buses) + f"amix=inputs={len(buses)}:normalize=0:duration=first[mix]")
     # Measured first, then set to -14 LUFS in one straight gain, so the balance stays as mixed.
     r = subprocess.run(["ffmpeg", "-hide_banner", *args, "-filter_complex", ";".join(parts + ["[mix]ebur128=peak=true[o]"]), "-map", "[o]", "-f", "null", "-"], capture_output=True, text=True)
     if r.returncode: die(r.stderr[-900:])
     lufs = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)[-1]); gain = max(-20, min(20, -14 - lufs))
     # The sound is written first and joined after.
     wav = out.with_name(out.stem + ".mix.wav")
-    r = subprocess.run(["ffmpeg", "-y", "-v", "error", *args, "-filter_complex", ";".join(parts + [f"[mix]volume={gain:.2f}dB,alimiter=limit=.84:level=false:attack=3:release=60,apad=whole_dur={D},atrim=0:{D}[o]"]), "-map", "[o]", "-ar", "48000", "-t", str(D), str(wav)], capture_output=True, text=True)
+    r = subprocess.run(["ffmpeg", "-y", "-v", "error", *args, "-filter_complex", ";".join(parts + [f"[mix]volume={gain:.2f}dB,alimiter=limit=.84:level=false:attack=3:release=60[o]"]), "-map", "[o]", "-ar", "48000", "-t", str(D), str(wav)], capture_output=True, text=True)
     if not r.returncode: r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-i", str(wav), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)], capture_output=True, text=True)
     wav.unlink(missing_ok=True)
     if r.returncode: die(r.stderr[-900:])

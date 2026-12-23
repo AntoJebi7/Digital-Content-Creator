@@ -75,7 +75,7 @@ Every correction a client or user makes is written here the same day: what was w
 | The end card stood still for ten seconds | Keep the last picture alive: light that travels, sparks, sky, a slow camera | No stretch of five seconds without a new movement |
 | The picture was liked and the song was not. Older stock music sounded dated | Choose modern music first. When the music carries the film, offer three different songs under the same picture and let the user pick | Three files with the same picture, one for each song |
 | A new song had another tempo, so the changes missed the beat | Bend the film's clock to the new tempo and cut the song on its bar lines. Do not stretch the song | Each big moment lands within one picture of its beat |
-| The sound step stopped near the end of a long mix and never finished | Write the mix to its own sound file with a fixed length. Then join it to the picture | Sound and picture have the same length |
+| The sound step stopped near the end of a long mix and never finished | Hold the mix open with a silent track of the exact length. Do not pad after the mix. The padding step in FFmpeg 9.1 can freeze or cut everything when one effect ends | No silence that was not planned. An equal length alone does not prove it |
 | A white flash turned the picture grey | A flash brightens the background only. It never lies over the subject as a veil | One still at the middle of the flash |
 | Cards that flew back to the screen vanished before they landed | Hide a card only after its copy on the screen is back | Three stills across each landing |
 | 3D words on a coloured set looked dull and brown | Give letters a little light of their own and a soft light from the camera side | Words read clearly in a small picture |
