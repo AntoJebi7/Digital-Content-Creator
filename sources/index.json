@@ -3111,6 +3111,128 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0062",
+   "title": "Principles of traditional animation applied to 3D computer animation",
+   "credit": "John Lasseter",
+   "url": "https://www.ics.uci.edu/~fowlkes/class/ics162/exercises/lasseter.pdf",
+   "type": "article",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "Timing gives weight, one idea at a time, blur against strobing",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0063",
+   "title": "Temporal distortion for animated transitions",
+   "credit": "Dragicevic and others",
+   "url": "https://cs.au.dk/~elm/pdf/timedistort.pdf",
+   "type": "article",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "Slow in and slow out is easiest to follow",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0064",
+   "title": "Judder and frame rate study",
+   "credit": "Chapiro and others",
+   "url": "https://achapiro.github.io/Cha19a/cha19a.pdf",
+   "type": "article",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "Camera speed limit depends on the frame rate",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion.md",
+      "skills/film-craft/references/pace.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0065",
+   "title": "Perceiving causality and life in movement",
+   "credit": "Parovel",
+   "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1167809/full",
+   "type": "article",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "A touch without delay looks like cause",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0066",
+   "title": "Trends creatives are over",
+   "credit": "Creative Boom",
+   "url": "https://www.creativeboom.com/insight/10-trends-creatives-are-so-over-in-2026/",
+   "type": "article",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "Looks that working creatives call tired",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/effects.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0067",
+   "title": "Our own motion check and effect tests",
+   "credit": "Digital Content Creator",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "own method",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "A check for jumps, trembling, constant speed and moves that are all alike",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/scripts/check_motion.py"
+     ]
+    },
+    {
+     "item": "Render cost, upload loss, keying and tracking measured on one laptop",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/effects.md"
+     ]
+    }
+   ]
   }
  ]
 }

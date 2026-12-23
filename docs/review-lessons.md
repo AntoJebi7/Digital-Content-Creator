@@ -62,6 +62,8 @@ Every correction a client or user makes is written here the same day: what was w
 | A long guided tour was correct but flat | Pull back for a short part title, dive in again, zoom close on each change and use a magnifier or a short label where the eye should go | Every part has at least one close-up. No label covers the text it explains |
 | Music written by a script was called generic twice | Offer a produced track with a free licence, with no voices in it | `check_voices.py` says clean for the whole film |
 | Extra features were added to a film that had a reference | Follow the feature list of the reference. Suggest extras, do not add them | Compare the two lists line by line |
+| Things jumped on their first frame and then crawled, so fast moves showed steps | A film curve starts softly: less than 12% of the way in the first frame at 60 frames a second. Curves made for apps start too hard | `render.mjs --motion`, then `check_motion.py` |
+| The camera was fine at 60 frames a second and stuttered at 30 | The fastest clear camera depends on the frame rate: 14% of the width a second at 24, 18% at 30, 40% at 60 | [motion.md](../skills/film-craft/references/motion.md) |
 | Curvy fonts, long dashes, cards with a coloured edge, gold or neon shine | Not used here. See [brand-and-type.md](brand-and-type.md) | `python scripts/check-text.py` and the anti-slop check |
 
 ## Adding a lesson

@@ -1,7 +1,7 @@
 // GPU launch flags per platform, and a check that WebGL really runs on a GPU.
 // Headless Chromium falls back to software rendering (SwiftShader / llvmpipe) when it can't reach the GPU:
 // the frames are still correct, just many times slower. WebGL pieces set TIMELINE.gpu (or pass --gpu).
-export const GPU_ARGS = process.platform === 'win32' ? ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist']
+export const GPU_ARGS = process.platform === 'win32' ? ['--use-angle=d3d11', '--force_high_performance_gpu', '--enable-gpu', '--ignore-gpu-blocklist']
   : process.platform === 'darwin' ? ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist']
   : ['--use-angle=vulkan', '--enable-features=Vulkan', '--enable-gpu', '--ignore-gpu-blocklist'];
 

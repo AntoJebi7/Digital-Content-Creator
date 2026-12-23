@@ -1,6 +1,6 @@
 ---
 name: film-craft
-description: Plans and checks any film of any length and shape so viewers understand it the first time - understanding the project, a purpose for every shot, hooks, pace and reading time, 27 editing styles, captions in many languages, transitions chosen by meaning, prompts, AI labels, rights, a test with viewers and a gate before posting. Use together with the skill that builds the film, when a video feels too fast, too slow, generic or confusing, when the user asks for a better hook, captions, transitions or editing style, and before any film is shown or posted.
+description: Plans and checks any film of any length and shape so viewers understand it the first time - understanding the project, a purpose for every shot, hooks, pace and reading time, 27 editing styles, captions in many languages, transitions chosen by meaning, how things move, 99 motion graphics effects, prompts, AI labels, rights, a test with viewers and a gate before posting. Use together with the skill that builds the film, when a video feels too fast, too slow, generic or confusing, when the user asks for a better hook, captions, transitions or editing style, and before any film is shown or posted.
 ---
 
 # Film craft
@@ -21,11 +21,12 @@ The three that matter most: the hook, the story and the sound.
    python scripts/check_pace.py examples/pace-good.json
    ```
 
-6. **Joins.** A plain cut unless something changes. Choose by meaning in [transitions.md](references/transitions.md).
-7. **Captions.** Size, place, timing and languages in [captions.md](references/captions.md).
-8. **Sound.** [sound-and-assets](../sound-and-assets/SKILL.md): choose the music before the pictures.
-9. **Stills, then the film.** A new session or another agent judges them with the table in [purpose.md](references/purpose.md#6-judge-it).
-10. **Finished file.**
+6. **Movement and effects.** Weight, curve and length for each thing in [motion.md](references/motion.md). An effect only with a cause in the scene, from [effects.md](references/effects.md).
+7. **Joins.** A plain cut unless something changes. Choose by meaning in [transitions.md](references/transitions.md).
+8. **Captions.** Size, place, timing and languages in [captions.md](references/captions.md).
+9. **Sound.** [sound-and-assets](../sound-and-assets/SKILL.md): choose the music before the pictures.
+10. **Stills, then the film.** A new session or another agent judges them with the table in [purpose.md](references/purpose.md#6-judge-it).
+11. **Finished file.**
 
     ```bash
     python scripts/check_film.py film.mp4               # stray frames, flashes, stillness, silence, loudness
@@ -46,6 +47,8 @@ The scripts measure. They do not know whether a film is good. Say that to the us
 | "Make it like a trailer, a vlog, an explainer" | [editing-styles.md](references/editing-styles.md) |
 | "The captions are too big, too low, wrong language" | [captions.md](references/captions.md) |
 | "The changes feel cheap" | [transitions.md](references/transitions.md) |
+| "It moves like a machine", "jumpy", "stiff" | [motion.md](references/motion.md), then `scripts/check_motion.py` |
+| "More effects", "motion graphics", "3D" | [effects.md](references/effects.md) |
 | "Use AI video" | [ai-footage.md](references/ai-footage.md) |
 | "Can I post this?" | [publish.md](references/publish.md) |
 | "Give me the prompts" | [prompts.md](references/prompts.md) |

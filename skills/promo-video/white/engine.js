@@ -11,7 +11,7 @@ function spr(t, d = .6, b = 0) {
   const q = w * Math.sqrt(1 - z * z); return 1 - Math.exp(-z * w * t) * (Math.cos(q * t) + z * w / q * Math.sin(q * t));
 }
 function curve(x1, y1, x2, y2) { return (x) => { x = cl(x); let a = 0, b = 1, m = x; for (let i = 0; i < 22; i++) { m = (a + b) / 2; const v = 3 * m * (1 - m) ** 2 * x1 + 3 * m * m * (1 - m) * x2 + m ** 3; v < x ? a = m : b = m; } return 3 * m * (1 - m) ** 2 * y1 + 3 * m * m * (1 - m) * y2 + m ** 3; }; }
-const arrive = curve(0, .4, 0, 1), travel = curve(.4, 0, 0, 1), leave = curve(.6, 0, .8, .6);
+const arrive = curve(.2, .3, .1, 1), travel = curve(.45, 0, .25, 1), leave = curve(.6, 0, .8, .6);
 function el(css = '', parent = stage, html = '') { const e = document.createElement('div'); e.style.cssText = 'position:absolute;box-sizing:border-box;' + css; e.innerHTML = html; parent.appendChild(e); return e; }
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 // Place the centre of an element.

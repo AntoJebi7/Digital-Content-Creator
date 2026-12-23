@@ -83,6 +83,8 @@ Lay it out again for each shape and never crop. Keep the timeline and the script
 | 16:9 | 37 | 2 | Medium, close-ups for screens | 30% | 10% when two areas matter |
 | 21:9 | 37, in the middle half | 1 | One subject and space | 20% | 20% |
 
+The camera values are for 60 frames a second. At 30 stay under 18% and at 24 under 14%, or it stutters, see [motion.md](motion.md).
+
 A wide film on an upright phone shows its words at about half the size. If phones are possible, use the 4.4% rule or make a tall version.
 
 ## By viewer

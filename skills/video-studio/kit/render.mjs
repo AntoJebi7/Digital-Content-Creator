@@ -12,6 +12,7 @@
 //       --fit looks ten times a second. --no-blank skips it when an empty moment is wanted.
 //       Tall videos are also checked against the parts that Reels, Stories, Shorts and TikTok cover with buttons.
 //       --for reels|stories|shorts|tiktok picks one app, --for none turns this part off.
+//   node render.mjs explainer.html --motion tracks.json [--fps 60]           # write how every element moves, for film-craft/scripts/check_motion.py
 //   node render.mjs storyboard.html --page storyboard.png                      # full-page screenshot of any page
 //
 // Needs Node, ffmpeg, Chrome/Chromium and playwright (or puppeteer). Fonts come embedded in the HTML,
@@ -27,7 +28,7 @@ import { pathToFileURL, fileURLToPath } from 'node:url';
 const argv = process.argv.slice(2);
 const flag = (n, d) => { const i = argv.indexOf('--' + n); return i < 0 ? d : argv[i + 1]; };
 const has = (n) => argv.includes('--' + n);
-const VALUED = ['--fps', '--start', '--end', '--stills', '--outdir', '--page', '--part', '--for', '--workers'];
+const VALUED = ['--fps', '--start', '--end', '--stills', '--outdir', '--page', '--part', '--for', '--workers', '--motion'];
 const pos = argv.filter((a, i) => !a.startsWith('--') && !(i > 0 && VALUED.includes(argv[i - 1])));
 const [htmlPath, outPath] = pos;
 if (!htmlPath) { console.error('usage: node render.mjs file.html out.mp4 | --stills t1,t2'); process.exit(2); }
@@ -83,7 +84,7 @@ async function openPage(asPage = false) {
 
 let SIZE = { w: 1280, h: 720 };   // the page's frame size (window.CANVAS_SIZE), read after load
 // The graphics card draws large, soft or 3D pages many times faster than the processor. Chrome goes back to the processor when there is none.
-const GPU = has('no-gpu') ? [] : { win32: ['--use-angle=d3d11'], darwin: ['--use-angle=metal'] }[process.platform]?.concat('--enable-gpu', '--ignore-gpu-blocklist', '--enable-gpu-rasterization', '--force-gpu-mem-available-mb=1600') || [];
+const GPU = has('no-gpu') ? [] : { win32: ['--use-angle=d3d11', '--force_high_performance_gpu'], darwin: ['--use-angle=metal'] }[process.platform]?.concat('--enable-gpu', '--ignore-gpu-blocklist', '--enable-gpu-rasterization', '--force-gpu-mem-available-mb=1600') || [];
 const shot = (page) => page.screenshot({ type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: SIZE.w, height: SIZE.h } });
 
 async function stills() {
@@ -217,4 +218,20 @@ async function onlyFit() {
 
 async function lines() { const { browser, page } = await openPage(); console.log(JSON.stringify(await page.evaluate(() => window.LINES || []), null, 1)); await browser.close(); }
 
-(has('lines') ? lines() : has('fit') ? onlyFit() : has('page') ? fullPage() : has('stills') ? stills() : video()).catch((e) => { console.error(e); process.exit(1); });
+// How every element moves by itself, without what its parent does. A canvas film can answer window.MOTION(t) = { name: [x, y, size] } instead.
+async function motion() {
+  const { browser, page } = await openPage(), D = await page.evaluate(() => window.DURATION || 1), n = Math.min(36000, Math.round(D * FPS)), shots = await page.evaluate(() => window.SHOTS || []), tracks = new Map();
+  for (let a = 0; a < n; a += 300) {
+    const part = await page.evaluate(([a, b, fps]) => { const out = {}, name = (e) => e.dataset.track || e.id || (e.children.length ? '' : e.textContent.trim().slice(0, 24)) || e.className?.toString?.().split(' ')[0] || e.tagName.toLowerCase();
+      if (!window.TRACKED) window.TRACKED = [...document.querySelectorAll('body *')].filter((e) => !/^(SCRIPT|STYLE|BR|DEFS|CANVAS)$/.test(e.tagName) && (e instanceof HTMLElement || e.tagName === 'svg')).slice(0, 1500);
+      for (let i = a; i < b; i++) { window.seek(i / fps);
+        if (window.MOTION) { for (const [k, v] of Object.entries(window.MOTION(i / fps))) (out[k] ||= { id: k, at: [] }).at.push([i, ...v]); continue; }
+        window.TRACKED.forEach((e, k) => { if (!e.isConnected || !e.checkVisibility({ opacityProperty: true, visibilityProperty: true })) return; const c = getComputedStyle(e), m = new DOMMatrix(c.transform === 'none' ? '' : c.transform), w = e.offsetWidth ?? 0, h = e.offsetHeight ?? 0, s = Math.hypot(m.a, m.b);
+          (out[k] ||= { id: name(e), text: !!e.textContent.trim() && !e.querySelector('*'), at: [] }).at.push([i, (e.offsetLeft ?? 0) + w / 2 + m.e, (e.offsetTop ?? 0) + h / 2 + m.f, Math.max(w, h) * s, Math.min(w, h) * s].map((v) => Math.round(v * 100) / 100)); }); }
+      return out; }, [a, Math.min(n, a + 300), FPS]);
+    for (const [k, v] of Object.entries(part)) { const o = tracks.get(k); if (o) o.at.push(...v.at); else tracks.set(k, v); }
+  }
+  const moved = [...tracks.values()].filter((t) => t.at.some((p) => Math.hypot(p[1] - t.at[0][1], p[2] - t.at[0][2]) > .5 || Math.abs(p[3] - t.at[0][3]) > .5));
+  fs.writeFileSync(flag('motion'), JSON.stringify({ fps: FPS, w: SIZE.w, h: SIZE.h, frames: n, shots, tracks: moved })); console.log(`wrote ${flag('motion')}: ${moved.length} of ${tracks.size} elements move`); await browser.close();
+}
+(has('motion') ? motion() : has('lines') ? lines() : has('fit') ? onlyFit() : has('page') ? fullPage() : has('stills') ? stills() : video()).catch((e) => { console.error(e); process.exit(1); });
