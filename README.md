@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="249 styles: 20 promo videos and edits, 33 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 20 skills, 12 business types, 170 moving previews, 53 credited sources, 508 linked resources, 40 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="250 styles: 21 promo videos and edits, 33 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 20 skills, 12 business types, 171 moving previews, 54 credited sources, 508 linked resources, 40 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -20,7 +20,7 @@ Every preview below was made by this repo from its own sample apps. No After Eff
 <tr>
 <td width="33%"><img src="showcase/promo-keynote-live.webp" alt="White Keynote promo"><br><b>White Keynote.</b> One object, one line, one number.</td>
 <td width="33%"><img src="showcase/promo-laptop-live.webp" alt="White Laptop promo"><br><b>White Laptop.</b> Opens, then the camera goes in.</td>
-<td width="33%"><img src="showcase/promo-bento-live.webp" alt="White Tiles promo"><br><b>White Tiles.</b> A wall of features in one shot.</td>
+<td width="33%"><img src="showcase/promo-sleek-live.webp" alt="Sleek UI Motion promo"><br><b>Sleek UI Motion.</b> One shape becomes everything, with no cuts.</td>
 </tr>
 <tr>
 <td width="33%"><img src="showcase/promo-flow-live.webp" alt="One Shape promo"><br><b>One Shape.</b> Typed words become the answer.</td>

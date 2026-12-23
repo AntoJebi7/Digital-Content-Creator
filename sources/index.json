@@ -3233,6 +3233,32 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0068",
+   "title": "Our own study of sleek interface motion films",
+   "credit": "Digital Content Creator",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "own method",
+   "version": "2026-12-23",
+   "added": "2026-12-23",
+   "state": "done",
+   "items": [
+    {
+     "item": "Cuts, movement, length of changes and sound hits measured in three short films. Nothing from them is copied or stored here",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/references/sleek-ui.md"
+     ]
+    },
+    {
+     "item": "An engine for shapes that become other shapes, with depth, edge light and motion blur",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/sleek/engine.js"
+     ]
+    }
+   ]
   }
  ]
 }

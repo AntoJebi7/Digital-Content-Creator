@@ -1,0 +1,1 @@
+{ "name": "sleek-film", "private": true, "type": "module", "dependencies": { "esbuild": "^0.25.0", "three": "^0.180.0" } }

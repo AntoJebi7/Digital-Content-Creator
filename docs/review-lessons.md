@@ -65,6 +65,8 @@ Every correction a client or user makes is written here the same day: what was w
 | Things jumped on their first frame and then crawled, so fast moves showed steps | A film curve starts softly: less than 12% of the way in the first frame at 60 frames a second. Curves made for apps start too hard | `render.mjs --motion`, then `check_motion.py` |
 | The camera was fine at 60 frames a second and stuttered at 30 | The fastest clear camera depends on the frame rate: 14% of the width a second at 24, 18% at 30, 40% at 60 | [motion.md](../skills/film-craft/references/motion.md) |
 | Curvy fonts, long dashes, cards with a coloured edge, gold or neon shine | Not used here. See [brand-and-type.md](brand-and-type.md) | `python scripts/check-text.py` and the anti-slop check |
+| A cinematic one-shot film was good but the user wanted fast, sleek interface motion | Ask for one or two films they like before choosing the category. Learn how those move and make an original one | [sleek-ui](../skills/promo-video/references/sleek-ui.md). Put the new film beside the reference |
+| A soft glow on a pale ground showed rings after compression | Keep pale grounds flat. Use glows on dark or strong colours | Look at a frame of the finished file, not the still |
 
 ## Adding a lesson
 

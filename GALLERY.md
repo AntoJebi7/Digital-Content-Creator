@@ -149,6 +149,30 @@ logo. Size [ratio].
 <tr>
 <td width="33%" valign="top">
 
+<a href="showcase/promo-sleek-live.webp"><img src="showcase/promo-sleek-live.webp" width="100%" alt="Sleek UI Motion"></a>
+
+**Sleek UI Motion**<br>One glowing shape turns into every part of the product without a cut, fast and on the beat.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a Sleek UI Motion film for
+[product], [seconds] seconds,
+[ratio]. One shape from the product
+must live through the whole film and
+become the logo. Show: [three things
+it does]. End on [line] and [link].
+Pick the song first and put every
+change on its beat.
+```
+
+<b>Good for:</b> launches, software, AI products, app ads.<br><b>Sizes:</b> any size, 16:9, 9:16, 1:1.<br><b>Credit:</b> <a href="https://github.com/AntoJebi7/Digital-Content-Creator">Digital Content Creator</a> (S-0068). Our own film, engine and sample brand.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="showcase/promo-laptop-live.webp"><img src="showcase/promo-laptop-live.webp" width="100%" alt="White Laptop"></a>
 
 **White Laptop**<br>A plain laptop opens and the camera goes into the real product on its screen.
@@ -190,6 +214,8 @@ line under each step. Size [ratio].
 </details>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/promo-angle-live.webp"><img src="showcase/promo-angle-live.webp" width="100%" alt="Tilted Screen"></a>
@@ -211,8 +237,6 @@ easy to read. Size [ratio].
 </details>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/promo-dive-live.webp"><img src="showcase/promo-dive-live.webp" width="100%" alt="Through the Title"></a>
@@ -255,6 +279,8 @@ words or fewer: [benefits]. Size
 </details>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/cam-screenshots-live.webp"><img src="showcase/cam-screenshots-live.webp" width="100%" alt="Screenshots to Film"></a>
@@ -276,8 +302,6 @@ Headline: [headline]. Size [ratio].
 </details>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/cam-angles-live.webp"><img src="showcase/cam-angles-live.webp" width="100%" alt="Angled Camera"></a>
@@ -321,6 +345,8 @@ details]. Headline: [headline]. Size
 </details>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/guided-demo-live.webp"><img src="showcase/guided-demo-live.webp" width="100%" alt="Guided Demo"></a>
@@ -341,8 +367,6 @@ data. Size [ratio].
 </details>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/guided-demo-lift-live.webp"><img src="showcase/guided-demo-lift-live.webp" width="100%" alt="Guided Demo, Raised Numbers"></a>
@@ -386,6 +410,8 @@ of the film.
 </details>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/moving-storyboard-live.webp"><img src="showcase/moving-storyboard-live.webp" width="100%" alt="Moving Storyboard"></a>

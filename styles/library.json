@@ -1891,6 +1891,33 @@
    "credit_note": "Our own film, scenes and sample brand"
   },
   {
+   "id": "promo-sleek",
+   "name": "Sleek UI Motion",
+   "kind": "promo",
+   "skill": "promo-video",
+   "source": "S-0068",
+   "ready": true,
+   "look": "One glowing shape turns into every part of the product without a cut, fast and on the beat.",
+   "suits": [
+    "launches",
+    "software",
+    "AI products",
+    "app ads"
+   ],
+   "not_for": [
+    "tutorials",
+    "stories about people"
+   ],
+   "formats": [
+    "any size",
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Make a Sleek UI Motion film for [product], [seconds] seconds, [ratio]. One shape from the product must live through the whole film and become the logo. Show: [three things it does]. End on [line] and [link]. Pick the song first and put every change on its beat.",
+   "credit_note": "Our own film, engine and sample brand"
+  },
+  {
    "id": "promo-laptop",
    "name": "White Laptop",
    "kind": "promo",

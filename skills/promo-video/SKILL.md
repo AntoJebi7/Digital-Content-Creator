@@ -47,6 +47,10 @@ Copy [white-slotted.json](examples/white-slotted.json) (screens, parts, number, 
 
 Simplify what is on screen. Show the three or four things that matter and not the whole menu. Use real screenshots when they read well at that size. No screenshot of a known app? Use [app-screens](../app-screens/SKILL.md). To explain one screenshot use [screenshot-styles](../screenshot-styles/SKILL.md).
 
+## Sleek UI motion, the fast one
+
+No cuts: a cursor becomes a box, the box a button, the button a card, the card the logo, with edge light, real depth and motion blur. For launches and app ads that should feel quick. Read [sleek-ui](references/sleek-ui.md) and start from the sample in [sleek](sleek/film.js). It works in any size.
+
 ## Four looks for recordings
 
 | Style | What you see | Best for |
