@@ -34,5 +34,6 @@ These rules are for any AI tool: Claude, Codex, Cursor, Copilot, Gemini, Windsur
 - **No skill support:** read the files directly. Everything is plain text and scripts.
 - **No terminal:** give the user the plan, the words and the finished job file, then say which command to run.
 - **No Chrome or Playwright:** the films, posters and app screens cannot be rendered. Say so. Do not replace them with a guess.
-- **No paid voice, search or scraping tool:** use the free route each guide names.
+- **No paid search or scraping tool:** use the free route each guide names.
+- **No ElevenLabs or too few credits:** no computer voice in the finished film. Use the user's own recording or words on screen with music.
 - **Cannot see pictures:** run the fit check and ask the user to look at the stills before the full render.

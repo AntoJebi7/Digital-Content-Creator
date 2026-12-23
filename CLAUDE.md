@@ -46,7 +46,9 @@ When the user gives a website, social page, business name or files, run [brand-f
 When the user corrects something, fix the job and add the lesson to [docs/review-lessons.md](docs/review-lessons.md) the same day, in general words with no client names. Before showing any video, go through that list. The ones that come up most: exact logo file, short logo intro, natural voice at a lively pace, music made for the film and never an error on screen.
 
 ## Sound and free assets
-Use [sound-and-assets](skills/sound-and-assets/SKILL.md) for effects, music, footage and voices. Only files whose licence allows paid work, with the licence record kept. Compare paid credits with the whole script before starting and switch to the free route if they do not cover it.
+Use [sound-and-assets](skills/sound-and-assets/SKILL.md) for effects, music, footage and voices. Only files whose licence allows paid work, with the licence record kept. Compare paid credits with the whole script before starting. If they do not cover effects or music, use the free route.
+
+**Voice:** ElevenLabs only. If its credits do not cover the whole script, never fall back to a voice made on the computer (Kokoro, Chatterbox, Windows, FFmpeg). Use the user's own recording or make the film with words on screen, music and effects. Say which one was used.
 
 ## Adding a source
 0. Store it before reading it. Every image, link, file or page the user shares goes into `sources/private/S-NNNN-name/` at once, with a line in `sources/private/INBOX.md`. Work from that stored copy. When the source is finished and its push to GitHub is confirmed, delete the stored copy and mark the line done. Keep the copy while any item is still unread or unpushed. Remove tracking codes and email addresses from links before opening or publishing them.
@@ -62,6 +64,8 @@ python scripts/build-gallery.py --check
 python scripts/check-text.py
 ```
 Then search the changes for client names, private addresses and keys. This repo is public. Commits carry no AI co-author line.
+
+The owner's copy is pushed over SSH as **AntoJebi7** only, never over HTTPS and never from another GitHub account. Before pushing, check that `git config user.name` says AntoJebi7 and that `ssh -T` to the remote's host answers "Hi AntoJebi7". If it names someone else, stop.
 
 ## The numbers in the README
 The panel at the top of the README is counted from the files. Never type a number into it. After adding a style, skill, source, link or font, stage the new files with git, run `python scripts/build-gallery.py`, then the same with `--check`, before every push. A total may only count things that work today.

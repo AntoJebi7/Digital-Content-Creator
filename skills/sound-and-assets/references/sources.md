@@ -24,11 +24,10 @@ Checked on December 22, 2026. Licences change, so open the licence page again be
 
 | Source | Cost | Notes |
 |---|---|---|
-| ElevenLabs | Paid credits | Best quality. Check the credits first |
-| [Kokoro](https://github.com/hexgrad/kokoro) | Free, on this computer | Apache licence. Natural English. No Tamil |
-| [Chatterbox](https://github.com/resemble-ai/chatterbox) | Free, on this computer | MIT licence. Only copy a voice with that person's written permission |
+| ElevenLabs | Paid credits | The only made voice for a finished film. Check the credits against the whole script first |
 | The user's phone | Free | Quiet room, 20 cm away, one clean take per paragraph |
-| Windows or FFmpeg voice | Free | Only for timing a draft |
+| No voice | Free | Words on screen with music and effects. Use this when the credits are too low and there is no recording |
+| [Kokoro](https://github.com/hexgrad/kokoro), [Chatterbox](https://github.com/resemble-ai/chatterbox), Windows or FFmpeg voice | Free, on this computer | **Only for timing a draft.** Not good enough for a finished film |
 
 ## Pictures and footage
 

@@ -18,7 +18,7 @@ All paths below are relative to this skill's base directory. Pieces live in the 
 
 - Read [brand and type](../../docs/brand-and-type.md) first. The client's colours, fonts and words replace the style's own. No curvy or handwriting fonts, no long dashes on screen and no comma before "and".
 - Fonts: the build embeds `kit/fonts/`. For a client's own font put its woff2 files in `<piece>/fonts/<family-name>/` and name the family in `src/head.html`.
-- Voice: if ElevenLabs is missing or out of credits, use a saved take, then a free voice on this computer, then the client's own recording, then captions with music. Choose before starting so the voice never changes halfway.
+- Voice: if ElevenLabs is missing or out of credits, use a saved take, then the client's own recording, then captions with music. Never finish a film with a voice made on this computer. Choose before starting so the voice never changes halfway.
 
 ## Non-negotiables
 

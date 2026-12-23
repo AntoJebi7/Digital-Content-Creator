@@ -83,10 +83,10 @@ python scripts/find_beats.py song.mp3 beats.json --snap 2.1,4.8,7.6
 | Effects and simple music for a drawn film | The film's own sound kit in [sound.js](../video-studio/kit/sound.js) | The library here |
 | Effects for real footage | The library here | `find_sound.py` online, then the sites in [sources.md](references/sources.md) |
 | Music with real instruments | [sources.md](references/sources.md) | The four music beds here |
-| Voice | [sources.md](references/sources.md#voice) | The user's own recording, or captions with music |
+| Voice | ElevenLabs, see [sources.md](references/sources.md#voice) | The user's own recording, or captions with music. Never a computer voice |
 | Footage, photos, icons, fonts | [sources.md](references/sources.md#pictures-and-footage) | Draw it in code |
 
-Before a paid voice or sound tool starts, compare its remaining credits with what the whole script needs. If it is not enough, switch before starting, so the voice never changes halfway. Tell the user which source was used.
+Before a paid voice or sound tool starts, compare its remaining credits with what the whole script needs. If it is not enough, switch before starting, so the voice never changes halfway. For a voice that means the user's own recording or no voice at all. Tell the user which source was used.
 
 ## Never
 
