@@ -80,6 +80,12 @@ Every correction a client or user makes is written here the same day: what was w
 | Cards that flew back to the screen vanished before they landed | Hide a card only after its copy on the screen is back | Three stills across each landing |
 | 3D words on a coloured set looked dull and brown | Give letters a little light of their own and a soft light from the camera side | Words read clearly in a small picture |
 | Loose objects flew in front of the screen and hid the words | Keep loose objects behind the phone and the text. Only the hero may pass in front | Read every word in the stills |
+| A portfolio film with thick 3D letters, glossy shapes, a rainbow gradient and a new loud ground for each scene was called childish | Use flat type, black and paper grounds and one solid accent. Put depth into light, lens, shadow and camera, not into the letters | Shrink the stills to one sheet. It reads as one brand with one accent |
+| A name written on small keys in the first scene could not be read | The first scene shows its words large and flat, one at a time, and holds the full line for a second | Read the first five seconds at phone size |
+| Air whooshes on every change were disliked although the other effects were liked | Mark a change with a short low knock and a dry tick. Keep a climbing tone for the two or three biggest moments | List the sounds by name. No whoosh unless the user likes it |
+| A person did not want their photo in their own film | Ask before a face is used. A mark, a cursor or an icon can play the person. Look for the photo inside recorded pages too | Search the recording and every still for the face |
+| 3D letters such as H and L came out as other shapes | Some fonts have outlines that cross themselves. Merge the outlines before making them solid | Draw the whole alphabet once and read it |
+| Moving panels were fine in stills and black in the finished film | Never free a picture from memory while a panel still shows it | Look at two pictures a second from the finished file |
 
 ## Adding a lesson
 
