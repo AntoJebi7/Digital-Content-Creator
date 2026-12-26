@@ -1,6 +1,6 @@
 ---
 name: cinematic-3d
-description: Lighting and surface kit for 3D films made in code with three.js, so they look filmed and not like a game or a cartoon. Soft shadows, ambient occlusion, volumetric light, height fog, steam, soft particles, softbox and practical lights, image based lighting, wet floors with flow map, refraction and reflections, displacement, bump, roughness variation, skin, foliage and scattered instances, depth of field, motion blur, selective bloom and colour grade. Use for a 3D scene, a realistic or cinematic look without Blender, or when a render looks flat, plastic, childish or half blurred. Also says which of 14 effects a scene needs, from instancing and noise to caustics, bloom and tone mapping, and when to leave each one out.
+description: Lighting and surface kit for 3D films made in code with three.js or in Blender, so they look filmed and not like a game or a cartoon. Soft shadows, ambient occlusion, volumetric light, height fog, steam, soft particles, softbox and practical lights, image based lighting, wet floors with flow map, refraction and reflections, displacement, bump, roughness variation, skin, foliage and scattered instances, depth of field, motion blur, selective bloom and colour grade. Use for a 3D scene, a realistic or cinematic look without Blender, or when a render looks flat, plastic, childish or half blurred. Also says which of 14 effects a scene needs, from instancing and noise to caustics, bloom and tone mapping, and when to leave each one out. For Blender it has a tested scene in eight steps (model, base color, texture, shading, lighting, fog, rain, post processing) with a switch for each, light layers, UV unfolding and pictures of the real viewport. Use it for a Blender film, a making-of or a viewport to final render reveal.
 ---
 
 # Cinematic 3D
@@ -15,6 +15,17 @@ node <skill>/../video-studio/kit/render.mjs look-night.html night.mp4 --fps 30 -
 ```
 
 Needs Node, Chrome, FFmpeg, `npm i -g playwright` and a graphics card. Copy `example/scene.js` into the project and change it. The kit is tested on three 0.188. A frame at 1080p took 1 to 2 seconds on a GTX 1650, so agree on stills before the film.
+
+## three.js or Blender?
+
+| Choose | When |
+|---|---|
+| three.js (this page) | Shapes made in code, live pages, words and screens in the same picture |
+| Blender ([blender-steps.md](references/blender-steps.md)) | Downloaded models, animated characters and cars, real reflections, a making-of or the viewport on screen |
+
+```bash
+blender -b --factory-startup -P <skill>/blender/steps.py -- --out shots --steps 1-8 --looks wire,solid,final
+```
 
 ## Which effects does the scene need?
 
