@@ -3259,6 +3259,33 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0069",
+   "title": "Our own study of light, air and surfaces in 3D films made in code",
+   "credit": "Digital Content Creator",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "own method",
+   "version": "2026-12-26",
+   "added": "2026-12-26",
+   "state": "done",
+   "items": [
+    {
+     "item": "Many exposures per frame for soft shadows, dark corners, lens blur and motion blur, with fog, shafts, steam, soft particles and selective bloom. Our own code, no files from others",
+     "status": "verified",
+     "used_in": [
+      "skills/cinematic-3d/kit/engine.js",
+      "skills/cinematic-3d/kit/air.js"
+     ]
+    },
+    {
+     "item": "One surface material with noise, bump, roughness variation, wet floors with flow and refraction, foliage and scattered instances",
+     "status": "verified",
+     "used_in": [
+      "skills/cinematic-3d/kit/surface.js"
+     ]
+    }
+   ]
   }
  ]
 }

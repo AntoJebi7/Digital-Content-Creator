@@ -1,0 +1,68 @@
+---
+name: cinematic-3d
+description: Lighting and surface kit for 3D films made in code with three.js, so they look filmed and not like a game or a cartoon. Soft shadows, ambient occlusion, volumetric light, height fog, steam, soft particles, softbox and practical lights, image based lighting, wet floors with flow map, refraction and reflections, displacement, bump, roughness variation, skin, foliage and scattered instances, depth of field, motion blur, selective bloom and colour grade. Use for a 3D scene, a realistic or cinematic look without Blender, or when a render looks flat, plastic, childish or half blurred.
+---
+
+# Cinematic 3D
+
+One idea makes the picture: every frame is the mean of many exposures. Each exposure moves the lens, the key light, the sky light and the time a little. Soft shadows, dark corners, lens blur, motion blur and clean edges then come out right by themselves. Read the shared rules in [CLAUDE.md](../../CLAUDE.md) first.
+
+```bash
+npm i three@0.188 esbuild                                             # in the project folder
+node <skill>/kit/build.mjs <skill>/example/scene.js night,studio      # writes look-night.html, look-studio.html and 4K pages
+node <skill>/kit/still.mjs night,studio 1,3                           # stills in st/. Stops at the first error
+node <skill>/../video-studio/kit/render.mjs look-night.html night.mp4 --fps 30 --no-audio
+```
+
+Needs Node, Chrome, FFmpeg, `npm i -g playwright` and a graphics card. Copy `example/scene.js` into the project and change it. The kit is tested on three 0.188. A frame at 1080p took 1 to 2 seconds on a GTX 1650, so agree on stills before the film.
+
+## Order of work
+
+1. **Shape** without colour. If the outline does not read, no light will save it.
+2. **Key light:** one direction, one reason (sun, window, lamp). Then the soft sky light at a third of it or less.
+3. **Surfaces:** roughness variation first, bump second, colour noise last.
+4. **Air:** fog and shafts. Stop when the far things lose contrast. The subject keeps its black.
+5. **Lens and grade** at the very end.
+
+## What is in the kit
+
+| Technique | Where | How to use it |
+|---|---|---|
+| Soft shadows, contact shadows, ambient occlusion | `engine.js` | `shadows(sun, size, res, focus)` and the same for `sky`. `st.sunSoft` is the size of the light |
+| Softbox key light | `engine.js`, `air.js` | `st.softbox = [w, h]` for the shadow and `softboxes()` for the reflection in shiny things |
+| Practical lights | `example` | A visible lamp on the line of the key light. Colour above 1 makes it glow |
+| Image based lighting | `air.js` | `skyEnv()` photographs the scene's own sky. Keep `env.soft` low so corners stay dark |
+| Volumetric light | `air.js` | `st.air`. Marched through the shadow map, so objects cut real shafts. `cone` makes a spot |
+| Height fog | `air.js` | `d` density, `y0` height, `fall` how fast it thins. `far: 0` for a lamp, `1` for the sun |
+| Volumetric steam | `air.js` | `steam: [x, y, z, strength]` above a cup, a pot or a vent |
+| Soft particles | `air.js` | `puffs()` for mist and dust. They fade where they would cut into a surface |
+| Procedural noise, bump mapping, roughness variation | `surface.js` | `surf(material, { amp, f, bump, bf, rv })` |
+| Skin and wax | `surface.js` | `sss: .4` lets warm light through |
+| Flow map, water refraction, ripples, reflection | `surface.js` | `ripples()` with `wet()` and `st.wet`. For flat floors at height 0 |
+| Displacement mapping | your geometry | Move the points of a fine mesh once with noise, then `computeVertexNormals()`. Move edges inward only |
+| Instanced foliage | `air.js` | `foliage()` with a material that has `vert: SWAY` |
+| Instance scattering | `air.js` | `scatter()` for gravel, leaves, screws. `keep(x, z)` leaves room for the subject |
+| Depth of field, motion blur | `engine.js` | `lens` and `focus` in `st.eye`. Keep `lens` small: a big one looks half blurred |
+| Selective bloom | `engine.js` | Only glowing parts bloom. White cloth and pale concrete stay clean |
+| Colour grade, film curve, grain, vignette | `engine.js` | `look.ex`, `lift`, `gain`, `sat`, `con`, `vig`, `bl` |
+
+A matcap (light baked into one round picture) is not in the kit. It suits a single object in a flat style. It ignores the lamp, so never mix it with this lighting.
+
+## Mistakes already made
+
+| It looked wrong | Do this |
+|---|---|
+| Fog hid the city and washed out the sun | Fog is a tenth of what you first think. Compare with and without it |
+| Dust looked like stars or fireflies | Under 60 specks, dim, only where the light falls |
+| Things floated on a wet floor | The lights must be mirrored together with the scene. The engine does it |
+| Gravel took over the picture | Many small, few large, none near the subject |
+| Clouds looked like snow dunes | Use round noise with creased valleys, not ridges |
+| A person's hair looked like a helmet, or like another people's hair | Ask or look up the person's hair type. Follow the comb direction, soften the hairline and keep the shine low |
+| The background blur made the film look half blurred | Subject sharp in every still. Lens at .012 or less for a person at 5 m |
+
+## Check
+
+- Stills at the start, middle and end at full size, then an enlarged face or product.
+- Subject readable in a small copy and in black and white.
+- No bright ring or gap where things touch the ground.
+- Words readable over the brightest and darkest frame.

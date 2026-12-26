@@ -1,0 +1,5 @@
+// node build.mjs scene.js night,studio   writes look-<name>.html (1920x1080) and look-<name>-4k.html next to you. Needs: npm i three esbuild
+import { createRequire } from 'node:module'; import fs from 'node:fs'; import path from 'node:path'; import { pathToFileURL } from 'node:url';
+const req = createRequire(path.resolve('x.js')), { build } = await import(pathToFileURL(req.resolve('esbuild')).href), [entry, names] = process.argv.slice(2);
+const js = (await build({ entryPoints: [entry], bundle: true, write: false, format: 'iife', minify: true, nodePaths: [path.resolve('node_modules')] })).outputFiles[0].text.replace(/<\/script/g, '<\\/script');
+for (const l of names.split(',')) for (const [s, tag] of [[1, ''], [2, '-4k']]) fs.writeFileSync(`look-${l}${tag}.html`, `<!doctype html><meta charset="utf-8"><title>${l}</title><style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style><canvas id="c"></canvas><script>window.LOOK='${l}';window.SCALE=${s};</script><script>${js}</script>`);

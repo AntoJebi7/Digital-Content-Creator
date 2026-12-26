@@ -1,0 +1,26 @@
+// Surfaces: one material with procedural noise colour, bump, roughness variation, skin scattering and a glow mask, plus wet floors and lit windows.
+import * as THREE from 'three';
+import { W, H, mirror } from './engine.js';
+import { NOISE } from './air.js';
+// share of the environment picture used for soft light. Low when `sky` already gives shadowed soft light. Set before the first frame
+export const env = { soft: '.15' }, wind = { value: 0 };
+// p: MeshPhysicalMaterial settings. amp, f: colour noise. bump, bf: fine relief. rv: roughness variation. sss: light through skin.
+// map, code, out: extra GLSL after the colour, the emissive part and the light. vert: extra GLSL that moves vertices
+export function surf(p, { amp = .3, f = 6, bump = .1, bf = 90, code = '', out = '', uni = {}, map = '', vert = '', rv = .22, sss = 0 } = {}) { const m = new THREE.MeshPhysicalMaterial(p); m.onBeforeCompile = (s) => { Object.assign(s.uniforms, uni, vert ? { wt: wind } : {}); s.vertexShader = 'varying vec3 vW,vN,vO;uniform float wt;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n' + vert).replace('#include <project_vertex>', `#include <project_vertex>
+  {vec4 q=vec4(transformed,1.);vec3 n0=objectNormal;
+  #ifdef USE_INSTANCING
+  q=instanceMatrix*q;n0=mat3(instanceMatrix)*n0;
+  #endif
+  vW=(modelMatrix*q).xyz;vN=normalize(mat3(modelMatrix)*n0);vO=position;}`); s.fragmentShader = 'varying vec3 vW,vN,vO;\n' + NOISE + (uni.mir ? 'uniform sampler2D mir;uniform vec2 res;uniform float js,ft;' : '') + '\n' + s.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+  float nz=fb(vW*${f.toFixed(2)});diffuseColor.rgb*=1.+${amp.toFixed(3)}*(nz-.48)*2.;${map}`).replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
+  {float e=${(.35 / bf).toFixed(5)};vec3 p=vW*1.;float a=fb(p*${bf.toFixed(1)});vec3 g=vec3(fb((p+vec3(e,0,0))*${bf.toFixed(1)}),fb((p+vec3(0,e,0))*${bf.toFixed(1)}),fb((p+vec3(0,0,e))*${bf.toFixed(1)}))-a;normal=normalize(normal-(viewMatrix*vec4(g,0.)).xyz*${bump.toFixed(3)}*3.);}`).replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n' + code).replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>\nroughnessFactor=clamp(roughnessFactor*(1.+${rv.toFixed(3)}*(fb(vW*${(f * 2.7).toFixed(2)}+11.)-.48)*3.),.04,1.);`).replace('#include <lights_fragment_maps>', THREE.ShaderChunk.lights_fragment_maps.replace('getIBLIrradiance( geometryNormal )', `getIBLIrradiance( geometryNormal ) * ${env.soft}`)).replace('#include <opaque_fragment>', (sss ? `{float nv=clamp(dot(normal,normalize(vViewPosition)),0.,1.);vec3 lt=reflectedLight.directDiffuse+reflectedLight.indirectDiffuse;outgoingLight+=vec3(1.,.27,.12)*dot(lt,vec3(.34))*${sss.toFixed(2)}*(.35+pow(1.-nv,2.));}` : '') + out + '\n#include <opaque_fragment>\ngl_FragColor.a=clamp(max(totalEmissiveRadiance.r,totalEmissiveRadiance.b)*4.,0.,1.);'); }; m.customProgramCacheKey = () => code + out + map + vert + env.soft + rv + '|' + sss + '|' + amp + f + bump + bf; return m; }
+// lit windows for a box building, 3.3 m by 3.1 m each: pass as `code`
+export const windows = (lit, power, warm = .6) => `{vec3 an=abs(vN);float u=an.x>an.z?vW.z:vW.x;vec2 g=vec2(u/3.3,vW.y/3.1),id=floor(g),q=fract(g);if(an.y<.5){float w=step(.14,q.x)*step(q.x,.86)*step(.24,q.y)*step(q.y,.8);float r=h31(vec3(id,floor(an.x>an.z?vW.x*.2:vW.z*.2)));float r2=h31(vec3(id.yx,3.7));diffuseColor.rgb*=mix(1.,.35,w);float on=step(r,${lit.toFixed(3)});vec3 c=mix(vec3(1.,.93,.82),vec3(1.,.62,.27),step(r2,${warm.toFixed(2)}));totalEmissiveRadiance+=c*w*on*(.35+.9*r2)*${power.toFixed(3)};}}`;
+// a wet floor: pass as surf(..., { uni: wetU, map: ripples(.34, .5), out: wet(1.35) }) and set st.wet. Water flows (flow map), drops make rings, the floor bends below the water
+export const wetU = { mir: { value: mirror.texture }, res: { value: new THREE.Vector2(W, H) }, js: { value: 0 }, ft: { value: 0 } };
+export const ripples = (lo, hi) => `float pud=0.;vec2 rip=vec2(0.);if(vN.y>.7&&vW.y>-.05){pud=smoothstep(${lo.toFixed(2)},${hi.toFixed(2)},fb(vW*vec3(.9,1.,.9)+4.));
+  vec2 fl=vec2(.55,.3)+(vec2(n3(vW*1.7),n3(vW*1.7+5.))-.5)*1.4;float p1=fract(ft*.45+n3(vW*.9)),p2=fract(p1+.5);vec3 f1=vec3((vW.xz-fl*p1*.28)*21.,1.),f2=vec3((vW.xz-fl*p2*.28)*21.+7.,4.);
+  rip=(mix(vec2(n3(f1),n3(f1+9.)),vec2(n3(f2),n3(f2+9.)),abs(1.-2.*p1))-.5)*.011;
+  for(int k=0;k<2;k++){vec2 g=vW.xz*(k==0?5.5:8.3)+float(k)*3.7,id=floor(g);float h=h31(vec3(id,float(k)+2.)),ph=ft*1.35+h*9.,q=fract(ph);vec2 o=vec2(h31(vec3(id,floor(ph))),h31(vec3(id.yx,floor(ph)+3.)))*.5+.25,dd=fract(g)-o;float l=length(dd);rip+=dd/max(l,.01)*sin((l-q*.42)*70.)*smoothstep(.07,.0,abs(l-q*.42))*(1.-q)*.02;}
+  vec3 bent=vW+vec3(rip.x,0.,rip.y)*5.;float dep=pud*.8;diffuseColor.rgb*=mix(1.,(.55+.9*fb(bent*9.)),pud)*exp(-dep*vec3(1.5,1.05,.9));}`;
+export const wet = (amt) => `if(vN.y>.7&&vW.y>-.05){float ro=mix(.035,.004,pud);vec2 j=(vec2(h31(vec3(gl_FragCoord.xy,js)),h31(vec3(gl_FragCoord.yx,js+9.)))-.5)*ro*vec2(.8,2.4)+rip*pud;vec3 rf=texture2D(mir,gl_FragCoord.xy/res+j).rgb;float cs=clamp(dot(normalize(cameraPosition-vW),vec3(0,1,0)),0.,1.);float fr=.05+.95*pow(1.-cs,4.);outgoingLight=mix(outgoingLight,rf,clamp(fr*${amt.toFixed(2)}*mix(.35,1.,pud),0.,1.));}`;

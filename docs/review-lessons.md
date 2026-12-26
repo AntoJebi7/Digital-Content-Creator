@@ -86,6 +86,9 @@ Every correction a client or user makes is written here the same day: what was w
 | A person did not want their photo in their own film | Ask before a face is used. A mark, a cursor or an icon can play the person. Look for the photo inside recorded pages too | Search the recording and every still for the face |
 | 3D letters such as H and L came out as other shapes | Some fonts have outlines that cross themselves. Merge the outlines before making them solid | Draw the whole alphabet once and read it |
 | Moving panels were fine in stills and black in the finished film | Never free a picture from memory while a panel still shows it | Look at two pictures a second from the finished file |
+| A person's hair looked like another people's hair | Look up the usual hair, skin and clothes of the person's region before modelling. Follow the comb direction and keep a soft hairline | Enlarge the face in a still and name what you see |
+| Seven style previews took too long and the client asked for three | Show the first finished preview at once. Offer three strong looks before making more | One preview is out before the second is polished |
+| 3D fog hid the background and the words | Start with a tenth of the fog and compare with and without it. See [cinematic-3d](../skills/cinematic-3d/SKILL.md) | Far things still have shape. Words read at phone size |
 
 ## Adding a lesson
 
