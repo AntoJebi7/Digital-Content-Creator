@@ -104,6 +104,7 @@ Every correction a client or user makes is written here the same day: what was w
 | A smile was lost because the face went dark as the head lifted | Light the face for the end of the movement. Let a soft warm light rise with the head | Still at the start, the middle and the end of the movement |
 | Text printed on an object touched the thing beside it | An object with words needs its own clear space, like a logo | Look at each printed word at full size |
 | Two renders at once reached the same shot and one failed | Two at once is safe on a normal PC, but each gets its own list of shots | No shot name is in both lists |
+| Effects were added because they exist, so the picture looked like a game | Name the reason in the scene for each effect and leave out the rest. See [fourteen words](../skills/cinematic-3d/references/fourteen-words.md) | The same still with the effect off. If nobody sees a difference, it goes |
 
 ## Adding a lesson
 

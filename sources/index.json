@@ -3427,6 +3427,32 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0072",
+   "title": "14 words that turn flat blocks into movie-grade 3D",
+   "credit": "The AI Copilot",
+   "url": null,
+   "type": "PDF guide, 19 pages",
+   "version": "2026-12-26",
+   "added": "2026-12-26",
+   "state": "done",
+   "items": [
+    {
+     "item": "The method: plain blocks first, one effect at a time, a switch for each and keep everything else the same",
+     "status": "verified",
+     "used_in": [
+      "skills/cinematic-3d/references/fourteen-words.md"
+     ]
+    },
+    {
+     "item": "The 14 effects, with our own rules for when to use each one, when not and how to check it. Effects missing in our kit are named there and were not rendered",
+     "status": "verified",
+     "used_in": [
+      "skills/cinematic-3d/references/fourteen-words.md"
+     ]
+    }
+   ]
   }
  ]
 }

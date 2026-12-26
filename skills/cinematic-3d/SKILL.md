@@ -1,6 +1,6 @@
 ---
 name: cinematic-3d
-description: Lighting and surface kit for 3D films made in code with three.js, so they look filmed and not like a game or a cartoon. Soft shadows, ambient occlusion, volumetric light, height fog, steam, soft particles, softbox and practical lights, image based lighting, wet floors with flow map, refraction and reflections, displacement, bump, roughness variation, skin, foliage and scattered instances, depth of field, motion blur, selective bloom and colour grade. Use for a 3D scene, a realistic or cinematic look without Blender, or when a render looks flat, plastic, childish or half blurred.
+description: Lighting and surface kit for 3D films made in code with three.js, so they look filmed and not like a game or a cartoon. Soft shadows, ambient occlusion, volumetric light, height fog, steam, soft particles, softbox and practical lights, image based lighting, wet floors with flow map, refraction and reflections, displacement, bump, roughness variation, skin, foliage and scattered instances, depth of field, motion blur, selective bloom and colour grade. Use for a 3D scene, a realistic or cinematic look without Blender, or when a render looks flat, plastic, childish or half blurred. Also says which of 14 effects a scene needs, from instancing and noise to caustics, bloom and tone mapping, and when to leave each one out.
 ---
 
 # Cinematic 3D
@@ -15,6 +15,10 @@ node <skill>/../video-studio/kit/render.mjs look-night.html night.mp4 --fps 30 -
 ```
 
 Needs Node, Chrome, FFmpeg, `npm i -g playwright` and a graphics card. Copy `example/scene.js` into the project and change it. The kit is tested on three 0.188. A frame at 1080p took 1 to 2 seconds on a GTX 1650, so agree on stills before the film.
+
+## Which effects does the scene need?
+
+Read [fourteen-words.md](references/fourteen-words.md) before choosing. It says for each of the 14 effects where it belongs, where it does not, what it depends on and how to check it, with a table for 11 kinds of scene. Start with plain blocks, add one effect at a time and drop every effect nobody would miss. Caustics, backlit leaves, a waterfall, a see-through pool and flames are not in the kit yet: the page says how to build them, so test them on stills first.
 
 ## Order of work
 
