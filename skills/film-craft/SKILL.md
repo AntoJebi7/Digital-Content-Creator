@@ -46,6 +46,7 @@ The scripts measure. They do not know whether a film is good. Say that to the us
 | "Nobody keeps watching" | [hooks.md](references/hooks.md), then [pace.md](references/pace.md) |
 | "Make it like a trailer, a vlog, an explainer" | [editing-styles.md](references/editing-styles.md) |
 | "The captions are too big, too low, wrong language" | [captions.md](references/captions.md) |
+| "Make it like this reel", "person flash", "pixel wipe" | [edit-recipes.md](../shot-moves/references/edit-recipes.md) |
 | "The changes feel cheap" | [transitions.md](references/transitions.md) |
 | "It moves like a machine", "jumpy", "stiff" | [motion.md](references/motion.md), then `scripts/check_motion.py` |
 | "More effects", "motion graphics", "3D" | [effects.md](references/effects.md) |

@@ -55,6 +55,8 @@ Frames count at 30 a second. Double them at 60. Sound is the moment of its loude
 
 A plain cut needs no whoosh. Give effects a `hit` in [add_sound.py](../../sound-and-assets/scripts/add_sound.py) and they land on the frame.
 
+**Ready to use:** pixel wipe, matched cuts, button fill, subject flash, torn print and more are working moves with frame counts in [edit recipes](../../shot-moves/references/edit-recipes.md).
+
 ## Free code
 
 - [gl-transitions](https://github.com/gl-transitions/gl-transitions): 501 shaders, MIT except two BSD files. Best for canvas and three.js. Keep the author line. Start with `Directional`, `CrossZoom`, `WhipPan`, `CircleOpen` and `FilmDissolve`.

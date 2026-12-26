@@ -1,0 +1,418 @@
+{
+ "brand": {
+  "name": "Ridge Road",
+  "accent": "#D5462B"
+ },
+ "screens": [
+  "../../../showcase/set-garage-1.jpg",
+  "../../../showcase/set-event-1.jpg",
+  "../../../showcase/set-gym-1.jpg",
+  "../../../showcase/set-cafe-1.jpg",
+  "../../../showcase/set-hotel-1.jpg",
+  "../../../showcase/set-real-estate-1.jpg",
+  "../../../showcase/set-restaurant-1.jpg",
+  "../../../showcase/set-shop-1.jpg",
+  "../../../showcase/set-school-1.jpg",
+  "../../../showcase/set-salon-1.jpg",
+  "../../../showcase/set-software-1.jpg",
+  "../../../showcase/set-clinic-1.jpg",
+  "media/maker.jpg",
+  "media/maker-cutout.png",
+  "../../screen-rebuild/examples/dashboard-shot.jpg"
+ ],
+ "parts": [
+  {
+   "screen": 1,
+   "box": [
+    20,
+    20,
+    924,
+    520
+   ]
+  },
+  {
+   "screen": 7,
+   "box": [
+    964,
+    20,
+    416,
+    520
+   ]
+  },
+  {
+   "screen": 4,
+   "box": [
+    1400,
+    20,
+    390,
+    520
+   ]
+  },
+  {
+   "screen": 3,
+   "box": [
+    20,
+    20,
+    924,
+    520
+   ]
+  },
+  {
+   "screen": 0,
+   "box": [
+    964,
+    20,
+    416,
+    520
+   ]
+  },
+  {
+   "screen": 8,
+   "box": [
+    1400,
+    20,
+    390,
+    520
+   ]
+  },
+  {
+   "screen": 5,
+   "box": [
+    20,
+    20,
+    924,
+    520
+   ]
+  },
+  {
+   "screen": 2,
+   "box": [
+    964,
+    20,
+    416,
+    520
+   ]
+  },
+  {
+   "screen": 6,
+   "box": [
+    1400,
+    20,
+    390,
+    520
+   ]
+  },
+  {
+   "screen": 9,
+   "box": [
+    20,
+    20,
+    924,
+    520
+   ]
+  },
+  {
+   "screen": 10,
+   "box": [
+    964,
+    20,
+    416,
+    520
+   ]
+  },
+  {
+   "screen": 11,
+   "box": [
+    1400,
+    20,
+    390,
+    520
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "move": "clip-tunnel",
+   "from": "2026",
+   "to": "2027",
+   "title": "A year on the road"
+  },
+  {
+   "move": "subject-flash",
+   "screen": 12,
+   "cutout": 13,
+   "next": {
+    "screen": 1,
+    "box": [
+     20,
+     20,
+     924,
+     520
+    ]
+   },
+   "title": "HANDMADE"
+  },
+  {
+   "move": "pixel-wipe",
+   "screen": {
+    "screen": 4,
+    "box": [
+     20,
+     20,
+     924,
+     520
+    ]
+   },
+   "next": {
+    "screen": 0,
+    "box": [
+     20,
+     20,
+     924,
+     520
+    ]
+   }
+  },
+  {
+   "move": "shape-cuts",
+   "at": [
+    0.8095,
+    0.5404
+   ],
+   "size": 0.5333,
+   "items": [
+    {
+     "screen": 0,
+     "box": [
+      20,
+      20,
+      924,
+      520
+     ],
+     "cut": [
+      0.8095,
+      0.5404,
+      0.3
+     ],
+     "ground": "#FFB400"
+    },
+    {
+     "screen": 1,
+     "box": [
+      20,
+      20,
+      924,
+      520
+     ],
+     "cut": [
+      0.8095,
+      0.5404,
+      0.3
+     ],
+     "ground": "#FF5A35"
+    },
+    {
+     "screen": 2,
+     "box": [
+      20,
+      20,
+      924,
+      520
+     ],
+     "cut": [
+      0.8095,
+      0.5404,
+      0.3
+     ],
+     "ground": "#D9F34A"
+    },
+    {
+     "screen": 3,
+     "box": [
+      20,
+      20,
+      924,
+      520
+     ],
+     "cut": [
+      0.8095,
+      0.5404,
+      0.3
+     ],
+     "ground": "#C0D8CB"
+    }
+   ]
+  },
+  {
+   "move": "panel-turns",
+   "items": [
+    "Fit",
+    "Ride",
+    "Fix",
+    "Repeat"
+   ]
+  },
+  {
+   "move": "button-fill",
+   "title": "Ready for winter",
+   "next_title": "Open from eight"
+  },
+  {
+   "move": "tear-apart",
+   "screen": {
+    "screen": 4,
+    "box": [
+     964,
+     20,
+     416,
+     520
+    ]
+   },
+   "title": "New plan"
+  },
+  {
+   "move": "light-beam",
+   "title": "Ridge Road"
+  },
+  {
+   "move": "one-dot",
+   "title": "One small shop",
+   "next_title": "Ridge Road",
+   "parts": [
+    {
+     "screen": 3,
+     "box": [
+      590,
+      123,
+      354,
+      354
+     ]
+    }
+   ]
+  },
+  {
+   "move": "route-dot",
+   "items": [
+    "Choose a size",
+    "Pay a deposit",
+    "Collect today"
+   ],
+   "parts": [
+    {
+     "screen": 0,
+     "box": [
+      500,
+      150,
+      444,
+      201
+     ]
+    },
+    {
+     "screen": 7,
+     "box": [
+      520,
+      190,
+      424,
+      192
+     ]
+    },
+    {
+     "screen": 5,
+     "box": [
+      520,
+      170,
+      424,
+      192
+     ]
+    }
+   ]
+  },
+  {
+   "move": "orbit-screens",
+   "subject": {
+    "screen": 13,
+    "box": [
+     600,
+     150,
+     720,
+     930
+    ]
+   }
+  },
+  {
+   "move": "dark-set",
+   "subject": {
+    "screen": 12,
+    "box": [
+     600,
+     150,
+     720,
+     930
+    ]
+   },
+   "title": "It was never about the *tools*"
+  },
+  {
+   "move": "pill-world",
+   "before": "The shop that",
+   "after": "itself",
+   "words": [
+    "books",
+    "sells",
+    "runs"
+   ]
+  },
+  {
+   "move": "words-part",
+   "title": "Every tyre | counted",
+   "parts": [
+    {
+     "screen": 0,
+     "box": [
+      520,
+      20,
+      424,
+      450
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      1410,
+      24,
+      370,
+      290
+     ]
+    },
+    {
+     "screen": 0,
+     "box": [
+      1000,
+      230,
+      380,
+      250
+     ]
+    }
+   ]
+  },
+  {
+   "move": "keys-left",
+   "word": "Create"
+  },
+  {
+   "move": "acting-words"
+  },
+  {
+   "move": "roll-rewrite",
+   "words": [
+    "Find my size",
+    "Book a fitting",
+    "Send a reminder"
+   ]
+  },
+  {
+   "move": "heat-title",
+   "title": "Still warm"
+  }
+ ]
+}

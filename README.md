@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="250 styles: 21 promo videos and edits, 33 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 21 skills, 12 business types, 171 moving previews, 55 credited sources, 508 linked resources, 40 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="268 styles: 21 promo videos and edits, 51 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 21 skills, 12 business types, 189 moving previews, 56 credited sources, 508 linked resources, 40 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -73,7 +73,7 @@ Works from a website, your own app or only screenshots. How it works: [guided de
 
 ## Camera and motion moves
 
-33 single shots and scene changes to use alone or in a row. Give a screenshot or a line of text and pick a move.
+51 single shots, edits and scene changes to use alone or in a row. Give a screenshot or a line of text and pick a move.
 
 <table>
 <tr>
@@ -91,9 +91,19 @@ Works from a website, your own app or only screenshots. How it works: [guided de
 <td width="33%"><img src="showcase/move-tile-gather-live.webp" alt="Gathering Tiles move"><br><b>Gathering Tiles.</b> Small tiles fly in and lock together into the full screen.</td>
 <td width="33%"><img src="showcase/move-group-photo-live.webp" alt="Group Photo move"><br><b>Group Photo.</b> Everything shown so far comes back and gathers around the logo.</td>
 </tr>
+<tr>
+<td width="33%"><img src="showcase/move-subject-flash-live.webp" alt="Subject Flash move"><br><b>Subject Flash.</b> Only the person or product turns white on the beat, then a negative picture carries the cut.</td>
+<td width="33%"><img src="showcase/move-pixel-wipe-live.webp" alt="Pixel Wipe move"><br><b>Pixel Wipe.</b> Blocks in the brand colour eat one picture and leave the next.</td>
+<td width="33%"><img src="showcase/move-orbit-screens-live.webp" alt="Screens in Orbit move"><br><b>Screens in Orbit.</b> Screens circle a person, passing in front of them and behind them.</td>
+</tr>
+<tr>
+<td width="33%"><img src="showcase/move-clip-tunnel-live.webp" alt="Clip Tunnel move"><br><b>Clip Tunnel.</b> Dozens of clips pour out of the middle and fly past the camera until one number is left.</td>
+<td width="33%"><img src="showcase/move-light-beam-live.webp" alt="Light Beam move"><br><b>Light Beam.</b> Two plain shapes click together as a lamp and its beam finds the name.</td>
+<td width="33%"><img src="showcase/move-pill-world-live.webp" alt="Pill World move"><br><b>Pill World.</b> The word in the pill grows until the pill is the next scene.</td>
+</tr>
 </table>
 
-The other 24 are in the [gallery](GALLERY.md#camera-and-motion-moves). How it works: [shot moves](skills/shot-moves/SKILL.md).
+The other 33 are in the [gallery](GALLERY.md#camera-and-motion-moves). How it works: [shot moves](skills/shot-moves/SKILL.md). Saw an edit in a reel? [Edit recipes](skills/shot-moves/references/edit-recipes.md) name it and give its frame counts.
 
 ## Presentations
 

@@ -9,7 +9,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
-const here = path.dirname(fileURLToPath(import.meta.url)), kit = path.join(here, '../../video-studio/kit'), engine = path.join(here, '../../promo-video/white/engine.js'), code = fs.readFileSync(path.join(here, '../kit/moves.js'), 'utf8');
+const here = path.dirname(fileURLToPath(import.meta.url)), kit = path.join(here, '../../video-studio/kit'), engine = path.join(here, '../../promo-video/white/engine.js'), code = ['moves.js', 'edits.js'].map((f) => fs.readFileSync(path.join(here, '../kit', f), 'utf8')).join('\n');
 const args = process.argv.slice(2), opt = (n, d) => { const i = args.indexOf('--' + n); return i < 0 ? d : args[i + 1]; }, die = (m) => { console.error('shots: ' + m); process.exit(1); };
 const NAMES = Object.fromEntries([...code.matchAll(/^MOVES(?:\.(\w+)|\['([\w-]+)'\]) = .*?\{ +\/\/ (.+)$/gm)].map((m) => [m[1] || m[2], m[3]]));
 if (args.includes('--list')) { for (const [n, d] of Object.entries(NAMES)) console.log(n.padEnd(16), d); process.exit(0); }

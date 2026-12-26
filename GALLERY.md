@@ -1248,6 +1248,400 @@ or any].
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-clip-tunnel-live.webp"><img src="showcase/move-clip-tunnel-live.webp" width="100%" alt="Clip Tunnel"></a>
+
+**Clip Tunnel**<br>Dozens of clips pour out of the middle and fly past the camera until one number is left.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Clip
+Tunnel edit with these [30 or more
+clips or pictures], from [2026] to
+[2027], with the last line [text].
+Brand colour [colour], logo [file].
+Size: [16:9 or any].
+```
+
+<b>Good for:</b> year in review, portfolios.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-subject-flash-live.webp"><img src="showcase/move-subject-flash-live.webp" width="100%" alt="Subject Flash"></a>
+
+**Subject Flash**<br>Only the person or product turns white on the beat, then a negative picture carries the cut.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Subject Flash edit on [this shot]
+with [person or product] cut out,
+the title [word] behind them and
+[next shot] after the cut. Brand
+colour [colour], logo [file]. Size:
+[16:9 or any].
+```
+
+<b>Good for:</b> vlogs, product drops.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-pixel-wipe-live.webp"><img src="showcase/move-pixel-wipe-live.webp" width="100%" alt="Pixel Wipe"></a>
+
+**Pixel Wipe**<br>Blocks in the brand colour eat one picture and leave the next.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Pixel Wipe edit from [first picture]
+to [second picture]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> software, old to new.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-shape-cuts-live.webp"><img src="showcase/move-shape-cuts-live.webp" width="100%" alt="Matched Cuts"></a>
+
+**Matched Cuts**<br>Hard cuts five times a second while the same shape stays in the same place.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Matched Cuts edit with these [four
+to eight pictures], all matched on
+the [round shape, face or horizon].
+Brand colour [colour], logo [file].
+Size: [16:9 or any].
+```
+
+<b>Good for:</b> many subjects with one form, music.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-panel-turns-live.webp"><img src="showcase/move-panel-turns-live.webp" width="100%" alt="Panel Turns"></a>
+
+**Panel Turns**<br>Every word brings its own coloured panel, each from another side.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Panel Turns edit with the words
+[word, word, word, word]. Brand
+colour [colour], logo [file]. Size:
+[16:9 or any].
+```
+
+<b>Good for:</b> three to five short words.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-button-fill-live.webp"><img src="showcase/move-button-fill-live.webp" width="100%" alt="Button Fill"></a>
+
+**Button Fill**<br>The button runs out of the frame, comes back larger and becomes the next scene.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Button Fill edit from a card that
+says [text] to a scene that says
+[answer]. Brand colour [colour],
+logo [file]. Size: [16:9 or any].
+```
+
+<b>Good for:</b> calls to action.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-tear-apart-live.webp"><img src="showcase/move-tear-apart-live.webp" width="100%" alt="Torn Print"></a>
+
+**Torn Print**<br>A printed picture is torn into pieces and the message lies below it.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Torn
+Print edit with [picture] torn apart
+and [message] below. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> the old way ends.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-light-beam-live.webp"><img src="showcase/move-light-beam-live.webp" width="100%" alt="Light Beam"></a>
+
+**Light Beam**<br>Two plain shapes click together as a lamp and its beam finds the name.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Light Beam edit that reveals [name].
+Brand colour [colour], logo [file].
+Size: [16:9 or any].
+```
+
+<b>Good for:</b> name reveals.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-one-dot-live.webp"><img src="showcase/move-one-dot-live.webp" width="100%" alt="One Dot"></a>
+
+**One Dot**<br>A full stop jumps up, opens as a picture and lands as the full stop of the name.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the One
+Dot edit from the line [text]
+through [picture] to the name
+[name]. Brand colour [colour], logo
+[file]. Size: [16:9 or any].
+```
+
+<b>Good for:</b> films with one idea.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-route-dot-live.webp"><img src="showcase/move-route-dot-live.webp" width="100%" alt="Route Dot"></a>
+
+**Route Dot**<br>The pressed button shrinks to a dot, walks a dotted line and opens the next card.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Route Dot edit for the steps [first,
+second, third] with [a picture for
+each]. Brand colour [colour], logo
+[file]. Size: [16:9 or any].
+```
+
+<b>Good for:</b> steps in order, bookings.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-orbit-screens-live.webp"><img src="showcase/move-orbit-screens-live.webp" width="100%" alt="Screens in Orbit"></a>
+
+**Screens in Orbit**<br>Screens circle a person, passing in front of them and behind them.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Screens in Orbit edit around
+[person, product or logo] with these
+[five to nine screens]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> what someone runs or makes.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-dark-set-live.webp"><img src="showcase/move-dark-set-live.webp" width="100%" alt="Dark Set"></a>
+
+**Dark Set**<br>One light in a dark room, words that begin as solid blocks and a drawn line that will not sit still.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Dark
+Set edit with [person or object] in
+the light and the line [text]. Brand
+colour [colour], logo [file]. Size:
+[16:9 or any].
+```
+
+<b>Good for:</b> serious stories.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-pill-world-live.webp"><img src="showcase/move-pill-world-live.webp" width="100%" alt="Pill World"></a>
+
+**Pill World**<br>The word in the pill grows until the pill is the next scene, then the verbs roll through.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Pill
+World edit for the line [The shop
+that] [verb] [itself], then the
+verbs [verb, verb]. Brand colour
+[colour], logo [file]. Size: [16:9
+or any].
+```
+
+<b>Good for:</b> software launches.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-words-part-live.webp"><img src="showcase/move-words-part-live.webp" width="100%" alt="Words Part"></a>
+
+**Words Part**<br>The sentence opens in the middle and lets the real thing in.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Words Part edit for the line [first
+half | second half] with [one to
+three pictures] in the gap. Brand
+colour [colour], logo [file]. Size:
+[16:9 or any].
+```
+
+<b>Good for:</b> naming one object.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-keys-left-live.webp"><img src="showcase/move-keys-left-live.webp" width="100%" alt="Last Keys"></a>
+
+**Last Keys**<br>A keyboard goes dark key by key until only the word is left.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Last
+Keys edit that leaves the word
+[word]. Brand colour [colour], logo
+[file]. Size: [16:9 or any].
+```
+
+<b>Good for:</b> one word.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/move-acting-words-live.webp"><img src="showcase/move-acting-words-live.webp" width="100%" alt="Acting Words"></a>
+
+**Acting Words**<br>Each word does what it says, on its own colour.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Acting Words edit with the words
+[stretch, spin, bounce, snap]. Brand
+colour [colour], logo [file]. Size:
+[16:9 or any].
+```
+
+<b>Good for:</b> verbs, sport.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-roll-rewrite-live.webp"><img src="showcase/move-roll-rewrite-live.webp" width="100%" alt="Rolling Rewrite"></a>
+
+**Rolling Rewrite**<br>The logo rolls through the search bar and changes what is written.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the
+Rolling Rewrite edit with the
+questions [first, second, third].
+Brand colour [colour], logo [file].
+Size: [16:9 or any].
+```
+
+<b>Good for:</b> search, assistants.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/move-heat-title-live.webp"><img src="showcase/move-heat-title-live.webp" width="100%" alt="Heat Title"></a>
+
+**Heat Title**<br>A word seen by a heat camera, bright first and then dark against the glow.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a [3 second] shot with the Heat
+Title edit with the word [text].
+Brand colour [colour], logo [file].
+Size: [16:9 or any].
+```
+
+<b>Good for:</b> heat, food or fear.<br><b>Sizes:</b> 16:9, 9:16, 4:5, 1:1, any other.<br><b>Credit:</b> @diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram (S-0070). Our own code, pictures and words. The films we learned from are named in the source.
+
+</details>
+
+</td>
+</tr>
 </table>
 
 ## Screen recording and screenshots

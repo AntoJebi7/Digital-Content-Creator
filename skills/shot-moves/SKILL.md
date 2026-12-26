@@ -1,6 +1,6 @@
 ---
 name: shot-moves
-description: Camera, type and transition moves for product films, ready to use one by one or as a chain. 33 working moves such as crash zoom, pointer tour, parts lifting off a screen, dealt cards, a wall of screens, words that change in place, a chart that breaks its scale, a circle opening into the next screen and a closing group shot. Takes screenshots and words, any brand colour and any size. Also holds an index of 124 shot ideas. Use when a video needs a stronger shot, a transition, a camera move or a shot list, or when the user names one of these moves.
+description: Camera, type and transition moves for product films, ready to use one by one or as a chain. 51 working moves and edits such as crash zoom, pointer tour, parts lifting off a screen, dealt cards, a wall of screens, words that change in place, a chart that breaks its scale, a circle opening into the next screen and a closing group shot. Also 18 named edits from current reels: clip tunnel, person or subject flash, pixel wipe, matched cuts, light beam, screens in orbit, words that act and more, with frame counts. Takes screenshots and words, any brand colour and any size. Also holds an index of 124 shot ideas. Use when a video needs a stronger shot, a transition, a camera move or a shot list, when the user names one of these moves or edits or shows a reel and wants the same kind of edit.
 ---
 
 # Shot moves
@@ -33,7 +33,15 @@ Needs Node, FFmpeg, Chrome and `npm i -g playwright`. Copy [marsh-trade.json](ex
 | Prove a change | `before-after`, `axis-break`, `gauge`, `dots-to-number`, `flip-cards` | `labels`, `values`, `value`, `number`, `items` |
 | Show one simple action | `switch`, `type-filter`, `voice` | `items`, `search`, `say` |
 | Change the scene | `iris`, `blinds`, `theme-sweep`, `quad` | `next`, `spot`, `dark` |
+| Flash, cut or wipe like a reel | `subject-flash`, `shape-cuts`, `pixel-wipe`, `panel-turns`, `button-fill`, `tear-apart` | `beats`, `cutout`, `next`, `items`, `step` |
+| Let one object carry the film | `light-beam`, `one-dot`, `route-dot`, `orbit-screens` | `title`, `next_title`, `items`, `subject` |
+| Make the words act | `pill-world`, `words-part`, `keys-left`, `acting-words`, `roll-rewrite` | `words`, `word`, `items` |
+| Set a mood or look back | `dark-set`, `heat-title`, `clip-tunnel` | `title`, `subject`, `from`, `to` |
 | Close | `strip-away`, `group-photo` | `button`, `title` |
+
+## "Make it like this reel"
+
+Open [edit recipes](references/edit-recipes.md). It names 18 edits, gives the frame counts seen in eleven films, says why each is worth using and lists the moves that rebuild each film. A working job with all of them is [edit-moves.json](examples/edit-moves.json). Real people need a cut-out: a transparent PNG as large as the shot. Flash a whole bright picture three times a second at most.
 
 ## Put them together
 

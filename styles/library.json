@@ -4967,6 +4967,445 @@
    "credit_note": "Our own code. The idea list we learned from is in the source"
   },
   {
+   "id": "move-clip-tunnel",
+   "name": "Clip Tunnel",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "Dozens of clips pour out of the middle and fly past the camera until one number is left.",
+   "suits": [
+    "year in review",
+    "portfolios"
+   ],
+   "not_for": [
+    "fewer than ten pictures"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Clip Tunnel edit with these [30 or more clips or pictures], from [2026] to [2027], with the last line [text]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-subject-flash",
+   "name": "Subject Flash",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "Only the person or product turns white on the beat, then a negative picture carries the cut.",
+   "suits": [
+    "vlogs",
+    "product drops"
+   ],
+   "not_for": [
+    "calm brands"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Subject Flash edit on [this shot] with [person or product] cut out, the title [word] behind them and [next shot] after the cut. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-pixel-wipe",
+   "name": "Pixel Wipe",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "Blocks in the brand colour eat one picture and leave the next.",
+   "suits": [
+    "software",
+    "old to new"
+   ],
+   "not_for": [
+    "luxury"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Pixel Wipe edit from [first picture] to [second picture]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-shape-cuts",
+   "name": "Matched Cuts",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "Hard cuts five times a second while the same shape stays in the same place.",
+   "suits": [
+    "many subjects with one form",
+    "music"
+   ],
+   "not_for": [
+    "shapes that do not match"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Matched Cuts edit with these [four to eight pictures], all matched on the [round shape, face or horizon]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-panel-turns",
+   "name": "Panel Turns",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "Every word brings its own coloured panel, each from another side.",
+   "suits": [
+    "three to five short words"
+   ],
+   "not_for": [
+    "sentences"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Panel Turns edit with the words [word, word, word, word]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-button-fill",
+   "name": "Button Fill",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "The button runs out of the frame, comes back larger and becomes the next scene.",
+   "suits": [
+    "calls to action"
+   ],
+   "not_for": [
+    "screens with many buttons"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Button Fill edit from a card that says [text] to a scene that says [answer]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-tear-apart",
+   "name": "Torn Print",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "A printed picture is torn into pieces and the message lies below it.",
+   "suits": [
+    "the old way ends"
+   ],
+   "not_for": [
+    "good news about the picture"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Torn Print edit with [picture] torn apart and [message] below. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-light-beam",
+   "name": "Light Beam",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "Two plain shapes click together as a lamp and its beam finds the name.",
+   "suits": [
+    "name reveals"
+   ],
+   "not_for": [
+    "long names"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Light Beam edit that reveals [name]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-one-dot",
+   "name": "One Dot",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "A full stop jumps up, opens as a picture and lands as the full stop of the name.",
+   "suits": [
+    "films with one idea"
+   ],
+   "not_for": [
+    "names with a dot in them"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the One Dot edit from the line [text] through [picture] to the name [name]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-route-dot",
+   "name": "Route Dot",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "The pressed button shrinks to a dot, walks a dotted line and opens the next card.",
+   "suits": [
+    "steps in order",
+    "bookings"
+   ],
+   "not_for": [
+    "choices without an order"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Route Dot edit for the steps [first, second, third] with [a picture for each]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-orbit-screens",
+   "name": "Screens in Orbit",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "Screens circle a person, passing in front of them and behind them.",
+   "suits": [
+    "what someone runs or makes"
+   ],
+   "not_for": [
+    "screens that must be read"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Screens in Orbit edit around [person, product or logo] with these [five to nine screens]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-dark-set",
+   "name": "Dark Set",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "One light in a dark room, words that begin as solid blocks and a drawn line that will not sit still.",
+   "suits": [
+    "serious stories"
+   ],
+   "not_for": [
+    "happy offers"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Dark Set edit with [person or object] in the light and the line [text]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-pill-world",
+   "name": "Pill World",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "The word in the pill grows until the pill is the next scene, then the verbs roll through.",
+   "suits": [
+    "software launches"
+   ],
+   "not_for": [
+    "lines without a strong verb"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Pill World edit for the line [The shop that] [verb] [itself], then the verbs [verb, verb]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-words-part",
+   "name": "Words Part",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "The sentence opens in the middle and lets the real thing in.",
+   "suits": [
+    "naming one object"
+   ],
+   "not_for": [
+    "three things at once"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Words Part edit for the line [first half | second half] with [one to three pictures] in the gap. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-keys-left",
+   "name": "Last Keys",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "A keyboard goes dark key by key until only the word is left.",
+   "suits": [
+    "one word"
+   ],
+   "not_for": [
+    "more than eight letters"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Last Keys edit that leaves the word [word]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-acting-words",
+   "name": "Acting Words",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "Each word does what it says, on its own colour.",
+   "suits": [
+    "verbs",
+    "sport"
+   ],
+   "not_for": [
+    "nouns that cannot act"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Acting Words edit with the words [stretch, spin, bounce, snap]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-roll-rewrite",
+   "name": "Rolling Rewrite",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "The logo rolls through the search bar and changes what is written.",
+   "suits": [
+    "search",
+    "assistants"
+   ],
+   "not_for": [
+    "long questions"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Rolling Rewrite edit with the questions [first, second, third]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
+   "id": "move-heat-title",
+   "name": "Heat Title",
+   "kind": "move",
+   "skill": "shot-moves",
+   "source": "S-0070",
+   "ready": true,
+   "look": "A word seen by a heat camera, bright first and then dark against the glow.",
+   "suits": [
+    "heat, food or fear"
+   ],
+   "not_for": [
+    "topics without heat"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "4:5",
+    "1:1",
+    "any other"
+   ],
+   "prompt": "Make a [3 second] shot with the Heat Title edit with the word [text]. Brand colour [colour], logo [file]. Size: [16:9 or any].",
+   "credit_note": "Our own code, pictures and words. The films we learned from are named in the source"
+  },
+  {
    "id": "guided-demo",
    "name": "Guided Demo",
    "kind": "promo",

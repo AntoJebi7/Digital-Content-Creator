@@ -3286,6 +3286,104 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0070",
+   "title": "Eleven short edits, studied frame by frame",
+   "credit": "@diego_bastardo, @simon_saad, @thecreatorstudioo, @eth.motion, @kreatively.ke, @hamza_naimii, @qasim.motion, @mahdiedits_, @eujeanlino, @cevox_ and @whatswrongwithkhubab on Instagram",
+   "type": "video study",
+   "version": "2026-12-26",
+   "added": "2026-12-26",
+   "state": "done",
+   "items": [
+    {
+     "item": "Year recap with a tunnel of clips, @diego_bastardo. Picture read on its frames, sound only measured",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/references/edit-recipes.md",
+      "skills/shot-moves/kit/edits.js"
+     ]
+    },
+    {
+     "item": "Five effects for vlogs, @simon_saad. Picture read on its frames, sound only measured",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/references/edit-recipes.md",
+      "skills/shot-moves/kit/edits.js"
+     ]
+    },
+    {
+     "item": "Studio name with a light beam, @thecreatorstudioo. Picture read on its frames, sound only measured",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/references/edit-recipes.md",
+      "skills/shot-moves/kit/edits.js"
+     ]
+    },
+    {
+     "item": "Shop software launch, @eth.motion. Picture read on its frames, sound only measured",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/references/edit-recipes.md",
+      "skills/shot-moves/kit/edits.js"
+     ]
+    },
+    {
+     "item": "Assistant that books, @kreatively.ke. Picture read on its frames, sound only measured",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/references/edit-recipes.md",
+      "skills/shot-moves/kit/edits.js"
+     ]
+    },
+    {
+     "item": "Designer's reel in mixed media, @hamza_naimii. The pixel flower and 3D room are described, not built. Picture read on its frames, sound only measured",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/references/edit-recipes.md",
+      "skills/shot-moves/kit/edits.js"
+     ]
+    },
+    {
+     "item": "One colour on black, @qasim.motion. Already covered by our sleek engine. Picture read on its frames, sound only measured",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/references/edit-recipes.md"
+     ]
+    },
+    {
+     "item": "What are you afraid of, @mahdiedits_. Picture read on its frames, sound only measured",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/references/edit-recipes.md",
+      "skills/shot-moves/kit/edits.js"
+     ]
+    },
+    {
+     "item": "Travel app filmed on a monitor, @eujeanlino. Picture read on its frames, sound only measured",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/references/edit-recipes.md",
+      "skills/shot-moves/kit/edits.js"
+     ]
+    },
+    {
+     "item": "Swiss motion reel, @cevox_. Picture read on its frames, sound only measured",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/references/edit-recipes.md",
+      "skills/shot-moves/kit/edits.js"
+     ]
+    },
+    {
+     "item": "Create, @whatswrongwithkhubab. Picture read on its frames, sound only measured",
+     "status": "verified",
+     "used_in": [
+      "skills/shot-moves/references/edit-recipes.md",
+      "skills/shot-moves/kit/edits.js"
+     ]
+    }
+   ]
   }
  ]
 }
