@@ -3384,6 +3384,49 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0071",
+   "title": "Our own long 3D film with one voice recording and one song",
+   "credit": "Digital Content Creator",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "own method",
+   "version": "2026-12-26",
+   "added": "2026-12-26",
+   "state": "done",
+   "items": [
+    {
+     "item": "Cut one long recording into its script lines and place them. Tested on a recording of 31 lines, with a missing and an extra line as counter tests",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/scripts/split_voice.py",
+      "skills/sound-and-assets/scripts/voice_mix.py"
+     ]
+    },
+    {
+     "item": "Make a song longer by whole bars at the point where both sides sound alike",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/scripts/extend_song.py"
+     ]
+    },
+    {
+     "item": "Measure how clearly words stand out from the picture. Tested on 28 shots and six pictures with known answers",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/scripts/check_words.py"
+     ]
+    },
+    {
+     "item": "How a film of several minutes is drawn shot by shot, and the lessons from its corrections",
+     "status": "verified",
+     "used_in": [
+      "skills/cinematic-3d/SKILL.md",
+      "docs/review-lessons.md",
+      "skills/film-craft/references/captions.md"
+     ]
+    }
+   ]
   }
  ]
 }

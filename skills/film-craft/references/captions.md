@@ -53,6 +53,7 @@ Leave captions out, or thin them, when the picture already shows the same words,
 - No letter spacing, no capitals and no false italics. Line height 1.35 to 1.5, for Arabic up to 1.6.
 - Tamil is long. Three lines are normal on tall video. Break between words and keep a verb with its ending.
 - Mixed speech: write what was said. Keep product names in the brand's spelling. Choose one way for the whole film: mixed scripts or all in one.
+- Two languages on every screen: the main one large, the second below it at 0.55 to 0.75 of the size and in one line if it fits. Both come from the same line of the script, so neither can be forgotten. Break the main one by sense, not by width.
 - Someone who reads the language approves the final text.
 
 Free fonts, all under the open font licence at [Google Fonts](https://github.com/google/fonts/tree/main/ofl): Tamil: Mukta Malar, Hind Madurai, Catamaran, Anek Tamil, Noto Sans Tamil. Hindi: Mukta, Poppins, Anek Devanagari. Sinhala: Noto Sans Sinhala, Abhaya Libre. Arabic: IBM Plex Sans Arabic, Cairo, Tajawal.
@@ -72,4 +73,4 @@ If the script exists, use its words and take only the times from the recording. 
 
 ## Check
 
-Overlaps, gaps, length, speed and size are in [check_pace.py](../scripts/check_pace.py) when captions are listed as `caption`. By eye, on five stills: contrast of 4.5 to 1 behind the words, no face or logo covered, no missing letters. At the end turn the finished sound back into text and compare it with the captions.
+Overlaps, gaps, length, speed and size are in [check_pace.py](../scripts/check_pace.py) when captions are listed as `caption`. Contrast comes from [check_words.py](../scripts/check_words.py) with two pictures of the same moment, with and without the words. By eye, on five stills: contrast of 4.5 to 1 behind the words, no face or logo covered, no missing letters. At the end turn the finished sound back into text and compare it with the captions.

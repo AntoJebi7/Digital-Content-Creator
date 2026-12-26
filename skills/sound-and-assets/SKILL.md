@@ -60,6 +60,29 @@ python scripts/voice_mix.py voice.mp3 phrases.json music.wav mix.wav --effects e
 
 [phrases.json](examples/phrases.json) lists start and end in the recording and the second in the film. It prints the levels. The voice should sit 12 to 14 dB above the music while someone speaks. Claude can measure sound but not hear it, so ask the user to listen.
 
+The average can hide a loud chorus under one line. The script names the weakest phrase. Add `--even` to lower the song further only where a phrase needs it.
+
+### One long recording
+
+The user reads or generates the whole script in one take, with a clear pause after every line. Give them the script as one block to copy. Then:
+
+```bash
+python scripts/split_voice.py voice.mp3 lines.json phrases.json     # finds each line and says when to look again
+python scripts/voice_mix.py voice.mp3 phrases.json music.wav mix.wav --even
+```
+
+[lines.json](examples/lines.json) holds every line and its second in the film. The script stops when the number of parts differs from the number of lines, or when a part is too long or too short for its words. A missing line would otherwise move every line after it to the wrong scene. It compares lengths, not words, so the user still listens once.
+
+## Make a song longer
+
+When a scene is added, repeat whole bars and keep the real ending. Take tempo and first beat from `find_beats.py`:
+
+```bash
+python scripts/extend_song.py song.mp3 longer.wav --bpm 112 --first 0.32 --bars 8 --between 200,250
+```
+
+It compares the sound at every bar line and prints the five best joins. Choose one that falls under a spoken line. The repeated bars may repeat sung words, so ask the user to listen.
+
 ## Check a song for voices
 
 Singing or a spoken word fights with a voice-over and often hides at the start or the end of a track. Check the whole file, not one minute of it:

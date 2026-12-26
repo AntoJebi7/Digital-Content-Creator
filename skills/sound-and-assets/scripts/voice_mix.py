@@ -30,6 +30,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('voice'); p.add_argument('phrases'); p.add_argument('music'); p.add_argument('out')
     p.add_argument('--effects'); p.add_argument('--above', type=float, default=13, help='voice above music in dB, measured while someone speaks')
+    p.add_argument('--even', action='store_true', help='lower a loud part of the song further under each phrase that needs it. For songs that rise and fall')
     p.add_argument('--loudness', type=float, default=-14)
     a = p.parse_args()
     plan = json.load(open(a.phrases, encoding='utf8')); n = round(plan['length'] * SR)
@@ -50,7 +51,18 @@ def main():
     music *= np.interp(np.arange(n), np.arange(len(line)) * hop, line)[:, None].astype('f4')
     # Compare the two only where someone speaks. Pauses would make the music look louder than it is under the voice.
     said = np.repeat(talk, hop)[:n]; under = (lambda x: lufs(x[said])) if said.sum() > SR else lufs
-    v = lufs(voice); music *= 10 ** ((under(voice) - a.above - under(music)) / 20); mix = voice + music
+    v = lufs(voice); music *= 10 ** ((under(voice) - a.above - under(music)) / 20); 
+    # The average hides a loud chorus under one phrase, so measure every phrase by itself.
+    rms = lambda x: 20 * np.log10(np.sqrt((x.astype(float) ** 2).mean()) + 1e-9); spans = [(round(at * SR), round((at + e - s) * SR)) for s, e, at in plan['phrases']]
+    if a.even:
+        cut = np.zeros(n)
+        for i, j in spans:
+            need = a.above - (rms(voice[i:j]) - rms(music[i:j]))
+            if need > 0: lo, hi = max(0, i - int(.4 * SR)), min(n, j + int(.6 * SR)); cut[lo:hi] = np.maximum(cut[lo:hi], need)
+        w = int(.3 * SR); c = np.cumsum(np.pad(cut, (w // 2 + 1, w - w // 2 - 1), mode='edge')); smooth = np.append(c[w:] - c[:-w], 0)[:n] / w
+        music *= 10 ** (-np.pad(smooth, (0, n - len(smooth))) / 20)[:, None].astype('f4')
+    gaps = [rms(voice[i:j]) - rms(music[i:j]) for i, j in spans]; low = int(np.argmin(gaps)); mix = voice + music
+    print(f'weakest phrase: number {low + 1} at {spans[low][0] / SR:.1f} s, {gaps[low]:.1f} dB above the music' + ('' if gaps[low] > a.above - 4 or a.even else '. Try --even'))
     print(f'voice {under(voice) - under(music):.1f} dB above the music while someone speaks')
     if a.effects:
         fx = fit(read(a.effects), n); mix += fx; print(f'effects {lufs(fx):.1f} LUFS')

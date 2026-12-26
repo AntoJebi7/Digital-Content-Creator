@@ -48,6 +48,19 @@ Needs Node, Chrome, FFmpeg, `npm i -g playwright` and a graphics card. Copy `exa
 
 A matcap (light baked into one round picture) is not in the kit. It suits a single object in a flat style. It ignores the lamp, so never mix it with this lighting.
 
+## A film of several minutes
+
+A film of 4 min 42 s in 30 shots was made with this kit on a GTX 1650. What made it possible:
+
+- **One clip for each shot.** A corrected shot is drawn alone and the rest stay. Note finished shots in a small file, so a stopped render goes on where it left off.
+- **Lengths from the song.** Every shot lasts whole bars and starts on a full frame. Write the starts to one file that the voice, the song and the words all read.
+- **One place, many shots.** Build the site, the room and the home once. A new hour of the day, another lens and other weather make the next shot.
+- **Exposures:** 32 a frame for most shots, 64 where small lights such as a city lie out of focus. Fewer leave grain in the blur.
+- **Time:** a shot of 8.6 s at 24 frames a second took 2 to 7 minutes. Two shots at once ran safely with 4 GB of graphics memory. More was not tried.
+- **A finished shot on a screen.** To show a video call or a message on a phone, take 9 to 12 small pictures a second from the finished clip, put them on one sheet and step through it. It is cheap and matches the film exactly.
+- **People:** one body and several heads. Eyes open, half closed and closed, calm and smiling. Change heads during a blink or a turn.
+- **Join** the clips and read the finished file again: number of pictures, length and sound.
+
 ## Mistakes already made
 
 | It looked wrong | Do this |

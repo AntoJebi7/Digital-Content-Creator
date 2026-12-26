@@ -31,6 +31,7 @@ The three that matter most: the hook, the story and the sound.
     ```bash
     python scripts/check_film.py film.mp4               # stray frames, flashes, stillness, silence, loudness
     python scripts/gate.py new film.mp4 gate.json       # what is still open before posting
+    python scripts/check_words.py with.png without.png  # do the words stand out from the picture behind them
     ```
 
     [publish.md](references/publish.md) explains each line, the AI labels, the rights and the test with two or three people.
@@ -54,4 +55,4 @@ The scripts measure. They do not know whether a film is good. Say that to the us
 | "Can I post this?" | [publish.md](references/publish.md) |
 | "Give me the prompts" | [prompts.md](references/prompts.md) |
 
-The scripts need Python 3.10 or newer. `check_film.py` and `gate.py` also need FFmpeg and `pip install numpy`. No account and no key.
+The scripts need Python 3.10 or newer. `check_film.py` and `gate.py` also need FFmpeg and `pip install numpy`, `check_words.py` needs `pip install numpy pillow`. No account and no key.

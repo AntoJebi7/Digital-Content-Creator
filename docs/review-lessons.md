@@ -12,6 +12,10 @@ Every correction a client or user makes is written here the same day: what was w
 | A payment went from the button straight to done | Show every handover. When a button opens a page, show that page where it really opens. Ask if that is inside the app or in the phone's own browser. Copy the real one from a phone screenshot. In WhatsApp it is full screen: a dark bar with a close cross, the title WhatsApp over the small link and three dots, then the page. No address pill and no bottom buttons. Keep that bar in view while the person pays, then the action, then the result. Hold the page for at least 2 seconds | Can a viewer say where the payment happened? Use a sample link that ends in `.example` |
 | Live prices appeared without showing where they come from | Show the source. Draw the request going out and the answer coming back between the product and the other system, name both and keep a small source line beside the result | Can a viewer say where the numbers come from? |
 | Slow, even pace | An energetic cut moves something with meaning every 1 to 3 seconds, gives each new idea 4 seconds or more and each line its reading time, lands its big moments on the beat and stays under the length asked for. A faster cut needs a new edit, not the old one sped up | Note the start of each scene. Any scene over 5 seconds needs a reason |
+| A film about one person's life was to speak for every person like them | Ask at the start: one named person or anyone? For anyone, leave out names, dates, pay and employers on screen, in the voice, in file names and in the post text. Keep the true details in private notes | Search the script, the subtitles and the post text for each private detail |
+| Place names were spoken although the user only wanted them seen | Write a place and a time on the screen over a picture of that place, as in a feature film. Speak them only when asked. Never on plain black | Read the voice script alone. It names no place |
+| The film ended on the gift and never showed the person who receives it | When someone is given something, show them receiving it. A quiet shot with no words can say the most | Does the last scene answer the question the film asked? |
+| A new last scene was built at home, but the story had the person abroad | Before building an added scene, say in one line where the person is, who is there and what they hold. Compare it with the scene before | The user can correct the line before anything is drawn |
 
 ## Brand
 
@@ -34,6 +38,10 @@ Every correction a client or user makes is written here the same day: what was w
 | A source was suggested that needs a sign-up | Only offer what works without an account or key | Test each source signed out |
 | Music covered the voice | Keep the voice 12 to 14 dB above the music while someone speaks | [voice_mix.py](../skills/sound-and-assets/scripts/voice_mix.py) prints the levels |
 | The sound stopped before the picture ended | Sound and picture must have the same length | Compare both with `ffprobe` and turn the finished sound back into text to find missing words |
+| Thirty short recordings are slow to make and the voice changes between them | Give the user one script to copy whole, a blank line after every line. Cut the one recording with [split_voice.py](../skills/sound-and-assets/scripts/split_voice.py) | It finds as many parts as the script has lines and no line is marked LISTEN |
+| The average gap between voice and song was right, but one line drowned in the chorus | Measure every line by itself. `voice_mix.py --even` lowers only the loud part under it | The weakest phrase it prints is near the wanted gap |
+| A scene was added after the song had been cut to the film | Repeat 4, 8 or 16 bars with [extend_song.py](../skills/sound-and-assets/scripts/extend_song.py), so the real ending of the song still meets the credits. Put the join under a spoken line, where the song is low | Everything after the join moved by whole bars and still sits on the beat |
+| The user chose a famous song for a personal film | It is their choice. Say once that a site may mute, block or claim the film and that a credit is not permission. Keep the song out of any public folder. Offer a free song under the same picture | The message says it. The first upload is unlisted |
 
 ## Picture
 
@@ -89,6 +97,13 @@ Every correction a client or user makes is written here the same day: what was w
 | A person's hair looked like another people's hair | Look up the usual hair, skin and clothes of the person's region before modelling. Follow the comb direction and keep a soft hairline | Enlarge the face in a still and name what you see |
 | Seven style previews took too long and the client asked for three | Show the first finished preview at once. Offer three strong looks before making more | One preview is out before the second is polished |
 | 3D fog hid the background and the words | Start with a tenth of the fog and compare with and without it. See [cinematic-3d](../skills/cinematic-3d/SKILL.md) | Far things still have shape. Words read at phone size |
+| The last word of a line came in just before the line left | All words are up in the first 60% of the shot. Test the frame where the last word lands, not only the middle | One still at that moment for every line |
+| Subtitles stood on a chair, a balloon and a lit window | Plan the empty place for words with the camera, before the objects. Then measure with [check_words.py](../skills/film-craft/scripts/check_words.py) | 4.5 to 1 or more, 3 for large titles. No thing touches a letter |
+| A city could have been anywhere | Use two or three landmarks everyone knows, in their true shape and place, with floors, frames and rooms behind the windows. Add the name of the place on the screen | Cover the words. Someone still names the city |
+| People in one family differed in height, age and skin from shot to shot | Write a small table first: height, skin, hair, clothes and age for each person. Build every shot from it | Cut the people out of all stills and put them side by side |
+| A smile was lost because the face went dark as the head lifted | Light the face for the end of the movement. Let a soft warm light rise with the head | Still at the start, the middle and the end of the movement |
+| Text printed on an object touched the thing beside it | An object with words needs its own clear space, like a logo | Look at each printed word at full size |
+| Two renders at once reached the same shot and one failed | Two at once is safe on a normal PC, but each gets its own list of shots | No shot name is in both lists |
 
 ## Adding a lesson
 
