@@ -1,6 +1,6 @@
 ---
 name: cinematic-3d
-description: Lighting and surface kit for 3D films made in code with three.js or in Blender, so they look filmed and not like a game or a cartoon. Soft shadows, ambient occlusion, volumetric light, height fog, steam, soft particles, softbox and practical lights, image based lighting, wet floors with flow map, refraction and reflections, displacement, bump, roughness variation, skin, foliage and scattered instances, depth of field, motion blur, selective bloom and colour grade. Use for a 3D scene, a realistic or cinematic look without Blender, or when a render looks flat, plastic, childish or half blurred. Also says which of 14 effects a scene needs, from instancing and noise to caustics, bloom and tone mapping, and when to leave each one out. For Blender it has a tested scene in eight steps (model, base color, texture, shading, lighting, fog, rain, post processing) with a switch for each, light layers, UV unfolding and pictures of the real viewport. Use it for a Blender film, a making-of or a viewport to final render reveal.
+description: Lighting and surface kit for 3D films made in code with three.js or in Blender, so they look filmed and not like a game or a cartoon. Soft shadows, ambient occlusion, volumetric light, height fog, steam, soft particles, softbox and practical lights, image based lighting, wet floors with flow map, refraction and reflections, displacement, bump, roughness variation, skin, foliage and scattered instances, depth of field, motion blur, selective bloom and colour grade. Use for a 3D scene, a realistic or cinematic look without Blender, or when a render looks flat, plastic, childish or half blurred. Also says which of 14 effects a scene needs, from instancing and noise to caustics, bloom and tone mapping, and when to leave each one out. For Blender it has a tested scene in eight steps (model, base color, texture, shading, lighting, fog, rain, post processing) with a switch for each, light layers, UV unfolding and pictures of the real viewport. Use it for a Blender film, a making-of or a viewport to final render reveal. Also has a page on action films: fights, cars at night, people that do not look like robots, hits on the beat and rendering through the night.
 ---
 
 # Cinematic 3D
@@ -26,6 +26,8 @@ Needs Node, Chrome, FFmpeg, `npm i -g playwright` and a graphics card. Copy `exa
 ```bash
 blender -b --factory-startup -P <skill>/blender/steps.py -- --out shots --steps 1-8 --looks wire,solid,final
 ```
+
+For a fight, a chase, a car at night or a scene with several people read [action-film.md](references/action-film.md) before planning the shots. `blender/check_frames.py` finds missing and black pictures after a long render.
 
 ## Which effects does the scene need?
 

@@ -104,7 +104,9 @@ Every correction a client or user makes is written here the same day: what was w
 | People in one family differed in height, age and skin from shot to shot | Write a small table first: height, skin, hair, clothes and age for each person. Build every shot from it | Cut the people out of all stills and put them side by side |
 | A smile was lost because the face went dark as the head lifted | Light the face for the end of the movement. Let a soft warm light rise with the head | Still at the start, the middle and the end of the movement |
 | Text printed on an object touched the thing beside it | An object with words needs its own clear space, like a logo | Look at each printed word at full size |
-| Two renders at once reached the same shot and one failed | Two at once is safe on a normal PC, but each gets its own list of shots | No shot name is in both lists |
+| Two renders at once reached the same shot and one failed | Two at once is safe for browser renders on a normal PC, but each gets its own list of shots | No shot name is in both lists |
+| A quick test beside a running Blender render made 50 of its pictures black, without a clear error | One Blender render at a time on one graphics card. Check every picture afterwards with [check_frames.py](../skills/cinematic-3d/blender/check_frames.py) | The script finds nothing |
+| Friends in a last fight looked like bodyguards of the main person | Equal people stand in one row, same size, and each gets the same time for their own strike | Cover the names. Nobody looks like the boss |
 | Effects were added because they exist, so the picture looked like a game | Name the reason in the scene for each effect and leave out the rest. See [fourteen words](../skills/cinematic-3d/references/fourteen-words.md) | The same still with the effect off. If nobody sees a difference, it goes |
 
 ## Adding a lesson
