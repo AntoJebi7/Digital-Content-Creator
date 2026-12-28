@@ -242,7 +242,7 @@ def main():
     with sf as c: fn(j, c, S if o.at is None else o.at)
     im = skia.Image.fromarray(px, colorType=RGBA, copy=True); im = im if same_size(j) else im.resize(*j.size, skia.SamplingOptions(skia.CubicResampler.Mitchell())); im.save(str(out_.with_suffix(".png"))); print(out_.with_suffix(".png"))
     if o.still_only: return
-    e = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{j.W}x{j.H}", "-r", str(o.fps), "-i", "-", "-vf", f"scale={j.size[0]}:{j.size[1]}:flags=lanczos:out_color_matrix=bt709:out_range=tv,format=yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:v", "libx264", "-crf", "16", "-movflags", "+faststart", str(out_.with_suffix(".mp4"))], stdin=subprocess.PIPE)
+    e = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{j.W}x{j.H}", "-r", str(o.fps), "-i", "-", "-vf", f"scale={j.size[0]}:{j.size[1]}:flags=lanczos:out_color_matrix=bt709:out_range=tv,format=yuv420p,setparams=colorspace=bt709:color_primaries=bt709:color_trc=bt709", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:v", "libx264", "-crf", "16", "-movflags", "+faststart", str(out_.with_suffix(".mp4"))], stdin=subprocess.PIPE)
     with ProcessPoolExecutor(max(1, min((os.cpu_count() or 2) // 2, 6)), initializer=start, initargs=(str(o.job.resolve()), o.format, o.style, o.fps)) as pool:
         N = round(L * o.fps)
         for a in range(0, N, 60):                                         # a few at a time, so memory stays small

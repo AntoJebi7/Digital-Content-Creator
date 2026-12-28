@@ -5,7 +5,7 @@ description: Rebuilds an app, website or dashboard screenshot as an exact live p
 
 # From one screenshot to a moving screen
 
-**Not sure what the user means, or did the user name a program such as After Effects?** Go through [creative-director](../creative-director/SKILL.md) first. It decides direction, strength and tools, so nobody has to know the terms.
+**Is the wish unclear or did the user name a program such as After Effects?** Go through [creative-director](../creative-director/SKILL.md) first. It decides direction, strength and tools, so nobody has to know the terms.
 
 A screenshot is a still. Rebuild it as a page that looks the same, give each part a name, then say what moves and when. The film ends on the exact screen in the screenshot.
 

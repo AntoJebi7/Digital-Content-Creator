@@ -10,6 +10,8 @@ Never build a scene by only placing attractive models together. Think like an ar
 4. **Automatically Detect and Fix 3D Bugs.** Look, repair, look again. What cannot be repaired is replaced.
 5. **Validate Complete Scene Behaviour.** The whole scene, from several sides and at several frames, before the long render.
 
+Real sizes, forces, light, fire, bodies and numbers: [science.md](science.md).
+
 ## Ask before building
 
 | The user says | It also needs |

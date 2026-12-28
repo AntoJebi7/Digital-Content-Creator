@@ -142,13 +142,28 @@ def clip(rig, a, b, k, S):
     for q, h in zip(pts, low):
         f0 = np.percentile(h, 8); t = (q[1:, :, 2] + q[:-1, :, 2]).argmin(1); i = np.arange(n); d = (q[1:] - q[:-1])[i, t, :2]; V += list(d[(h[1:] < f0 + .03 * leg) & (h[:-1] < f0 + .03 * leg)])
     v = np.median(np.array(V), axis=0) if V else np.zeros(2); speed = float(np.hypot(*v)); face = math.atan2(-v[1], -v[0]) if speed > .002 * leg else math.atan2(drift.y, drift.x) if own else -math.pi / 2
-    return {'poses': P[:-1], 'n': n, 'speed': speed, 'face': face, 'floor': floor, 'leg': leg, 'travel': own}
+    stance, level = None, None
+    if k['kind'] == 'human' and n > 7:                                           # some hand made walks dip the swinging toe below the standing foot: then the foot that travels back is the one that stands
+        e = np.array(tuple(facing(rig, k)))[:2]; G = [q.mean(1)[:, :2] @ e for q in pts]; B = [np.convolve(np.pad(np.diff(g), 1, 'wrap'), [.25, .5, .25], 'valid') for g in G]; T = []
+        for v_ in B:
+            on = v_ < .35 * np.percentile(v_, 10); w_ = np.concatenate([on, on]); r_ = max(runs(w_), key=lambda x: x[1] - x[0], default=(0, 0)); t_ = np.zeros(n, bool); t_[[i % n for i in range(r_[0], min(r_[1], r_[0] + n - 1) + 1)]] = True; T.append(t_)
+        for _ in range(n):                                                       # one foot always stands: runs grow until they meet
+            gap = ~(T[0] | T[1])
+            if not gap.any(): break
+            T = [t_ | (gap & (np.roll(t_, 1) | np.roll(t_, -1))) for t_ in T]
+        flat = [float(np.median(h[:-1][t_])) for h, t_ in zip(low, T)]; seen_ = [float((h[:-1][t_] < f0_ + .07 * leg).mean()) for h, t_, f0_ in zip(low, T, [np.percentile(h, 5) for h in low])]
+        if min(seen_) < .5 and all(.25 < t_.mean() < .85 for t_ in T): stance, level = T, flat; speed = float(-np.median(np.concatenate([v_[t_] for v_, t_ in zip(B, T)]))); face = math.atan2(e[1], e[0]); floor = min(flat)
+    return {'poses': P[:-1], 'n': n, 'speed': speed, 'face': face, 'floor': floor, 'leg': leg, 'travel': own, 'stance': stance, 'level': level}
 def balls(P, s): Q = [P[m] @ c for c, m in s]; return sum(Q, Vector()) / len(Q)
 def legs_long(rig, k): W = rig.matrix_world; R = rest(rig); l = [W @ R[n].to_translation() for n in k['legs'][0][:3]]; return (l[1] - l[0]).length + (l[2] - l[1]).length
-def bend(P, rig, leg, goal, reach=.995):
-    """Two bone IK by calculation. The knee keeps its own side. goal: place of the ankle in the space of the skeleton."""
+def bend(P, rig, leg, goal, reach=.995, pole=None):
+    """Two bone IK by calculation. The knee keeps its own side. pole: where a knee must point. Without it a straight leg can fold backwards for one picture. goal: place of the ankle in the space of the skeleton."""
     h, k, a = (P[n].to_translation() for n in leg[:3]); l1, l2 = (k - h).length, (a - k).length; d = goal - h; D = max(abs(l1 - l2) * 1.02, min(d.length, (l1 + l2) * reach)); u = d.normalized(); side = (k - h) - u * (k - h).dot(u); foot = P[leg[2]].to_3x3()
     if side.length < 1e-3 * l1: side = (k - h) - (a - h).normalized() * (k - h).dot((a - h).normalized())
+    side = side.normalized() * min(1, side.length / l1) if side.length > 1e-9 else Vector()
+    if pole is not None:
+        q = pole - u * pole.dot(u)
+        if q.length > 1e-3: q.normalize(); side = side - q * min(0, side.dot(q)) * 2 + q * .35
     side = side.normalized() if side.length > 1e-9 else u.orthogonal().normalized(); x = (l1 * l1 - l2 * l2 + D * D) / (2 * D); y = math.sqrt(max(0, l1 * l1 - x * x)); k2 = h + u * x + side * y; a2 = h + u * D
     turn(P, rig, leg[0], (k - h).rotation_difference(k2 - h)); a1 = P[leg[2]].to_translation(); turn(P, rig, leg[1], (a1 - k2).rotation_difference(a2 - k2)); q = foot.to_quaternion() @ P[leg[2]].to_quaternion().inverted(); turn(P, rig, leg[2], q); return (goal - a2).length
 def along(path, ds=.02):
@@ -193,7 +208,9 @@ def walk(rig, path, ground, start, end, speed=None, cycle=None, zombie=False, na
     if lock:
         n = len(frames); near = []
         for j, Sj in enumerate(S):
-            A_ = np.array([[tuple(M(i) @ (poses[i][m] @ v)) for v, m in Sj] for i in range(n)]); q = A_.mean(1); low = A_[:, :, 2].min(1) - base; low = low - np.percentile(low, 5); t = (A_[1:, :, 2] + A_[:-1, :, 2]).argmin(1); step = (A_[1:] - A_[:-1])[np.arange(n - 1), t, :2]; sp = np.hypot(*step.T); ok_ = (sp < .55 * c['speed'] * rate) & (low[1:] < .07 * leg) & (low[:-1] < .07 * leg); on = np.append(ok_, False) | np.insert(ok_, 0, False); R = [r for r in runs(on) if r[1] - r[0] >= 2]; off = np.zeros((n, 2)); foot = max((poses[0][m] @ v - poses[0][m2] @ v2).length for v, m in HULL[j] for v2, m2 in HULL[j]) * W0.to_scale().x if len(Sj) > 1 else .1 * leg; known = np.zeros(n, bool)
+            A_ = np.array([[tuple(M(i) @ (poses[i][m] @ v)) for v, m in Sj] for i in range(n)]); q = A_.mean(1); low = A_[:, :, 2].min(1) - base; low = low - np.percentile(low, 5); t = (A_[1:, :, 2] + A_[:-1, :, 2]).argmin(1); step = (A_[1:] - A_[:-1])[np.arange(n - 1), t, :2]; sp = np.hypot(*step.T); ok_ = (sp < .55 * c['speed'] * rate) & (low[1:] < .07 * leg) & (low[:-1] < .07 * leg); on = np.append(ok_, False) | np.insert(ok_, 0, False)
+            if c['stance']: low = A_[:, :, 2].min(1) - base; on = np.array([c['stance'][j][int(round(i * rate)) % N] for i in range(n)])
+            R = [r for r in runs(on) if r[1] - r[0] >= 2]; off = np.zeros((n, 2)); foot = max((poses[0][m] @ v - poses[0][m2] @ v2).length for v, m in HULL[j] for v2, m2 in HULL[j]) * W0.to_scale().x if len(Sj) > 1 else .1 * leg; known = np.zeros(n, bool)
             for r0, r1 in R:
                 spot = q[r0:r1 + 1, :2].mean(0); h = place[(r0 + r1) // 2][3] + c['face']; e = np.array([math.cos(h), math.sin(h)]); best = min((v for v in np.linspace(-.5, .5, 11) * foot), key=lambda v: (round(np.ptp([g.z(*(spot + e * (v + u * foot))) for u in (-.6, -.3, 0, .3, .6, .75)]) / (.04 * leg)), abs(v))); spot = spot + e * best; roll = np.concatenate([np.zeros((1, 2)), -np.cumsum(step[r0:r1], 0)]); off[r0:r1 + 1] = roll - roll.mean(0) + spot - q[r0:r1 + 1, :2].mean(0); known[r0:r1 + 1] = True
             ix = np.flatnonzero(known)
@@ -237,33 +254,42 @@ def walk(rig, path, ground, start, end, speed=None, cycle=None, zombie=False, na
                 m = Mt(i, drop[i]); h, kn, a_ = (m @ poses[i][x].to_translation() for x in l[:3]); a0 = M(i) @ poses[i][l[2]].to_translation(); c0 = M(i) @ balls(poses[i], Sj); t = c0 + Fj[i][0] @ (a0 - c0) + Fj[i][1]; want = .55 * ((kn - h).length + (a_ - kn).length); h2 = (t - h).xy.length
                 if (t - h).length < want: e[i] = max(0, t.z - (h.z - math.sqrt(max(0, want * want - h2 * h2))))
             ease_.append(np.minimum(soft(np.array([e[max(0, i - 1):i + 2].max() for i in range(n)]), 1), ro))
+        ahead = (W0.inverted().to_3x3() @ Vector((math.cos(c['face']), math.sin(c['face']), 0))).normalized() if k['kind'] == 'human' else None
         for i in range(n):
             m0 = M(i); m1 = Mt(i, drop[i]); I = m1.inverted()
             for l, Fj, Sj, ea in zip(k['legs'], F, S, ease_):
-                an = m0 @ poses[i][l[2]].to_translation(); c0 = m0 @ balls(poses[i], Sj); t = c0 + Fj[i][0] @ (an - c0) + Fj[i][1] - UP * float(ea[i]); short = max(short, bend(poses[i], rig, l, I @ t) * W0.to_scale().x); q = I.to_quaternion() @ Fj[i][0] @ m0.to_quaternion(); turn(poses[i], rig, l[2], q)
+                an = m0 @ poses[i][l[2]].to_translation(); c0 = m0 @ balls(poses[i], Sj); t = c0 + Fj[i][0] @ (an - c0) + Fj[i][1] - UP * float(ea[i]); short = max(short, bend(poses[i], rig, l, I @ t, pole=ahead) * W0.to_scale().x); q = I.to_quaternion() @ Fj[i][0] @ m0.to_quaternion(); turn(poses[i], rig, l[2], q)
         if short > .02 * leg: print(f'NOTE a leg was {short:.2f} m too short: the ground is too steep or the steps too high for this figure')
     else: drop = np.zeros(len(frames))
-    A = write(rig, poses, frames, name, [Mt(i, drop[i]) for i in range(len(frames))]); s.frame_set(start); return {'action': A.name, 'kind': k['kind'], 'speed': round(own * rate, 2), 'metres': round(min(dist[-1], long), 2), 'hips_down': round(float(-drop.min()), 3)}
+    fall = np.zeros(len(frames))
+    if lock:                                                                     # gravity: in a walk one foot always stands, so the body sinks until it does
+        for i in range(len(frames)): m = Mt(i, drop[i]); fall[i] = max(0.0, min((q := m @ (poses[i][b_] @ v)).z - g.z(q.x, q.y, -1e9) for Sj in HULL for v, b_ in Sj))
+        fall = np.minimum(fall, .3 * leg); fall = np.minimum(fall + .002, soft(fall, 1)); drop = drop - fall
+    A = write(rig, poses, frames, name, [Mt(i, drop[i]) for i in range(len(frames))]); s.frame_set(start); return {'action': A.name, 'kind': k['kind'], 'speed': round(own * rate, 2), 'metres': round(min(dist[-1], long), 2), 'hips_down': round(float(-(drop + fall).min()), 3), 'gravity_m': round(float(fall.max()), 3)}
 def undead(P, rig, k, W, face, t):
     """A tired body: leans, sways, head to the side, arms half up in front. Drags the first leg."""
     f = W.inverted().to_3x3() @ Vector((math.cos(face), math.sin(face), 0)); f.normalize(); u = (W.inverted().to_3x3() @ UP).normalized(); r = f.cross(u); sp = k['spine']
     if sp: turn(P, rig, sp[0], Quaternion(r, math.radians(-14 + 3 * math.sin(2.1 * t))) @ Quaternion(f, math.radians(5 * math.sin(1.3 * t)))); turn(P, rig, sp[-1], Quaternion(f, math.radians(16 + 4 * math.sin(.9 * t))))
     for i, a in enumerate(k['arms'] if k['kind'] == 'human' else []):
         a = a[1:] if len(a) > 3 else a; A, B, C = (P[n].to_translation() for n in a[:3]); d = f * math.cos(.3 + .25 * i + .08 * math.sin(1.7 * t + i)) - u * math.sin(.3 + .25 * i + .08 * math.sin(1.7 * t + i)); turn(P, rig, a[0], (B - A).rotation_difference(d)); B, C = P[a[1]].to_translation(), P[a[2]].to_translation(); turn(P, rig, a[1], (C - B).rotation_difference((d + u * .25).normalized()))
-    l = k['legs'][0]; h, an = P[l[0]].to_translation(), P[l[2]].to_translation(); low = min(P[q[2]].to_translation().dot(u) for q in k['legs']); bend(P, rig, l, an - u * .55 * max(0, an.dot(u) - low))
+    l = k['legs'][0]; h, an = P[l[0]].to_translation(), P[l[2]].to_translation(); low = min(P[q[2]].to_translation().dot(u) for q in k['legs']); bend(P, rig, l, an - u * .55 * max(0, an.dot(u) - low), pole=f if k['kind'] == 'human' else None)
 
 
 # ---------- a walk without any recording ----------
-def gait(rig, frames=28, step=.72, name='made walk'):
+def gait(rig, frames=26, step=.9, name='made walk'):
     """A plain walk calculated from the length of the legs, for a human figure that has no recording. A recording looks better."""
-    k = skeleton(rig); assert k['kind'] == 'human', 'only for two legs'; R = rest(rig); W = rig.matrix_world; I = W.inverted(); L = legs_long(rig, k); f = facing(rig, k); u = UP; r = f.cross(u); P = []; q3 = I.to_3x3().normalized(); X = lambda v: (q3 @ v).normalized()
+    k = skeleton(rig); assert k['kind'] == 'human', 'only for two legs'; R = rest(rig); W = rig.matrix_world; I = W.inverted(); L = legs_long(rig, k); f = facing(rig, k); u = UP; r = f.cross(u); P = []; q3 = I.to_3x3().normalized(); X = lambda v: (q3 @ v).normalized(); s0 = 1 if (W @ R[k['legs'][0][0]].to_translation() - W @ R[k['legs'][1][0]].to_translation()).dot(r) > 0 else -1; m_ = names(rig); c_, h_ = m_.get('chest'), m_.get('head')
     for i in range(frames + 1):
         t = i / frames; p = {n: m.copy() for n, m in R.items()}; hip = Vector((0, 0, -.035 * L - .02 * L * math.cos(4 * math.pi * t))); T = Matrix.Translation(I.to_3x3() @ hip); p = {n: T @ m for n, m in p.items()}
+        # the whole body walks: the weight goes over the standing leg, the hips turn with the front leg, the chest turns the other way
+        Z = Matrix.Translation(I.to_3x3() @ (r * s0 * .045 * L * math.cos(2 * math.pi * (t - .3)))); p = {n: Z @ m for n, m in p.items()}; y = s0 * math.cos(2 * math.pi * t); turn(p, rig, k['hips'], Quaternion(X(u), math.radians(5 * y)) @ Quaternion(X(f), math.radians(s0 * 2.5 * math.cos(2 * math.pi * (t - .3)))))
+        if c_: turn(p, rig, c_, Quaternion(X(u), math.radians(-11 * y)) @ Quaternion(X(r), math.radians(-3)))
+        if h_ and h_ != c_: turn(p, rig, h_, Quaternion(X(u), math.radians(6 * y)))
         for j, l in enumerate(k['legs']):
             h = (t + .5 * j) % 1; A = W @ R[l[2]].to_translation()
             if h < .6: x = .5 - h / .6; z = 0; pitch = 18 * max(0, 1 - h / .1) - 28 * max(0, (h - .42) / .18)
             else: v = (h - .6) / .4; x = -.5 + ease(v); z = .16 * L * math.sin(math.pi * v); pitch = -28 + 46 * ease(v)
-            up = .1 * L * max(0, -pitch) / 28 if h >= .4 else 0; bend(p, rig, l, I @ (A + f * x * step * L + u * (max(z, 0) + up))); turn(p, rig, l[2], Quaternion(X(r), math.radians(pitch)))
+            up = .1 * L * max(0, -pitch) / 28 if h >= .4 else 0; bend(p, rig, l, I @ (A + f * x * step * L + u * (max(z, 0) + up)), pole=X(f)); turn(p, rig, l[2], Quaternion(X(r), math.radians(pitch)))
         for j, a in enumerate(k['arms']):
             a = a[1:] if len(a) > 3 else a; A, B = p[a[0]].to_translation(), p[a[1]].to_translation(); s = math.sin(2 * math.pi * (t + .5 * j)); out = X(W.to_3x3() @ (B - A)); o = r * (1 if (W.to_3x3() @ (B - A)).dot(r) > 0 else -1); turn(p, rig, a[0], (B - A).rotation_difference(q3 @ (-u + o * .16 + f * .32 * s))); B, C = p[a[1]].to_translation(), p[a[2]].to_translation(); turn(p, rig, a[1], (C - B).rotation_difference(q3 @ (-u + o * .06 + f * (.32 * s + .3))))
         P.append(p)
@@ -376,8 +402,105 @@ def check(rig, ground, first, last, step=1):
             steps += 1; slip = 0
             for i in range(a, b): both = on[i] & on[i + 1]; slip += float(np.linalg.norm(q[i + 1][both][:, :2] - q[i][both][:, :2], axis=1).min()) if both.any() else 0
             slide = max(slide, slip)
-    air = np.min([np.min(np.array(h), axis=1) for h in low], axis=0); H = np.array(head); acc = np.linalg.norm(np.diff(H, 2, axis=0), axis=1) if len(H) > 3 else np.zeros(1); i = int(np.argmax(deep)); r = {'kind': k['kind'], 'deepest_m': round(max(deep), 4), 'deepest_frame': F[i], 'slide_m': round(slide, 4), 'steps': steps, 'floating_m': round(float(np.median(np.maximum(air, 0))), 4), 'knee_most_bent': round(math.degrees(max(knee))), 'hips_jerk_m': round(float(acc.max()), 4), 'skin_stretch': round(stretch, 2)}
-    bad = [t for t, y in ((f"sinks {r['deepest_m']} m into the ground at frame {F[i]}", max(deep) > .02 * leg), (f"a foot slides {r['slide_m']} m while it stands", slide > .05 * leg), ('no foot ever stands on the ground', steps == 0), (f"floats {r['floating_m']} m", r['floating_m'] > .04 * leg), ('a knee is bent too far', r['knee_most_bent'] > 155), ('the hips jump', r['hips_jerk_m'] > .06 * leg), ('the skin tears or stretches', stretch > 4)) if y]; r['problems'] = bad; return r
+    air = np.min([np.min(np.array(h), axis=1) for h in low], axis=0); lost = float((air > .03 * leg).mean()); hang = float(np.percentile(np.maximum(air, 0), 90)); H = np.array(head); acc = np.linalg.norm(np.diff(H, 2, axis=0), axis=1) if len(H) > 3 else np.zeros(1); i = int(np.argmax(deep)); r = {'kind': k['kind'], 'deepest_m': round(max(deep), 4), 'deepest_frame': F[i], 'slide_m': round(slide, 4), 'steps': steps, 'floating_m': round(float(np.median(np.maximum(air, 0))), 4), 'knee_most_bent': round(math.degrees(max(knee))), 'hips_jerk_m': round(float(acc.max()), 4), 'skin_stretch': round(stretch, 2)}
+    bad = [t for t, y in ((f"sinks {r['deepest_m']} m into the ground at frame {F[i]}", max(deep) > .02 * leg), (f"a foot slides {r['slide_m']} m while it stands", slide > .05 * leg), ('no foot ever stands on the ground', steps == 0), (f'no foot touches the ground in {lost:.0%} of the pictures', steps and lost > .1), (f'a foot hangs {hang:.3f} m above the ground while it should stand', steps and hang > .03 * leg), (f"floats {r['floating_m']} m", r['floating_m'] > .04 * leg), ('a knee is bent too far', r['knee_most_bent'] > 155), ('the hips jump', r['hips_jerk_m'] > .06 * leg), ('the skin tears or stretches', stretch > 4)) if y]; r['problems'] = bad; return r
+def life(rig, first, last):
+    """Does the figure live? Finds gliding (it travels and the legs do not swing) and statues (no bone moves for 1.5 s). Needs no ground."""
+    s = bpy.context.scene; k = skeleton(rig); leg = legs_long(rig, k); step = max(1, round(s.render.fps / 8)); F = list(range(first, last + 1, step)); up = {b.name: b.parent.name for b in rig.data.bones if b.parent}; Q = []; H = []; T = []
+    for f in F:
+        s.frame_set(f); W = rig.matrix_world.copy(); P = {p.name: p.matrix.copy() for p in rig.pose.bones}; Q.append(np.array([tuple((P[u].inverted() @ P[n]).to_quaternion() if (u := up.get(n)) else P[n].to_quaternion()) for n in P])); H.append((W @ P[k['hips']].to_translation()).to_2d())
+        T.append([math.degrees((W @ P[l[2]].to_translation() - W @ P[l[0]].to_translation()).angle(-UP, 0)) * (1 if (W @ P[l[2]].to_translation() - W @ P[l[0]].to_translation()).dot(W.to_3x3() @ Vector((0, 1, 0))) > 0 else -1) for l in k['legs']])
+    H = np.array([tuple(h) for h in H]); go = float(np.linalg.norm(H[-1] - H[0])) if len(H) > 1 else 0.0; go = max(go, float(np.linalg.norm(np.diff(H, axis=0), axis=1).sum())) if len(H) > 1 else 0.0; Q = np.array(Q); n = round(1.5 * s.render.fps / step); swing = float(np.ptp(np.array(T), axis=0).max()); still = 0; least = None
+    for i in range(0, len(F) - n):
+        a = np.degrees(2 * np.arccos(np.clip(np.abs((Q[i:i + n + 1] * Q[i][None]).sum(2)), 0, 1))).max(); least = a if least is None else min(least, a); still += a < 1
+    bad = []
+    if go > .5 * leg and swing < 10: bad.append(f'glides {go:.1f} m and the legs swing only {swing:.0f} degrees')
+    if still: bad.append(f'stands like a statue: no part moves for 1.5 s, at {still} of {len(F) - n} places')
+    return {'travel_m': round(go, 2), 'leg_swing': round(swing), 'least_moved': None if least is None else round(float(least), 1), 'problems': bad}
+def alive(rig, first, last, seed=0, zombie=False):
+    """A standing figure breathes, shifts its weight and looks around. A zombie also sways and reaches. The feet stay where they are."""
+    s = bpy.context.scene; F = list(range(first, last + 1)); moved = rig.animation_data and rig.animation_data.action; W = []; P = []
+    for f in F: s.frame_set(f); W.append(rig.matrix_world.copy()); P.append({p.name: p.matrix.copy() for p in rig.pose.bones})
+    k = skeleton(rig); sp = k['spine']; a = 2.2 if zombie else 1; face = facing(rig, k)
+    for p, w, f in zip(P, W, F):
+        t = f / s.render.fps + seed * 3.7; i = w.inverted().to_3x3(); u = (i @ UP).normalized(); x = (i @ face).normalized(); r = x.cross(u)
+        if sp: turn(p, rig, sp[0], Quaternion(r, math.radians(a * 1.6 * math.sin(1.9 * t))) @ Quaternion(x, math.radians(a * 1.8 * math.sin(.83 * t + 1)))); turn(p, rig, sp[-1], Quaternion(u, math.radians(a * 5 * math.sin(.61 * t + seed))) @ Quaternion(r, math.radians(a * 2.5 * math.sin(1.13 * t))))
+        for j, q in enumerate(k.get('arms') or []):
+            q = q[1:] if len(q) > 3 else q
+            if q: turn(p, rig, q[0], Quaternion(r, math.radians(a * 2.5 * math.sin(1.31 * t + 2 * j))))
+            if len(q) > 1: turn(p, rig, q[1], Quaternion(r, math.radians(a * 3 * math.sin(1.7 * t + j))))
+    write(rig, P, F, 'alive', W if moved else None); return life(rig, first, last)
+def walk_instead(rig, ground, first, last):
+    """A figure that glides gets a real walk along the same way at the same speed."""
+    s = bpy.context.scene; k = skeleton(rig); L = []
+    for f in range(first, last + 1): s.frame_set(f); L.append(tuple((rig.matrix_world @ rig.pose.bones[k['hips']].matrix.to_translation()).to_2d()))
+    d = float(np.linalg.norm(np.diff(np.array(L), axis=0), axis=1).sum()); way = [L[0]] + [q for i, q in enumerate(L[1:], 1) if math.dist(q, L[0]) > .05][::6] + [L[-1]]; way = [q for i, q in enumerate(way) if not i or math.dist(q, way[i - 1]) > .02]; a, b = Vector(way[-2]), Vector(way[-1]); way.append(tuple(b + (b - a).normalized() * 1.0))
+    s.frame_set(first); m = rig.matrix_world.copy(); ad = rig.animation_data; ad and setattr(ad, 'action', None); rig.matrix_world = m; bpy.context.view_layer.update(); gait(rig); walk(rig, way, ground, first, last, speed=d / max(1e-6, (last - first) / s.render.fps)); return life(rig, first, last)
+def hit(rig, things, ground, frame, last, mass=75.0, first=None):
+    """A car or another moving thing hits the figure. Until the frame before, the animation holds. Then the body is a ragdoll and physics moves it, so nothing goes into anything.
+    things: the moving object, with its children. Gives how far the body flew and how many faces still cross."""
+    import blocks
+    s = bpy.context.scene; first = first or s.frame_start; things = [things] if isinstance(things, bpy.types.Object) else list(things); F = list(range(first, last + 1)); W, P = [], []
+    for f in F: s.frame_set(f); W.append(rig.matrix_world.copy()); P.append({p.name: p.matrix.copy() for p in rig.pose.bones})
+    k = skeleton(rig); at = frame - 1; i0 = at - first; s.frame_set(at); bpy.context.view_layer.update(); sp = [n for n in k['spine'] if n != k['hips']]; parts = {k['hips']: None}
+    if sp: c = sp[len(sp) // 2 - (len(sp) > 3)] if len(sp) > 1 else sp[0]; parts[c] = k['hips']; h = names(rig).get('head'); h and h != c and parts.__setitem__(h, c)
+    top = list(parts)[1] if len(parts) > 1 else k['hips']
+    for l in k['legs']: parts[l[0]] = k['hips']; parts[l[1]] = l[0]
+    for a in k.get('arms') or []: a = a[1:] if len(a) > 3 else a; len(a) > 1 and (parts.__setitem__(a[0], top), parts.__setitem__(a[1], a[0]))
+    B = rig.data.bones; own = {}
+    for b in B:
+        q = b
+        while q and q.name not in parts: q = q.parent
+        own[b.name] = q.name if q else k['hips']
+    pts = {n: [] for n in parts}; dg = bpy.context.evaluated_depsgraph_get()
+    for o in meshes(rig):
+        e = o.evaluated_get(dg); m = e.to_mesh(); G = {g.index: g.name for g in o.vertex_groups}
+        if len(m.vertices) == len(o.data.vertices):
+            for v, r in zip(m.vertices, o.data.vertices):
+                g = max(r.groups, key=lambda g: g.weight if G.get(g.group) in own else -1, default=None)
+                if g and G.get(g.group) in own: pts[own[G[g.group]]].append(o.matrix_world @ v.co)
+        e.to_mesh_clear()
+    made = []; body = {}; w = s.rigidbody_world; w and bpy.ops.rigidbody.world_remove(); inv = {n: (W[i0] @ P[i0][n]) for n in parts}
+    def solid(name, V, still, m=1.0, form='CONVEX_HULL', M=None):
+        me = bpy.data.meshes.new(name); me.from_pydata([tuple(v) for v in V], [], []) if form == 'CONVEX_HULL' else None; o = bpy.data.objects.new('ragdoll ' + name, me); s.collection.objects.link(o); o.matrix_world = M or Matrix(); o.hide_render = True; made.append(o); bpy.context.view_layer.update()
+        blocks.rigid(o, still, m, .05, .55, form); o.rigid_body.collision_margin = .004; return o
+    vol = {}
+    for n in parts:
+        v = np.array([tuple(inv[n].inverted() @ p) for p in pts[n]]) if len(pts[n]) > 3 else np.array([(x, y, z) for x in (-.04, .04) for y in (0, .15) for z in (-.04, .04)]); a, b = np.percentile(v, 1, 0), np.percentile(v, 99, 0); vol[n] = float(np.prod(np.maximum(b - a, .02))); pts[n] = [Vector((x, y, z)) for x in (a[0], b[0]) for y in (a[1], b[1]) for z in (a[2], b[2])]
+    for n in parts:
+        l, q, z = inv[n].decompose(); M = Matrix.LocRotScale(l, q, None); o = solid(n, [M.inverted() @ (inv[n] @ p) for p in pts[n]], False, max(1.0, mass * vol[n] / sum(vol.values())), M=M); body[n] = (o, M.inverted() @ inv[n]); r = o.rigid_body; r.linear_damping, r.angular_damping = .05, .35; r.use_deactivation = False
+        for f in range(max(first, at - 4), at + 1):
+            l, q, z = (W[f - first] @ P[f - first][n]).decompose(); o.location = l; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = q; o.keyframe_insert('location', frame=f); o.keyframe_insert('rotation_quaternion', frame=f)
+        r.kinematic = True; r.keyframe_insert('kinematic', frame=at); r.kinematic = False; r.keyframe_insert('kinematic', frame=frame)
+    for n, up in parts.items():
+        if not up: continue
+        e = bpy.data.objects.new('ragdoll joint', None); s.collection.objects.link(e); made.append(e); e.matrix_world = Matrix.LocRotScale((W[i0] @ P[i0][n]).to_translation(), inv[n].to_quaternion(), None); bpy.context.view_layer.update()
+        with bpy.context.temp_override(object=e, active_object=e, selected_objects=[e], selected_editable_objects=[e]): bpy.ops.rigidbody.constraint_add(type='GENERIC')
+        c = e.rigid_body_constraint; c.object1, c.object2 = body[up][0], body[n][0]; c.disable_collisions = True; wide = .5 if up == k['hips'] and n == top else 1.0
+        for x in 'xyz':
+            setattr(c, f'use_limit_lin_{x}', True); setattr(c, f'limit_lin_{x}_lower', 0); setattr(c, f'limit_lin_{x}_upper', 0); setattr(c, f'use_limit_ang_{x}', True); g = .25 if x == 'y' else wide; setattr(c, f'limit_ang_{x}_lower', -g); setattr(c, f'limit_ang_{x}_upper', g)
+    for t in things:                                                            # the thing in slices, each one a solid block that follows it: hood, glass and roof keep their form
+        R = t.matrix_world.copy(); V = []; dg = bpy.context.evaluated_depsgraph_get()
+        for o in [t, *t.children_recursive]:
+            if o.type == 'MESH' and not o.hide_render: e = o.evaluated_get(dg); m = e.to_mesh(); V += [tuple(R.inverted() @ (o.matrix_world @ v.co)) for v in m.vertices]; e.to_mesh_clear()
+        V = np.array(V); ax = int(np.argmax(np.ptp(V, axis=0) * np.array(R.to_scale()))); lo, hi = V[:, ax].min(), V[:, ax].max(); n = 16; d = (hi - lo) / n
+        for i in range(n):
+            v = V[(V[:, ax] >= lo + (i - .15) * d) & (V[:, ax] <= lo + (i + 1.15) * d)]
+            if len(v) < 4 or np.ptp(v, axis=0).min() < 1e-5: continue
+            z = np.array([v[np.argmax(v @ q)] for q in np.random.default_rng(1).normal(size=(160, 3)) / np.ptp(v, axis=0)]); z = np.unique(z, axis=0); o = solid(f'slice {i}', z, True, M=R)
+            c = o.constraints.new('COPY_TRANSFORMS'); c.target = t; o.rigid_body.kinematic = True
+    for g in ground: blocks.rigid(g, True, 1, .05, .7, 'MESH')
+    w = s.rigidbody_world; w.substeps_per_frame, w.solver_iterations = max(40, round(2000 / s.render.fps)), 60; w.point_cache.frame_start, w.point_cache.frame_end = max(1, at - 4), last
+    for f in range(max(1, at - 4), last + 1):
+        s.frame_set(f)
+        if f < frame: continue
+        now = {n: W[i0].inverted() @ (Matrix.LocRotScale(o.matrix_world.to_translation(), o.matrix_world.to_quaternion(), None) @ L) for n, (o, L) in body.items()}; W[f - first] = W[i0].copy(); P[f - first] = {b: now[own[b]] @ P[i0][own[b]].inverted() @ P[i0][b] for b in P[i0]}
+    bpy.ops.rigidbody.world_remove(); [g.rigid_body and blocks_remove(g) for g in ground]
+    for o in made: bpy.data.objects.remove(o)
+    write(rig, P, F, 'hit', W); M = [o for t in things for o in [t, *t.children_recursive] if o.type == 'MESH' and not o.hide_render]; c = {f: n for f in range(frame, last + 1) if (n := sum(touches(rig, M, f).values()))}
+    s.frame_set(last); return {'flew_m': round((rig.matrix_world @ P[-1][k['hips']].to_translation() - W[i0] @ P[i0][k['hips']].to_translation()).length, 2), 'crossing': c}
+def blocks_remove(o):
+    with bpy.context.temp_override(object=o, active_object=o, selected_objects=[o], selected_editable_objects=[o]): bpy.ops.rigidbody.object_remove()
 def touches(rig, things, frame):
     """Body parts that go through walls, cars or furniture at this frame."""
     bpy.context.scene.frame_set(frame); dg = bpy.context.evaluated_depsgraph_get()

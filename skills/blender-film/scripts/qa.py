@@ -7,12 +7,12 @@
 More: --only mesh,camera   --cuts 49,97   --loop   --also 1080x1080,1920x1080   --stairs Stairs   --walk "0,0>12,4"   --door "3,1"
 REPAIR must be put right, NOTE is worth a look. The numbers are those of references/qa.md. Exit code 1 when a REPAIR is left.
 Pictures, films and logs are checked by qa_frames.py. No render happens here."""
-import bpy, bmesh, argparse, collections, hashlib, json, math, os, re, runpy, subprocess, sys, tempfile
+import bpy, bmesh, argparse, collections, hashlib, json, math, os, re, runpy, subprocess, sys, tempfile, time
 import numpy as np
 from mathutils import Vector, Matrix
 from mathutils.bvhtree import BVHTree
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import blocks, character as ch, model, world
+import blocks, character as ch, hands, model, motion, world
 
 L = []
 
@@ -121,8 +121,8 @@ def q_mesh(A):
     for i, a in enumerate(M):
         for b in M[i + 1:]:
             if any(B[a][0][k] > B[b][1][k] + .002 or B[b][0][k] > B[a][1][k] + .002 for k in range(3)): continue
-            if world.same_plane(a, b):
-                found(9, f'{a.name}, {b.name}', 'share a surface and will flicker', 'both lie in exactly the same place', 'move one by 2 mm or delete the hidden one')
+            if hit := world.same_plane(a, b):
+                found(9, f'{a.name}, {b.name}', 'share a surface and will flicker', 'both lie in exactly the same place', 'move one by 2 mm or delete the hidden one' + (', needed only when the camera looks from below' if hit == 'below' else ''), 'NOTE' if hit == 'below' else 'REPAIR')
             elif not family(a, b) and not (a.rigid_body and b.rigid_body) and max(depth(some(shape(a)[0], 300), tree(*shape(b))), depth(some(shape(b)[0], 300), tree(*shape(a)))) > .02 * min(size_of(a), size_of(b)): found(8, f'{a.name}, {b.name}', 'stand inside each other', 'placed without looking at the size', 'move one, unless it is meant, such as a post in the ground', 'NOTE')
 
 
@@ -160,6 +160,10 @@ def goes_to(node, seen_=None):
 
 
 def q_material(A):
+    for f in {A.span[0], A.span[len(A.span) // 2], A.span[-1]}:
+        scene().frame_set(f)
+        for m, x in blocks.glitter().items():
+            if x > .02 and not any(r['n'] == 94 and r['where'] == m.name for r in L): found(94, m.name, f'bumps smaller than a pixel on a shiny surface, {x:.0%} of the picture: white dots', 'fine noise seen from far or from a low angle', 'blocks.calm(material)', do=lambda m=m: blocks.calm(m))
     mats = {s.material for o in seen(('MESH', 'CURVE', 'FONT')) for s in o.material_slots if s.material}; E = scene().render.engine
     for i in bpy.data.images:
         if i.source in ('FILE', 'SEQUENCE', 'MOVIE') and not i.packed_file and i.filepath and i.users and not os.path.exists(bpy.path.abspath(i.filepath)): found(16, i.name, f'picture is missing: {os.path.basename(i.filepath)}', 'moved, renamed or never delivered', 'model.repair with places=[folder] looks for it by name')
@@ -215,19 +219,49 @@ def uv_area(o):
     q = uv[T]; p = P[V]; a, b = q[:, 1] - q[:, 0], q[:, 2] - q[:, 0]; return np.abs(a[:, 0] * b[:, 1] - a[:, 1] * b[:, 0]) / 2, np.linalg.norm(np.cross(p[:, 1] - p[:, 0], p[:, 2] - p[:, 0]), axis=1) / 2
 
 
+def flat_uv(o):
+    a = np.empty(len(o.data.uv_layers.active.data) * 2, np.float32); o.data.uv_layers.active.data.foreach_get('uv', a); return np.isfinite(a).all() and np.abs(a).max() > 1e-4
+
+
 def uv_check(o):
     use = any(n.type == 'TEX_IMAGE' for s in o.material_slots if s.material and s.material.node_tree for n in s.material.node_tree.nodes)
     if not use or not o.data.polygons or len(o.data.polygons) > 200000: return
     if not o.data.uv_layers.active: found(19, o.name, 'has a picture but no UV map', 'never unfolded', 'unfold it', do=lambda o=o: model.unfold(o)); return
     u, a = uv_area(o)
+    if u.sum() < 1e-9 and flat_uv(o): return                                    # each face takes one colour from a palette picture: right as it is
     if u.sum() < 1e-9: found(19, o.name, 'its UV map is empty', 'never unfolded', 'unfold it', do=lambda o=o: model.unfold(o)); return
     ok = a > 1e-10; r = u[ok] / a[ok]; mid = np.median(r); bad = a[ok][(r > mid * 5) | (r < mid / 5)].sum() / a[ok].sum()
     if bad > .1: found(20, o.name, f'the picture is stretched on {bad:.0%} of the surface', 'uneven UV map', 'unfold again. Anything painted for the old map must be made anew', 'NOTE')
 
 
 # ---------- 30 to 45: figures ----------
+FIGURE = r'(?<![a-z])(zombie|human|person|people|man|woman|girl|boy|child|figure|character|walker|pedestrian|soldier|monster|undead)s?(?![a-z])'
+
+
+def under(rig, f):
+    """What the figure stands over, when nobody named the ground."""
+    scene().frame_set(f); own = set(ch.meshes(rig)); p = rig.matrix_world @ rig.pose.bones[ch.skeleton(rig)['hips']].matrix.to_translation(); dg = bpy.context.evaluated_depsgraph_get()
+    for _ in range(40):
+        ok, at, n, k, o, m = scene().ray_cast(dg, p, Vector((0, 0, -1)))
+        if not ok: return []
+        if o.original not in own and not world.air(o): return [o.original]
+        p = at - Vector((0, 0, 1e-3))
+
+
+def figures(A):
+    """People made as one fixed body: they can only slide or stand."""
+    F = A.span; sec = len(F) / scene().render.fps
+    for o in seen():
+        if not re.search(FIGURE, o.name, re.I) or re.search(r'statue|mannequin|doll|toy|sign|poster', o.name, re.I) or o.find_armature() or (o.parent and o.parent.type == 'ARMATURE') or any(m.type in ('MESH_SEQUENCE_CACHE', 'NODES') for m in o.modifiers) or o.data.shape_keys: continue
+        if not .5 < o.dimensions.z < 4 or sec < 1: continue
+        P = []
+        for f in (F[0], F[len(F) // 2], F[-1]): scene().frame_set(f); P.append(o.matrix_world.translation.copy())
+        d = (P[1] - P[0]).length + (P[2] - P[1]).length
+        found(40 if d > .3 else 110, o.name, f'glides {d:.1f} m as one fixed body' if d > .3 else 'stands like a statue, it has no bones', 'a figure without a skeleton cannot move', 'character.rig_human, then character.walk or character.alive. For a real statue put statue in its name')
+
+
 def q_rig(A):
-    F = A.span
+    F = A.span; figures(A)
     for rig in [o for o in scene().objects if o.type == 'ARMATURE' and not o.hide_render]:
         B = rig.data.bones; seg = {b.name: (rig.matrix_world @ b.head_local, rig.matrix_world @ b.tail_local) for b in B if b.use_deform}
         for o in ch.meshes(rig):
@@ -259,16 +293,34 @@ def q_rig(A):
         for n, q in Q.items():
             a = np.degrees([x.rotation_difference(y).angle for x, y in zip(q, q[1:])]); a = np.minimum(a, 360 - a)
             for i in jumps(a, 25):
-                if F[i + 1] not in A.cut: found(44, f'{rig.name}, {n}', f'turns {a[i]:.0f} degrees in one picture', 'two movements joined without a blend', 'character.join with a blend', frame=F[i + 1]); break
-        if A.ground:
-            try: r = ch.check(rig, A.ground, F[0], F[-1], max(1, len(F) // 120))
+                if F[i + 1] not in A.cut: found(44, f'{rig.name}, {n}', f'turns {a[i]:.0f} degrees in one picture', 'two movements joined without a blend, or a very quick action such as a blink', 'character.join with a blend', 'REPAIR' if a[i] > 72 else 'NOTE', F[i + 1]); break
+        if not ch.meshes(rig): continue
+        try: q = ch.life(rig, F[0], F[-1]); G_ = A.ground or under(rig, F[0])
+        except (AssertionError, IndexError, KeyError): q, G_ = {'problems': []}, A.ground
+        dead = re.search('zombie|undead', rig.name + ' '.join(o.name for o in ch.meshes(rig)), re.I) is not None
+        for t in q['problems']:
+            if 'glides' in t: found(40, rig.name, t, 'only the place is animated and not the legs', 'character.walk on this ground', do=(lambda rig=rig, g=G_: ch.walk_instead(rig, g, F[0], F[-1])) if G_ and ch.skeleton(rig)['kind'] == 'human' else None)
+            else: found(110, rig.name, t, 'nobody gave it a movement', 'character.alive, or a real action', do=lambda rig=rig, z=dead: ch.alive(rig, F[0], F[-1], seed=len(rig.name), zombie=z))
+        if ch.skeleton(rig)['kind'] == 'human':
+            try:
+                for t in motion.person(rig, F)['problems']: stiff = 'stiff' in t; found(45, rig.name, t, 'no kinetic chain: hips, back and shoulders do not take part' if stiff else 'the movement ignores weight and balance', 'motion.follow' if stiff else 'softer start and stop, a step, or a real recording', do=(lambda rig=rig: motion.follow(rig, F[0], F[-1])) if stiff else None)
+                own = set(ch.meshes(rig)); ps = [world.foot(o) for o in own]; close = []
+                for f in F[::max(1, len(F) // 10)]:
+                    scene().frame_set(f); ps = [world.foot(o) for o in own]; close += [o for o in seen() if o not in own and o not in close and o.parent != rig and o not in (G_ or []) and not world.air(o) and any(all(a[i] - .1 < d[i] and c[i] < b[i] + .1 for i in range(3)) for c, d in [world.foot(o)] for a, b in ps)]
+                for t in hands.clash(rig, F[::max(1, len(F) // 60)], close)['problems']: found(43 if ' goes into ' in t and 'own body' not in t else 37, rig.name, t, 'the hand does not know the surface', 'hands.reach, hands.steer, hands.eat or hands.keep_out', do=lambda rig=rig, c=close: hands.keep_out(rig, c, F[0], F[-1]))
+            except (AssertionError, IndexError, KeyError, ValueError) as e: found(36, rig.name, f'movement not checked: {e}', 'unusual build', 'look at it picture by picture', 'NOTE')
+        if not G_: found(42, rig.name, 'has no ground below it, so its feet cannot be checked', 'the ground is missing or the figure stands beside it', 'say --ground Name or put a ground below it')
+        if G_:
+            try: r = ch.check(rig, G_, F[0], F[-1], max(1, len(F) // 120))
             except (AssertionError, IndexError) as e: found(36, rig.name, f'the skeleton was not understood: {e}', 'unusual build', 'check feet by eye', 'NOTE'); continue
             for t in r['problems']:
-                n = next(k for w, k in (('sinks', 41), ('slides', 40), ('stands on', 42), ('floats', 42), ('knee', 35), ('hips', 45), ('skin', 32)) if w in t); found(n, rig.name, t, 'the movement does not know this ground' if n != 32 else 'weights or a bad pose', 'character.walk on this ground' if n != 32 else 'character.fix_weights')
-            things = [o for o in seen() if o not in A.ground and o not in ch.meshes(rig) and size_of(o) > .05]
-            for f in F[::max(1, len(F) // 12)]:
-                h = ch.touches(rig, things, f)
-                if h: found(37, rig.name, f"goes through {', '.join(list(h)[:3])}", 'the way is too close', 'move the way or the thing', 'NOTE', f); break
+                n = next(k for w, k in (('sinks', 41), ('slides', 40), ('stands on', 42), ('no foot', 42), ('hangs', 42), ('floats', 42), ('knee', 35), ('hips', 45), ('skin', 32)) if w in t); found(n, rig.name, t, 'the movement does not know this ground' if n != 32 else 'weights or a bad pose', 'character.walk on this ground' if n != 32 else 'character.fix_weights')
+            things = [o for o in seen() if o not in G_ and o not in ch.meshes(rig) and size_of(o) > .05 and not world.air(o)]
+            for f in F:                                                          # every picture: a car crosses a body in two or three
+                scene().frame_set(f); p = [world.foot(o) for o in ch.meshes(rig)]; near = [o for o in things if any(all(a[i] < d[i] and c[i] < b[i] for i in range(3)) for c, d in [world.foot(o)] for a, b in p)]
+                h = ch.touches(rig, near, f) if near else {}; big = [o for o, n in h.items() if n > 12 and size_of(bpy.data.objects[o]) > .6 and bpy.data.objects[o].find_armature() is None]
+                if h: found(37, rig.name, f"goes through {', '.join(big or list(h)[:3])}", 'nothing tells the body that the thing is solid', 'character.hit when it is struck. Otherwise move the way or the thing', 'REPAIR' if big else 'NOTE', f)
+                if big: break
 
 
 def jumps(d, floor):
@@ -417,6 +469,10 @@ def walk_to(ground, things, a, b, wide=.6, high=1.8, step=.25, cell=.25):
     return {'ok': False, 'why': f'no way further than {best[0] * cell:.1f}, {best[1] * cell:.1f}', 'at': (best[0] * cell, best[1] * cell)}
 
 
+def bulk(o): return float(np.prod([max(x, 1e-4) for x in o.dimensions]))
+def thin(o): return min(o.dimensions) < .15 * size_of(o)
+
+
 def stairs(o):
     """Heights of all flat treads, from below to above."""
     v, f = shape(o); H = collections.Counter()
@@ -434,14 +490,27 @@ def q_place(A):
         for o in A.stairs:
             for t in stairs(o)['problems']: found(68, o.name, t, 'built without a rule', '17 cm high and 29 cm deep')
     if not A.ground: found(61, 'scene', 'not checked: the ground is not known', 'no --ground', 'say --ground Name', 'NOTE'); return
-    G = A.ground; S = scene(); things = [o for o in seen() if o not in G and not any(o == m or o in m.children_recursive for m in A.moving)]
+    G = A.ground; S = scene(); things = [o for o in seen() if o not in G and not world.air(o) and not any(o == m or o in m.children_recursive for m in A.moving)]
     for t in world.check(G, A.moving, A.span[::max(1, len(A.span) // 20)]):
         n = next((k for w, k in (('floats', 61), ('off the ground', 61), ('deep in', 62), ('measures', 74), ('goes through', 65), ('beside the ground', 65), ('cuts into', 70), ('exactly on', 9), ('share a', 9), ('no road', 66)) if w in t), 73)
         o = bpy.data.objects.get(t.split(' floats')[0].split(' is ')[0]); do = (lambda o=o: world.settle([o], G)) if o and n in (61, 62) and o not in A.moving and not o.animation_data and not o.rigid_body else None
-        found(n, t.split(' ')[0], t, 'placed by number and not by contact', 'world.settle' if do else 'move it', do=do)
+        a, b = (bpy.data.objects.get(x) for x in t.split(' cuts into ')) if n == 70 else (None, None); part = a and b and (min(size_of(a), size_of(b)) < .4 * max(size_of(a), size_of(b)) or thin(a) and thin(b) or min(bulk(a), bulk(b)) < .05 * max(bulk(a), bulk(b)))
+        found(n, t.split(' cuts')[0].split(' is ')[0].split(' floats')[0], t, 'a small part set into a large one' if part else 'placed by number and not by contact', 'world.settle' if do else 'fine for a window in a wall. Otherwise move it' if part else 'move it', 'NOTE' if part else 'REPAIR', do=do)
+    way = [o for o in G if re.search(r'road|street|drive|parking|yard|garage|bridge|track|asphalt|lane', o.name, re.I)]; wet = any(world.air(o) and 'rain' in o.name.lower() for o in S.objects)
+    for m in A.moving:
+        if world.find_wheels(m) or re.search(r'(?<![a-z])(car|truck|van|bus|taxi|jeep|suv)(?![a-z])', m.name, re.I):
+            for t in motion.car(m, A.span, way, wet)['problems']: found(65, m.name, t, 'the way was drawn by hand' if 'road' not in t else 'nobody built the road first', 'world.road, then world.drive: it steers, rolls the wheels and brakes')
+    for o in [o for o in seen() if re.search(motion.DROP, o.name, re.I) and size_of(o) < .4 and not o.rigid_body and not o.modifiers][:80]:
+        for t in motion.hangs(o, A.span)['problems']: found(59, o.name, t, 'placed in the air by hand', 'motion.throw: true curves, long in flight, flat on the ground')
+    for o in seen():
+        if o.animation_data and o not in A.moving and not o.rigid_body and not o.parent and not re.search(r'leaf|feather|paper|snow|balloon|bubble', o.name, re.I):
+            for t in motion.falls(o, A.span)['problems']: found(59, o.name, t, 'keys set by hand', 'blocks.rigid, or height = start - 4.9 * seconds squared. Slow motion on purpose is fine', 'NOTE')
     S.frame_set(A.span[0]); roads = [o for o in G if re.search('road|path|street', o.name, re.I)]; land = [o for o in G if o not in roads]
     if len(roads) > 1:
-        V = {o: shape(o) for o in roads}; join = {o: {q for q in roads if q is not o and min(tree(*V[q]).find_nearest(Vector(p))[3] for p in some(V[o][0], 800)) < .3} for o in roads}; got = {roads[0]}; st = [roads[0]]
+        V = {o: shape(o) for o in roads}; join = {o: {q for q in roads if q is not o and min(tree(*V[q]).find_nearest(Vector(p))[3] for p in some(V[o][0], 800)) < .3} for o in roads}
+        for o in roads:
+            for q in join[o]: join[q].add(o)                                      # a line painted on a long road is near it, though no corner of the road is near the line
+        got = {roads[0]}; st = [roads[0]]
         while st:
             for q in join[st.pop()] - got: got.add(q); st.append(q)
         for o in set(roads) - got: found(63, o.name, 'does not touch any other road', 'a gap between the pieces', 'close the gap or lead it out of the picture')
@@ -460,7 +529,7 @@ def q_place(A):
 
 
 def depth_box(o, p, r):
-    l, h = world.foot(o); return [all(l[k] < p[k] + e and h[k] > p[k] + b for k, b, e in ((0, -r, r), (1, -r, r), (2, .1, 1.9)))]
+    l, h = world.foot(o); return [all(l[k] < p[k] + e and h[k] > p[k] + b for k, b, e in ((0, -r, r), (1, -r, r), (2, .22, 1.9)))]        # a step of up to 22 cm is walked over
 
 
 # ---------- 76 to 103: camera and light ----------
@@ -489,6 +558,8 @@ def q_camera(A):
                 if h: k = (h[0] - eye).dot(mid); near += [h[1]] * (k < D.clip_start); far += k > D.clip_end
         if near: say(77, 77, c.name, f'cuts a hole into {near[0]}', f'near limit {D.clip_start:.2f} m', 'smaller near limit or more distance', frame=f, do=lambda D=D: setattr(D, 'clip_start', .01))
         if far: say('77b', 77, c.name, 'far things are missing', f'far limit {D.clip_end:.0f} m', 'larger far limit', frame=f, do=lambda D=D: setattr(D, 'clip_end', 10000))
+    a, n, f = blocks.spin(A.span); k = a * S.render.motion_blur_shutter / (max(1, S.eevee.motion_blur_steps) if S.render.engine != 'CYCLES' else 9)
+    if a > 15 and (not S.render.use_motion_blur or k > 8): found(82, n, f'turns {a:.0f} degrees in one picture and is torn' if S.render.use_motion_blur else f'turns {a:.0f} degrees in one picture without blur: it seems to stand or to run backwards', 'EEVEE smears in straight lines' if S.render.use_motion_blur else 'wagon wheel effect', 'blocks.smooth_spin', frame=f, do=lambda: blocks.smooth_spin(A.span))
     if S.render.use_motion_blur and S.render.motion_blur_shutter > 1: found(82, 'scene', f'blur over {S.render.motion_blur_shutter:.1f} pictures', 'shutter above 1', '0.5 looks like film', 'NOTE', do=lambda: setattr(S.render, 'motion_blur_shutter', .5))
     subj = [n for n in A.subject.split(',') if n]; old = S.render.resolution_x, S.render.resolution_y
     for q in [None] + [x for x in A.also.split(',') if x]:
@@ -505,7 +576,7 @@ def q_camera(A):
     for o in seen(('LIGHT',)):
         if not o.data.use_shadow: found(91, o.name, 'throws no shadow', 'turned off', 'turn it on, unless it is a fill light', 'NOTE')
     for o in seen():
-        if not o.visible_shadow: found(91, o.name, 'throws no shadow', 'turned off for this object', 'turn it on', 'NOTE', do=lambda o=o: setattr(o, 'visible_shadow', True))
+        if not o.visible_shadow and not world.air(o) and not re.search(r'(?<![a-z])(bulb|lamp|glow|rain|snow|spark|flame|fire|light)', o.name, re.I) and not any(n.type == 'EMISSION' for m in o.data.materials if m and m.node_tree for n in m.node_tree.nodes): found(91, o.name, 'throws no shadow', 'turned off for this object', 'turn it on', 'NOTE', do=lambda o=o: setattr(o, 'visible_shadow', True))
     if V.view_transform == 'Raw': found(103, S.name, 'colours are shown raw', 'view transform Raw', 'AgX or Standard for the whole film')
     if len({(s.view_settings.view_transform, s.view_settings.look, s.display_settings.display_device) for s in bpy.data.scenes}) > 1: found(103, 'all scenes', 'scenes use different colour settings', 'made at different times', 'one setting for the whole film')
     a = S.animation_data and [c for c in blocks.curves_of(S) if 'exposure' in c.data_path]
@@ -585,7 +656,7 @@ def q_project(A):
         for n in t.nodes:
             if n.bl_idname == 'NodeUndefined': found(139, t.name, f'node {n.name} is not known', 'an add-on is missing', 'install it or bake the result')
     v = bpy.data.version
-    if v > bpy.app.version: found(140, 'file', f"made with Blender {'.'.join(map(str, v))}, this is {bpy.app.version_string}", 'newer file', 'use at least that version')
+    if tuple(v[:2]) > tuple(bpy.app.version[:2]): found(140, 'file', f"made with Blender {'.'.join(map(str, v))}, this is {bpy.app.version_string}", 'newer file', 'use at least that version')
     elif bpy.data.filepath and v[0] < bpy.app.version[0] - 1: found(140, 'file', f"made with Blender {'.'.join(map(str, v))}", 'old file', 'compare one still with the old picture', 'NOTE')
     need = {'ARRAY': None, 'BOOLEAN': 'object', 'SHRINKWRAP': 'target', 'ARMATURE': 'object', 'LATTICE': 'object', 'CURVE': 'object', 'SURFACE_DEFORM': 'target', 'DATA_TRANSFER': 'object', 'MESH_DEFORM': 'object', 'NODES': 'node_group'}
     for o in seen(('MESH', 'CURVE', 'FONT')):
@@ -604,27 +675,55 @@ def q_project(A):
     if a != b: found(145, 'scene', 'a picture looks different when it is reached another way', 'physics that is not baked, or a handler that counts', 'bake. Values must come from the frame number', 'NOTE')
 
 
+def q_light(A):
+    """Renders the middle picture small, twice: dots in soft shadows can only be seen in a picture."""
+    S = scene()
+    if not S.camera or S.render.engine not in ('BLENDER_EEVEE', 'BLENDER_EEVEE_NEXT'): return
+    n = sum(o.type == 'LIGHT' and not o.hide_render and o.data.use_shadow for o in S.objects)
+    if n >= 6 and int(S.eevee.shadow_pool_size) < 1024: found(90, 'scene', f'{n} lamps with shadows and a small store of {S.eevee.shadow_pool_size} MB: some shadows vanish', 'shadow buffer full', 'blocks.shadow_room', do=blocks.shadow_room)
+    S.frame_set(A.span[len(A.span) // 2]); q = blocks.quiet_noise(change=False)
+    if q['before'][1] > .01: found(94, 'light', f"dots in shadows and on surfaces, {q['before'][1]:.0%} of the picture with {q['before'][0]} samples", 'shadow noise: too few samples for the soft light', f"blocks.quiet_noise: {q['samples']} samples" if q['clean'] else 'larger or fewer lights, less fog: more samples alone do not help', 'REPAIR', S.frame_current, do=lambda: blocks.quiet_noise())
+
+
 # ---------- run ----------
-KINDS = {'mesh': q_mesh, 'material': q_material, 'rig': q_rig, 'physics': q_physics, 'place': q_place, 'camera': q_camera, 'time': q_time, 'project': q_project}
+KINDS = {'light': q_light, 'mesh': q_mesh, 'material': q_material, 'rig': q_rig, 'physics': q_physics, 'place': q_place, 'camera': q_camera, 'time': q_time, 'project': q_project}
+
+
+TOOK = {}
 
 
 def run(A, only=None):
     L.clear(); f = scene().frame_current
-    for k in only or KINDS: KINDS[k](A)
+    for k in only or KINDS: t = time.time(); i = len(L); KINDS[k](A); [r.update(kind=k) for r in L[i:]]; TOOK[k] = TOOK.get(k, 0) + time.time() - t
     scene().frame_set(f); return list(L)
+
+
+def travellers(F):
+    """Cars and other things that go somewhere, found by looking. People are checked on their own."""
+    T = [o for o in scene().objects if not o.parent and o.type in ('MESH', 'EMPTY') and not o.hide_render and (o.animation_data or o.constraints) and not world.air(o) and not re.search(FIGURE, o.name, re.I) and any(c.type == 'MESH' for c in [o, *o.children_recursive])]; P = {o: [] for o in T}
+    for f in (F[0], F[len(F) // 2], F[-1]): scene().frame_set(f); [P[o].append(o.matrix_world.translation.copy()) for o in T]
+    return [o for o, p in P.items() if max((p[1] - p[0]).length, (p[2] - p[1]).length) > .5]
 
 
 def ask(argv):
     p = argparse.ArgumentParser(); a = p.add_argument
     for k in ('subject', 'ground', 'moving', 'frames', 'cuts', 'also', 'stairs', 'walk', 'door', 'only', 'json', 'fix', 'test', 'state'): a('--' + k, default='')
-    a('--loop', action='store_true'); A = p.parse_args(argv); S = scene(); pick = lambda t: [bpy.data.objects[n] for n in t.split(',') if n]
+    a('--loop', action='store_true')
+    argv = list(argv); i = 0
+    while i < len(argv) - 1:                                                    # a place such as -4.6,3 is a value and not an option
+        if argv[i].startswith('--') and re.match(r'-[\d.]', argv[i + 1]): argv[i:i + 2] = [argv[i] + '=' + argv[i + 1]]
+        i += 1
+    A = p.parse_args(argv); S = scene(); pick = lambda t: [bpy.data.objects[n] for n in t.split(',') if n]
     if A.test: return A
     x = [int(v) for v in A.frames.split('-')] if A.frames else [S.frame_start, S.frame_end]; A.span = list(range(x[0], x[-1] + 1)); A.cut = [int(v) for v in A.cuts.split(',') if v] + [m.frame for m in S.timeline_markers if m.camera]
-    A.ground = pick(A.ground) or [o for o in seen() if re.search(r'ground|terrain|floor|road|path|street', o.name, re.I)]; A.moving = pick(A.moving); A.stairs = pick(A.stairs) or [o for o in seen() if re.search(r'stair|steps', o.name, re.I)]
+    A.ground = pick(A.ground) or [o for o in seen() if re.search(r'ground|terrain|floor|road|path|street|pavement|sidewalk|lawn|(?<![a-z])(grass|land|sand|snow|deck)(?![a-z])', o.name, re.I) and not world.air(o)]; A.moving = pick(A.moving) or travellers(A.span); A.stairs = pick(A.stairs) or [o for o in seen() if re.search(r'stair|steps', o.name, re.I)]
     pt = lambda t: tuple(float(v) for v in t.split(',')); A.walk = [tuple(map(pt, w.split('>'))) for w in A.walk.split(';') if w]; A.door = [pt(d) for d in A.door.split(';') if d]; return A
 
 
 def show(R):
+    base = lambda t: re.sub(r'\.\d{3}\b', '', t); G = {}
+    for x in R: G.setdefault((x['n'], base(x['where']), re.sub(r'[\d.]+', '#', base(x['what']))), []).append(x)
+    R = [{**v[0], 'what': v[0]['what'] + (f' and {len(v) - 1} more like it' if len(v) > 1 else '')} for v in G.values()]
     for r in sorted(R, key=lambda r: (r['level'] != 'REPAIR', r['n'])): print(f"{r['level']:6} {r['n']:3} {r['where']}: {r['what']}" + (f" (frame {r['frame']})" if r['frame'] else '') + f". Cause: {r['cause']}. Do: {r['fix']}" + (' [can be repaired by itself]' if r['do'] else ''))
 
 
@@ -635,7 +734,7 @@ def repair(A, only=None, rounds=3):
         W = [r for r in R if r['do']]
         if not W: break
         for r in W: r['do']()
-        bpy.context.view_layer.update(); R = run(A, only)
+        bpy.context.view_layer.update(); again = {r['kind'] for r in W}; again |= {'rig'} if again & {'mesh', 'place'} else set(); again |= {'place', 'time'} if 'rig' in again else set(); again &= set(only or KINDS); R = [r for r in R if r['kind'] not in again] + run(A, [k for k in only or KINDS if k in again])      # only what the repair can have changed
     left = {key(r) for r in R}; return first, R, [r for r in first if key(r) not in left], [r for r in R if key(r) not in {key(x) for x in first}]
 
 
@@ -655,7 +754,7 @@ def main():
         elif m[1] != mine: found(149, out, 'looks different after opening it again', 'physics that is not baked or a script that did not run', 'bake, then save', 'NOTE'); R = R + [L[-1]]
         else: print('SAVED ', out, 'and opened again: everything is in its place')
     else: R = run(A, only)
-    show(R); bad = sum(r['level'] == 'REPAIR' for r in R); print(f"QA {bad} to repair, {len(R) - bad} notes, {len(done)} mended. Now look at the stills: light, shadows, sense")
+    show(R); bad = sum(r['level'] == 'REPAIR' for r in R); print(f"QA {bad} to repair, {len(R) - bad} notes, {len(done)} mended. {' '.join(f'{k} {v:.0f}s' for k, v in TOOK.items())}. Now look at the stills: light, shadows, sense")
     if A.json: json.dump({'left': [{k: v for k, v in r.items() if k != 'do'} for r in R], 'mended': [{k: v for k, v in r.items() if k != 'do'} for r in done], 'state': state([A.span[0], A.span[-1]])}, open(A.json, 'w', encoding='utf8'), indent=1)
     sys.exit(1 if bad else 0)
 

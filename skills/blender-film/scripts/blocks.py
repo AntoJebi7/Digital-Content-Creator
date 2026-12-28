@@ -6,6 +6,7 @@
 In your own script:  import sys; sys.path.append('<skill>/scripts'); import blocks as B
 Units are metres. Everything depends on the frame number or a seed, so each picture can be drawn alone."""
 import bpy, math, os, random, sys, tempfile, time
+import numpy as np
 from mathutils import Vector
 from bpy_extras.object_utils import world_to_camera_view
 
@@ -60,6 +61,146 @@ def pbr(name, color=(.5, .5, .5), rough=.5, metal=0.0, coat=0.0, aniso=0.0, sss=
             elif k == 'normal': n = t.nodes.new('ShaderNodeNormalMap'); t.links.new(x.outputs[0], n.inputs['Color']); t.links.new(n.outputs[0], i['Normal'])
             elif k == 'height': n = t.nodes.new('ShaderNodeDisplacement'); n.inputs['Scale'].default_value = .02; t.links.new(x.outputs[0], n.inputs['Height']); t.links.new(n.outputs[0], next(o for o in t.nodes if o.type == 'OUTPUT_MATERIAL').inputs['Displacement']); m.displacement_method = 'BOTH'
     return m
+
+
+def texel(o, n):
+    """Size in metres of four pixels of the picture behind a normal map, as it lies on this object."""
+    i = next((l.from_node for l in n.inputs['Color'].links if l.from_node.type == 'TEX_IMAGE' and l.from_node.image), None)
+    if not i or not i.image.size[0] or o.type != 'MESH' or not o.data.uv_layers.active: return None
+    me = o.data; uv = me.uv_layers.active.data; A = B = 0.0; k = next((float(l.from_node.inputs['Scale'].default_value[0]) for l in i.inputs['Vector'].links if l.from_node.type == 'MAPPING'), 1.0); z = o.matrix_world.to_scale()
+    for p in me.polygons[::max(1, len(me.polygons) // 400)]: q = [uv[j].uv for j in p.loop_indices]; B += abs(sum(q[a].x * q[a - 1].y - q[a - 1].x * q[a].y for a in range(len(q)))) / 2; A += p.area * abs(z.x * z.y * z.z) ** (2 / 3)
+    return 4 * math.sqrt(A / B) / i.image.size[0] / max(abs(k), 1e-6) if B > 1e-12 else None
+
+
+def layers(m, o=None):
+    """Each pattern that makes bumps, with the link it runs through, its middle value and the size in metres of its smallest detail.
+    A sine behind a pattern, as in rain rings, makes finer lines than the pattern itself: 180 degrees are one line."""
+    out = []
+    for b in [n for n in m.node_tree.nodes if n.type in ('BUMP', 'NORMAL_MAP')] if m.node_tree else []:
+        if b.type == 'NORMAL_MAP':
+            if o and (x := texel(o, b)): out.append((None, 0, x))
+            continue
+        todo, seen = [(l, 1.0, None) for l in b.inputs['Height'].links], set()
+        while todo:
+            l, k, wave = todo.pop(); n = l.from_node
+            if (l.from_socket, wave) in seen: continue
+            seen.add((l.from_socket, wave)); op = n.operation if n.type == 'MATH' else ''
+            if n.type in ('TEX_NOISE', 'TEX_VORONOI', 'TEX_WAVE', 'TEX_CHECKER', 'TEX_BRICK') and not n.inputs['Scale'].is_linked and n.inputs['Scale'].default_value:
+                z = abs(n.inputs['Scale'].default_value); out.append((wave, 0, math.pi / (k * z)) if wave else (l, .5, .5 / z)); continue
+            if op in ('SINE', 'COSINE'): wave, k = l, 1.0
+            elif wave and op == 'MULTIPLY': k *= next((abs(q.default_value) for q in n.inputs[:2] if not q.is_linked), 1.0) or 1.0
+            todo += [(q, k, wave) for i in n.inputs for q in i.links]
+    return out
+
+
+def finest(m, o=None):
+    """Size in metres of the smallest bump in a material. None when there is no bump."""
+    return min((x for *_, x in layers(m, o)), default=None)
+
+
+def pixel(cam=None, scene=None):
+    """Width of one pixel in metres at 1 m distance."""
+    s = scene or bpy.context.scene; c = (cam or s.camera).data; return c.sensor_width / c.lens / (s.render.resolution_x * s.render.resolution_percentage / 100)
+
+
+def calm(m, size=None, px=None):
+    """Against white dots on wet or shiny ground. Bumps smaller than a pixel turn into single glaring points that jump. Here each pattern fades
+    out only where its own details become too small, by distance and by angle: the grain of the stone goes early, the rings of the rain stay near
+    the camera. What is lost becomes a softer shine on dull places, as with the eye. Water stays a mirror."""
+    t = m.node_tree; px = px or pixel(); N = t.nodes.new; bumps = [n for n in t.nodes if n.type in ('BUMP', 'NORMAL_MAP') and not n.label.startswith('calm')]; L = [] if size else layers(m); size = size or min((x for *_, x in L), default=None) or m.get('finest')
+    if not size or not bumps: return False
+    def op(kind, a, b=None, c=None, clamp=False):
+        n = N('ShaderNodeMath'); n.operation = kind; n.use_clamp = clamp
+        for i, v in enumerate((a, b, c)):
+            if v is not None: t.links.new(v, n.inputs[i]) if hasattr(v, 'node') else setattr(n.inputs[i], 'default_value', v)
+        return n.outputs[0]
+    cam, geo, dot = N('ShaderNodeCameraData'), N('ShaderNodeNewGeometry'), N('ShaderNodeVectorMath'); dot.operation = 'DOT_PRODUCT'; t.links.new(geo.outputs['Incoming'], dot.inputs[0]); t.links.new(geo.outputs['True Normal'], dot.inputs[1])
+    foot = op('DIVIDE', op('MULTIPLY', cam.outputs['View Distance'], px), op('MAXIMUM', op('ABSOLUTE', dot.outputs['Value']), .04)); fade = lambda x: op('MULTIPLY', op('SUBTRACT', op('DIVIDE', x, foot), 1.0), .4, clamp=True)
+    parts = {}
+    for l, mid, x in L:
+        if l: k = (l.from_socket, l.to_socket); parts[k] = (mid, min(x, parts.get(k, (0, x))[1]))
+    for (a, b), (mid, x) in parts.items(): t.links.new(op('MULTIPLY_ADD', op('SUBTRACT', a, mid), fade(x), mid), b)
+    for b in bumps:
+        if b.type == 'NORMAL_MAP' or not parts: i = b.inputs['Strength']; old = i.links[0].from_socket if i.links else i.default_value; t.links.new(op('MULTIPLY', fade(m.get('finest', size) if b.type == 'NORMAL_MAP' else size), old), i)
+        b.label = 'calm ' + (b.label or b.name)
+    keep = fade(size)
+    for p in [n for n in t.nodes if n.type == 'BSDF_PRINCIPLED']: i = p.inputs['Roughness']; old = i.links[0].from_socket if i.links else i.default_value; t.links.new(op('ADD', old, op('MULTIPLY', op('MULTIPLY', op('SUBTRACT', 1.0, keep), .12), op('MULTIPLY', old, 4.0, clamp=True))), i)
+    return True
+
+
+def spin(frames):
+    """Fastest turning thing that is seen: degrees in one picture, name, frame. For wheels, fans, propellers, tumbling bodies."""
+    s = bpy.context.scene; F = list(frames); best = (0.0, '', F[0]); last = {}
+    V = [o for o in s.objects if o.type == 'MESH' and not o.hide_render and (o.animation_data or o.parent or o.rigid_body or o.constraints)]; at = set(F[::max(1, len(F) // 24)]); near = {}
+    for f in sorted(at | {f + 1 for f in at}):
+        s.frame_set(f)
+        for o in V:
+            q = o.matrix_world.to_quaternion()
+            if o.name in last and last[o.name][0] == f - 1:
+                a = math.degrees(last[o.name][1].rotation_difference(q).angle); a = min(a, 360 - a); a > best[0] and (best := (a, o.name, f))
+            last[o.name] = (f, q)
+    return best
+
+
+def smooth_spin(frames, most=6.0):
+    """Against torn wheels. EEVEE smears each picture in straight lines, so a turning wheel falls apart into hatched pieces. Enough steps in
+    each picture, at most 6 degrees apart, make it round. Cycles needs curved motion instead. Gives degrees, name, steps."""
+    s = bpy.context.scene; a, n, f = spin(frames); r = s.render; r.use_motion_blur = r.use_motion_blur or a > 15; k = max(1, min(64, math.ceil(a * r.motion_blur_shutter / most)))
+    s.eevee.motion_blur_steps = max(k, s.eevee.motion_blur_steps)
+    if r.engine == 'CYCLES' and n:
+        for o in s.objects:
+            if o.type == 'MESH' and (o.name == n or o.parent): o.cycles.use_motion_blur = True; o.cycles.motion_steps = min(7, max(o.cycles.motion_steps, math.ceil(math.log2(max(2, k)))))
+    return {'degrees': round(a, 1), 'what': n, 'frame': f, 'steps': s.eevee.motion_blur_steps}
+
+
+def noise(a, b):
+    """Grain of picture a against its cleaner version b: share of small tiles with visible dots, in the lit and in the dark parts."""
+    d = (a - b)[:, :, :3].mean(2); m = b[:, :, :3].mean(2); d = d - (np.roll(d, 1, 0) + np.roll(d, -1, 0) + np.roll(d, 1, 1) + np.roll(d, -1, 1)) / 4; h, w = d.shape; t = 16; q = lambda x: x[:h // t * t, :w // t * t].reshape(h // t, t, w // t, t); return float((np.sqrt((q(d) ** 2).mean((1, 3))) > .012 + .03 * q(m).mean((1, 3))).mean())
+
+
+def shadow_room():
+    """EEVEE keeps all shadows in one store. When it is full, shadows vanish without a word in the picture. Many lamps need the large store."""
+    s = bpy.context.scene; n = sum(o.type == 'LIGHT' and not o.hide_render and o.data.use_shadow for o in s.objects); need = '1024' if n >= 6 else '512'
+    if int(s.eevee.shadow_pool_size) < int(need): s.eevee.shadow_pool_size = need; return True
+    return False
+
+
+def quiet_noise(frame=None, most=512, scale=34, limit=.01, change=True):
+    """Against dots in soft shadows, on skin, walls and roofs, the look of a bad signal. The same picture is made with twice the samples: what
+    differs in fine dots is noise. Then the samples go up until it is gone. Each picture is used twice, so it stays quick."""
+    import tempfile; s = bpy.context.scene; e = s.eevee; r = s.render; cyc = r.engine == 'CYCLES'; frame and s.frame_set(frame); keep = r.filepath, r.resolution_percentage, r.image_settings.file_format, r.use_motion_blur; f = os.path.join(tempfile.mkdtemp(), 'n.png')
+    get = lambda: s.cycles.samples if cyc else e.taa_render_samples
+    def put(n): setattr(s.cycles, 'samples', n) if cyc else setattr(e, 'taa_render_samples', n)
+    def shot(n):
+        put(n); r.filepath = f; r.image_settings.file_format = 'PNG'; r.resolution_percentage = scale; r.use_motion_blur = False; bpy.ops.render.render(write_still=True); i = D.images.load(f, check_existing=False); a = np.empty(len(i.pixels), np.float32); i.pixels.foreach_get(a); a = a.reshape(i.size[1], i.size[0], -1); D.images.remove(i); return a
+    first = n = get(); L = []; a = shot(n)
+    while True:
+        b = shot(2 * n); x = noise(a, b); L.append((n, round(x, 4)))
+        if x <= limit or n >= most: break
+        n = 2 * n; a = b
+    put(n if change else first); r.filepath, r.resolution_percentage, r.image_settings.file_format, r.use_motion_blur = keep; return {'before': L[0], 'after': L[-1], 'samples': n, 'steps': L, 'clean': L[-1][1] <= limit}
+
+
+def glitter(rays=(40, 22)):
+    """Materials whose bumps are smaller than a pixel in this picture, with the share of the picture they fill."""
+    s = bpy.context.scene; c = s.camera; dg = bpy.context.evaluated_depsgraph_get(); out = {}
+    if not c or c.data.type != 'PERSP': return {}
+    px = pixel()
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import world; M = c.matrix_world; f = c.data.view_frame(scene=s); xs, ys = [v.x for v in f], [v.y for v in f]; z = f[0].z; size = {}; O = M.translation
+    for i in range(rays[0]):
+        for j in range(rays[1]):
+            d = (M.to_3x3() @ Vector((min(xs) + (max(xs) - min(xs)) * (i + .5) / rays[0], min(ys) + (max(ys) - min(ys)) * (j + .5) / rays[1], z))).normalized(); p = O + d * c.data.clip_start
+            for _ in range(8):
+                ok, at, n, k, o, _m = s.ray_cast(dg, p, d)
+                if not ok or not world.air(o) and not o.hide_render: break
+                p = at + d * 1e-3
+            if not ok or o.type != 'MESH' or not o.data.materials: continue
+            e = o.evaluated_get(dg).data; m = o.material_slots[min(e.polygons[k].material_index, len(o.material_slots) - 1)].material if k < len(e.polygons) else None
+            if not m or not m.node_tree or any(q.type in ('BUMP', 'NORMAL_MAP') and q.label.startswith('calm') for q in m.node_tree.nodes): continue
+            if m not in size: b = next((q for q in m.node_tree.nodes if q.type == 'BSDF_PRINCIPLED'), None); size[m] = finest(m, o) if b and (b.inputs['Roughness'].is_linked or b.inputs['Roughness'].default_value < .5) else None
+            if size[m]: m['finest'] = min(size[m], m.get('finest', 9e9))
+            if size[m] and size[m] < 1.5 * (at - O).length * px / max(.04, abs(n.dot(d))): out[m] = out.get(m, 0) + 1 / (rays[0] * rays[1])
+    return out
 
 
 # ---------- light and camera chosen from the subject ----------
@@ -300,6 +441,25 @@ def t_bounce():
     p = world_to_camera_view(s, c, Vector((-.42, 0, 0))) if bpy.context.view_layer.update() is None else None
     for n in (0, 4): s.cycles.max_bounces = n; a = picture(os.path.join(TMP, f'bounce{n}.png')); y, x = int((1 - p.y) * 90), int(p.x * 160); q = a[y - 2:y + 3, x - 1:x + 4, :3].mean((0, 1)); out[n] = q[0] / max(q[2], 1e-3)
     assert out[4] > out[0] * 1.05, out; return f'red to blue on the white floor beside the red block: {out[0]:.2f} without and {out[4]:.2f} with bounced light'
+
+
+@test
+def t_noise():
+    s = empty_scene(frames=4, size=(480, 270)); s.render.engine = 'BLENDER_EEVEE'; g = shape('plane', (0, 0, 0), 12); g.data.materials.append(pbr('wall', (.6, .6, .6), .9)); b = shape('cube', (0, 0, .5), 1); b.data.materials.append(g.data.materials[0]); l = link(D.objects.new('lamp', D.lights.new('lamp', 'AREA'))); l.location = (2, -1, 3); l.rotation_euler = (-Vector(l.location)).to_track_quat('-Z', 'Y').to_euler(); l.data.size = 2; l.data.energy = 200; camera([b]); s.eevee.taa_render_samples = 2; q = quiet_noise(scale=100); assert q['before'][1] > .02 and q['clean'] and q['samples'] > 2, q; return f"dots in {q['before'][1]:.0%} of the picture with 2 samples, {q['after'][1]:.1%} with {q['samples']}"
+
+
+@test
+def t_wheel():
+    s = empty_scene(frames=12); s.render.engine = 'BLENDER_EEVEE'; w = shape('cylinder', (0, 0, .35), .7); w.rotation_mode = 'XYZ'
+    for f in range(1, 13): w.rotation_euler = (math.pi / 2, 1.76 * f, 0); w.keyframe_insert('rotation_euler', frame=f)
+    s.render.use_motion_blur = True; s.eevee.motion_blur_steps = 1; q = smooth_spin(range(1, 13)); assert 95 < q['degrees'] < 106 and 8 <= q['steps'] <= 32, q; return f"{q['degrees']} degrees in one picture get {q['steps']} steps"
+
+
+@test
+def t_calm():
+    s = empty_scene(size=(480, 270)); s.render.engine = 'BLENDER_EEVEE'; g = shape('plane', (0, 0, 0), 60); m = pbr('wet', (.05, .05, .055), .06); t = m.node_tree; p = next(n for n in t.nodes if n.type == 'BSDF_PRINCIPLED'); n, b, c = (t.nodes.new(x) for x in ('ShaderNodeTexNoise', 'ShaderNodeBump', 'ShaderNodeNewGeometry')); n.inputs['Scale'].default_value = 60; b.inputs['Distance'].default_value = .02; t.links.new(c.outputs['Position'], n.inputs['Vector']); t.links.new(n.outputs[0], b.inputs['Height']); t.links.new(b.outputs[0], p.inputs['Normal']); g.data.materials.append(m)
+    k = link(D.objects.new('camera', D.cameras.new('c'))); s.camera = k; k.location = (0, -14, 1.2); k.rotation_euler = (math.radians(84), 0, 0); [setattr(l := link(D.objects.new('lamp', D.lights.new('lamp', 'POINT'))), 'location', (x, 4, 3)) or setattr(l.data, 'energy', 900) for x in (-4, 0, 4)]; D.objects['road'].name if 'road' in D.objects else None; bpy.context.view_layer.update()
+    before = glitter(); assert before.get(m, 0) > .1, before; assert calm(m); after = glitter(); assert not after, after; return f"bumps smaller than a pixel in {before[m]:.0%} of the picture, then none"
 
 
 @test

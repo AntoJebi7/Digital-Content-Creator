@@ -75,14 +75,20 @@ def bands(g):
     return bad / max(1, (h // n) * (w // n))
 
 
+def dotted(i):
+    """Share of the picture that is full of small light dots, as on wet ground whose bumps are smaller than a pixel. Streaks of rain are long and do not count."""
+    g = grey(i); h, w = g.shape; k = 2 * max(2, round(w / 900)) + 1; m = cv2.medianBlur(g, k); n, _, st, c = cv2.connectedComponentsWithStats((g.astype(int) - m > 18).astype(np.uint8), connectivity=8); st, c = st[1:], c[1:]
+    ok = (st[:, 2] <= k + 1) & (st[:, 3] <= k + 1) & (st[:, 3] <= 2 * st[:, 2] + 1) & (st[:, 2] <= 2 * st[:, 3] + 1); c = c[ok]; H = np.histogram2d(c[:, 1], c[:, 0], bins=[max(1, round(h / w * 24)), 24], range=[[0, h], [0, w]])[0]; return float((H >= 10).mean())
+
+
 def pictures(it, A, cuts, at, fps):
     """One pass over all pictures. Everything in time is measured on a small copy, points and stripes at full size."""
-    G = []; F = []; C = []; hot = None; spark = []; band = []; over = []; under = []; keep = {}
+    G = []; F = []; C = []; hot = None; spark = []; band = []; dots = []; over = []; under = []; keep = {}
     for f, i in it:
         g = grey(i); F.append(f); s = cv2.resize(g, (96, 96), interpolation=cv2.INTER_AREA).astype(np.float32); G.append(s); C.append(cv2.resize(i[:, :, :3], (24, 24), interpolation=cv2.INTER_AREA).astype(np.float32))
         over.append(float((i[:, :, :3].min(2) >= 253).mean()) if i.ndim == 3 else 0); under.append(float(np.percentile(g, 97)))
         was = hot; hot, n = sparks(i, hot); spark.append(n if was is not None else 0)
-        if len(F) % max(1, round(fps / 2)) == 1: band.append((bands(g), f))
+        if len(F) % max(1, round(fps / 2)) == 1: band.append((bands(g), f)); dots.append((dotted(eight(i)), f))
         if len(F) % 12 == 1: keep[f] = cv2.resize(i[:, :, :3], (480, max(2, 480 * i.shape[0] // i.shape[1])), interpolation=cv2.INTER_AREA)
     if len(G) < 2: sys.exit('fewer than two pictures')
     G = np.array(G); m = G.mean((1, 2)); sd = G.std((1, 2)); C = np.array(C); d = np.abs(np.diff(G, axis=0)).mean((1, 2)); cut = lambda k: any(abs(F[k] - c) <= 1 for c in cuts); typ = float(np.median(d))
@@ -99,6 +105,8 @@ def pictures(it, A, cuts, at, fps):
     if lit and np.median(lit) < 60 and not any(x['n'] == 96 for x in L): found(96, at(F[0]), f'nothing is brighter than {np.median(lit):.0f} of 255', 'more light, or say that it is meant', 'NOTE')
     s = [n for k, n in enumerate(spark) if k and not cut(k) and d[k - 1] < 8]
     if s and np.mean(np.array(s) >= 3) > .3: k = int(np.argmax(spark)); found(94, at(F[k]), f'about {int(np.median(s))} bright points that jump in each picture', 'more samples, clamp indirect light, denoise. Rain, snow and sparks are fine', 'NOTE')
+    x = float(np.median([q[0] for q in dots])) if dots else 0
+    if x > .12: found(94, at(max(dots)[1]), f'{x:.0%} of the picture is full of small white dots', 'blocks.calm for the shiny ground, more samples. A paper look in a drawn film is fine', 'REPAIR' if os.path.isdir(A.what) else 'NOTE')
     b = max(band, default=(0, 0))
     if b[0] > .12: found(102, at(b[1]), f'soft light shows as stripes in {b[0]:.0%} of the picture', '16 bit pictures, a little grain or dither')
     # time
@@ -170,7 +178,7 @@ def one_film(A):
         if abs(late) > .06: found(128, f'{t:.2f} s', f'the sound comes {abs(late):.2f} s too {"late" if late > 0 else "early"}', 'move it on the picture')
 
 
-LOG = ((141, r'Traceback \(most recent call last\)|^\w*(Error|Exception): ', 'a script stopped with an error'), (144, r'out of (GPU |device |video )?memory|CUDA_ERROR_OUT_OF_MEMORY|OUT_OF_DEVICE_MEMORY|std::bad_alloc|Malloc returns null', 'memory was full'), (27, r'(shader|kernel).{0,60}(fail|error)|(failed|error).{0,40}(compil|link).{0,30}(shader|kernel|program)', 'a material could not be prepared'), (142, r'Unable to open|cannot (open|read) file|EXCEPTION_ACCESS_VIOLATION|Segmentation fault|Blender quit unexpectedly|^Error: ', 'the render did not run as planned'), (16, r'(cannot|could not|unable to) (find|load) (image|texture)', 'a picture was not found'))
+LOG = ((141, r'Traceback \(most recent call last\)|^\w*(Error|Exception): ', 'a script stopped with an error'), (144, r'out of (GPU |device |video )?memory|CUDA_ERROR_OUT_OF_MEMORY|OUT_OF_DEVICE_MEMORY|std::bad_alloc|Malloc returns null', 'memory was full'), (27, r'(shader|kernel).{0,60}(fail|error)|(failed|error).{0,40}(compil|link).{0,30}(shader|kernel|program)', 'a material could not be prepared'), (90, r'Shadow buffer full', 'shadows are missing: eevee.shadow_pool_size 1024, smaller or fewer soft lights'), (142, r'Unable to open|cannot (open|read) file|EXCEPTION_ACCESS_VIOLATION|Segmentation fault|Blender quit unexpectedly|^Error: (?!Shadow buffer)', 'the render did not run as planned'), (16, r'(cannot|could not|unable to) (find|load) (image|texture)', 'a picture was not found'))
 
 
 def log(path):

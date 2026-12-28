@@ -7,7 +7,7 @@ description: Turns a plain wish into a finished 3D film made in Blender. The use
 
 Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md).
 
-**Not sure what the user means, or did the user name a program such as After Effects?** Go through [creative-director](../creative-director/SKILL.md) first. It decides direction, strength and tools, so nobody has to know the terms.
+**Is the wish unclear or did the user name a program such as After Effects?** Go through [creative-director](../creative-director/SKILL.md) first. It decides direction, strength and tools, so nobody has to know the terms.
 
 **The user says what. You decide how.** They never have to say lighting, UV, PBR, fog or samples. Do not ask them about these words either. Ask only what changes the film and cannot be guessed: where it will be shown, the length, the product or logo files.
 
@@ -23,13 +23,13 @@ Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md).
 
 ## The eight steps
 
-1. **Understand.** Write three lines: what the viewer sees, what they feel, what has changed at the end. Note the place, time of day and weather, even if the user did not say them.
+1. **Understand.** Write three lines: what the viewer sees, what they feel, what has changed at the end. Note the place, time of day and weather, even if the user did not say them. Then the fact sheet of [science.md](references/science.md): real size, weight, speed and force of everything that appears.
 2. **Plan.** A shot list: name, seconds, camera from and to, subject, purpose. Then a list of techniques. **Each technique needs a reason that can be seen in this scene.** Without a reason it goes out. Three to seven are normal for a shot.
 3. **Build.** Ask of every thing who uses it and how it is reached: [scene-logic.md](references/scene-logic.md). Search free models before building your own: [assets.md](references/assets.md). Grey boxes first, real sizes in metres, the final camera. Look at one still. Then materials and light.
 4. **Cinematic effects.** One at a time, weak, with a still before and after. If nobody sees the difference, remove it.
 5. **Optimize.** Copies as instances, hide what the shot does not see: [faster-scenes.md](../cinematic-3d/references/faster-scenes.md). Then `tune.py` finds the fastest settings on this computer that still look the same: [adaptive-rendering.md](references/adaptive-rendering.md)
 6. **Simulate.** Low detail until the movement is right, then bake, then render.
-7. **Render.** `render_shots.py`, first with `--test`. Tell the user the expected time before the full render, when it is more than a few minutes.
+7. **Render.** `render_shots.py`, first with `--test`. **It is a strict gate:** each shot is checked first and is not rendered while a REPAIR is left, unless the plan gives a reason. Tell the user the expected time before the full render, when it is more than a few minutes.
 8. **Validate and repair.** `qa.py` before the render, `qa_frames.py` on the pictures, the log and the film: 150 points in [qa.md](references/qa.md). Repair, render the same pictures again, compare. `world.py --look` shows the whole scene from six sides. Then look at the stills yourself. A REPAIR that is left is mended or told, never passed over.
 
 ## From a wish to techniques
@@ -50,6 +50,10 @@ Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md).
 
 All concepts with when, when not and how: [scene](references/blender-concepts.md) and [film, layers, editing, AI](references/blender-concepts-video.md). Look up the ones on your list. Do not read them as a to-do list.
 
+## Checked without being asked
+
+Users say "no glitches" at most. They never name a sliding foot, a hand in a wall or dots on wet ground. So every film with a figure, a vehicle, rain or shiny ground goes through [body-physics.md](references/body-physics.md): what it looks like, its term, its cause and the function that repairs it.
+
 ## Tested blocks
 
 [blocks.py](scripts/blocks.py) for Blender 5.3. Each block has a test that measures something and not only that it ran.
@@ -68,6 +72,8 @@ All concepts with when, when not and how: [scene](references/blender-concepts.md
 | `pbr` | Real materials | Plain values. Picture maps and triplanar not tested |
 | [assets.py](scripts/assets.py), [model.py](scripts/model.py) | Free models with licence proof, import, repair | A real model broken in six ways, all six repaired |
 | [character.py](scripts/character.py) | Rig, retargeting, walking on any ground | On stairs a foot slid 39 cm before and 0 after |
+| [hands.py](scripts/hands.py) | Hands that stop at walls and at the body, hold a wheel, eat | Nothing deeper than 2 cm, eating ends 3.5 cm from the lips |
+| [motion.py](scripts/motion.py) | Laws of movement for people, zombies, cars, falling things and drops, with repairs | Stiff, gliding and sliding ones found, right ones quiet |
 | [qa.py](scripts/qa.py), [qa_frames.py](scripts/qa_frames.py) | Finds faults, names the cause, repairs what is safe, proves it | Over 100 planted faults and clean scenes: all found, clean ones quiet |
 | [world.py](scripts/world.py) | Road, driving, check of the whole scene | Wheels at most 1.5 cm from the road, also with two real vehicles, four planted faults found |
 

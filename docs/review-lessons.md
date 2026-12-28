@@ -111,6 +111,13 @@ Every correction a client or user makes is written here the same day: what was w
 | Effects were added because they exist, so the picture looked like a game | Name the reason in the scene for each effect and leave out the rest. See [fourteen words](../skills/cinematic-3d/references/fourteen-words.md) | The same still with the effect off. If nobody sees a difference, it goes |
 | A word behind a person shone faintly through their hair | The mask is often only partly solid in thick hair. Make it solid where the colour differs from the wall and keep only the thin outline soft | Zoom three times into hair and shoulders on a still |
 | A word behind a person could not be read | The head hid the middle letters. Move it above the head or choose a longer word | Someone who does not know the word reads it aloud |
+| A foot sank, the other hung in the air, figures glided or stood like statues | The movement must know the ground. Walk with steps, breathe when standing. See [body-physics.md](../skills/blender-film/references/body-physics.md) | `qa.py` 40, 41, 42 and 110 are quiet |
+| Only the hand moved and the person looked like a robot | A reach starts in the hips. Back, shoulder and weight go with it | `motion.person` has no problems |
+| Hands went into walls, the body and the mouth, a held box into the belly | Hands get a surface, not only a target. What is held counts as part of the hand | `hands.clash` finds nothing |
+| A figure went into the car that hit it and the car slid on | From the hit on physics moves the body. The car brakes as on a real road and comes on a real road | `character.hit`, `motion.car` |
+| White dots on wet ground, dotted skin, torn wheels | Details smaller than a pixel fade, more samples for soft light, more blur steps for wheels | `qa.py` 82 and 94, then the still at full size |
+| A repair against dots also took the rain rings and made puddles dull | A repair is only done when the picture still has everything it should have. Each layer fades by its own size | Before and after side by side, not only the number |
+| Blood drops hung as round balls | Drops fly in curves, get long and lie flat | `motion.hangs` |
 
 ## Adding a lesson
 

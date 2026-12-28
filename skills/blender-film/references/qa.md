@@ -1,6 +1,6 @@
 # Technical director and tester
 
-Find the fault, name the cause, repair what is safe, render again, prove that it is gone. 135 of these 150 points are found by a script. 15 need eyes, because no number says that a shadow looks wrong.
+Find the fault, name the cause, repair what is safe, render again, prove that it is gone. 136 of these 150 points are found by a script. 14 need eyes, because no number says that a shadow looks wrong.
 
 ```bash
 blender film.blend -b -P scripts/qa.py -- --subject Cup --ground Ground,Road --moving Car          # before the render, seconds
@@ -19,6 +19,8 @@ python scripts/qa_frames.py film.mp4 --size 1920x1080 --fps 24 --seconds 10 --cu
 4. **Look at them** with `qa_frames.py --sheet`, then with your eyes, point by point from the list below.
 5. **Compare** with the pictures from before. The faulty part must differ, the rest must not.
 6. **A REPAIR that is left stops the film.** Either it is repaired or the user is told in plain words. A NOTE may stay when there is a reason.
+
+The ground, moving things and figures are found alone. `--ground` and `--moving` are only for scenes where it guesses wrong. **The gate in `render_shots.py` runs all of this before each shot.** What must stay gets a reason in the plan: `"accept": {"70": "the post stands in the ground"}`.
 
 ## For your eyes
 
@@ -85,15 +87,15 @@ Go through the sheet and answer each one. "Looks fine" is not an answer.
 | 34 | Broken Constraint Detection | `qa.py` |  |  |
 | 35 | Incorrect Joint Rotation Detection | `qa.py` with `--ground` |  | Knees |
 | 36 | Skeleton Mapping Errors | `qa.py` |  |  |
-| 37 | Character Mesh Clipping | `qa.py` with `--ground` |  | Every body part against every thing |
+| 37 | Character Mesh Clipping | `qa.py` | hands | Every body part against every thing, in every picture. A hand in the own body is repaired. A hit: `character.hit` |
 | 38 | Facial Deformation Errors | **Eyes** |  | Look at open mouth, closed eyes and smile in close-up |
 | 39 | Lip Sync Misalignment | `qa.py` |  | `qa.lips(face, key, voice.wav, first, last)`: how many pictures too late or early |
-| 40 | Foot Sliding Detection | `qa.py` with `--ground` |  |  |
-| 41 | Foot Ground Penetration | `qa.py` with `--ground` |  |  |
-| 42 | Character Ground Floating | `qa.py` with `--ground` |  |  |
-| 43 | Hand-to-Object Alignment Errors | `qa.py` |  | `qa.grip(rig, bone, thing, first, last)`: distance and slipping |
+| 40 | Foot Sliding Detection | `qa.py` | gliding | Gliding without steps is repaired. Skating feet: `character.walk` on this ground |
+| 41 | Foot Ground Penetration | `qa.py` |  | `character.walk` on this ground |
+| 42 | Character Ground Floating | `qa.py` |  | Also one foot that never comes down. `character.walk` on this ground |
+| 43 | Hand-to-Object Alignment Errors | `qa.py` | yes | Hands in walls, body or face. `qa.grip(rig, bone, thing, first, last)`: distance and slipping |
 | 44 | Character Pose Discontinuity | `qa.py` |  |  |
-| 45 | Root Motion Errors | `qa.py` with `--ground` |  | The hips jump. Skating is 40 |
+| 45 | Root Motion Errors | `qa.py` | stiff body | Only the arm moves and the body is stiff or the hips jump. Skating is 40 |
 
 ### Physics and simulation
 
@@ -112,7 +114,7 @@ Go through the sheet and answer each one. "Looks fine" is not an answer.
 | 56 | Smoke and Fire Flickering | `qa_frames.py` |  |  |
 | 57 | Simulation Cache Corruption | `qa.py` |  | Fluid folders: missing or empty files. Not tested with a real broken bake |
 | 58 | Stale Simulation Cache Detection | `qa.py` |  |  |
-| 59 | Gravity and Physics Scale Validation | `qa.py` | yes |  |
+| 59 | Gravity and Physics Scale Validation | `qa.py` | yes | Also drops that hang in the air |
 | 60 | Object Collision Interpenetration | `qa.py` |  |  |
 
 ### Place and scene logic
@@ -123,7 +125,7 @@ Go through the sheet and answer each one. "Looks fine" is not an answer.
 | 62 | Ground Penetration Detection | `qa.py` | yes |  |
 | 63 | Road Connectivity Validation | `qa.py` |  |  |
 | 64 | Path Accessibility Validation | `qa.py` |  | `--walk "0,0>12,4"`: looks for a real way on foot |
-| 65 | Vehicle Route Validation | `qa.py` with `--ground` |  | `world.check` with the car as `--moving`. Width for a car: `walk_to(wide=2, cell=.5)` |
+| 65 | Vehicle Route Validation | `qa.py` |  | Road, direction, wheels and braking of each car. Width for a car: `walk_to(wide=2, cell=.5)` |
 | 66 | Building Entrance Accessibility | `qa.py` |  | `--door "3,1"` |
 | 67 | Door and Window Clearance Validation | `qa.py` |  |  |
 | 68 | Staircase Geometry Validation | `qa.py` |  |  |
@@ -145,7 +147,7 @@ Go through the sheet and answer each one. "Looks fine" is not an answer.
 | 79 | Accidental Object Occlusion Detection | `qa.py` |  |  |
 | 80 | Camera Focus Accuracy Validation | `qa.py` |  |  |
 | 81 | Depth-of-Field Artifact Detection | **Eyes** |  | Halos at sharp edges |
-| 82 | Motion Blur Artifact Detection | `qa.py` | yes | Shutter above one picture. Smears by eye |
+| 82 | Motion Blur Artifact Detection | `qa.py` | yes | Shutter above one picture, wheels torn by too few steps. Smears by eye |
 | 83 | Camera Shake Discontinuity | `qa.py` |  |  |
 | 84 | Camera Path Collision Detection | `qa.py` |  |  |
 | 85 | Shot Framing Consistency | `qa.py` |  | Too small in the picture. The feeling of a series by eye |
@@ -158,11 +160,11 @@ Go through the sheet and answer each one. "Looks fine" is not an answer.
 |---|---|---|---|---|
 | 88 | Light Leakage Detection | **Eyes** |  | Bright lines where walls meet: walls at least 10 cm thick |
 | 89 | Shadow Acne Detection | **Eyes** |  | Stripes on lit surfaces |
-| 90 | Shadow Peter-Panning Detection | **Eyes** |  | The shadow begins beside the foot: look at every contact |
+| 90 | Shadow Peter-Panning Detection | `qa.py`, **Eyes** | yes | The script finds shadows lost by a full store. By eye: the shadow begins beside the foot |
 | 91 | Missing Shadow Detection | `qa.py` | yes | Shadow turned off at a lamp or object |
 | 92 | Incorrect Reflection Detection | **Eyes** |  | Mirror picture from the wrong side |
 | 93 | Reflection Mismatch Detection | **Eyes** |  | Wet ground must show the same lamps |
-| 94 | Firefly Artifact Detection | `qa_frames.py` |  | Points that jump. Rain, snow and sparks look alike, so it is a note |
+| 94 | Firefly Artifact Detection | `qa.py`, `qa_frames.py` | yes | Dots from fine bumps, dots in shadows, points that jump. Rain, snow and sparks look alike, so in a finished film it is a note |
 | 95 | Overexposure Detection | `qa_frames.py` |  |  |
 | 96 | Underexposure Detection | `qa_frames.py` |  |  |
 | 97 | Denoising Detail Loss Detection | **Eyes** |  | `tune.py` measures the detail that is kept |
@@ -183,7 +185,7 @@ Go through the sheet and answer each one. "Looks fine" is not an answer.
 | 107 | Sudden Rotation Jump Detection | `qa.py` |  |  |
 | 108 | Object Teleportation Detection | `qa.py` |  |  |
 | 109 | Animation Stuttering Detection | `qa.py` |  |  |
-| 110 | Frozen Animation Detection | `qa.py` | yes |  |
+| 110 | Frozen Animation Detection | `qa.py` | yes | Also figures that stand like statues |
 | 111 | Duplicate Frame Detection | `qa_frames.py` |  |  |
 | 112 | Motion Trail Artifacts | **Eyes** |  | Rain and lights with long tails |
 | 113 | Temporal Geometry Consistency | `qa_frames.py` |  | After a repair: did anything else change? |

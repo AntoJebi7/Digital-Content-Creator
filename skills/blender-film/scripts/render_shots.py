@@ -48,6 +48,27 @@ state = out / 'progress.json'; log = json.loads(state.read_text(encoding='utf8')
 if A.status:
     for s in P['shots']: m = missing(s); print(f"{s['name']}: {len(frames(s)) - len(m)} of {len(frames(s))}", '' if m else 'finished')
     sys.exit()
+def inspect(s):
+    """The strict gate. Nobody has to ask for it: every shot is checked before it is rendered. What is left must be repaired, or accepted with a reason:
+    "accept": {"70": "the post stands in the ground"} in the shot."""
+    q = {**P.get('qa', {}), **s.get('qa', {})}; ok = {str(k): v for k, v in {**P.get('accept', {}), **s.get('accept', {})}.items()}; src = here / (s.get('file') or s['script']); key = f"{src.stat().st_mtime_ns} {s['from']} {s['to']} {q}"; old = log.get('qa ' + s['name'], {}); j = out / f"qa-{s['name']}.json"
+    if old.get('key') != key or not j.exists():
+        j.unlink(missing_ok=True); cmd = [exe, '-b', *([str(src)] if 'file' in s else ['--factory-startup', '-P', str(src)]), '-P', str(pathlib.Path(__file__).parent / 'qa.py'), '--', '--frames', f"{s['from']}-{s['to']}", '--json', str(j), *[x for k, v in q.items() for x in (f'--{k}', str(v))]]
+        try: r = subprocess.run(cmd, capture_output=True, text=True, encoding='utf8', errors='replace', timeout=P.get('qa_minutes', 10) * 60, cwd=here); (out / f"qa-{s['name']}.txt").write_text(r.stdout + r.stderr, encoding='utf8')
+        except subprocess.TimeoutExpired: pass
+        if not j.exists(): print(f"{s['name']}: the check did not finish, so this shot is NOT checked. Read {out / ('qa-' + s['name'] + '.txt')}"); return False
+        log['qa ' + s['name']] = {'key': key}; state.write_text(json.dumps(log, indent=1), encoding='utf8')
+    R = [r for r in json.loads(j.read_text(encoding='utf8'))['left'] if r['level'] == 'REPAIR' and str(r['n']) not in ok]
+    for r in R[:12]: print(f"{s['name']}: REPAIR {r['n']} {r['where']}: {r['what']}. Do: {r['fix']}")
+    return not R
+
+
+def look(s):
+    """The pictures themselves, straight after the render."""
+    ok = {str(k) for k in {**P.get('accept', {}), **s.get('accept', {})}}; r = subprocess.run([sys.executable, str(pathlib.Path(__file__).parent / 'qa_frames.py'), str(out / s['name']), '--from', str(s['from']), '--to', str(s['to']), '--fps', str(P.get('fps', 24))], capture_output=True, text=True, encoding='utf8', errors='replace'); (out / f"look-{s['name']}.txt").write_text(r.stdout + r.stderr, encoding='utf8'); L = [l for l in r.stdout.splitlines() if l.startswith('REPAIR') and l.split()[1].strip(':') not in ok]
+    return L or ([] if r.returncode in (0, 1) and 'Traceback' not in r.stderr else ['the picture check did not run: ' + r.stderr.strip()[-160:]])
+
+
 lock = out / 'running.lock'
 try: fd = os.open(lock, os.O_CREAT | os.O_EXCL)
 except FileExistsError:
@@ -57,7 +78,9 @@ failed = []
 try:
     inner = out / 'inner.py'; inner.write_text(INNER, encoding='utf8')
     for s in P['shots']:
-        (out / s['name']).mkdir(exist_ok=True); todo = missing(s); t0, n = time.time(), len(todo)
+        (out / s['name']).mkdir(exist_ok=True); good = inspect(s); os.utime(lock)
+        if not good and not A.test: failed.append(s['name']); print(f"{s['name']}: NOT rendered. Repair the lines above, `qa.py --fix` does the safe ones, or accept one with a reason"); continue
+        todo = missing(s); t0, n = time.time(), len(todo)
         for go in range(A.tries):
             if not todo: break
             job = {'scene': s.get('scene'), 'frames': todo, 'dir': (out / s['name']).as_posix(), 'test': A.test, 'fps': P.get('fps'), 'keep': go == 0}   # later tries free the memory after each picture
@@ -72,6 +95,7 @@ try:
             if todo: print(f"{s['name']}: try {go + 1} left {len(todo)} pictures, exit code {p.returncode}", flush=True)
         sec = time.time() - t0; log[s['name']] = {'pictures': len(frames(s)), 'missing': todo, 'seconds_each': round(sec / n, 2) if n else log.get(s['name'], {}).get('seconds_each')}; state.write_text(json.dumps(log, indent=1), encoding='utf8')
         if todo: failed.append(s['name']); print(f"{s['name']}: NOT finished, pictures {todo[:8]}. Read {out / s['name'] / 'log1.txt'}")
+        elif not A.test and (w := look(s)): failed.append(s['name']); print(f"{s['name']}: rendered, but the pictures have faults\n  " + '\n  '.join(w))
         else: print(f"{s['name']}: finished, {n} new pictures" + (f', {sec / n:.1f} s each' if n else ''), flush=True)
         if A.test and n and not todo: k = s['to'] - s['from'] + 1; print(f"    full size about {sec / n * 8.6 * k / 60:.0f} min or less for {k} pictures")
 finally:

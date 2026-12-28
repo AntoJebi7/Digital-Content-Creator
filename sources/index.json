@@ -6120,6 +6120,72 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0088",
+   "title": "Faults the owner saw in an earlier film of this repo",
+   "credit": "The owner of this repo",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "review",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "Dots on wet ground, skin and shadows",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/blocks.py",
+      "skills/blender-film/references/body-physics.md"
+     ]
+    },
+    {
+     "item": "Torn wheels",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/blocks.py",
+      "skills/blender-film/references/body-physics.md"
+     ]
+    },
+    {
+     "item": "Feet in the ground or in the air, gliding, statues",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/character.py",
+      "skills/blender-film/references/body-physics.md"
+     ]
+    },
+    {
+     "item": "Stiff bodies, braking, roads, falling drops",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/motion.py",
+      "skills/blender-film/references/body-physics.md"
+     ]
+    },
+    {
+     "item": "Hands in walls, body, mouth and on the steering wheel",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/hands.py",
+      "skills/blender-film/references/body-physics.md"
+     ]
+    },
+    {
+     "item": "Figure inside the car after a hit",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/character.py",
+      "skills/blender-film/references/body-physics.md"
+     ]
+    },
+    {
+     "item": "Physics, light, chemistry, biology and maths to plan by",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/references/science.md"
+     ]
+    }
+   ]
   }
  ]
 }

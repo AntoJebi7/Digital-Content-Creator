@@ -40,6 +40,9 @@ When the user gives a website, social page, business name or files, run [brand-f
 ## Understood the first time
 Every film goes through [film-craft](skills/film-craft/SKILL.md): understand the project, one purpose for each shot, a hook made for this subject, enough time to read and the gate before posting. A visual without a purpose is removed. Never offer a tool or source that needs a sign-up as the only way: many people who use this repo have no accounts. A service the user has connected may be used fully, but always name the free way too. ElevenLabs for the voice is the one exception.
 
+## Glitches are our job
+Users say "no bugs" at most and never name the fault. Every film with figures, vehicles, rain or physics goes through [body-physics](skills/blender-film/references/body-physics.md) and [science](skills/blender-film/references/science.md) without being asked. The gate in `render_shots.py` must be green or have a written reason.
+
 ## Making a video
 1. Settle these before building. Ask once, in one short message, and skip whatever the user already said:
    - **Captions:** with or without words on screen that follow the speech? If with, which style and language?

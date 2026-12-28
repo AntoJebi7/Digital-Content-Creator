@@ -7,7 +7,7 @@ description: Design thumbnails, social posts, posters and swipe carousels for an
 
 Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md): brand, text, sizes, safe areas and checks.
 
-**Not sure what the user means, or did the user name a program such as After Effects?** Go through [creative-director](../creative-director/SKILL.md) first. It decides direction, strength and tools, so nobody has to know the terms.
+**Is the wish unclear or did the user name a program such as After Effects?** Go through [creative-director](../creative-director/SKILL.md) first. It decides direction, strength and tools, so nobody has to know the terms.
 
 One brief makes four matching pieces. Each one has a single picture, a short headline in a real display font and the client's colours. Nothing here needs image credits.
 

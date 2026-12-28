@@ -633,6 +633,36 @@
    "state": "implemented",
    "test": "python skills/photo-to-hero-shot/scripts/hero.py --test",
    "instead": "blender-film or physics-scenes"
+  },
+  {
+   "name": "hands that touch and hold",
+   "for": "walls, wheel, bowl, mouth, held things",
+   "engine": "Blender",
+   "files": [
+    "skills/blender-film/scripts/hands.py"
+   ],
+   "needs": [
+    "blender"
+   ],
+   "state": "tested",
+   "test": "blender -b --factory-startup -P skills/blender-film/scripts/hands.py -- --test",
+   "instead": "film it, or keep it small and far away"
+  },
+  {
+   "name": "laws of movement",
+   "for": "people, zombies, cars, falling things and drops, with repairs",
+   "engine": "Blender",
+   "files": [
+    "skills/blender-film/scripts/motion.py",
+    "skills/blender-film/references/body-physics.md",
+    "skills/blender-film/references/science.md"
+   ],
+   "needs": [
+    "blender"
+   ],
+   "state": "tested",
+   "test": "blender -b --factory-startup -P skills/blender-film/scripts/motion.py -- --test",
+   "instead": "film it, or keep it small and far away"
   }
  ]
 }

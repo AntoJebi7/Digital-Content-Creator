@@ -5,7 +5,7 @@ description: Lighting and surface kit for 3D films made in code with three.js or
 
 # Cinematic 3D
 
-**Not sure what the user means, or did the user name a program such as After Effects?** Go through [creative-director](../creative-director/SKILL.md) first. It decides direction, strength and tools, so nobody has to know the terms.
+**Is the wish unclear or did the user name a program such as After Effects?** Go through [creative-director](../creative-director/SKILL.md) first. It decides direction, strength and tools, so nobody has to know the terms.
 
 One idea makes the picture: every frame is the mean of many exposures. Each exposure moves the lens, the key light, the sky light and the time a little. Soft shadows, dark corners, lens blur, motion blur and clean edges then come out right by themselves. Read the shared rules in [CLAUDE.md](../../CLAUDE.md) first.
 

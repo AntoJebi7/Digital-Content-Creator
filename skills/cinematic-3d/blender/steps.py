@@ -165,11 +165,13 @@ def wet(t, p, height, fps):
         age = math_node(t, "FRACT", math_node(t, "ADD", math_node(t, "MULTIPLY", now, speed), own.outputs[0]))
         gap = math_node(t, "SUBTRACT", cell.outputs["Distance"], math_node(t, "MULTIPLY", age, .42))
         near = math_node(t, "MAXIMUM", 0, math_node(t, "SUBTRACT", 1, math_node(t, "MULTIPLY", math_node(t, "ABSOLUTE", gap), 11)))
-        wave = math_node(t, "MULTIPLY", math_node(t, "SINE", math_node(t, "MULTIPLY", gap, 70)), near)
+        wave = math_node(t, "MULTIPLY", math_node(t, "SINE", math_node(t, "MULTIPLY", gap, 42)), near)
         fade = math_node(t, "MULTIPLY", math_node(t, "SUBTRACT", 1, age), math_node(t, "MINIMUM", 1, math_node(t, "MULTIPLY", age, 8)))
         ring = math_node(t, "MULTIPLY", wave, fade)
         rings = ring if rings is None else math_node(t, "ADD", rings, ring)
-    rings = math_node(t, "MULTIPLY", rings, .006)
+    far = math_node(t, "SUBTRACT", 1.4, math_node(t, "MULTIPLY", node(t, "ShaderNodeCameraData").outputs["View Distance"], .1))
+    far = math_node(t, "MINIMUM", 1, math_node(t, "MAXIMUM", 0, far))                  # rings end at 14 m: smaller than a pixel they are only white dots
+    rings = math_node(t, "MULTIPLY", math_node(t, "MULTIPLY", rings, far), .006)
     flat = math_node(t, "MULTIPLY", height, dry) if height is not None else 0   # water hides the stone below it
     return math_node(t, "ADD", flat, rings)
 

@@ -5,7 +5,7 @@ description: Short films with real physics in code - letters that gather into a 
 
 # Physics scenes
 
-**Not sure what the user means, or did the user name a program such as After Effects?** Go through [creative-director](../creative-director/SKILL.md) first. It decides direction, strength and tools, so nobody has to know the terms.
+**Is the wish unclear or did the user name a program such as After Effects?** Go through [creative-director](../creative-director/SKILL.md) first. It decides direction, strength and tools, so nobody has to know the terms.
 
 Things fall, hit and come to rest as they really do. The movement is calculated once when the page opens, stored and then played like a recording. So every frame can be drawn alone, a stopped render goes on and the film may run slower or backwards. Read the shared rules in [CLAUDE.md](../../CLAUDE.md) first.
 

@@ -41,7 +41,7 @@ def t_mesh():
     new(); o = box('a'); work(o, lambda b: bmesh.ops.create_cube(b, size=1, matrix=Matrix.Translation((.5, .3, .2)))); expect('mesh', args(), [7], t='crosses itself')
     new(); o = box('a'); work(o, lambda b: (bmesh.ops.subdivide_edges(b, edges=b.edges, cuts=4, use_grid_fill=True), bmesh.ops.create_cube(b, size=.1, matrix=Matrix.Translation((9, 0, 0))))); expect('mesh', args(), [11], t='lost piece')
     new(); box('a'); box('b', at=(.3, .2, .1)); expect('mesh', args(), [8], t='one in the other')
-    new(); box('a'); box('b', (.5, .5, 1), (.1, .1, 0)); expect('mesh', args(), [9], t='same surface')
+    new(); box('a'); box('b', (.5, .5, 1), (.1, .1, 0)); expect('mesh', args(), [9], t='same surface'); new(); box('a'); box('b', (.5, .5, .6), (.2, 0, -.2)); R = [r for r in qa.run(args(), ['mesh']) if r['n'] == 9]; say(len(R) == 1 and R[0]['level'] == 'NOTE', 'mesh: 9, undersides that meet are only a note')
     new(); o = box('a'); o.scale = (1, 1, -1); p = box('b', at=(5, 0, 0)); p.scale = (1, 2, 1); bpy.context.view_layer.update(); expect('mesh', args(), [14, 15], [14, 15], 'negative and uneven scale')
 
 
@@ -61,6 +61,7 @@ def t_material():
     put(blue, 'Normal', 'Non-Color'); expect('material', args(), [23], [23], 'normal map without its node'); put(red, 'Normal', 'Non-Color', 'ShaderNodeNormalMap'); expect('material', args(), [23], t='wrong picture as normal map')
     o, m, n = put(red, 'Base Color'); n.image.filepath = 'C:/nowhere/red.png'; expect('material', args(), [16], t='picture missing')
     o, m, n = put(red, 'Base Color'); o.data.uv_layers.remove(o.data.uv_layers[0]); expect('material', args(), [19], [19], 'no UV map')
+    o, m, n = put(red, 'Base Color'); [setattr(l, 'uv', (.1 + .8 * (k // 4 % 3) / 3, .5)) for k, l in enumerate(o.data.uv_layers.active.data)]; quiet('material', args(), 'a palette picture, one colour for each face')
     o, m, n = put(red, 'Base Color'); work(o, lambda b: [setattr(l[b.loops.layers.uv.active], 'uv', l[b.loops.layers.uv.active].uv * .1) for f in b.faces[:2] for l in f.loops]); expect('material', args(), [20], t='stretched picture')
     o, m, n = put(red, 'Base Color'); p = box('wall', (40, 40, 40), (90, 0, 0)); p.data.materials.clear(); p.data.materials.append(m); qa.model.unfold(p); q = box('c', at=(5, 0, 0)); q.data.materials.clear(); q.data.materials.append(m); qa.model.unfold(q); expect('material', args(), [22], t='coarse picture on a wall')
     o, m, n = put(red, 'Base Color'); m.node_tree.links.remove(next(x for x in m.node_tree.nodes if x.type == 'OUTPUT_MATERIAL').inputs['Surface'].links[0]); expect('material', args(), [18], [18], 'wire missing')
@@ -70,12 +71,12 @@ def t_material():
 
 
 def t_rig():
-    def man(): new(48); o = ch.body(); o.data.materials.append(plain()); r = ch.rig_human(o); return o, r
+    def man(floor=True): new(48); o = ch.body(); o.data.materials.append(plain()); r = ch.rig_human(o); floor and box('ground', (8, 8, .1), (0, 0, -.05)); return o, r
     o, r = man(); quiet('rig', args())
     [g.remove([0, 1, 2, 3, 4, 5]) for g in o.vertex_groups]; expect('rig', args(), [30], [30], 'points without a bone')
     o, r = man(); k = ch.names(r); g = o.vertex_groups; top = [v.index for v in o.data.vertices if v.co.z > 1.6]; [x.remove(top) for x in g]; g[k['foot_l']].add(top, 1, 'REPLACE'); expect('rig', args(), [31], t='head hangs on the foot')
     o, r = man(); o.vertex_groups.new(name='Wing').add([1, 2, 3], .5, 'ADD'); expect('rig', args(), [36], t='bone that does not exist')
-    o, r = man(); p = r.pose.bones[k['arm_l']]; p.rotation_mode = 'XYZ'; L = [(1, 0), (12, .1), (13, 1.4), (24, 1.5)]; [(setattr(p, 'rotation_euler', (0, 0, a)), p.keyframe_insert('rotation_euler', frame=f)) for f, a in L]; expect('rig', args(), [44], t='pose jumps')
+    o, r = man(); p = r.pose.bones[k['arm_l']]; p.rotation_mode = 'XYZ'; L = [(1, 0), (12, .1), (13, 1.6), (24, 1.7)]; [(setattr(p, 'rotation_euler', (0, 0, a)), p.keyframe_insert('rotation_euler', frame=f)) for f, a in L]; expect('rig', args(), [44], t='pose jumps')
     p.scale = (1.3,) * 3; p.keyframe_insert('scale', frame=1); expect('rig', args(), [33], t='bone grows')
     o, r = man(); g = box('ground', (8, 8, .1), (0, 0, .25)); expect('rig', args(ground=[g]), [41], t='feet in the ground')
     o, r = man(); g = box('ground', (8, 8, .1), (0, 0, -.6)); expect('rig', args(ground=[g]), [42], t='feet in the air')
@@ -86,6 +87,23 @@ def t_rig():
     for late, t in ((0, 'in time'), (6, 'six pictures late')):
         for f in range(1, 73): s.value = on[max(0, f - 1 - late)]; s.keyframe_insert('value', frame=f)
         q = qa.lips(o, 'open', w, 1, 72); say(bool(q['problems']) == bool(late) and abs(q['late_frames'] - late) <= 1, f'rig: 39, mouth {t}: {q}')
+
+
+def t_life():
+    """What the owner of this repo saw in a finished film: gliding, statues, a foot in the air, a stiff body, hands in things."""
+    def man(name='zombie', last=48): new(last); o = ch.body(name); o.data.materials.append(plain()); r = ch.rig_human(o); g = box('ground', (30, 30, .1), (0, 0, -.05)); return o, r, g
+    A = lambda g, n=48: args(ground=[g], span=list(range(1, n + 1)))
+    o, r, g = man(); expect('rig', A(g), [110], [110], 'statue')
+    o, r, g = man(); [(setattr(r, 'location', (0, -.045 * f, 0)), r.keyframe_insert('location', frame=f)) for f in (1, 48)]; [setattr(k, 'interpolation', 'LINEAR') for c in blocks.curves_of(r) for k in c.keyframe_points]; expect('rig', A(g), [40], [40, 110], 'glides without steps')
+    o, r, g = man(); ch.gait(r); ch.walk(r, [(0, 0), (6, 0)], [g], 1, 48); quiet('rig', A(g), 'a zombie that walks')
+    r.location.z += 0; [setattr(k, 'co', (k.co[0], k.co[1] + .07)) for c in blocks.curves_of(r) if c.data_path == 'location' and c.array_index == 2 for k in c.keyframe_points]; expect('rig', A(g), [42], t='feet in the air while walking')
+    new(48); o = ch.body('zombie'); [(setattr(o, 'location', (0, -.05 * f, 0)), o.keyframe_insert('location', frame=f)) for f in (1, 48)]; expect('rig', args(span=list(range(1, 49))), [40], t='zombie without bones that slides')
+    new(48); o = ch.body('zombie'); expect('rig', args(span=list(range(1, 49))), [110], t='zombie without bones that stands')
+    o, r, g = man(); ch.gait(r); ch.walk(r, [(0, 0), (6, 0)], [g], 1, 48); bpy.context.scene.frame_set(24); p = r.matrix_world @ r.pose.bones[ch.names(r)['chest']].matrix.to_translation(); box('car', (1.6, 1.8, 1.2), (p.x, p.y, .7)); expect('rig', A(g), [37], t='body in a car')
+
+
+def t_light():
+    new(4); S = bpy.context.scene; S.render.resolution_x, S.render.resolution_y = 480, 270; S.render.engine = 'BLENDER_EEVEE'; g = box('wall', (12, 12, .1), (0, 0, -.05)); b = box('b', (1, 1, 1), (0, 0, .5)); l = bpy.data.objects.new('lamp', bpy.data.lights.new('lamp', 'AREA')); S.collection.objects.link(l); l.location = (2, -1, 3); l.rotation_euler = (-Vector(l.location)).to_track_quat('-Z', 'Y').to_euler(); l.data.size = 2; l.data.energy = 200; blocks.camera([b]); S.eevee.taa_render_samples = 2; expect('light', args(span=[1, 2, 3]), [94], [94], 'dots in soft shadows'); quiet('light', args(span=[1, 2, 3]), 'enough samples')
 
 
 def t_physics():
@@ -114,6 +132,9 @@ def t_place():
     w.location.y = 2; bpy.context.view_layer.update(); r = qa.walk_to([g], [w], (-5, 0), (8, 0)); say(r['ok'] and r['metres'] > 18, f"place: 64, way round the wall, {r.get('metres')} m")
     g = land(); box('bin', (.5, .5, .8), (0, 1, .4)); expect('place', args(ground=[g], span=[1], door=[(0, 1)]), [67], t='bin at the door'); expect('place', args(ground=[g], span=[1], door=[(30, 1)]), [66], t='door without ground')
     g = land(); a, b = box('road a', (6, 3, .04), (-5, 0, .02)), box('road b', (6, 3, .04), (5, 0, .02)); expect('place', args(ground=[g, a, b], span=[1]), [63], t='road with a gap')
+    g = land(); a, b = box('road a', (3, 18, .04), (0, 0, .02)), box('road line', (.1, 1, .004), (0, 2, .042)); f = box('rain', (9, 9, 5), (0, 0, 2.6)); h, w = box('house', (4, 4, 5), (6, 0, 2.5)), box('frame', (.12, 1, 1.4), (3.98, 0, 2)); R = [r for r in qa.run(args(ground=[g, a, b], span=[1], door=[(-3, 3)]), ['place', 'mesh']) if r['level'] == 'REPAIR']; say(not R, f'place: painted line, rain and a window frame in a wall are right {[(r["n"], r["where"]) for r in R]}')
+    g = land(); box('crate', (1, 1, 1), (3, 0, .5)); box('barrel', (.9, .9, 1), (3.5, 0, .5)); expect('place', args(ground=[g], span=[1]), [70], t='two crates in each other')
+    g = land(); box('blood drop', (.04,) * 3, (0, 0, 1.5)); expect('place', args(ground=[g]), [59], t='drop that hangs in the air')
     g = land(); a = box('road a', (6, 3, .04), (0, 0, -.2)); expect('place', args(ground=[g, a], span=[1]), [69], t='ground over the road')
     for h, bad in (([.17] * 5, False), ([.17, .17, .25, .17, .17], True), ([.34] * 4, True)):
         g = land(); z = 0; o = box('stairs', (1, .3, h[0]), (0, 0, h[0] / 2))

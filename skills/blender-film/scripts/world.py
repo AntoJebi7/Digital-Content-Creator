@@ -9,12 +9,17 @@ In your own scene script:  import world
     world.drive(car, r, start=1, end=200, speed=8, wheels=[...], front='-Y')
     print(world.check(ground=[terrain, r['road']], moving=[car], frames=[1, 100, 200]))
 terrain must be a fine grid mesh. trees that stand on the road are taken away, the ground is levelled below the road."""
-import bpy, argparse, heapq, json, math, os, sys
+import bpy, argparse, heapq, json, math, os, re, sys
 import numpy as np
 from mathutils import Vector, Matrix
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import character as ch, model
 
 
+def air(o):
+    """Fog, rain, smoke: seen but not solid, so nothing can bump into it."""
+    if re.search(r'\b(rain|snow|fog|mist|smoke|sparks|drizzle)\b', o.name, re.I): return True
+    m = [q.material for q in o.material_slots if q.material and q.material.node_tree]; outs = [n for q in m for n in q.node_tree.nodes if n.type == 'OUTPUT_MATERIAL']
+    return bool(outs) and all(n.inputs['Volume'].is_linked and not n.inputs['Surface'].is_linked for n in outs)
 def foot(o):
     P = [o.matrix_world @ Vector(c) for c in o.bound_box]; return Vector(map(min, zip(*P))), Vector(map(max, zip(*P)))
 def exact(o):
@@ -108,7 +113,7 @@ def drive(car, way, start, end, speed=8.0, wheels=None, front='-Y', stop=True, n
 def check(ground, moving=(), frames=(1,), ignore=(), doors=()):
     """The whole scene: floating, buried, cutting into each other, same surface twice, wrong size, driving through things.
     doors: points people or cars must be able to reach, checked against the road."""
-    s = bpy.context.scene; ground = list(ground); mv = {o for m in moving for o in [m, *m.children_recursive]}; bad = []; s.frame_set(frames[0]); g = ch.Ground(ground); M = [o for o in s.objects if o.type == 'MESH' and not o.hide_render and o not in ground and o.name not in ignore and not o.name.startswith('look ')]; B = {o: foot(o) for o in M}; near = lambda a, b, e=0: all(B[a][0][k] - e < B[b][1][k] and B[b][0][k] - e < B[a][1][k] for k in range(3)); tops = lambda o: o if not o.parent else tops(o.parent)
+    s = bpy.context.scene; ground = list(ground); mv = {o for m in moving for o in [m, *m.children_recursive]}; bad = []; s.frame_set(frames[0]); g = ch.Ground(ground); M = [o for o in s.objects if o.type == 'MESH' and not o.hide_render and o not in ground and o.name not in ignore and not o.name.startswith('look ') and not air(o)]; B = {o: foot(o) for o in M}; near = lambda a, b, e=0: all(B[a][0][k] - e < B[b][1][k] and B[b][0][k] - e < B[a][1][k] for k in range(3)); tops = lambda o: o if not o.parent else tops(o.parent)
     for o in M:
         if tops(o) is not o or o in mv: continue
         group = [o] + [c for c in o.children_recursive if c in B]; lo = min(B[x][0].z for x in group); hi = max(B[x][1].z for x in group); a, b = B[o]; H = max(hi - lo, 1e-6); P = [(a.x + (b.x - a.x) * i / 4, a.y + (b.y - a.y) * j / 4) for i in range(5) for j in range(5)]; z = [g.z(x, y, None) for x, y in P]; z = [q for q in z if q is not None]
@@ -125,7 +130,7 @@ def check(ground, moving=(), frames=(1,), ignore=(), doors=()):
             if a.data == b.data and (a.matrix_world.translation - b.matrix_world.translation).length < 1e-3: bad.append(f'{a.name} lies exactly on {b.name}: flicker'); continue
             n = model.overlap(a, b)
             if n > min(8, .5 * min(len(a.data.polygons), len(b.data.polygons))): bad.append(f'{a.name} cuts into {b.name}')
-            elif same_plane(a, b): bad.append(f'{a.name} and {b.name} share a surface: flicker')
+            elif same_plane(a, b) is True: bad.append(f'{a.name} and {b.name} share a surface: flicker')
     hit = {}
     for f in frames:
         s.frame_set(f)
@@ -146,14 +151,18 @@ def check(ground, moving=(), frames=(1,), ignore=(), doors=()):
         if d > 12: bad.append(f'door {n + 1} has no road or path' + ('' if d > 1e9 else f' within {d:.0f} m'))
     return list(dict.fromkeys(bad))
 def same_plane(a, b, eps=.0015):
-    """Faces of two objects in the same place: they flicker."""
+    """Faces of two objects in the same place: they flicker. Gives 'below' when only their undersides meet, which nobody sees from above."""
     from mathutils.bvhtree import BVHTree
     if len(a.data.polygons) > len(b.data.polygons): a, b = b, a
     t = BVHTree.FromPolygons([b.matrix_world @ v.co for v in b.data.vertices], [tuple(p.vertices) for p in b.data.polygons]); N = a.matrix_world.to_3x3().inverted().transposed()
+    low = False; solid = min(a.dimensions) > 1e-4 and min(b.dimensions) > 1e-4         # two bodies that stand against each other hide the faces between them
     for p in list(a.data.polygons)[:3000]:
         c = a.matrix_world @ p.center; h = t.find_nearest(c, eps)
-        if h[0] and abs((N @ p.normal).normalized().dot(h[1])) > .999 and p.area > 1e-4: return True
-    return False
+        if h[0] and abs((N @ p.normal).normalized().dot(h[1])) > .999 and p.area > 1e-4:
+            if solid and (N @ p.normal).normalized().dot(h[1]) < 0: continue
+            if (N @ p.normal).normalized().z > -.99: return True
+            low = 'below'
+    return low
 def look(out, frames=(1,), size=(480, 270)):
     """The scene from above, from four sides and through the camera, one row for each frame. Quick grey pictures."""
     s = bpy.context.scene; os.makedirs(out, exist_ok=True); r = s.render; old = s.camera, r.engine, r.resolution_x, r.resolution_y, r.resolution_percentage, r.filepath, r.image_settings.media_type, r.image_settings.file_format; V = [o for o in s.objects if o.type == 'MESH' and not o.hide_render]; P = [f for o in V for f in foot(o)]; lo, hi = Vector(map(min, zip(*P))), Vector(map(max, zip(*P))); c = (lo + hi) / 2; R = (hi - lo).length / 2; cam = bpy.data.objects.new('look camera', bpy.data.cameras.new('look')); s.collection.objects.link(cam); cam.data.clip_end = R * 10; row = []
