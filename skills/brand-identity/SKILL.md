@@ -89,6 +89,8 @@ A **wordmark-only** set still needs (1) one ownable detail drawn on the outlined
 Role names resolve to UI tones; brand ids (`brand-1`) keep the exact brand hex; a main part under 3:1 on a ground is
 drawn in that ground's ink. For a dark or coloured-surface idea set `card.ground`.
 
+**Mascot** (`references/mascot.md`): only when asked. Body from the business, three marks that never change.
+
 **Type** (`references/type.md`): display carries the voice, text carries the reading. Pin every variable axis in
 `location` (large `opsz` for display, text size for text). Prefer Google Fonts (OFL); Fontshare is link-only;
 for a commercial face give the licence note and a rendered free alternative.

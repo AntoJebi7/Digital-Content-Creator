@@ -29,6 +29,17 @@ The maker's film had 49 key words in 47 seconds. That is a lot: with [pace.md](p
 | Focus change | Blur the words from 0 to 9 px over 10 frames when the face matters again |
 | Ring of words round the head | Draw the ring twice: letters at the back under the person, letters at the front over them. Tilt about 24 degrees. Not built here |
 
+## A paper explainer from the user's own pictures
+
+After Michael Ly's guides on [this look](https://milleemd.com/guides/vox-style-edits/) and on [editing by voice](https://milleemd.com/guides/claude-x-remotion/). Not built here as a style of its own. Start from [halftone-collage](../../video-studio/styles/halftone-collage).
+
+- **Ground:** off-white paper, a faint old print and fine line art above it, each drifting slowly at its own speed. Take old newspapers and patent drawings whose rights have ended and note the source.
+- **Each full screen has depth:** one picture that almost fills the frame, one very large word behind it and one or two small pictures in front.
+- **Movement** in steps, 12 pictures a second. Each piece glides in, settles and gets one paper sound.
+- **Order:** open on a full screen, then change between the speaker and new full screens when they describe something.
+- **Idea as a working object:** show a thought as a thing with moving parts, such as a lock whose pins must fit. One object per idea and easy to recognise beats clever. The open skill [anatomy](https://github.com/wheresryan22/anatomy) (MIT) is made for this, not tested here.
+- **Corrections by word, not by clock:** "when I say growth, show the chart" is exact. Tell the user so.
+
 ## A drawn story of 60 to 100 seconds
 
 For true events, legends and "what if" stories. The maker's own open skill (MIT) is [ink-cel-shorts](https://github.com/visionaryclown/ink-cel-shorts). We did not install or run it.

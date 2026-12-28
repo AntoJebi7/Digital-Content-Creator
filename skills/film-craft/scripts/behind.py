@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Put a word behind a filmed person. Free, local, needs rembg, onnxruntime, opencv-python, pillow and FFmpeg. No green wall.
+"""Put a word, a picture or a film behind a filmed person. Free, local, needs rembg, onnxruntime, opencv-python, pillow and FFmpeg. No green wall.
 
     python behind.py talk.mp4 out.mp4 --word "Quiet" --font Archivo.ttf --at 0.8 --until 3.5
     python behind.py talk.mp4 out.mp4 --word "Quiet" --font Archivo.ttf --at 0.8 --until 3.5 --y 0.55 --size 0.3   # place it by hand
+    python behind.py talk.mp4 out.mp4 --layer wall.png --at 0.8 --until 3.5      # any picture or film behind the person, see-through parts show the room
+    python behind.py talk.mp4 out.mp4 --word "Quiet" --font Archivo.ttf --dim 0.75     # the room goes dark, the person stays lit
     python behind.py talk.mp4 --alpha masks/ --at 0.8 --until 3.5      # only the cut-out: one PNG with alpha per picture
     python behind.py --test
 
@@ -114,11 +116,35 @@ def lay(img, a, word, colour):
     img = img.astype(np.float32); k = ((1 - a) * word)[..., None]; return np.clip(img + k * (np.array(colour, np.float32) - ground(img, a)), 0, 255)
 
 
+def cover(q, W, H):
+    """Fill the frame without stretching. Gives colour and alpha."""
+    if q.ndim == 2: q = cv2.cvtColor(q, cv2.COLOR_GRAY2BGR)
+    h, w = q.shape[:2]; k = max(W / w, H / h); q = q.astype(np.float32)
+    if q.shape[2] == 4: q[..., :3] *= q[..., 3:] / 255
+    q = cv2.resize(q, (max(W, round(w * k)), max(H, round(h * k))), interpolation=cv2.INTER_AREA if k < 1 else cv2.INTER_CUBIC); y, x = (q.shape[0] - H) // 2, (q.shape[1] - W) // 2; q = q[y:y + H, x:x + W].clip(0, 255); a = q[..., 3] / 255 if q.shape[2] == 4 else np.ones((H, W), np.float32)
+    return q[..., :3] / np.maximum(a, 1e-3)[..., None], a
+
+
+def layers(f, W, H, fps):
+    """The layer for every moment. A picture stays, a film plays at its own speed and holds its last picture."""
+    q = cv2.imread(f, cv2.IMREAD_UNCHANGED)
+    if q is not None: one = cover(q, W, H); return lambda t: one
+    pr = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'json', f], capture_output=True).stdout or '{}').get('streams')
+    if not pr: raise SystemExit(f'cannot read the layer {f}')
+    w, h = pr[0]['width'], pr[0]['height']; p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', f, '-vf', f'fps={fps}', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-'], stdout=subprocess.PIPE); st = dict(n=-1, q=None)
+    def at(t):
+        while st['n'] < round(t * fps):
+            b = p.stdout.read(w * h * 4); st['n'] += 1
+            if len(b) == w * h * 4: st['q'] = cover(np.frombuffer(b, np.uint8).reshape(h, w, 4), W, H)
+        return st['q']
+    return at
+
+
 def ease(t): t = min(max(t, 0), 1); return 1 - (1 - t) ** 3
 def bgr(h): h = h.lstrip('#'); return [int(h[i:i + 2], 16) for i in (4, 2, 0)]
 
 
-def film(src, out, word, font, at, until, size=None, y=None, x=.5, colour='#FFFFFF', model='isnet-general-use', alpha=None, cut=None):
+def film(src, out, word, font, at, until, size=None, y=None, x=.5, colour='#FFFFFF', model='isnet-general-use', alpha=None, cut=None, layer=None, dim=0):
     rate, fps, dur = probe(src); until = min(until or dur, dur); a, b = round(at * fps), round(until * fps)
     if b - a < 2: raise SystemExit('--until must be after --at')
     M = masks(src, a, b, model, cut); H, W = next(iter(M.values())).shape
@@ -127,24 +153,30 @@ def film(src, out, word, font, at, until, size=None, y=None, x=.5, colour='#FFFF
         for i, g in enumerate(frames(src)):
             if i in M: cv2.imwrite(os.path.join(alpha, f'{i:06d}.png'), np.dstack([g, (M[i] * 255).astype(np.uint8)]))
         if not out: return None
-    s, base = place(word, font, W, H, head(M), size, y, x); L, left, up, cols = letters(word, font, s, W, x); hide = np.zeros(len(word)); mean = sum(M.values()) / len(M)
-    def layer(dy): m = np.zeros((H, W), np.float32); return cv2.warpAffine(L, np.float32([[1, 0, left], [0, 1, base + up + dy]]), (W, H), dst=m, borderMode=cv2.BORDER_CONSTANT)
-    full = layer(0)
+    plate = layers(layer, W, H, fps) if layer else None; s = base = None; cols = []
+    if word: s, base = place(word, font, W, H, head(M), size, y, x); L, left, up, cols = letters(word, font, s, W, x)
+    hide = np.zeros(len(word or '')); mean = sum(M.values()) / len(M)
+    def drawn(dy): m = np.zeros((H, W), np.float32); return cv2.warpAffine(L, np.float32([[1, 0, left], [0, 1, base + up + dy]]), (W, H), dst=m, borderMode=cv2.BORDER_CONSTANT)
+    full = drawn(0) if word else None
     for i, (p, q) in enumerate(cols): c = slice(max(0, int(p)), int(q) + 1); hide[i] = (full[:, c] * mean[:, c]).sum() / max(full[:, c].sum(), 1)
     p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', rate, '-i', '-', '-i', src, '-map', '0:v', '-map', '1:a?', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', '-c:a', 'copy', out], stdin=subprocess.PIPE); proof = []
     show = {a + round((b - a - 1) * k / 5) for k in range(6)}
     for i, g in enumerate(frames(src)):
         if i in M:
-            t = (i - a) / fps; e = ease(t / .3); f = lay(g, M[i], layer(.02 * H * (1 - e)) * min(1, t / .16 + .15) * min(1, (b - i) / fps / .1), bgr(colour))
+            t = (i - a) / fps; e = ease(t / .3); on = min(1, t / .16 + .15) * min(1, (b - i) / fps / .1); f = g.astype(np.float32)
+            if dim: f *= 1 - dim * min(1, t / .25) * min(1, (b - i) / fps / .25) * (1 - M[i][..., None])
+            if plate: q, qa = plate(t); f = lay(f, M[i], qa * on, q)
+            if word: f = lay(f, M[i], drawn(.02 * H * (1 - e)) * on, bgr(colour))
             if i in show: c = g * (1 - .6 * M[i][..., None]) + np.float32([255, 255, 0]) * .6 * M[i][..., None]; proof.append(cv2.resize(np.vstack([c, f]), None, fx=360 / W, fy=360 / W, interpolation=cv2.INTER_AREA))
             g = f.round().astype(np.uint8)
         p.stdin.write(g.tobytes())
     p.stdin.close()
     if p.wait(): raise SystemExit('FFmpeg failed')
-    cv2.imwrite(out + '.proof.jpg', np.hstack(proof).clip(0, 255).astype(np.uint8)); return dict(size=s, baseline=round(base / H, 3), hidden={f'{c}{i + 1}': round(float(v), 2) for i, (c, v) in enumerate(zip(word, hide)) if c != ' '})
+    cv2.imwrite(out + '.proof.jpg', np.hstack(proof).clip(0, 255).astype(np.uint8)); return dict(size=s, baseline=base and round(base / H, 3), hidden={f'{c}{i + 1}': round(float(v), 2) for i, (c, v) in enumerate(zip(word or '', hide)) if c != ' '})
 
 
 def report(r):
+    if not r['hidden']: return []
     print('hidden: ' + ', '.join(f'{k[0]} {v:.0%}' for k, v in r['hidden'].items())); lost = [k for k, v in r['hidden'].items() if v > .6]
     if lost: print(f'CHECK: {len(lost)} letter(s) almost gone ({", ".join(k[0] for k in lost)}). Move the word with --y or --x, or choose a longer word')
     return lost
@@ -168,14 +200,17 @@ def test():
     except SystemExit as x: say('no room above the head', 'free above' in str(x), 'refused with advice')
     r = film(src, os.path.join(d, 'o.mp4'), 'BEHIND', font, 0, 1, y=.6, size=.3, model='made'); g = list(frames(os.path.join(d, 'o.mp4'))); h = list(r['hidden'].values()); snd = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type', '-of', 'csv=p=0', os.path.join(d, 'o.mp4')], capture_output=True, text=True).stdout
     face = np.abs(g[12][170:190, 325:345].astype(int) - [40, 60, 110]).max(); say('word at the sides', len(g) == n and 'audio' in snd and face < 14 and h[0] < .1 and .3 < max(h[2:4]) < .6, f'{len(g)} pictures and sound kept, face untouched, hidden {h[0]:.0%} at the ends and {max(h[2:4]):.0%} in the middle'); say('warning for lost letters', bool(report(r)) == (max(h) > .6), 'follows the measured share')
+    c = np.zeros((90, 160, 4), np.uint8); c[:, :80] = [0, 0, 220, 255]; cv2.imwrite(os.path.join(d, 'l.png'), c); film(src, os.path.join(d, 'l.mp4'), None, None, 0, 1, model='made', layer=os.path.join(d, 'l.png'), dim=.8); g = list(frames(os.path.join(d, 'l.mp4')))[12].astype(int)
+    say('picture behind, room dark', abs(g[60, 100] - [0, 0, 220]).max() < 14 and abs(g[60, 540] - wall[60, 540] * .2).max() < 14 and abs(g[180, 335] - [40, 60, 110]).max() < 14, 'picture in place, clear half shows the darkened room, person unchanged')
+    run = ['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', "color=blue:s=160x90:r=24:d=0.5,format=yuv420p", '-f', 'lavfi', '-i', "color=red:s=160x90:r=24:d=0.5,format=yuv420p", '-filter_complex', 'concat=n=2', os.path.join(d, 'm.mp4')]; subprocess.run(run, check=True); film(src, os.path.join(d, 'k.mp4'), None, None, 0, 1, model='made', layer=os.path.join(d, 'm.mp4')); g = list(frames(os.path.join(d, 'k.mp4'))); say('film behind keeps its own time', g[8][60, 540, 0] > 200 and g[16][60, 540, 2] > 200, 'changes colour at the right moment')
     import shutil; shutil.rmtree(d, ignore_errors=True); print(f'{bad} failed'); return bad
 
 
 if __name__ == '__main__':
     if '--test' in sys.argv: sys.exit(1 if test() else 0)
     q = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); q.add_argument('src'); q.add_argument('out', nargs='?'); q.add_argument('--word'); q.add_argument('--font'); q.add_argument('--at', type=float, default=0); q.add_argument('--until', type=float)
-    q.add_argument('--size', type=float, help='letter height as a share of the picture height, 0.3'); q.add_argument('--y', type=float); q.add_argument('--x', type=float, default=.5); q.add_argument('--colour', default='#FFFFFF'); q.add_argument('--model', default='isnet-general-use'); q.add_argument('--alpha'); a = q.parse_args()
-    if not a.alpha and not (a.out and a.word and a.font): q.error('give out, --word and --font, or --alpha FOLDER')
-    if a.out and not (a.word and a.font): q.error('a film needs --word and --font')
-    r = film(a.src, a.out, a.word, a.font, a.at, a.until, a.size, a.y, a.x, a.colour, a.model, a.alpha)
+    q.add_argument('--size', type=float, help='letter height as a share of the picture height, 0.3'); q.add_argument('--y', type=float); q.add_argument('--x', type=float, default=.5); q.add_argument('--colour', default='#FFFFFF'); q.add_argument('--model', default='isnet-general-use'); q.add_argument('--alpha'); q.add_argument('--layer', help='picture or film to put behind the person'); q.add_argument('--dim', type=float, default=0, help='0 to 1, how dark the room gets'); a = q.parse_args()
+    if not a.alpha and not (a.out and (a.word or a.layer or a.dim)): q.error('give out and --word, --layer or --dim, or use --alpha FOLDER')
+    if a.word and not a.font: q.error('--word needs --font')
+    r = film(a.src, a.out, a.word, a.font, a.at, a.until, a.size, a.y, a.x, a.colour, a.model, a.alpha, layer=a.layer, dim=a.dim)
     if r: report(r); print(f'wrote {a.out}. Look at {a.out}.proof.jpg')

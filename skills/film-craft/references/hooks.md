@@ -83,3 +83,7 @@ ffmpeg -i film.mp4 -t 3 -vf "fps=4,scale=270:-2,tile=12x1" -frames:v 1 -update 1
 Look at the strip without knowing the script. Can you say what it is about and why to stay? The first headline is whole on the first frame, no more than seven words are visible in the first two seconds, a speaker starts within half a second and something moves in the first second.
 
 Sources: [TikTok's advice](https://ads.tiktok.com/help/article/creative-best-practices?lang=en), [YouTube's intro measure](https://support.google.com/youtube/answer/9314415?hl=en), [hook scoring in social-media-skills, MIT](https://github.com/social-media-skills/skills/blob/HEAD/skills/hook-writer/references/scoring.md), [how fast hooks wear out](https://virlo.ai/blog/hook-inflation-why-the-most-copied-hooks-stop-working).
+
+## Learn from others without copying
+
+After Michael Ly's [competitor research guide](https://milleemd.com/guides/competitor-research-skill/), not run here. A post is a success when it beats **that account's own median** of the last four weeks, not when its number is large. Compare reels with reels and carousels with carousels, use one kind of count throughout and take at most two posts per account. For each winner note the spoken hook, the words on screen, the format and the ending. Look at seconds 0, 1, 2 and 3 side by side, because the cover hides the hook. Take the structure, never the words or pictures. Collecting posts by a paid service needs the user's yes first.

@@ -64,6 +64,13 @@ Each picture is measured as it is made. A line starting with `FIT` means words a
 
 **Carousel:** the cover has at most eight words. Slide two must also work alone, because Instagram may show it second time round. One idea per slide and at most 30 words. The picture runs across the edge so people want to swipe. The last slide asks for one thing only. No slide numbers and no progress bars.
 
+Ways of working, partly from Michael Ly's [carousel guide](https://milleemd.com/guides/instagram-carousel-system/):
+- Write the words of all slides first and let the user agree. Then design.
+- One ground, one ink and one accent colour for the whole set.
+- From a video: one claim per slide, the strongest sentence as the cover, stills only where they prove something.
+- "Slide 3, break the line after got": change only that slide and keep the file names, because phones sort by name.
+- Look at the cover at 146 px wide, about the size in a profile grid. All slides at once: `ffmpeg -i slide-%02d.png -vf "scale=146:-1,tile=4x1" -frames:v 1 grid.png`, with the number of slides in place of 4.
+
 **Every piece:** follow [brand and type](../../docs/brand-and-type.md) and the [anti-slop check](../anti-slop/SKILL.md). No curvy fonts, no long dashes, no comma before "and".
 
 ## 5. Check before showing

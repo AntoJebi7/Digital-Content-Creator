@@ -1872,6 +1872,89 @@
    ]
   },
   {
+   "id": "S-0004",
+   "title": "Free guides on editing, carousels, mascots and Claude",
+   "credit": "Michael Ly (@millee.md). No licence stated, so ideas in our own words, no files",
+   "url": "https://milleemd.com/guides/",
+   "type": "Web guides",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Edit your videos with AI (claude-x-remotion): storyboard clips first, corrections by spoken word",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/word-led-films.md"
+     ]
+    },
+    {
+     "item": "Vox style edits: layered paper, depth in each full screen, twelve pictures a second",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/word-led-films.md"
+     ]
+    },
+    {
+     "item": "Instagram carousel system: words first, one accent, look at grid size, change one slide only",
+     "status": "verified",
+     "used_in": [
+      "skills/social-design/SKILL.md"
+     ]
+    },
+    {
+     "item": "App mascot prompts: three fixed marks, moments before moods, three-pose strips",
+     "status": "verified",
+     "used_in": [
+      "skills/brand-identity/references/mascot.md"
+     ]
+    },
+    {
+     "item": "5 animation styles and the anatomy skill: an idea as a working object",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/word-led-films.md"
+     ]
+    },
+    {
+     "item": "Competitor research: judge a post against the account's own median",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/hooks.md"
+     ]
+    },
+    {
+     "item": "Motion graphics videos in a chat, 5 tools for an AI video editor, Tasteful Edits page",
+     "status": "verified",
+     "why_not_used": "Already covered by our video skills. Tasteful Edits is a paid program with a waiting list"
+    },
+    {
+     "item": "Three lists of website designs, web designer skill",
+     "status": "verified",
+     "why_not_used": "About websites, not about films or posts"
+    },
+    {
+     "item": "Creator HQ template, social media command center, 5 skills, 5 MCPs, council, mods, quick write, answer-first, human writing and other setup guides",
+     "status": "verified",
+     "why_not_used": "General work with Claude, not content craft. Only the opening of most was read"
+    },
+    {
+     "item": "Instagram saves engine",
+     "status": "verified",
+     "why_not_used": "Needs the user's own login cookies for a private interface, which risks the account"
+    },
+    {
+     "item": "GTA character, headshot codes, Pinterest photo of you",
+     "status": "verified",
+     "why_not_used": "They change a real person's face or place them in scenes that never happened"
+    },
+    {
+     "item": "Email, files, resume, job search, Wi-Fi, security and dictation guides",
+     "status": "verified",
+     "why_not_used": "Not about content. Only the opening was read"
+    }
+   ]
+  },
+  {
    "id": "S-0005",
    "title": "Workflow guides: Kinetic Type, Motion as Code, Five Skills, Level 5, Ink-Cel Shorts",
    "credit": "Visionary Clown (@visionaryclown.tv). Motion as Code builds on pdoom-video by mexicat, MIT. We took ideas only, no code and no files",
@@ -1952,6 +2035,51 @@
       "skills/film-craft/references/word-led-films.md"
      ],
      "why_not_used": "After Effects is not on our computer, so it is written down as knowledge and not offered as a working export"
+    }
+   ]
+  },
+  {
+   "id": "S-0006",
+   "title": "Creator Studio: public page and sample films",
+   "credit": "Ten Fold, Marc Cleroux. Paid product, not bought. Only names of effects and what the public samples show",
+   "url": "https://www.tenfoldmarketing.com/",
+   "type": "Sales page and sample films",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "46 effects for talking videos, each with our own way to build it",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/talking-head-effects.md"
+     ]
+    },
+    {
+     "item": "Four sample effects: word wall, app world, cover wall, comment bubble. Times measured",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/talking-head-effects.md",
+      "skills/film-craft/scripts/behind.py"
+     ]
+    },
+    {
+     "item": "Trial reels: change one real thing per version",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/talking-head-effects.md"
+     ]
+    },
+    {
+     "item": "Carousel from a video",
+     "status": "verified",
+     "used_in": [
+      "skills/social-design/SKILL.md"
+     ]
+    },
+    {
+     "item": "9 editing styles, 20 caption styles, sound rules, GIF finder, posting, walkthroughs",
+     "status": "paid",
+     "why_not_used": "Inside the paid product. We did not open or copy it"
     }
    ]
   },
@@ -3804,6 +3932,34 @@
      "item": "Full collections and videos",
      "status": "needs-login",
      "why_not_used": "Needs an account"
+    }
+   ]
+  },
+  {
+   "id": "S-0033",
+   "title": "AI Style Atlas, 86 looks",
+   "credit": "Futurepedia. Names of the looks only, notes are ours",
+   "url": "https://www.futurepedia.io/app/resources/ai-style-atlas",
+   "type": "Style collection",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "86 looks with what makes each one and which ready style comes closest",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/look-atlas.md"
+     ]
+    },
+    {
+     "item": "The prompt of each look",
+     "status": "needs-login",
+     "why_not_used": "Behind a sign-in and the site asks automated visitors to stay out"
+    },
+    {
+     "item": "The other tabs of the site",
+     "status": "needs-login",
+     "why_not_used": "Behind a sign-in and the site asks automated visitors to stay out"
     }
    ]
   },
