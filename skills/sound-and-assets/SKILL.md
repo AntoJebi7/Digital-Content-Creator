@@ -106,6 +106,24 @@ python scripts/find_beats.py song.mp3 beats.json --snap 2.1,4.8,7.6
 
 `--snap` moves your planned scene times onto the nearest beat and bar. Choose the song first, then write the shot list in beats: scene changes on bars, small movements on beats, the reveal on a drop. Three hits that shake the whole screen are enough for one film. A cut may miss its beat by three frames at most. If it warns that the tempo is not steady, cut by ear.
 
+## Sound made in code
+
+Audio synthesis calculates a sound from tones and noise. No file, no licence and the length fits the movement exactly.
+
+| Sound | Made from |
+|---|---|
+| Click, tick, pop | A tone or noise of 0.02 to 0.1 s. A falling tone sounds like a pop |
+| Whoosh | Pink noise through a band filter that rises and falls with the movement |
+| Riser | The same noise, only rising, with the hit on the cut |
+| Thud, impact | A tone falling from about 130 to 42 Hz, with a short noise on top |
+| Bell, success | Two or three tones that fade slowly |
+| Room, drone | Quiet filtered noise or low tones a little apart |
+
+- `k.play()`, `k.tone()` and `k.noise()` in [sound.js](../video-studio/kit/sound.js) make all of these. `make_beat.py` makes music the same way.
+- Good for interfaces, type, charts and drawn films. For rain, steps, doors, cars and crowds take a recording. Never make a voice this way.
+- Change pitch and loudness a little from one to the next and use a seed, so every render sounds the same.
+- Start and end every sound with a short fade of about 5 ms. Without it you hear a click.
+
 ## Which sound source
 
 | Need | First | Then |

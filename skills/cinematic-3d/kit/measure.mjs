@@ -1,0 +1,19 @@
+// node measure.mjs [out-folder]   draws example/speed.js without and with each helper, prints a table and saves both pictures.
+// Run it in a folder with three and esbuild. Close other renders first, or the times are wrong.
+import { createRequire } from 'node:module'; import { execSync } from 'node:child_process'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath, pathToFileURL } from 'node:url';
+const here = path.dirname(fileURLToPath(import.meta.url)), out = process.argv[2] || 'speed'; fs.mkdirSync(out, { recursive: true });
+const { build } = await import(pathToFileURL(createRequire(path.resolve('x.js')).resolve('esbuild')).href);
+const pack = async (o) => (await build({ bundle: true, write: false, format: 'iife', minify: true, nodePaths: [path.resolve('node_modules')], ...o })).outputFiles[0].text;
+const js = await pack({ entryPoints: [path.join(here, '../example/speed.js')] }), page = path.resolve(out, 'speed.html'); fs.writeFileSync(page, `<!doctype html><meta charset="utf-8"><style>body{margin:0}</style><body><script>${js.replace(/<\/script/g, '<\\/script')}</script>`);
+const g = execSync('npm root -g', { encoding: 'utf8' }).trim(), need = () => { for (const [d, n] of [['x.js', 'playwright'], ['x.js', 'playwright-core'], ['@playwright/cli/node_modules/x.js', 'playwright-core']]) try { return createRequire(path.join(g, d))(n); } catch {} throw new Error('Run: npm i -g playwright'); }, { chromium } = need();
+const exe = [process.env.CHROME_PATH, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find((x) => x && fs.existsSync(x)), angle = { win32: ['--use-angle=d3d11', '--force_high_performance_gpu'], darwin: ['--use-angle=metal'] }[process.platform] || [];
+const b = await chromium.launch({ executablePath: exe, args: [...angle, '--enable-gpu', '--ignore-gpu-blocklist', '--force-color-profile=srgb'], ignoreDefaultArgs: ['--disable-gpu', '--enable-unsafe-swiftshader'] });
+const p = await b.newPage({ viewport: { width: 1280, height: 720 } }); let bad = null; p.on('pageerror', (e) => (bad ||= e.message)); p.on('console', (m) => { if (m.type() === 'error') bad ||= m.text().slice(0, 900); }); const t0 = Date.now(); await p.goto(pathToFileURL(page).href);
+while (!bad && !(await p.evaluate(() => window.READY === true))) { if (Date.now() - t0 > 90000) bad = 'not ready after 90 s'; await p.waitForTimeout(150); }
+if (bad) { console.log('ERROR', bad); await b.close(); process.exit(1); }
+const rows = await p.evaluate(() => window.RESULT), n = (x) => x.toLocaleString('en-US'); await b.close();
+console.log('| Technique | Draw calls | Triangles | Time of a frame | Pixels changed | Note |\n|---|---|---|---|---|---|');
+for (const r of rows) { const f = (k, u = '') => (r.a ? `${n(r.a[k])}${u} to ${n(r.b[k])}${u}` : ''); console.log(`| ${r.name} | ${f('calls')} | ${f('triangles')} | ${f('ms', ' ms')} | ${r.changed == null ? '' : r.changed + '%'} | ${r.note} |`); for (const s of ['a', 'b']) if (r[s]?.png) fs.writeFileSync(path.join(out, r.name.toLowerCase().replace(/[^a-z]+/g, '-') + (s === 'a' ? '-off' : '-on') + '.png'), Buffer.from(r[s].png.split(',')[1], 'base64')); }
+// Tree shaking: the same small scene, importing what it uses and keeping the whole library
+const use = 'new THREE.WebGLRenderer().render(new THREE.Scene().add(new THREE.Mesh(new THREE.BoxGeometry(),new THREE.MeshStandardMaterial())),new THREE.PerspectiveCamera())', size = async (code) => Math.round((await pack({ stdin: { contents: code, resolveDir: process.cwd() } })).length / 1024);
+console.log(`Tree shaking: ${await size(`import * as THREE from 'three';window.T=THREE;${use}`)} KB with everything, ${await size(`import * as THREE from 'three';${use}`)} KB with the used parts`);

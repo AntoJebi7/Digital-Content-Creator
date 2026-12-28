@@ -3453,6 +3453,62 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0073",
+   "title": "Twelve techniques for lighter 3D scenes",
+   "credit": "A shared list of twelve names, maker not known. Explanations, code and tests are our own",
+   "url": null,
+   "type": "list",
+   "version": "2026-12-28",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "Frustum culling, occlusion culling, draw call batching, level of detail, billboard imposters, object pooling, mesh quantization and trim sheets. Each measured without and with it on a GTX 1650",
+     "status": "verified",
+     "used_in": [
+      "skills/cinematic-3d/kit/speed.js",
+      "skills/cinematic-3d/example/speed.js",
+      "skills/cinematic-3d/kit/measure.mjs",
+      "skills/cinematic-3d/references/faster-scenes.md"
+     ]
+    },
+    {
+     "item": "Light baking in Blender 5.3.1, tested on a small room",
+     "status": "verified",
+     "used_in": [
+      "skills/cinematic-3d/blender/bake.py",
+      "skills/cinematic-3d/references/faster-scenes.md"
+     ]
+    },
+    {
+     "item": "Tree shaking, size of a page measured with and without it",
+     "status": "verified",
+     "used_in": [
+      "skills/cinematic-3d/kit/build.mjs",
+      "skills/cinematic-3d/kit/measure.mjs",
+      "skills/cinematic-3d/references/faster-scenes.md"
+     ]
+    },
+    {
+     "item": "Audio synthesis. The sound kit and the beat maker existed already, the guide on when to use them is new",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/SKILL.md",
+      "skills/video-studio/kit/sound.js"
+     ]
+    },
+    {
+     "item": "Procedural generation. Existing helpers, with a test that one seed always builds the same world",
+     "status": "verified",
+     "used_in": [
+      "skills/cinematic-3d/kit/air.js",
+      "skills/cinematic-3d/example/speed.js",
+      "skills/cinematic-3d/references/faster-scenes.md"
+     ]
+    }
+   ]
   }
  ]
 }

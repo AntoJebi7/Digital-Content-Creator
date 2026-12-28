@@ -1,6 +1,6 @@
 ---
 name: cinematic-3d
-description: Lighting and surface kit for 3D films made in code with three.js or in Blender, so they look filmed and not like a game or a cartoon. Soft shadows, ambient occlusion, volumetric light, height fog, steam, soft particles, softbox and practical lights, image based lighting, wet floors with flow map, refraction and reflections, displacement, bump, roughness variation, skin, foliage and scattered instances, depth of field, motion blur, selective bloom and colour grade. Use for a 3D scene, a realistic or cinematic look without Blender, or when a render looks flat, plastic, childish or half blurred. Also says which of 14 effects a scene needs, from instancing and noise to caustics, bloom and tone mapping, and when to leave each one out. For Blender it has a tested scene in eight steps (model, base color, texture, shading, lighting, fog, rain, post processing) with a switch for each, light layers, UV unfolding and pictures of the real viewport. Use it for a Blender film, a making-of or a viewport to final render reveal. Also has a page on action films: fights, cars at night, people that do not look like robots, hits on the beat and rendering through the night.
+description: Lighting and surface kit for 3D films made in code with three.js or in Blender, so they look filmed and not like a game. Soft shadows, ambient occlusion, volumetric light, fog, steam, softboxes, wet floors, reflections, displacement, bump, roughness, skin, foliage, depth of field, motion blur, bloom and colour grade. Use for a 3D scene, a realistic or cinematic look, or when a render looks flat, plastic or childish. Says which of 14 effects a scene needs. For Blender: a tested scene in eight steps, a viewport to final render reveal and a guide to action films with fights, cars and people. Also makes slow scenes lighter with tested helpers: frustum and occlusion culling, draw call batching, level of detail, billboard imposters, light baking, object pooling, mesh quantization, trim sheets, tree shaking and procedural generation. Use it too when a 3D render or a live 3D page is slow, stutters or runs out of memory.
 ---
 
 # Cinematic 3D
@@ -33,6 +33,10 @@ For a fight, a chase, a car at night or a scene with several people read [action
 
 Read [fourteen-words.md](references/fourteen-words.md) before choosing. It says for each of the 14 effects where it belongs, where it does not, what it depends on and how to check it, with a table for 11 kinds of scene. Start with plain blocks, add one effect at a time and drop every effect nobody would miss. Caustics, backlit leaves, a waterfall, a see-through pool and flames are not in the kit yet: the page says how to build them, so test them on stills first.
 
+## The scene is slow or large
+
+Read [faster-scenes.md](references/faster-scenes.md). Decide first if it is a film or a live page, then measure, then change one thing. For a film start with `unseen()`, which finds everything the planned camera never sees. The helpers are in `kit/speed.js`, `blender/bake.py` bakes the light of a still room and `kit/measure.mjs` shows what each one gains on your computer.
+
 ## Order of work
 
 1. **Shape** without colour. If the outline does not read, no light will save it.
@@ -61,6 +65,7 @@ Read [fourteen-words.md](references/fourteen-words.md) before choosing. It says 
 | Instance scattering | `air.js` | `scatter()` for gravel, leaves, screws. `keep(x, z)` leaves room for the subject |
 | Depth of field, motion blur | `engine.js` | `lens` and `focus` in `st.eye`. Keep `lens` small: a big one looks half blurred |
 | Selective bloom | `engine.js` | Only glowing parts bloom. White cloth and pale concrete stay clean |
+| Culling, batching, level of detail, imposters, pooling, quantization, trim sheets | `speed.js` | See [faster-scenes.md](references/faster-scenes.md) |
 | Colour grade, film curve, grain, vignette | `engine.js` | `look.ex`, `lift`, `gain`, `sat`, `con`, `vig`, `bl` |
 
 A matcap (light baked into one round picture) is not in the kit. It suits a single object in a flat style. It ignores the lamp, so never mix it with this lighting.

@@ -35,7 +35,7 @@ Use the smallest set. All fourteen belong together only in a landscape with sun,
 - **Use:** for more than about fifty copies of a thing. Change size, turn and colour of every copy.
 - **Not:** for the hero or for anything seen close more than once. Equal copies side by side look cheap.
 - **Kit:** `foliage()` and `scatter()` in `air.js`. For another shape use `InstancedMesh` with your own geometry.
-- **Check:** no row, no grid and no two equal copies next to each other.
+- **Check:** no row, no grid and no two equal copies next to each other. For thousands of copies see [faster-scenes.md](faster-scenes.md).
 
 ### 2. Procedural noise
 - **Does:** paints moss, dirt, bark and stains by calculation, with no picture file.
