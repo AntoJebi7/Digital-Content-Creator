@@ -1,0 +1,33 @@
+{
+  "id": "red-type",
+  "name": "Red Type",
+  "family": "Kinetic type on red cards",
+  "fonts": [
+    {
+      "family": "Poppins",
+      "weights": [
+        "600",
+        "900"
+      ],
+      "italic_weights": []
+    },
+    {
+      "family": "Six Caps",
+      "weights": [
+        "400"
+      ],
+      "italic_weights": []
+    }
+  ],
+  "font_specs": [
+    "900 64px \"Poppins\"",
+    "600 32px \"Poppins\"",
+    "400 64px \"Six Caps\""
+  ],
+  "canvas": {
+    "w": 1080,
+    "h": 1920
+  },
+  "reference_duration": 9,
+  "reads_pixels": false
+}

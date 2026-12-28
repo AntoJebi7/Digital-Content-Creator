@@ -122,6 +122,65 @@
    ]
   },
   {
+   "id": "S-0005",
+   "title": "Workflow guides: Kinetic Type, Motion as Code, Five Skills",
+   "credit": "Visionary Clown (@visionaryclown.tv). Motion as Code builds on pdoom-video by mexicat, MIT. We took ideas only, no code and no files",
+   "url": "https://instagram.com/visionaryclown.tv",
+   "type": "PDF guides and a starter kit",
+   "added": "2026-12-22",
+   "state": "in-progress",
+   "items": [
+    {
+     "item": "Kinetic type: spoken words as objects in depth, on red cards",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/styles/red-type"
+     ]
+    },
+    {
+     "item": "Motion as code: a pen plotter that draws the picture on graph paper",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/styles/pen-plot"
+     ]
+    },
+    {
+     "item": "Motion as code: screen marks, time code and signal orange",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/styles/signal-hud"
+     ]
+    },
+    {
+     "item": "Five skills: paper cut-outs with halftone dots",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/styles/halftone-collage"
+     ]
+    },
+    {
+     "item": "Fonts from Google Fonts for these looks, each with its open licence",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/fonts/anton",
+      "skills/video-studio/kit/fonts/archivo",
+      "skills/video-studio/kit/fonts/cormorant-garamond",
+      "skills/video-studio/kit/fonts/ibm-plex-mono",
+      "skills/video-studio/kit/fonts/jetbrains-mono",
+      "skills/video-studio/kit/fonts/poppins",
+      "skills/video-studio/kit/fonts/six-caps",
+      "skills/video-studio/kit/fonts/space-grotesk",
+      "skills/video-studio/kit/fonts/unbounded"
+     ]
+    },
+    {
+     "item": "Level 5 Workflow and Ink Cel Shorts guides, matting, After Effects export",
+     "status": "unverified",
+     "why_not_used": "Not worked through yet"
+    }
+   ]
+  },
+  {
    "id": "S-0007",
    "title": "animate 0.4.0",
    "credit": "cth9191, animate (MIT)",

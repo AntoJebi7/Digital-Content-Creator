@@ -74,6 +74,104 @@
    "prompt": "Make a 25 second explainer about [topic] in the Lantern Shadows style. Tell it as a puppet play with one main puppet and hang the numbers from rods."
   },
   {
+   "id": "halftone-collage",
+   "name": "Halftone Collage",
+   "kind": "explainer",
+   "skill": "video-studio",
+   "source": "S-0005",
+   "ready": true,
+   "look": "Objects printed in black dots, cut out with a white paper edge and laid on two flat colours. Words sit on paper strips.",
+   "suits": [
+    "explainer",
+    "money",
+    "education",
+    "food",
+    "culture"
+   ],
+   "not_for": [
+    "luxury",
+    "medical"
+   ],
+   "formats": [
+    "9:16"
+   ],
+   "prompt": "Make a 10 second vertical explainer about [one everyday problem] in the Halftone Collage style. Show it with one printed cut-out object on two flat colours, let the damage pile up below and finish with the fix. Words on paper strips."
+  },
+  {
+   "id": "pen-plot",
+   "name": "Pen Plot",
+   "kind": "explainer",
+   "skill": "video-studio",
+   "source": "S-0005",
+   "ready": true,
+   "look": "Thin dark blue ink lines on pale grid paper, drawn by a visible drawing machine. Red is kept for the thing being explained.",
+   "suits": [
+    "explainer",
+    "education",
+    "engineering",
+    "construction",
+    "science"
+   ],
+   "not_for": [
+    "fun",
+    "fashion"
+   ],
+   "formats": [
+    "9:16"
+   ],
+   "prompt": "Make a 15 second vertical explainer about how [object] works in the Pen Plot style. A drawing machine inks it line by line on pale grid paper, then red ink follows the force, flow or signal through it. Short lines of text above the drawing."
+  },
+  {
+   "id": "red-type",
+   "name": "Red Type",
+   "kind": "explainer",
+   "skill": "video-studio",
+   "source": "S-0005",
+   "ready": true,
+   "look": "Heavy lowercase words in white on deep red, now and then a pale card with red words. One folded paper object for depth.",
+   "suits": [
+    "social",
+    "sport",
+    "events",
+    "launch",
+    "quote"
+   ],
+   "not_for": [
+    "long reading",
+    "medical",
+    "quiet luxury"
+   ],
+   "formats": [
+    "9:16"
+   ],
+   "prompt": "Make a 10 second vertical type film from this sentence in the Red Type style: [sentence]. Every word lands when it is spoken, the most important one is the largest and one folded paper object gives depth."
+  },
+  {
+   "id": "signal-hud",
+   "name": "Signal HUD",
+   "kind": "explainer",
+   "skill": "video-studio",
+   "source": "S-0005",
+   "ready": true,
+   "look": "Strong orange and near black by turns, corner marks, a running time code and a sound track line. One very large condensed word at a time.",
+   "suits": [
+    "social",
+    "tips",
+    "sport",
+    "tech",
+    "food"
+   ],
+   "not_for": [
+    "luxury",
+    "wellness",
+    "formal"
+   ],
+   "formats": [
+    "9:16"
+   ],
+   "prompt": "Make a 10 second vertical tip video about [topic] in the Signal HUD style. Open with one large word, show one measured thing, give three short steps, count down to the one number that matters and end with a reply line. My real numbers: [numbers]."
+  },
+  {
    "id": "brightline",
    "name": "Brightline",
    "kind": "promo",

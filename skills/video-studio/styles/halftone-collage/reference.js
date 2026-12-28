@@ -1,0 +1,34 @@
+{
+  // ---------- Halftone Collage: objects printed in dots, cut out by hand, placed one by one at 12 frames a second. ----------
+  const cl = H.clamp, lerp = H.lerp, seg = (t, a, b) => cl((t - a) / (b - a)), TAU = Math.PI * 2, D = 7;
+  const BLUE = '#1c4fd6', LEM = '#ffd23f', INK = '#141414', PAP = '#fbfaf6';
+  const cache = {}, once = (k, f) => cache[k] || (cache[k] = f());
+  const spring = (t, d = 13, k = 210, m = 0.8) => { if (t <= 0) return 0; const w = Math.sqrt(k / m), z = d / (2 * Math.sqrt(k * m)), q = w * Math.sqrt(1 - z * z); return 1 - Math.exp(-z * w * t) * (Math.cos(q * t) + z * w / q * Math.sin(q * t)); };
+  // turn a grey drawing into a cut-out: paper edge, then black dots whose size follows the shade
+  function cutout(w, h, edge, sil, shade, cell = 9) { const g = H.layer(w, h), gc = g.getContext('2d', { willReadFrequently: true }); shade(gc); const d = gc.getImageData(0, 0, w, h).data, o = H.layer(w, h), c = o.getContext('2d'); c.fillStyle = c.strokeStyle = PAP; c.lineWidth = edge * 2; c.lineJoin = 'miter'; sil(c); c.fillStyle = INK; c.beginPath();
+    const s = Math.SQRT1_2 * cell; for (let i = -h / s; i < (w + h) / s; i++) for (let j = -h / s; j < (w + h) / s; j++) { const X = (i + j) * s, Y = (j - i) * s, a = (Math.round(Y) * w + Math.round(X)) * 4; if (X < 0 || Y < 0 || X >= w - 1 || Y >= h - 1 || d[a + 3] < 128) continue; const r = Math.sqrt(1 - d[a] / 255) * cell * 0.74; if (r > 0.7) { c.moveTo(X + r, Y); c.arc(X, Y, r, 0, TAU); } } c.fill(); return o; }
+  const cyl = (c, x0, y0, x1, y1) => { const g = c.createLinearGradient(x0, y0, x1, y1); [[0, 60], [0.16, 150], [0.32, 250], [0.45, 215], [0.75, 90], [0.93, 35], [1, 90]].forEach(([o, v]) => g.addColorStop(o, `rgb(${v},${v},${v})`)); return g; };
+  const spout = (c) => { c.beginPath(); c.moveTo(500, 300); c.lineTo(640, 300); c.arcTo(790, 300, 790, 450, 140); c.lineTo(790, 560); };
+  const tap = () => once('tap', () => cutout(960, 720, 15, (c) => { c.lineCap = 'butt'; [[0, 230, 420, 140], [380, 170, 170, 270], [320, 215, 50, 170], [700, 540, 180, 64], [440, 100, 50, 90]].forEach((r) => { c.fillRect(...r); c.strokeRect(...r); }); spout(c); c.lineWidth = 134 + 30; c.stroke(); },
+    (c) => { c.fillStyle = cyl(c, 0, 230, 0, 370); c.fillRect(0, 230, 420, 140); const v = [[134, 45], [118, 95], [96, 150], [70, 205], [40, 250]]; v.forEach(([w, g], i) => { c.save(); c.translate(-i * 3.5, -i * 5); spout(c); c.lineWidth = w; c.strokeStyle = `rgb(${g},${g},${g})`; c.stroke(); c.restore(); }); c.fillStyle = cyl(c, 380, 0, 550, 0); c.fillRect(380, 170, 170, 270); c.fillStyle = cyl(c, 0, 215, 0, 385); c.fillRect(320, 215, 50, 170); c.fillStyle = cyl(c, 700, 0, 880, 0); c.fillRect(700, 540, 180, 64); c.fillStyle = cyl(c, 440, 0, 490, 0); c.fillRect(440, 100, 50, 90); }));
+  const handle = () => once('handle', () => cutout(460, 130, 14, (c) => { c.beginPath(); c.roundRect(20, 25, 420, 80, 40); c.fill(); c.stroke(); }, (c) => { c.fillStyle = cyl(c, 0, 25, 0, 105); c.beginPath(); c.roundRect(20, 25, 420, 80, 40); c.fill(); }));
+  const coin = () => once('coin', () => cutout(230, 230, 9, (c) => { c.beginPath(); c.arc(115, 115, 98, 0, TAU); c.fill(); c.stroke(); }, (c) => { const g = c.createLinearGradient(30, 30, 200, 200); g.addColorStop(0, '#f4f4f4'); g.addColorStop(1, '#6a6a6a'); c.fillStyle = g; c.beginPath(); c.arc(115, 115, 98, 0, TAU); c.fill(); c.strokeStyle = '#3a3a3a'; c.lineWidth = 9; c.beginPath(); c.arc(115, 115, 78, 0, TAU); c.stroke(); c.fillStyle = '#101010'; c.font = '900 112px "Archivo"'; c.textAlign = 'center'; c.fillText('1', 113, 154); }, 6));
+  const edgeLine = (seed, n, amp) => { const r = H.rng(seed); return Array.from({ length: n }, () => (r() - 0.5) * amp); };
+  function sheet(x, X, Y, w, h, col, seed, amp = 7) { const a = edgeLine(seed, 9, amp), b = edgeLine(seed + 1, 9, amp); x.fillStyle = col; x.beginPath(); a.forEach((v, i) => x.lineTo(X + w * i / 8, Y + v)); b.forEach((v, i) => x.lineTo(X + w * (1 - i / 8), Y + h + v)); x.closePath(); x.fill(); }
+  const lift = (x, on, k = 1) => { x.shadowColor = on ? 'rgba(6,14,50,0.42)' : 'transparent'; x.shadowBlur = 26 * k; x.shadowOffsetX = 9 * k; x.shadowOffsetY = 16 * k; };
+  function strip(x, t, at, s, X, Y, px, bg, fg, seed) { const lt = t - at; if (lt < 0) return; const u = spring(lt, 15, 260, 0.7); x.save(); x.font = `900 ${px}px "Archivo"`; x.letterSpacing = `${-px * 0.03}px`; const w = x.measureText(s).width; x.translate(X, Y); x.scale(lerp(1.22, 1, u), lerp(1.22, 1, u)); lift(x, true, lerp(2, 0.8, cl(u))); sheet(x, 0, 0, w + px * 0.62, px * 1.18, bg, seed); lift(x, false); x.fillStyle = fg; x.textAlign = 'left'; x.fillText(s, px * 0.31, px * 0.94); x.restore(); }
+  // where every coin leaves the tap and where it lands
+  const NOZ = [806, 1160], PILE = [[806, 1700], [610, 1712], [940, 1720], [420, 1722], [720, 1590], [230, 1716], [520, 1600], [880, 1580], [640, 1480], [330, 1610]], T0 = 1.7, GAP = 0.31;
+  function explainer(x, W, Hh, tt) {
+    const t = Math.floor(tt * 12 + 1e-4) / 12; x.fillStyle = BLUE; x.fillRect(0, 0, W, Hh);
+    const y1 = 1 - spring(t + 0.12, 16, 150, 0.9); lift(x, true); sheet(x, -40, 1330 + y1 * 900, W + 80, 900, LEM, 3, 26); lift(x, false);
+    const open = t < 5.1, n = PILE.length;
+    PILE.forEach(([X, Y], i) => { const a = T0 + i * GAP, f = 0.42; if (t < a) return; const u = seg(t, a, a + f), land = t - a - f, y = lerp(NOZ[1], Y, u * u), z = land < 0 ? 0.62 + 0.38 * u : 1; x.save(); x.translate(lerp(NOZ[0], X, u), y); x.scale(z, z); lift(x, true, 0.7); x.drawImage(coin(), -115, -115); x.restore(); });
+    const d = 1 - spring(t - 0.18, 14, 170, 0.8); x.save(); x.translate(0, 570 - d * 1250); lift(x, true); x.drawImage(tap(), 0, 0); const q = open ? 1 : lerp(1, 0.34, spring(t - 5.1, 14, 200, 0.8)); x.translate(465, 62); x.scale(q, 1); x.drawImage(handle(), -230, -65); x.restore();
+    strip(x, t, 0.75, 'Small leaks', 92, 296, 101, PAP, INK, 21);
+    if (t < 5.35) strip(x, t, 3.1, 'cost the most.', 92, 424, 101, PAP, INK, 31); else strip(x, t, 5.35, 'Fix them first.', 92, 424, 101, INK, LEM, 41);
+  }
+  registerStyle({ id: 'halftone-collage', name: 'Halftone Collage', fonts: ['900 64px "Archivo"'], canvas: { w: 1080, h: 1920 }, frameT: 4.8, draw: explainer, explainer, explainerDuration: D,
+    explainerSound(k) { k.play('paper', 0.0, { gain: 1 }); k.play('slap', 0.42, { gain: 0.8 }); k.play('slap', 0.8, { gain: 1 }); PILE.forEach((p, i) => { const a = T0 + i * GAP; k.play('pop', a, { gain: 0.35, f: 480 }); [2350, 3480, 5210].forEach((f, j) => k.tone(a + 0.42, { f: f * (1 + 0.03 * ((i * 7) % 5)), dur: 0.32 - j * 0.07, gain: 0.13 - j * 0.03, a: 0.002, verb: 0.15, pan: (p[0] - 540) / 700 })); });
+      k.play('slap', 3.12, { gain: 1 }); k.noise(5.08, { dur: 0.3, filter: 'bandpass', f: [[0, 900], [0.3, 1700]], q: 5, gain: 0.25, a: 0.05 }); k.play('thud', 5.3, { gain: 0.8 }); k.play('slap', 5.37, { gain: 1.2 }); k.play('impact', 5.37, { gain: 0.5 }); } });
+}

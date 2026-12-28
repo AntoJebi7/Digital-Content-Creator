@@ -13,7 +13,7 @@ Four things, each in named styles. Every path below is relative to this skill's 
 |---|---|---|
 | **Logo concepts**: a numbered board of logo options, plus each as PNG + editable SVG | Fineline · Solid Geometry · Letter Mark · Crest · Pure Type · Hidden Shape | `references/logo-concepts.md` |
 | **Logo intro video**: a 5–8 s reveal of a logo (from an image, or a concept made here) | Draftline · Panel Cut · Pop Burst · Close-Up | `references/logo-intro.md` |
-| **Animated explainer**: a 12–30 s explainer about the user's topic, storyboard first | Cosmo Pop · Sketchbook Bloom · Lantern Shadows | `references/explainer.md` |
+| **Animated explainer**: a 12–30 s explainer about the user's topic, storyboard first | Cosmo Pop · Sketchbook Bloom · Lantern Shadows · Halftone Collage · Pen Plot · Red Type · Signal HUD | `references/explainer.md` |
 | **Promo video**: a 15 to 90 s template-based promo with real footage and photos, data cards, line icons, a voiceover and captions | Brightline | `references/promo-video.md` |
 
 ## Step 1: Ask what to create
@@ -22,7 +22,7 @@ Unless the request already settles it, ask with ONE AskUserQuestion card before 
 
 - **What to create:** Logo concepts / Logo intro video / Animated explainer / Promo video.
 - **Which style:** the styles for that choice, one line each (from the tables below), first option marked (Recommended) when one clearly fits. Offer "Mix of styles" for logo concepts (the default board shows one concept per style).
-- Add the mode's own first question to the same card (logo intro: which concept on a board, and format; explainer: format is fixed at 16:9 1280×720, so ask nothing more here).
+- Add the mode's own first question to the same card (logo intro: which concept on a board, and format; explainer: the first three styles are drawn at 16:9 1280×720, the last four at 9:16 1080×1920. Another size means laying the scene out again).
 - **Promo video always asks, on the same card or a second one, whatever the request has not already settled:** duration (15 s / 30 s / 60 s / 90 s), ratio (16:9 landscape / 9:16 vertical / 1:1 square), style, voiceover (With voiceover (Recommended) / Without voiceover: music and captions only) and its language (English (Recommended) / another language, typed). Default to a voiceover in English when the user does not choose.
 
 Then ask in plain text for what the card cannot hold: the brand name and tagline (logo concepts), the logo image (logo intro, if none is attached), the topic or script (explainer: if the user has not given it, ask before building anything), or the brand material (promo: brand name, logo, colours, fonts, facts, contact details and any photos or footage; a brand kit or website covers most of it). If the user is away, take the most reasonable reading, state it at the top of the work, and carry on.
@@ -60,6 +60,10 @@ Read the whole workflow file before starting. It says which files to read, what 
 | Cosmo Pop (`cosmo-pop`) | Flat cartoon space look: navy-violet gradients, glowing planets, cute round characters, big rounded numbers |
 | Sketchbook Bloom (`sketchbook-bloom`) | Watercolour on a long sketchbook sheet: pooled washes, blooms, pencil lines, brush lettering |
 | Lantern Shadows (`lantern-shadows`) | Shadow-puppet stage: black cut-out puppets on rods against a lamp-lit amber cloth, punched-paper labels |
+| Halftone Collage (`halftone-collage`) | Black dot-printed cut-outs with a paper edge on two flat colours, placed like stop motion. Vertical 9:16 |
+| Pen Plot (`pen-plot`) | A drawing machine inks one object on grid paper, then red ink shows how it works. Vertical 9:16 |
+| Red Type (`red-type`) | Heavy white words on red cards with real depth, each landing on the spoken word. Vertical 9:16 |
+| Signal HUD (`signal-hud`) | Orange and near black by turns, one huge word at a time, corner marks and a running time code. Vertical 9:16 |
 
 **Promo video styles** (category "Promo video"; a folder in `styles/` holding the template engine, style card and fonts):
 

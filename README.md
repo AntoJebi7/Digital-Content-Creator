@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="272 styles: 25 promo videos and edits, 51 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 24 skills, 12 business types, 193 moving previews, 69 credited sources, 534 linked resources, 41 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="276 styles: 25 promo videos and edits, 51 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 14 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 24 skills, 12 business types, 197 moving previews, 70 credited sources, 535 linked resources, 47 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -338,7 +338,7 @@ Hotel systems, sales, billing, support, stock and reports. Most screens have two
 | Product promo from recordings, screenshots or a link | White Keynote, White Tiles, White Board, White Chat, One Shape, White Laptop, Clean Window, Tilted Screen, Big Words, Through the Title | [promo video](skills/promo-video/SKILL.md) |
 | A guided demo of an app or dashboard | Guided Demo, Raised Numbers | [guided demo](skills/guided-demo/SKILL.md) |
 | A making-of, a breakdown or a storyboard that moves | Film and Drafts, Moving Storyboard | [film and drafts](skills/film-drafts/SKILL.md) |
-| Animated explainer | Cosmo Pop, Sketchbook Bloom, Lantern Shadows | [explainer](skills/video-studio/references/explainer.md) |
+| Animated explainer | Cosmo Pop, Sketchbook Bloom, Lantern Shadows, Halftone Collage, Pen Plot, Red Type, Signal HUD | [explainer](skills/video-studio/references/explainer.md) |
 | Short explainer or story, tall or wide | Cut Paper, Ink Crosshatch, Riso Print, Pencil Sketchbook, Math Board, Pixel Game, Isometric Line | [animate](skills/animate/SKILL.md) |
 | Promo with footage, voice and captions | Brightline | [promo video](skills/video-studio/references/promo-video.md) |
 | Logo intro with sound | Close-Up, Panel Cut, Draftline, Pop Burst | [logo intro](skills/video-studio/references/logo-intro.md) |

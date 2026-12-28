@@ -36,7 +36,7 @@ Then recolour the style with the brand's colours, set its text in the brand's fo
 | Technical, precise | Space Grotesk, IBM Plex Mono, JetBrains Mono |
 | Established, literary | Libre Baskerville |
 | High-end, fashion, hospitality | Cormorant Garamond with Archivo |
-| Loud, sport, events | Archivo 900, Six Caps |
+| Loud, sport, events | Archivo 900, Anton, Unbounded, Six Caps |
 | Friendly, consumer | Poppins |
 
 Do not use the same font for every client. Pick for the business, then check what the last two videos used.

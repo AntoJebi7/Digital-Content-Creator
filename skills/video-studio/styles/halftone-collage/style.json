@@ -1,0 +1,23 @@
+{
+  "id": "halftone-collage",
+  "name": "Halftone Collage",
+  "family": "Cut paper and printed dots",
+  "fonts": [
+    {
+      "family": "Archivo",
+      "weights": [
+        "900"
+      ],
+      "italic_weights": []
+    }
+  ],
+  "font_specs": [
+    "900 64px \"Archivo\""
+  ],
+  "canvas": {
+    "w": 1080,
+    "h": 1920
+  },
+  "reference_duration": 7,
+  "reads_pixels": false
+}

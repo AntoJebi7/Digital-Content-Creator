@@ -19,7 +19,7 @@ Write your code as plain top-level script (not wrapped in a `{ }` block), so the
 const DURATION = 18;                       // seconds; aim for 12–30 unless the content needs more
 const FONT_SPECS = ['900 64px "Nunito"'];  // every font spec you draw with (families from style.json)
 // ...helpers copied from reference.js (keep its texture and finishing passes unchanged)...
-function explainer(ctx, W, H_, t) { /* W×H_ is always 1280×720; a pure function of t */ }
+function explainer(ctx, W, H_, t) { /* W×H_ is 1280×720 unless the code sets CANVAS, as the 1080×1920 styles do; a pure function of t */ }
 function scoreSound(k) { /* schedules the SOUND kit, same times as the picture */ }
 ```
 

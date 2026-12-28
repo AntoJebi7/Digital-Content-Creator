@@ -3841,6 +3841,100 @@ from rods.
 <tr>
 <td width="33%" valign="top">
 
+<a href="showcase/halftone-collage-live.webp"><img src="showcase/halftone-collage-live.webp" width="100%" alt="Halftone Collage"></a>
+
+**Halftone Collage**<br>Objects printed in black dots, cut out with a white paper edge and laid on two flat colours. Words sit on paper strips.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a 10 second vertical explainer
+about [one everyday problem] in the
+Halftone Collage style. Show it with
+one printed cut-out object on two
+flat colours, let the damage pile up
+below and finish with the fix. Words
+on paper strips.
+```
+
+<b>Good for:</b> explainer, money, education, food, culture.<br><b>Sizes:</b> 9:16.<br><b>Credit:</b> <a href="https://instagram.com/visionaryclown.tv">Visionary Clown (@visionaryclown.tv). Motion as Code builds on pdoom-video by mexicat, MIT. We took ideas only, no code and no files</a> (S-0005).
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/pen-plot-live.webp"><img src="showcase/pen-plot-live.webp" width="100%" alt="Pen Plot"></a>
+
+**Pen Plot**<br>Thin dark blue ink lines on pale grid paper, drawn by a visible drawing machine. Red is kept for the thing being explained.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a 15 second vertical explainer
+about how [object] works in the Pen
+Plot style. A drawing machine inks
+it line by line on pale grid paper,
+then red ink follows the force, flow
+or signal through it. Short lines of
+text above the drawing.
+```
+
+<b>Good for:</b> explainer, education, engineering, construction, science.<br><b>Sizes:</b> 9:16.<br><b>Credit:</b> <a href="https://instagram.com/visionaryclown.tv">Visionary Clown (@visionaryclown.tv). Motion as Code builds on pdoom-video by mexicat, MIT. We took ideas only, no code and no files</a> (S-0005).
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/red-type-live.webp"><img src="showcase/red-type-live.webp" width="100%" alt="Red Type"></a>
+
+**Red Type**<br>Heavy lowercase words in white on deep red, now and then a pale card with red words. One folded paper object for depth.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a 10 second vertical type film
+from this sentence in the Red Type
+style: [sentence]. Every word lands
+when it is spoken, the most
+important one is the largest and one
+folded paper object gives depth.
+```
+
+<b>Good for:</b> social, sport, events, launch, quote.<br><b>Sizes:</b> 9:16.<br><b>Credit:</b> <a href="https://instagram.com/visionaryclown.tv">Visionary Clown (@visionaryclown.tv). Motion as Code builds on pdoom-video by mexicat, MIT. We took ideas only, no code and no files</a> (S-0005).
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/signal-hud-live.webp"><img src="showcase/signal-hud-live.webp" width="100%" alt="Signal HUD"></a>
+
+**Signal HUD**<br>Strong orange and near black by turns, corner marks, a running time code and a sound track line. One very large condensed word at a time.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a 10 second vertical tip video
+about [topic] in the Signal HUD
+style. Open with one large word,
+show one measured thing, give three
+short steps, count down to the one
+number that matters and end with a
+reply line. My real numbers:
+[numbers].
+```
+
+<b>Good for:</b> social, tips, sport, tech, food.<br><b>Sizes:</b> 9:16.<br><b>Credit:</b> <a href="https://instagram.com/visionaryclown.tv">Visionary Clown (@visionaryclown.tv). Motion as Code builds on pdoom-video by mexicat, MIT. We took ideas only, no code and no files</a> (S-0005).
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="showcase/cut-paper-live.webp"><img src="showcase/cut-paper-live.webp" width="100%" alt="Cut Paper"></a>
 
 **Cut Paper**<br>Torn paper shapes with soft shadows, paper grain and full colour worlds. Small characters move at 12 frames a second like real stop motion.
@@ -3883,6 +3977,8 @@ desk with the result.
 </details>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/riso-print-live.webp"><img src="showcase/riso-print-live.webp" width="100%" alt="Riso Print"></a>
@@ -3904,8 +4000,6 @@ and one short line in each.
 </details>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/pencil-sketchbook-live.webp"><img src="showcase/pencil-sketchbook-live.webp" width="100%" alt="Pencil Sketchbook"></a>
@@ -3948,6 +4042,8 @@ every number before you draw it.
 </details>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/pixel-game-live.webp"><img src="showcase/pixel-game-live.webp" width="100%" alt="Pixel Game"></a>
@@ -3970,8 +4066,6 @@ offer.
 </details>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/isometric-line-live.webp"><img src="showcase/isometric-line-live.webp" width="100%" alt="Isometric Line"></a>

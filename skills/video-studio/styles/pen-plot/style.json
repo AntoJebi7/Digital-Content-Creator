@@ -1,0 +1,25 @@
+{
+  "id": "pen-plot",
+  "name": "Pen Plot",
+  "family": "Ink plotter on blueprint paper",
+  "fonts": [
+    {
+      "family": "Archivo",
+      "weights": [
+        "500",
+        "900"
+      ],
+      "italic_weights": []
+    }
+  ],
+  "font_specs": [
+    "900 64px \"Archivo\"",
+    "500 32px \"Archivo\""
+  ],
+  "canvas": {
+    "w": 1080,
+    "h": 1920
+  },
+  "reference_duration": 11,
+  "reads_pixels": false
+}

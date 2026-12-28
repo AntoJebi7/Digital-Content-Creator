@@ -16,7 +16,8 @@ SKILLS, OUT = ROOT / "skills", ROOT / "showcase"
 VS, AN = SKILLS / "video-studio", SKILLS / "animate"
 LEN, FPS, LIMIT = 3.0, 15, 1_500_000
 # style -> second the loop starts at
-EXPLAINERS = {"cosmo-pop": 8.0, "sketchbook-bloom": 7.0, "lantern-shadows": 5.0, "brightline": 9.6}
+EXPLAINERS = {"cosmo-pop": 8.0, "sketchbook-bloom": 7.0, "lantern-shadows": 5.0, "brightline": 9.6,
+              "halftone-collage": 3.0, "pen-plot": 5.8, "red-type": 0.2, "signal-hud": 1.8}
 INTROS = {"draftline": 0.6, "panel-cut": 0.4, "pop-burst": 0.4, "close-up": 0.2}
 ANIMATE = {"cut-paper": ("cut-paper", 2.0), "crosshatch": ("crosshatch", 2.0), "riso-print": ("riso", 2.0), "pencil-sketchbook": ("sketchbook", 2.0),
            "math-board": ("math", 2.0), "pixel-game": ("pixel", 2.0), "isometric-line": ("isometric", 2.0)}

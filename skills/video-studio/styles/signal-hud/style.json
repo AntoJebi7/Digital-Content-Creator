@@ -1,0 +1,41 @@
+{
+  "id": "signal-hud",
+  "name": "Signal HUD",
+  "family": "Black, orange and data",
+  "fonts": [
+    {
+      "family": "Anton",
+      "weights": [
+        "400"
+      ],
+      "italic_weights": []
+    },
+    {
+      "family": "Space Grotesk",
+      "weights": [
+        "500",
+        "700"
+      ],
+      "italic_weights": []
+    },
+    {
+      "family": "JetBrains Mono",
+      "weights": [
+        "400",
+        "700"
+      ],
+      "italic_weights": []
+    }
+  ],
+  "font_specs": [
+    "400 64px \"Anton\"",
+    "700 32px \"Space Grotesk\"",
+    "400 20px \"JetBrains Mono\""
+  ],
+  "canvas": {
+    "w": 1080,
+    "h": 1920
+  },
+  "reference_duration": 10,
+  "reads_pixels": false
+}
