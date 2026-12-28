@@ -78,6 +78,20 @@ def differ(a, b):
     """Average and worst place, in steps of 255. Fine noise is taken out first, lost detail is measured on its own."""
     d = np.abs(soft(a) - soft(b)) * 255; e = lambda x: blocks(np.abs(x - soft(x)) * 255, 32); x, y = e(a), e(b); return {'mean': round(float(d.mean()), 2), 'worst': round(float(blocks(d).max()), 2), 'detail': round(float(np.percentile(y / np.maximum(x, .15), 5)), 2)}
 def flicker(a, b): """Change between two neighbouring pictures that the original does not have."""; return round(float(np.abs((soft(b[1]) - soft(b[0])) - (soft(a[1]) - soft(a[0]))).mean() * 255), 2)
+class Load:
+    """Watches the graphics card while something is rendered, and the memory Blender holds afterwards."""
+    def __enter__(self):
+        x = shutil.which('nvidia-smi'); self.p = subprocess.Popen([x, '--query-gpu=memory.used,utilization.gpu', '--format=csv,noheader,nounits', '-lms', '200'], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True) if x else None; self.cpu = time.process_time(), time.perf_counter(); return self
+    def __exit__(self, *_):
+        c, t = time.process_time() - self.cpu[0], time.perf_counter() - self.cpu[1]; self.use = {'processor_percent': round(100 * c / max(t, 1e-6) / (os.cpu_count() or 1))}
+        if self.p: self.p.terminate(); v = [[float(q) for q in l.split(',')] for l in self.p.communicate()[0].splitlines() if l.count(',') == 1 and 'N/A' not in l]; self.use |= {'card_memory_peak_gb': round(max(x[0] for x in v) / 1024, 2), 'card_percent': round(sum(x[1] for x in v) / len(v))} if v else {}
+        if os.name == 'nt':
+            class P(ctypes.Structure): _fields_ = [('cb', ctypes.c_ulong), ('faults', ctypes.c_ulong)] + [(n, ctypes.c_size_t) for n in ('peak', 'now', 'a', 'b', 'c', 'd', 'e', 'f')]
+            m = P(); m.cb = ctypes.sizeof(P); k = ctypes.windll.kernel32; k.GetCurrentProcess.restype = ctypes.c_void_p
+            if k.K32GetProcessMemoryInfo(ctypes.c_void_p(k.GetCurrentProcess()), ctypes.byref(m), m.cb): self.use['ram_gb'] = round(m.now / 2 ** 30, 2)
+def parts(a, b):
+    """Where a difference sits: shadows, highlights and reflections, whole light, fine detail. Steps of 255."""
+    g = soft(a).mean(2); d = np.abs(soft(a) - soft(b)).mean(2) * 255; return {'shadows': round(float(d[g <= np.percentile(g, 20)].mean()), 2), 'highlights_and_reflections': round(float(d[g >= np.percentile(g, 97)].mean()), 2), 'whole_light': round(abs(float((a - b).mean())) * 255, 2), 'texture_detail_kept': min(1.0, differ(a, b)['detail'])}
 def render(frames, d, tag): R = [shot(f, os.path.join(d, f'{tag}-{f:04d}.png')) for f in frames]; return [r[0] for r in R], sum(r[1] for r in R) / len(R)
 
 
@@ -112,23 +126,37 @@ def ok(d, floor, fl, flo): return d['mean'] <= max(.8, floor['mean'] * 1.25) and
 
 
 def tune(frames, out, minutes=None, extra=None, at=50):
-    os.makedirs(out, exist_ok=True); s = S(); r = s.render; c = computer(); x = complexity(frames[len(frames) // 2]); full = r.resolution_percentage; keep = r.filepath, r.image_settings.media_type, r.image_settings.file_format; pair = sorted({f for q in frames for f in (q, min(q + 1, max(s.frame_end, q)))}); P = [(pair.index(q), pair.index(min(q + 1, max(s.frame_end, q)))) for q in frames]; report = {'computer': c, 'scene': x, 'tried': []}
+    os.makedirs(out, exist_ok=True); s = S(); r = s.render; c = computer(); x = complexity(frames[len(frames) // 2]); full = r.resolution_percentage; keep = r.filepath, r.image_settings.media_type, r.image_settings.file_format; pair = sorted({f for q in frames for f in (q, min(q + 1, max(s.frame_end, q)))}); P = [(pair.index(q), pair.index(min(q + 1, max(s.frame_end, q)))) for q in frames]; report = {'computer': c, 'scene': x, 'tried': []}; done = []
     try:
+        # the original settings at full size: without this no gain may be claimed
+        shot(frames[0], os.path.join(out, 'warm-0.png'))
+        with Load() as l0: O, T0 = render(frames, out, 'original')
+        print(f'BENCH original settings, full size, pictures {frames}: {T0:.2f} s each', flush=True)
         r.resolution_percentage = max(10, full * at // 100); render(pair[:1], out, 'warm'); A, t0 = render(pair, out, 'a'); floor, flo = {'mean': 0, 'worst': 0, 'detail': 1}, 0
         if r.engine == 'CYCLES':
             sd = s.cycles.seed; s.cycles.seed = sd + 1; N, _ = render(pair, out, 'n'); s.cycles.seed = sd; D = [differ(a, b) for a, b in zip(A, N)]; floor = {'mean': max(d['mean'] for d in D), 'worst': max(d['worst'] for d in D), 'detail': min(d['detail'] for d in D)}; flo = max(flicker([A[i], A[j]], [N[i], N[j]]) for i, j in P)
         now = t0; print(f'TUNE start: {t0:.2f} s a picture at {at}% size, own noise {floor["mean"]}', flush=True); report['own_noise'] = floor
-        for name, do in changes(c, x) + (extra or []):
+        for name, do, *force in changes(c, x) + (extra or []):
             undo = do()
             if undo is None: continue
             try: render(pair[:1], out, 'warm'); B, t = render(pair, out, 'b')
             except RuntimeError as e: undo(); report['tried'].append({'change': name, 'kept': False, 'why': str(e)[:120]}); print(f'TUNE no   {name}: failed', flush=True); continue
-            D = [differ(a, b) for a, b in zip(A, B)]; d = {'mean': max(q['mean'] for q in D), 'worst': max(q['worst'] for q in D), 'detail': min(q['detail'] for q in D)}; fl = max(flicker([A[i], A[j]], [B[i], B[j]]) for i, j in P); same = ok(d, floor, fl, flo); fast = t < now * .97; good = same and fast
+            D = [differ(a, b) for a, b in zip(A, B)]; d = {'mean': max(q['mean'] for q in D), 'worst': max(q['worst'] for q in D), 'detail': min(q['detail'] for q in D)}; fl = max(flicker([A[i], A[j]], [B[i], B[j]]) for i, j in P); same = ok(d, floor, fl, flo); fast = t < now * .97; good = same and fast or bool(force)
             report['tried'].append({'change': name, 'kept': good, 'seconds': round(t, 2), 'before': round(now, 2), 'difference': d, 'flicker': fl, 'why': '' if good else 'looks different' if not same else 'not faster'}); print(f"TUNE {'keep' if good else 'no  '} {name}: {now:.2f} to {t:.2f} s, difference {d['mean']} / worst {d['worst']} / detail {d['detail']} / flicker {fl}" + ('' if good else ', ' + report['tried'][-1]['why']), flush=True)
-            if good: now = t
+            if good: now = t; done.append((name, undo))
             else: undo()
         # proof at full size, on the middle picture
-        r.resolution_percentage = full; m = frames[len(frames) // 2]; won = [q for q in report['tried'] if q['kept']]; new, t1 = shot(m, os.path.join(out, 'full-new.png')); report |= {'seconds_each_full': round(t1, 2), 'pictures': s.frame_end - s.frame_start + 1, 'faster': round(t0 / now, 2)}; report['minutes'] = round(t1 * report['pictures'] / 60, 1)
+        r.resolution_percentage = full; m = frames[len(frames) // 2]; report['taken_back'] = []; wide = floor
+        while True:
+            shot(frames[0], os.path.join(out, 'warm-0.png'))
+            with Load() as l1: N, t1 = render(frames, out, 'optimized')
+            D = [differ(a, b) for a, b in zip(O, N)]; d = {'mean': max(q['mean'] for q in D), 'worst': max(q['worst'] for q in D), 'detail': min(q['detail'] for q in D)}; same = ok(d, wide, 0, 0)
+            if not done or same and t1 < T0 * .97: break
+            name, undo = done.pop(); undo(); report['taken_back'].append({'change': name, 'why': 'looks different at full size' if not same else 'not faster at full size', 'difference': d}); print(f"BENCH take back {name}: {report['taken_back'][-1]['why']}, {d}", flush=True)
+            next(q for q in report['tried'] if q['change'] == name and q['kept'])['kept'] = False
+        won = [q for q in report['tried'] if q['kept']]; t1 = t1 if won else T0; Q = [parts(a, b) for a, b in zip(O, N)] if won else []
+        report['benchmark'] = {'pictures': frames, 'size': f'{r.resolution_x * full // 100}x{r.resolution_y * full // 100}', 'original_seconds': round(T0, 2), 'optimized_seconds': round(t1, 2), 'saved_seconds': round(T0 - t1, 2), 'less_time_percent': round(100 * (1 - t1 / T0), 1), 'difference': d if won else None, 'by_part': {k: (min if 'kept' in k else max)(q[k] for q in Q) for k in Q[0]} if Q else None, 'load_original': l0.use, 'load_optimized': l1.use if won else l0.use}
+        report |= {'seconds_each_full': round(t1, 2), 'pictures': s.frame_end - s.frame_start + 1, 'faster': round(T0 / t1, 2)}; report['minutes'] = round(t1 * report['pictures'] / 60, 1)
         bpy.data.scenes.update() if hasattr(bpy.data.scenes, 'update') else None
         r.filepath, r.image_settings.media_type, r.image_settings.file_format = keep; bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath(os.path.join(out, 'tuned.blend')), copy=True) if won else None
         r.resolution_percentage = max(10, full * at // 100); B, _ = render(pair, out, 'b'); D = [np.abs(soft(a) - soft(b)) for a, b in zip(A, B)]; w = max(range(len(D)), key=lambda i: blocks(D[i]).max()); board = np.concatenate([A[w], B[w], np.clip(D[w] * 12, 0, 1)], 1)[::-1]; i = bpy.data.images.new('cmp', board.shape[1], board.shape[0]); i.pixels.foreach_set(np.concatenate([board, np.ones((*board.shape[:2], 1), np.float32)], 2).astype(np.float32).ravel()); i.filepath_raw = os.path.abspath(os.path.join(out, 'compare.png')); i.file_format = 'PNG'; i.save()
@@ -138,7 +166,13 @@ def tune(frames, out, minutes=None, extra=None, at=50):
         r.resolution_percentage = full; r.filepath, r.image_settings.media_type, r.image_settings.file_format = keep
         for f in os.listdir(out):
             if f.startswith(('warm-', 'n-')): os.remove(os.path.join(out, f))
-    json.dump(report, open(os.path.join(out, 'report.json'), 'w', encoding='utf8'), indent=1); print(f"TUNE {report['faster']} times as fast. Full size {report['seconds_each_full']} s a picture, about {report['minutes']} minutes for {report['pictures']} pictures. {report.get('offer', '')}"); return report
+    json.dump(report, open(os.path.join(out, 'report.json'), 'w', encoding='utf8'), indent=1); written(report, out); print(f"TUNE {report['faster']} times as fast. Full size {report['seconds_each_full']} s a picture, about {report['minutes']} minutes for {report['pictures']} pictures. {report.get('offer', '')}"); return report
+def written(R, out):
+    b = R['benchmark']; T = lambda s: f'{s * R["pictures"] / 60:.1f} min'; c = R['computer']; row = lambda n, x, y: f'| {n} | {x} | {y} |'; U = {'card_memory_peak_gb': 'Memory of the card, highest, GB', 'card_percent': 'Work of the card, %', 'processor_percent': 'Work of the processor, %', 'ram_gb': 'RAM held by Blender, GB'}
+    t = ['# Render benchmark', '', f"Same pictures {b['pictures']} at {b['size']}, before and after. Blender {c['blender']}, {', '.join(g['name'] for g in c['graphics_memory']) or c['processor']}.", '', '| | Original | Optimized |', '|---|---|---|', row('Seconds for each picture', b['original_seconds'], b['optimized_seconds']), row(f"Whole film, {R['pictures']} pictures, estimated", T(b['original_seconds']), T(b['optimized_seconds']))] + [row(n, b['load_original'].get(k, 'not read'), b['load_optimized'].get(k, 'not read')) for k, n in U.items()]
+    t += ['', f"**{b['less_time_percent']}% less render time.**" if b['less_time_percent'] >= 3 else '**No gain. The original settings stay.**', '']
+    if b['by_part']: t += ['Largest difference, in steps of 255 (below 1 cannot be seen): ' + ', '.join(f"{k.replace('_', ' ')} {v}" for k, v in b['by_part'].items() if 'kept' not in k) + f". Fine detail kept: {b['by_part']['texture_detail_kept']:.0%}.", '']
+    t += ['| Change | Result |', '|---|---|'] + [f"| {q['change']} | {'kept' if q['kept'] else 'taken back: ' + next((w['why'] for w in R['taken_back'] if w['change'] == q['change']), q.get('why', ''))} |" for q in R['tried']] + ['', 'The memory and work of the card include other programs that are open. Pictures: `original-*.png`, `optimized-*.png`, `compare.png`.']; open(os.path.join(out, 'report.md'), 'w', encoding='utf8').write('\n'.join(t) + '\n')
 def preview():
     s = S(); s.render.resolution_percentage = 50; s.render.use_simplify = True; s.render.simplify_subdivision_render = 1; s.cycles.samples = min(s.cycles.samples, 32); s.cycles.use_denoising = True; s.cycles.use_adaptive_sampling = True; s.eevee.taa_render_samples = min(s.eevee.taa_render_samples, 16); k = next(iter(computer()['cycles_devices']), None)
     if k: use_device(k)
@@ -164,8 +198,11 @@ def test(out, only):
         if engine == 'CYCLES': s.cycles.samples = 256; s.cycles.use_adaptive_sampling = False; s.cycles.use_denoising = False; s.cycles.device = 'CPU'
         else: s.eevee.taa_render_samples = 128
     def bad(): u = [put(l, use_shadow=False) for l in bpy.data.lights]; return lambda: [q() for q in u]
+    def late():
+        def h(*_): [setattr(l, 'use_shadow', S().render.resolution_percentage < 100) for l in bpy.data.lights]
+        bpy.app.handlers.render_pre.append(h); return lambda: (bpy.app.handlers.render_pre.remove(h), [setattr(l, 'use_shadow', True) for l in bpy.data.lights])
     for e in [k for k in ('BLENDER_EEVEE', 'CYCLES') if only == 'all' or only.upper() in k]:
-        t9 = time.time(); scene(e); print(f'TEST scene for {e} ready in {time.time() - t9:.1f} s', flush=True); r = tune([10, 40], os.path.join(out, e.lower()), extra=[('TEST no shadows, must be refused', bad)]); t = {q['change']: q for q in r['tried']}; h = t['TEST no shadows, must be refused']; assert not h['kept'] and h['difference']['worst'] > 4, h; assert all(l.use_shadow for l in bpy.data.lights); assert r['faster'] > 1.3, r['faster']; assert os.path.exists(os.path.join(out, e.lower(), 'tuned.blend')); print(f"TEST ok {e}: {r['faster']} times as fast, harmful change refused and undone", flush=True)
+        t9 = time.time(); scene(e); print(f'TEST scene for {e} ready in {time.time() - t9:.1f} s', flush=True); r = tune([10, 40], os.path.join(out, e.lower()), extra=[('TEST no shadows, must be refused', bad), ('TEST harms only at full size, must be taken back', late, True)]); t = {q['change']: q for q in r['tried']}; h = t['TEST no shadows, must be refused']; assert not h['kept'] and h['difference']['worst'] > 4, h; assert all(l.use_shadow for l in bpy.data.lights); assert r['faster'] > 1.3, r['faster']; assert any('full size' in q['change'] for q in r['taken_back']), r['taken_back']; g = r['benchmark']; assert g['less_time_percent'] == round(100 * (1 - g['optimized_seconds'] / g['original_seconds']), 1) or abs(g['less_time_percent'] - 100 * (1 - 1 / r['faster'])) < 2; assert os.path.exists(os.path.join(out, e.lower(), 'tuned.blend')); print(f"TEST ok {e}: {r['faster']} times as fast, harmful change refused and undone", flush=True)
 
 
 if __name__ == '__main__':

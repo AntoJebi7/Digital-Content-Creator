@@ -7,6 +7,8 @@ description: Turns a plain wish into a finished 3D film made in Blender. The use
 
 Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md).
 
+**Not sure what the user means, or did the user name a program such as After Effects?** Go through [creative-director](../creative-director/SKILL.md) first. It decides direction, strength and tools, so nobody has to know the terms.
+
 **The user says what. You decide how.** They never have to say lighting, UV, PBR, fog or samples. Do not ask them about these words either. Ask only what changes the film and cannot be guessed: where it will be shown, the length, the product or logo files.
 
 ## First: is Blender the right place?
@@ -28,7 +30,7 @@ Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md).
 5. **Optimize.** Copies as instances, hide what the shot does not see: [faster-scenes.md](../cinematic-3d/references/faster-scenes.md). Then `tune.py` finds the fastest settings on this computer that still look the same: [adaptive-rendering.md](references/adaptive-rendering.md)
 6. **Simulate.** Low detail until the movement is right, then bake, then render.
 7. **Render.** `render_shots.py`, first with `--test`. Tell the user the expected time before the full render, when it is more than a few minutes.
-8. **Validate.** `world.py --look` for the whole scene from six sides, `character.check` for everyone who walks, `check_scene.py` before, `check_film.py` after. Then look at the stills yourself.
+8. **Validate and repair.** `qa.py` before the render, `qa_frames.py` on the pictures, the log and the film: 150 points in [qa.md](references/qa.md). Repair, render the same pictures again, compare. `world.py --look` shows the whole scene from six sides. Then look at the stills yourself. A REPAIR that is left is mended or told, never passed over.
 
 ## From a wish to techniques
 
@@ -66,6 +68,7 @@ All concepts with when, when not and how: [scene](references/blender-concepts.md
 | `pbr` | Real materials | Plain values. Picture maps and triplanar not tested |
 | [assets.py](scripts/assets.py), [model.py](scripts/model.py) | Free models with licence proof, import, repair | A real model broken in six ways, all six repaired |
 | [character.py](scripts/character.py) | Rig, retargeting, walking on any ground | On stairs a foot slid 39 cm before and 0 after |
+| [qa.py](scripts/qa.py), [qa_frames.py](scripts/qa_frames.py) | Finds faults, names the cause, repairs what is safe, proves it | Over 100 planted faults and clean scenes: all found, clean ones quiet |
 | [world.py](scripts/world.py) | Road, driving, check of the whole scene | Wheels at most 1.5 cm from the road, also with two real vehicles, four planted faults found |
 
 ```bash

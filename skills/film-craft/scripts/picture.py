@@ -57,7 +57,7 @@ class Writer:
     def __init__(self, out, size, fps, sound=None):
         cmd = ['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{size[0]}x{size[1]}', '-r', str(fps), '-i', '-']
         if sound: cmd += ['-i', sound, '-map', '0:v', '-map', '1:a?', '-c:a', 'aac', '-shortest']
-        self.p = subprocess.Popen(cmd + ['-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+        self.p = subprocess.Popen(cmd + ['-vf', 'scale=out_color_matrix=bt709:out_range=tv,setparams=colorspace=bt709:color_primaries=bt709:color_trc=bt709', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
 
     def add(self, f): self.p.stdin.write(f.tobytes())
 

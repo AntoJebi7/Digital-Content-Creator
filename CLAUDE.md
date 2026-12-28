@@ -14,7 +14,7 @@ Nothing dated and nothing sloppy leaves this repo. No coloured stripe on the edg
 3. For every other kind of job keep only the styles whose `suits` fit the job and whose `not_for` does not, then vary between them. Do not use the same style for every video.
 
 ## Plain words are enough
-Start every video job with [creative-director](skills/creative-director/SKILL.md). Its 25 rules are mandatory. The user says the result they want. Choose the style, the techniques and the tools alone, without asking for technical terms. Program names such as After Effects or DaVinci Resolve are knowledge, not requirements. Never say a program or service was used when it was not.
+When somebody only writes "use digital content creator skill", [that skill](skills/digital-content-creator/SKILL.md) is the entrance and leads to the right one. Start every video job with [creative-director](skills/creative-director/SKILL.md). Its 25 rules are mandatory. The user says the result they want. Choose the style, the techniques and the tools alone, without asking for technical terms. Program names such as After Effects or DaVinci Resolve are knowledge, not requirements. Never say a program or service was used when it was not.
 
 ## Connected services
 At the start of a job see which services are connected in this session, such as Higgsfield, Runway, Luma, InVideo or ElevenLabs, and what their tools really offer. Use one when it makes the film better, also several together. Agree on a credit limit before anything paid, log each result with `ledger.py` and fall back to another service or to local tools. Rules and all steps: [connected services](skills/creative-director/references/connected.md).

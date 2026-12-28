@@ -377,7 +377,7 @@ def main():
                 q = ex / f"still-{tag}-{t:05.2f}.png"; skia.Image.fromarray(px, colorType=RGBA, copy=True).save(str(q)); print(q)
         elif o.part:
             a, b = map(int, o.part.split(",")); e = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{f.W}x{f.H}", "-r", str(o.fps), "-i", "-", "-c:v", "libx264", "-preset", "fast", "-crf", "15", "-threads", "2",
-                "-vf", f"scale={f.size[0]}:{f.size[1]}:flags=lanczos:out_color_matrix=bt709:out_range=tv,format=yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-video_track_timescale", "15360", str(o.out)], stdin=subprocess.PIPE)
+                "-vf", f"scale={f.size[0]}:{f.size[1]}:flags=lanczos:out_color_matrix=bt709:out_range=tv,format=yuv420p,setparams=colorspace=bt709:color_primaries=bt709:color_trc=bt709", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-video_track_timescale", "15360", str(o.out)], stdin=subprocess.PIPE)
             for i in range(a, b):
                 with c as k: f.draw(k, i / o.fps)
                 e.stdin.write(px)

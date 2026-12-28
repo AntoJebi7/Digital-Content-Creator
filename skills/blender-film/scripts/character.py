@@ -38,6 +38,25 @@ def skeleton(rig):
     legs = best(legs); arms = [a for a in best(arms) if a[0] not in {l[0] for l in legs}]; assert len(legs) >= 2, 'no legs found: is the figure upright, Z up, in its rest pose?'
     up = lambda n: [n] + (up(B[n].parent.name) if B[n].parent else []); common = [n for n in up(legs[0][0]) if all(n in up(l[0]) for l in legs)]; hips = common[0]; centre = [b.name for b in B if not side(b.name)]; spine = sorted([n for n in centre if hips in up(n) and n != hips and at[n].z > at[hips].z], key=lambda n: len(up(n)))
     k = {'kind': 'human' if len(legs) == 2 else 'animal' if len(legs) == 4 else f'{len(legs)} legs', 'hips': hips, 'spine': spine, 'legs': sorted(legs, key=lambda l: (at[l[0]].x, at[l[0]].y)), 'arms': sorted(arms, key=lambda l: at[l[0]].x), 'height': H}; rig['skeleton'] = json.dumps(k); return k
+def loose_feet(rig):
+    """Feet that hang on the root and not on the leg, as in many game models: {foot: lower leg}."""
+    B = rig.data.bones; W = rig.matrix_world; at = {b.name: W @ b.head_local for b in B}; z = [p.z for p in at.values()]; lo, H = min(z), max(z) - min(z); mid = float(np.median([p.x for p in at.values()])); side = lambda b: b is not None and (0 if abs(at[b.name].x - mid) < .015 * H else 1 if at[b.name].x > mid else -1); out = {}
+    legs = [b for b in B if side(b) and b.parent and side(b.parent) == side(b) and lo + .15 * H < at[b.name].z < at[b.parent.name].z - .1 * H and at[b.parent.name].z > lo + .3 * H and not any(at[c.name].z < lo + .12 * H for c in b.children_recursive)]
+    for f in B:
+        if not side(f) or at[f.name].z > lo + .12 * H or f.parent and side(f.parent): continue
+        near = [b for b in legs if side(b) == side(f) and (at[b.name].xy - at[f.name].xy).length < .12 * H]
+        if near: out[f.name] = min(near, key=lambda b: (at[b.name] - at[f.name]).length).name
+    return out
+def join_feet(rig):
+    """Hangs loose feet on their legs. The movement stays the same: it is written again as a new action. The old one is kept."""
+    J = loose_feet(rig)
+    if not J: return J
+    a = rig.animation_data and rig.animation_data.action; F = list(range(round(a.frame_range[0]), round(a.frame_range[1]) + 1)) if a else []; P = sample(rig, F); old = bpy.context.view_layer.objects.active; bpy.context.view_layer.objects.active = rig; bpy.ops.object.mode_set(mode='EDIT')
+    for f, l in J.items(): e = rig.data.edit_bones; e[f].use_connect = False; e[f].parent = e[l]
+    bpy.ops.object.mode_set(mode='OBJECT'); bpy.context.view_layer.objects.active = old
+    if 'skeleton' in rig: del rig['skeleton']
+    if a: write(rig, P, F, a.name + ' joined')
+    return J
 def names(rig):
     """One shared set of names for both skeletons, needed for retargeting."""
     k = skeleton(rig); m = {'hips': k['hips']}
@@ -156,7 +175,7 @@ def runs(m):
 def walk(rig, path, ground, start, end, speed=None, cycle=None, zombie=False, name='walk on ground', lock=True):
     """Uses the walk the figure already has. speed in metres a second: the steps play faster or slower with it, so feet never skate.
     cycle=(first, last) picks the frames of one full loop of two steps. lock=False only moves it along, to compare."""
-    free(rig); s = bpy.context.scene; fps = s.render.fps / s.render.fps_base; g = ground if isinstance(ground, Ground) else Ground(ground); k = skeleton(rig); S = soles(rig, k); HULL = soles(rig, k, .06); act = rig.animation_data and rig.animation_data.action; assert act or cycle, 'the figure has no walk: give it one with retarget() or gait()'; a, b = cycle or act.frame_range; c = clip(rig, round(a), round(b), k, S); assert c['speed'] > 0, 'no step found in this action'
+    free(rig); join_feet(rig); s = bpy.context.scene; fps = s.render.fps / s.render.fps_base; g = ground if isinstance(ground, Ground) else Ground(ground); k = skeleton(rig); S = soles(rig, k); HULL = soles(rig, k, .06); act = rig.animation_data and rig.animation_data.action; assert act or cycle, 'the figure has no walk: give it one with retarget() or gait()'; a, b = cycle or act.frame_range; c = clip(rig, round(a), round(b), k, S); assert c['speed'] > 0, 'no step found in this action'
     at, long = along(path); frames = list(range(start, end + 1)); own = c['speed'] * fps; rate = (speed or own) / own; W0 = rig.matrix_world.to_3x3().to_4x4(); N = c['n']; leg = c['leg']; poses, place, dist = [], [], []
     if zombie: rate *= .75
     for i, f in enumerate(frames):
@@ -396,6 +415,10 @@ def test(folder=None):
         for lock in (False, True): o, r = person(); gait(r); g = terrain(kind); bpy.context.view_layer.update(); walk(r, path, g, 1, 96, lock=lock); res.append(check(r, g, 1, 96))
         a, b = res; say(f'walk on {kind}', not b['problems'] and b['slide_m'] <= max(.02, a['slide_m'] * .4), f"sinks {a['deepest_m']} to {b['deepest_m']} m, slides {a['slide_m']} to {b['slide_m']} m, knee {b['knee_most_bent']} degrees {b['problems']}")
     o, r = person(); gait(r); g = terrain('rough'); bpy.context.view_layer.update(); walk(r, path, g, 1, 72, zombie=True); b = check(r, g, 1, 72); say('zombie', not b['problems'], b)
+    o, r = person(); gait(r); bpy.context.view_layer.objects.active = r; P0 = sample(r, range(1, 29)); bpy.ops.object.mode_set(mode='EDIT'); e = r.data.edit_bones; root = e.new('root'); root.head, root.tail = (0, 0, 0), (0, .1, 0); e['hips'].parent = root
+    for q in ('foot_l', 'foot_r'): e[q].use_connect = False; e[q].parent = root
+    bpy.ops.object.mode_set(mode='OBJECT'); [r.pop(q) for q in ('skeleton',) if q in r]; [p.update({'root': r.data.bones['root'].matrix_local.copy()}) for p in P0]; write(r, P0, range(1, 29), 'loose'); J = loose_feet(r); g = terrain('rough'); bpy.context.view_layer.update(); walk(r, path, g, 1, 72); b = check(r, g, 1, 72); say('feet that hang on the root', J == {'foot_l': 'shin_l', 'foot_r': 'shin_r'} and not b['problems'], f"{J}, then {b['problems']}")
+    o, r = person(); gait(r); g = terrain('rough'); bpy.context.view_layer.update(); walk(r, path, g, 1, 72, zombie=True)
     bpy.ops.mesh.primitive_cube_add(size=.1); box = bpy.context.object; bone = attach(box, r, 'hand_r', Matrix()); D = []
     for f in (1, 30, 72): bpy.context.scene.frame_set(f); D.append((box.matrix_world.translation - r.matrix_world @ r.pose.bones[bone].head).length)
     say('thing in the hand', max(D) < 1e-3, f'{max(D):.5f} m away from the hand'); bpy.context.scene.frame_set(40); bpy.ops.mesh.primitive_cube_add(size=.5, location=r.location + UP); wall = bpy.context.object; bpy.ops.mesh.primitive_cube_add(size=.5, location=r.location + UP * 9); t = touches(r, [wall, bpy.context.object], 40); say('goes through things', list(t) == [wall.name], t)

@@ -7,6 +7,8 @@ description: Plans and checks any film of any length and shape so viewers unders
 
 Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md). Another skill builds the film. This one makes sure it is worth watching.
 
+**Not sure what the user means, or did the user name a program such as After Effects?** Go through [creative-director](../creative-director/SKILL.md) first. It decides direction, strength and tools, so nobody has to know the terms.
+
 The three that matter most: the hook, the story and the sound.
 
 ## Steps

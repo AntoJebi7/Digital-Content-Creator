@@ -31,7 +31,7 @@ Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md).
 18. **Deliver platform-ready videos:** ratio, safe area, size, frame rate, loudness, file.
 19. **Preserve source media.** Never change the originals. Keep the project and the steps between.
 20. **Use tested implementations.** A name in a guide is not a skill. Run the script, look at the result.
-21. **Understand concepts, not software.** Know the technique from After Effects, Premiere Pro, Photoshop, DaVinci Resolve, Cinema 4D or Houdini. The program need not be installed. [software.md](references/software.md)
+21. **Understand concepts, not software.** Know the technique from After Effects, Premiere Pro, Photoshop, DaVinci Resolve, Cinema 4D or Houdini. The program need not be installed. What people picture when they name one: [program-looks.md](references/program-looks.md). How we make each technique: [software.md](references/software.md)
 22. **Automatically select techniques.** "Make it cinematic" is enough.
 23. **Use available alternatives** and take the best way for this job, not the most impressive one.
 24. **Match the creative intent.** Do not apply every technique you know.
@@ -50,6 +50,8 @@ Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md).
 8. **Deliver** the film, the sizes, a version without captions and one line on what was used.
 
 ### Which tool
+
+`python ../digital-content-creator/scripts/studio.py` shows what is ready on this computer and how sure each ability is.
 
 | The film is mostly | Tool | Skill |
 |---|---|---|

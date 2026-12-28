@@ -18,6 +18,8 @@ Then render `tuned.blend` with `render_shots.py`. The original file is never cha
 4. **Benchmark and compare.** Real pictures from the start, middle and end, with their neighbours. Look at detail, shadow, reflection, texture, movement and flicker. What harms is undone.
 5. **Smart quality modes.** Quick while working. For the final the best that the computer and the time allow.
 
+**No gain is claimed without a benchmark.** `tune.py` renders the same pictures at full size with the original settings, then with the new ones and writes `tuned/report.md`: seconds before and after, percent saved, memory and work of the card, RAM, and the difference in shadows, highlights, light and fine detail. When the full size shows a harm that the small test pictures did not, the last change is taken back until it looks the same. Under 3% it says "no gain" and keeps the original settings.
+
 **No loss at all cannot be promised.** The numbers find differences, not taste. Open `compare.png`: original, new and the difference twelve times stronger.
 
 ## What it does

@@ -8,6 +8,7 @@ These rules are for any AI tool: Claude, Codex, Cursor, Copilot, Gemini, Windsur
 
 | Skill | Use it for |
 |---|---|
+| [digital-content-creator](skills/digital-content-creator/SKILL.md) | The entrance. For "use digital content creator skill" and any plain wish: leads to the right skill, shows what this computer can do. |
 | [animate](skills/animate/SKILL.md) | Makes short animated videos in code as one canvas file with its own music and sound, rendered to MP4 in any size. |
 | [anti-slop](skills/anti-slop/SKILL.md) | Keeps videos, logos and graphics from looking AI-made. |
 | [app-screens](skills/app-screens/SKILL.md) | Builds accurate moving screens of popular apps, websites and software when the user has no screenshots or recordings, on iPhone, Android, tablet, Windows, Mac or in a browser. |

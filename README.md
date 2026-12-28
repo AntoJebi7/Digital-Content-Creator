@@ -1,12 +1,18 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="276 styles: 25 promo videos and edits, 51 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 14 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 24 skills, 12 business types, 197 moving previews, 74 credited sources, 751 linked resources, 47 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="276 styles: 25 promo videos and edits, 51 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 14 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 25 skills, 12 business types, 197 moving previews, 77 credited sources, 752 linked resources, 47 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
 
 **Say what you want to see. Claude directs, designs, animates, films in 3D, adds sound and checks the result.** You never need to know the name of an effect or a program.
+
+**Just type it, in any language:**
+
+> *use digital content creator skill and make a video for my shop*
+
+That is a complete order. No command, no style name, no settings. "Make it like After Effects" works too: Claude knows [what people expect](skills/creative-director/references/program-looks.md) when they name a program. It says openly what it was really made with.
 
 Give it a link, a screen recording, a few screenshots, raw footage or only an idea. *"Make this look fantastic, like those premium Instagram animations"* is a complete brief.
 
@@ -29,7 +35,7 @@ Each part does what it is best at. Claude decides which ones your film needs.
 |---|---|---|
 | **Claude** | The director. Understands plain words, reads a reference video, picks one of 40 style families, plans every shot, writes the code and reviews the result | Claude Code or another agent |
 | **Browser, SVG, three.js** | Sharp type, app screens, charts, logos and camera moves, exact to the frame | Nothing extra |
-| **Blender** | Real light, rooms, cloth, liquid, fire and falling things. Figures that walk on the ground, cars that roll on a road. Checks the scene before the render, tunes it to your computer and goes on after a crash | Blender, free |
+| **Blender** | Real light, rooms, cloth, liquid, fire and falling things. Figures that walk on the ground, cars that roll on a road. Checks 150 kinds of faults, repairs what is safe, tunes the render to your computer with a measured before and after and goes on after a crash | Blender, free |
 | **FFmpeg and Python** | Steady shots, slow motion, wide into tall with the face kept in view, green screen, matched colours, clean voices | Free |
 | **ElevenLabs** | A natural voice and exact word times for captions | Your account, optional |
 | **Higgsfield, Runway, Luma, InVideo** | Shots nobody could film: people, places, movement from a picture. Claude looks at what is connected, asks before it spends credits and logs every result | Your account, optional |
@@ -439,7 +445,7 @@ To update later, in a terminal: `claude plugin marketplace update digital-conten
 
 The terminal is best for long videos and screen recording. The browser version cannot reach your computer and has shorter time limits, so use it for short films, posters and logos. Tested so far: Claude Code on Windows 11.
 
-Then just ask, for example: *"Turn this logo into a 6 second intro in the Panel Cut style, with sound."*
+Then just ask, in your own words. Type *"use digital content creator skill"* and say what you want. Saying only what you want is enough too: *"Turn this logo into a 6 second intro with sound."* Someone who likes commands can type `/digital-content-creator:digital-content-creator`.
 
 **It needs:** Python 3.10 or newer, Node.js, FFmpeg and Chrome or Chromium. The skill checks for its Python and Node packages and installs what is missing. Video Studio is tested on Windows 11 and Ubuntu 24.04. The other skills are tested on Windows 11 so far.
 

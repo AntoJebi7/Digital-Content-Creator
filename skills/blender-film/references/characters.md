@@ -11,6 +11,8 @@ print(ch.check(rig, ground, 1, 120))                                            
 
 **The zombie on the road.** Model with [assets.md](assets.md), then `walk(..., zombie=True)` on terrain **and** road together, then `check`, then `touches(rig, [car, wall], frame)`. For a crowd give each one another start, speed and lean.
 
+**Game models** often hang the feet on the root bone and not on the leg. `walk` notices that, joins them and writes the movement again, so it stays the same. Found with a free zombie from [Quaternius](https://poly.pizza/m/VlXjG0N8Eg), CC0. Models whose leg is a single bone cannot walk on uneven ground: choose another one.
+
 ## What `walk` does
 
 1. Finds legs, arms and spine by the shape of the skeleton, so names do not matter. Two legs or four.

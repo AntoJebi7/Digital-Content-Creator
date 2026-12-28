@@ -1,0 +1,620 @@
+{
+ "about": "What this repository can do and how sure that is. States: documented, implemented, tested, proven.",
+ "needs": {
+  "python": "python.org, 3.10 or newer",
+  "ffmpeg": "ffmpeg.org, or winget install Gyan.FFmpeg, brew install ffmpeg, apt install ffmpeg",
+  "node": "nodejs.org",
+  "chrome": "google.com/chrome or npx playwright install chromium",
+  "playwright": "npm i -g playwright",
+  "blender": "blender.org, free. Set the BLENDER variable when it lies in an unusual folder",
+  "opencv": "pip install opencv-python",
+  "numpy": "pip install numpy",
+  "pillow": "pip install pillow",
+  "rembg": "pip install \"rembg[cpu]\""
+ },
+ "abilities": [
+  {
+   "name": "understand the wish",
+   "for": "plain words, named programs, moods and strength",
+   "engine": "Claude",
+   "files": [
+    "skills/creative-director/SKILL.md",
+    "skills/creative-director/references/language.md",
+    "skills/creative-director/references/program-looks.md"
+   ],
+   "needs": [],
+   "state": "documented",
+   "instead": "ask one question"
+  },
+  {
+   "name": "read a reference",
+   "for": "cuts, pace, colour, light and beat of a film somebody likes",
+   "engine": "FFmpeg, Python",
+   "files": [
+    "skills/creative-director/scripts/look.py"
+   ],
+   "needs": [
+    "python",
+    "ffmpeg",
+    "opencv",
+    "numpy"
+   ],
+   "state": "implemented",
+   "instead": "look at stills by eye"
+  },
+  {
+   "name": "edit footage",
+   "for": "reframe, steady, slow motion, green screen, grade, match, duck, master",
+   "engine": "FFmpeg, Python",
+   "files": [
+    "skills/creative-director/scripts/edit.py"
+   ],
+   "needs": [
+    "python",
+    "ffmpeg",
+    "opencv",
+    "numpy"
+   ],
+   "state": "tested",
+   "test": "python skills/creative-director/scripts/edit.py --test all",
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "cut a talking film",
+   "for": "transcribe, cut, captions, sound",
+   "engine": "FFmpeg, Python",
+   "files": [
+    "skills/video-use/SKILL.md",
+    "skills/creative-director/scripts/edit.py"
+   ],
+   "needs": [
+    "python",
+    "ffmpeg",
+    "opencv",
+    "numpy"
+   ],
+   "state": "implemented",
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "things behind a person",
+   "for": "words, pictures or films behind a filmed person, dark room",
+   "engine": "Python",
+   "files": [
+    "skills/film-craft/scripts/behind.py"
+   ],
+   "needs": [
+    "python",
+    "ffmpeg",
+    "opencv",
+    "numpy",
+    "rembg"
+   ],
+   "state": "tested",
+   "test": "python skills/film-craft/scripts/behind.py --test",
+   "instead": "word above the head"
+  },
+  {
+   "name": "picture work on footage",
+   "for": "keying, light, colour, removal",
+   "engine": "Python",
+   "files": [
+    "skills/film-craft/scripts/picture.py"
+   ],
+   "needs": [
+    "python",
+    "ffmpeg",
+    "opencv",
+    "numpy"
+   ],
+   "state": "tested",
+   "test": "python skills/film-craft/scripts/picture.py --test",
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "clean speech",
+   "for": "noise, breaths, pauses, levels",
+   "engine": "FFmpeg, Python",
+   "files": [
+    "skills/sound-and-assets/scripts/speech.py"
+   ],
+   "needs": [
+    "python",
+    "ffmpeg",
+    "opencv",
+    "numpy"
+   ],
+   "state": "tested",
+   "test": "python skills/sound-and-assets/scripts/speech.py --test",
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "product and app promo",
+   "for": "white films, sleek motion, recordings with camera",
+   "engine": "browser, three.js, FFmpeg",
+   "files": [
+    "skills/promo-video/scripts/white.mjs",
+    "skills/promo-video/sleek/engine.js",
+    "skills/promo-video/scripts/polish.py"
+   ],
+   "needs": [
+    "node",
+    "chrome",
+    "playwright",
+    "ffmpeg"
+   ],
+   "state": "proven",
+   "test": "node skills/promo-video/scripts/white.mjs JOB.json. Every render ends with a fit check that measures cut or covered words",
+   "proof": [
+    "showcase/promo-sleek-live.webp",
+    "showcase/promo-keynote-live.webp"
+   ],
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "camera and type moves",
+   "for": "51 moves for screens and words",
+   "engine": "browser, FFmpeg",
+   "files": [
+    "skills/shot-moves/scripts/shots.mjs"
+   ],
+   "needs": [
+    "node",
+    "chrome",
+    "playwright",
+    "ffmpeg"
+   ],
+   "state": "proven",
+   "test": "node skills/shot-moves/scripts/shots.mjs. Every render ends with a fit check that measures cut or covered words",
+   "proof": [
+    "showcase/move-orbit-screens-live.webp"
+   ],
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "explainers and logo intros",
+   "for": "drawn worlds, charts, type, sound",
+   "engine": "browser, SVG, Canvas",
+   "files": [
+    "skills/video-studio/kit/render.mjs",
+    "skills/video-studio/kit/fit-page.mjs",
+    "skills/animate/kit/core.js"
+   ],
+   "needs": [
+    "node",
+    "chrome",
+    "playwright",
+    "ffmpeg"
+   ],
+   "state": "proven",
+   "test": "node skills/video-studio/kit/fit-page.mjs PAGE.html 1080x1350. Every render ends with a fit check that measures cut or covered words",
+   "proof": [
+    "showcase/halftone-collage-live.webp"
+   ],
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "app screens",
+   "for": "200 apps, chats, posts, maps",
+   "engine": "browser",
+   "files": [
+    "skills/app-screens/scripts/screen.mjs"
+   ],
+   "needs": [
+    "node",
+    "chrome",
+    "playwright",
+    "ffmpeg"
+   ],
+   "state": "implemented",
+   "instead": "real screenshots"
+  },
+  {
+   "name": "rebuild a screenshot",
+   "for": "the same screen as live parts",
+   "engine": "browser",
+   "files": [
+    "skills/screen-rebuild/scripts/compare.mjs",
+    "skills/screen-rebuild/scripts/lib.mjs",
+    "skills/screen-rebuild/scripts/match-font.mjs",
+    "skills/screen-rebuild/scripts/measure.mjs"
+   ],
+   "needs": [
+    "node",
+    "chrome",
+    "playwright",
+    "ffmpeg"
+   ],
+   "state": "implemented",
+   "instead": "camera moves over the screenshot"
+  },
+  {
+   "name": "record a website",
+   "for": "clean screen recordings",
+   "engine": "browser",
+   "files": [
+    "skills/screen-capture/scripts/capture.mjs",
+    "skills/screen-capture/scripts/project.py"
+   ],
+   "needs": [
+    "node",
+    "chrome",
+    "playwright",
+    "ffmpeg"
+   ],
+   "state": "implemented",
+   "instead": "the user records it"
+  },
+  {
+   "name": "guided demo",
+   "for": "clickable tour of a product",
+   "engine": "browser",
+   "files": [
+    "skills/guided-demo/scripts/guide.mjs"
+   ],
+   "needs": [
+    "node",
+    "chrome",
+    "playwright",
+    "ffmpeg"
+   ],
+   "state": "implemented",
+   "instead": "a film with a pointer"
+  },
+  {
+   "name": "frames for screenshots",
+   "for": "phone, window and scene around a picture",
+   "engine": "Python",
+   "files": [
+    "skills/screenshot-styles/scripts/present.py"
+   ],
+   "needs": [
+    "python",
+    "ffmpeg",
+    "opencv",
+    "numpy",
+    "pillow"
+   ],
+   "state": "implemented",
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "film with its drafts",
+   "for": "making-of and moving storyboard",
+   "engine": "browser",
+   "files": [
+    "skills/film-drafts/scripts/drafts.mjs"
+   ],
+   "needs": [
+    "node",
+    "chrome",
+    "playwright",
+    "ffmpeg"
+   ],
+   "state": "implemented",
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "falling things",
+   "for": "letters, parcels, dominoes with weight and sound",
+   "engine": "Blender or browser",
+   "files": [
+    "skills/physics-scenes/scripts/build.mjs",
+    "skills/physics-scenes/scripts/check.mjs"
+   ],
+   "needs": [
+    "blender"
+   ],
+   "state": "implemented",
+   "proof": [
+    "showcase/physics-parcels-live.webp"
+   ],
+   "instead": "drawn movement"
+  },
+  {
+   "name": "quick 3D",
+   "for": "one object, camera, live page",
+   "engine": "three.js",
+   "files": [
+    "skills/cinematic-3d/kit/engine.js",
+    "skills/cinematic-3d/kit/build.mjs"
+   ],
+   "needs": [
+    "node",
+    "chrome",
+    "playwright",
+    "ffmpeg"
+   ],
+   "state": "implemented",
+   "instead": "flat graphics"
+  },
+  {
+   "name": "3D scene blocks",
+   "for": "materials, light, camera, scatter, cloth, liquid, fire, tracking",
+   "engine": "Blender",
+   "files": [
+    "skills/blender-film/scripts/blocks.py"
+   ],
+   "needs": [
+    "blender"
+   ],
+   "state": "tested",
+   "test": "blender -b --factory-startup -P skills/blender-film/scripts/blocks.py -- --test all",
+   "instead": "three.js in cinematic-3d"
+  },
+  {
+   "name": "find free 3D models",
+   "for": "search with licence, record, credits",
+   "engine": "Python",
+   "files": [
+    "skills/blender-film/scripts/assets.py"
+   ],
+   "needs": [
+    "python"
+   ],
+   "state": "tested",
+   "test": "python skills/blender-film/scripts/assets.py --test",
+   "instead": "build it from simple forms"
+  },
+  {
+   "name": "repair 3D models",
+   "for": "import, size, faces, pictures, unwrap",
+   "engine": "Blender",
+   "files": [
+    "skills/blender-film/scripts/model.py"
+   ],
+   "needs": [
+    "blender"
+   ],
+   "state": "tested",
+   "test": "blender -b --factory-startup -P skills/blender-film/scripts/model.py -- --test",
+   "instead": "another model"
+  },
+  {
+   "name": "figures that walk",
+   "for": "rig, retarget, foot contact on any ground, zombie walk",
+   "engine": "Blender",
+   "files": [
+    "skills/blender-film/scripts/character.py"
+   ],
+   "needs": [
+    "blender"
+   ],
+   "state": "tested",
+   "test": "blender -b --factory-startup -P skills/blender-film/scripts/character.py -- --test",
+   "instead": "a person from behind, filmed or drawn"
+  },
+  {
+   "name": "roads, cars, sensible places",
+   "for": "road to the door, driving, floating and blocked things",
+   "engine": "Blender",
+   "files": [
+    "skills/blender-film/scripts/world.py"
+   ],
+   "needs": [
+    "blender"
+   ],
+   "state": "tested",
+   "test": "blender -b --factory-startup -P skills/blender-film/scripts/world.py -- --test",
+   "instead": "a still picture with camera"
+  },
+  {
+   "name": "find and repair 3D faults",
+   "for": "150 points before and after the render",
+   "engine": "Blender, Python",
+   "files": [
+    "skills/blender-film/scripts/qa.py",
+    "skills/blender-film/scripts/qa_frames.py"
+   ],
+   "needs": [
+    "blender",
+    "python",
+    "ffmpeg",
+    "opencv",
+    "numpy"
+   ],
+   "state": "tested",
+   "test": "blender -b --factory-startup -P skills/blender-film/scripts/qa.py -- --test all",
+   "instead": "qa_frames.py alone works without Blender"
+  },
+  {
+   "name": "fast rendering without loss",
+   "for": "hardware, one change at a time, benchmark, take back",
+   "engine": "Blender",
+   "files": [
+    "skills/blender-film/scripts/tune.py"
+   ],
+   "needs": [
+    "blender"
+   ],
+   "state": "tested",
+   "test": "blender -b --factory-startup -P skills/blender-film/scripts/tune.py -- --test eevee",
+   "instead": "fewer or shorter shots"
+  },
+  {
+   "name": "render queue",
+   "for": "goes on after a stop, repairs pictures, joins the film",
+   "engine": "Blender, FFmpeg",
+   "files": [
+    "skills/blender-film/scripts/render_shots.py"
+   ],
+   "needs": [
+    "blender",
+    "python",
+    "ffmpeg",
+    "opencv",
+    "numpy"
+   ],
+   "state": "implemented",
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "rainy night scene",
+   "for": "eight steps with fog, wet ground and grade",
+   "engine": "Blender",
+   "files": [
+    "skills/cinematic-3d/blender/steps.py"
+   ],
+   "needs": [
+    "blender"
+   ],
+   "state": "implemented",
+   "proof": [
+    "showcase/blender-film-live.webp"
+   ],
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "check a finished film",
+   "for": "black, flicker, jumps, sound, size, damage",
+   "engine": "FFmpeg, Python",
+   "files": [
+    "skills/blender-film/scripts/qa_frames.py",
+    "skills/film-craft/scripts/check_film.py"
+   ],
+   "needs": [
+    "python",
+    "ffmpeg",
+    "opencv",
+    "numpy"
+   ],
+   "state": "tested",
+   "test": "python skills/blender-film/scripts/qa_frames.py --test",
+   "instead": "watch it twice"
+  },
+  {
+   "name": "posts, carousels, thumbnails",
+   "for": "layouts in any size",
+   "engine": "browser",
+   "files": [
+    "skills/social-design/SKILL.md",
+    "skills/video-studio/kit/fit-page.mjs"
+   ],
+   "needs": [
+    "node",
+    "chrome",
+    "playwright",
+    "ffmpeg"
+   ],
+   "state": "implemented",
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "photo-real posters",
+   "for": "picture prompt, then exact words",
+   "engine": "picture model and browser",
+   "files": [
+    "skills/poster-generator/SKILL.md"
+   ],
+   "needs": [],
+   "state": "documented",
+   "instead": "free photos with type"
+  },
+  {
+   "name": "logos",
+   "for": "concepts, vector files, audit",
+   "engine": "Python, SVG",
+   "files": [
+    "skills/logo-design/scripts/svg_audit.py",
+    "skills/logo-design/scripts/render_png.py"
+   ],
+   "needs": [
+    "python"
+   ],
+   "state": "implemented",
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "brand systems",
+   "for": "colour, type, voice, mascot, kit",
+   "engine": "Python",
+   "files": [
+    "skills/brand-identity/scripts/brand.py"
+   ],
+   "needs": [
+    "python"
+   ],
+   "state": "implemented",
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "brand from a link",
+   "for": "logo, colours, fonts and words of a website",
+   "engine": "browser",
+   "files": [
+    "skills/brand-from-link/scripts/brand_pull.mjs"
+   ],
+   "needs": [
+    "node",
+    "chrome",
+    "playwright"
+   ],
+   "state": "implemented",
+   "instead": "ask for the files"
+  },
+  {
+   "name": "presentations",
+   "for": "PowerPoint and PDF decks",
+   "engine": "Python, browser",
+   "files": [
+    "skills/slide-deck/SKILL.md"
+   ],
+   "needs": [
+    "python"
+   ],
+   "state": "documented",
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "AI look check",
+   "for": "dated and generic marks in a design",
+   "engine": "Python",
+   "files": [
+    "skills/anti-slop/scripts/check_look.py"
+   ],
+   "needs": [
+    "python"
+   ],
+   "state": "implemented",
+   "instead": "the list in tells.md"
+  },
+  {
+   "name": "sound and free material",
+   "for": "effects, music, footage, licences",
+   "engine": "Python, FFmpeg",
+   "files": [
+    "skills/sound-and-assets/SKILL.md",
+    "skills/sound-and-assets/scripts/speech.py"
+   ],
+   "needs": [
+    "python",
+    "ffmpeg"
+   ],
+   "state": "implemented",
+   "instead": "words, stills and music with FFmpeg"
+  },
+  {
+   "name": "natural voice",
+   "for": "spoken words and exact times",
+   "engine": "ElevenLabs, connected by the user",
+   "files": [
+    "skills/sound-and-assets/SKILL.md"
+   ],
+   "needs": [],
+   "state": "documented",
+   "instead": "the user's own recording, or words on screen"
+  },
+  {
+   "name": "AI pictures and video",
+   "for": "people and places nobody can film",
+   "engine": "service connected by the user",
+   "files": [
+    "skills/creative-director/references/connected.md",
+    "skills/creative-director/scripts/ledger.py"
+   ],
+   "needs": [],
+   "state": "implemented",
+   "instead": "Blender, free footage, drawn"
+  }
+ ]
+}

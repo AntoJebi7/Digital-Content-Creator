@@ -6013,6 +6013,79 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0083",
+   "title": "150 Blender faults and how to find them",
+   "credit": "List shared by the owner of this repo",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "Own method",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "135 points found by a script, with cause and repair. 149 planted faults and clean cases tested",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/qa.py",
+      "skills/blender-film/scripts/qa_test.py",
+      "skills/blender-film/scripts/qa_frames.py"
+     ]
+    },
+    {
+     "item": "15 points for the eyes, as questions",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/references/qa.md"
+     ]
+    },
+    {
+     "item": "Order: look, cause, repair, render again, compare, prove",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/references/qa.md",
+      "skills/blender-film/SKILL.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0085",
+   "title": "Benchmark before and after every render optimization",
+   "credit": "List shared by the owner of this repo",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "Own method",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "Same pictures at full size, percent saved, memory, work of the card, difference by part, automatic return, report",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/tune.py",
+      "skills/blender-film/references/adaptive-rendering.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0087",
+   "title": "Zombie, rigged and animated",
+   "credit": "Quaternius, CC0 1.0. The file is not in this repo",
+   "url": "https://poly.pizza/m/VlXjG0N8Eg",
+   "type": "3D model",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "A model whose feet hang on the root: our walk now joins them",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/character.py",
+      "skills/blender-film/references/characters.md"
+     ]
+    }
+   ]
   }
  ]
 }

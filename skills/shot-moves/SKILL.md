@@ -5,6 +5,8 @@ description: Camera, type and transition moves for product films, ready to use o
 
 # Shot moves
 
+**Not sure what the user means, or did the user name a program such as After Effects?** Go through [creative-director](../creative-director/SKILL.md) first. It decides direction, strength and tools, so nobody has to know the terms.
+
 One shot, one move, one thing to look at. Read the shared rules in [CLAUDE.md](../../CLAUDE.md) first.
 
 ```bash
