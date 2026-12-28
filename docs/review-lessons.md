@@ -123,6 +123,8 @@ Every correction a client or user makes is written here the same day: what was w
 | Words disappeared under their own button while it moved | What is lifted takes everything on it along. What leaves stays above the thing it belonged to | `ui.mjs check` |
 | A carried card, a menu entry or a loader flew in from a wrong place | New things in an open box only fade in. They do not repeat the entrance of the box | `ui.mjs check` finds jumps |
 | Every test was green and a real downloaded car still stopped the check | Test each tool also on real files from outside: turned main parts, floors inside, pictures with fine structure | One full film from start to end before saying it works |
+| Words were clear of the product at the start of the shot and touched it at the end | Place words for the whole camera move. Compare the first and last picture of each shot | Stills at the start and end of every shot with words |
+| A film with grain became 65 MB | Keep one master and make a second, smaller file for posting | Look at the file size before handing over |
 
 ## Adding a lesson
 

@@ -70,10 +70,23 @@ def look(s):
 
 
 lock = out / 'running.lock'
-try: fd = os.open(lock, os.O_CREAT | os.O_EXCL)
+def alive(pid):
+    """Is that program still running? A render that was stopped leaves its lock behind and must not block the next one."""
+    if os.name == 'nt':
+        import ctypes
+        k = ctypes.windll.kernel32; k.OpenProcess.restype = ctypes.c_void_p; h = k.OpenProcess(0x1000, False, pid)
+        if not h: return k.GetLastError() == 5                                     # 5: it runs and belongs to somebody else
+        c = ctypes.c_ulong(); k.GetExitCodeProcess(ctypes.c_void_p(h), ctypes.byref(c)); k.CloseHandle(ctypes.c_void_p(h)); return c.value == 259
+    try: os.kill(pid, 0); return True
+    except ProcessLookupError: return False
+    except PermissionError: return True
+
+
+try: fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY); os.write(fd, str(os.getpid()).encode())
 except FileExistsError:
-    if time.time() - lock.stat().st_mtime < 900: sys.exit(f'Another render is running here. Two at once give black pictures. If not, delete {lock}')
-    fd = None
+    old = lock.read_text().strip(); busy = alive(int(old)) if old.isdigit() else True
+    if busy and time.time() - lock.stat().st_mtime < 900: sys.exit(f'Another render is running here. Two at once give black pictures. If not, delete {lock}')
+    fd = None; lock.write_text(str(os.getpid()))
 failed = []
 try:
     inner = out / 'inner.py'; inner.write_text(INNER, encoding='utf8')

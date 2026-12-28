@@ -367,7 +367,7 @@ Hotel systems, sales, billing, support, stock and reports. Most screens have two
 | A film that is clear, well paced and ready to post | 32 hooks, 27 editing styles, captions, 35 transitions, 99 motion graphics effects, checks and a gate | [film craft](skills/film-craft/SKILL.md) |
 | Work that does not look AI-made | Anti-Slop Check | [anti-slop](skills/anti-slop/SKILL.md) |
 
-**Need something else?** [Video tools](docs/video-tools.md) lists 14 checked repos by job, with links and licences.
+**Need something else?** [Video tools](docs/video-tools.md) lists 14 checked repos by job, with links and licences. [Test films](docs/test-films.md) shows what came out of five plain wishes, with the limits.
 
 ### Sound and free assets
 
