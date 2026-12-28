@@ -1,0 +1,88 @@
+---
+name: blender-film
+description: Turns a plain wish into a finished 3D film made in Blender. The user only says what they want to see, such as a rainy street at night, a product turning in soft light, boxes that fall over, a house on a hill or a beautiful ten second video. The skill plans the shots, chooses the techniques that this scene needs, builds it with tested blocks for scattering, bones, cloth, liquid, fire, falling things, camera, light and masks, checks the scene before the render and the film after it, and continues after a crash. Also explains more than 200 3D and film concepts with when to use each one and when not. Use when the user wants a 3D scene, 3D animation, simulation or a realistic film that is not a recording, or asks which 3D technique fits.
+---
+
+# Blender film
+
+Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md).
+
+**The user says what. You decide how.** They never have to say lighting, UV, PBR, fog or samples. Do not ask them about these words either. Ask only what changes the film and cannot be guessed: where it will be shown, the length, the product or logo files.
+
+## First: is Blender the right place?
+
+| The wish | Make it with |
+|---|---|
+| Real light, glass, people, rooms, cloth, liquid, fire, a street | Blender, this skill |
+| Letters, dominoes and parcels with weight, in a graphic look | [physics-scenes](../physics-scenes/SKILL.md), quicker |
+| One object or a camera move with few materials, or a live page | three.js in [cinematic-3d](../cinematic-3d/SKILL.md) |
+| Flat graphics, words, app screens | [promo-video](../promo-video/SKILL.md) or [video-studio](../video-studio/SKILL.md) |
+| Filmed footage | [video-use](../video-use/SKILL.md), Blender only for things put into it |
+
+## The eight steps
+
+1. **Understand.** Write three lines: what the viewer sees, what they feel, what has changed at the end. Note the place, time of day and weather, even if the user did not say them.
+2. **Plan.** A shot list: name, seconds, camera from and to, subject, purpose. Then a list of techniques. **Each technique needs a reason that can be seen in this scene.** Without a reason it goes out. Three to seven are normal for a shot.
+3. **Build.** Grey boxes first, real sizes in metres, the final camera. Look at one still. Then materials and light.
+4. **Cinematic effects.** One at a time, weak, with a still before and after. If nobody sees the difference, remove it.
+5. **Optimize.** Copies as instances, hide what the shot does not see, lowest samples you cannot tell apart. [faster-scenes.md](../cinematic-3d/references/faster-scenes.md)
+6. **Simulate.** Low detail until the movement is right, then bake, then render.
+7. **Render.** `render_shots.py`, first with `--test`. Tell the user the expected time before the full render, when it is more than a few minutes.
+8. **Validate.** `check_scene.py` before, `check_film.py` after. Then look at the stills yourself.
+
+## From a wish to techniques
+
+| The user says | Needed | Often good | Leave out |
+|---|---|---|---|
+| "A cinematic rainy street" | Night lamps, wet ground with puddles, rain from the frame number, thin fog, slow push | Reflected signs, a person from behind, bloom on lamps, a drop on the lens once | Fluid simulation, orbit, lens flare, shake |
+| "A realistic product animation" | True form and label, three lights, soft shadow, 85 mm, slow turn of 20 to 60 degrees | Focus pull to a detail, cloth pulled off, light sweep | Fog, particles, dutch angle, grain |
+| "A 3D physics simulation" | Rigid bodies, true sizes, baked, quiet camera, a sound on each hit | Slow motion at the hit, dust | Depth of field that hides the action, more than one trick |
+| "A beautiful ten second video" | One place, one light idea, one movement, a clear end picture | Three shots: wide, close, result. Atmospheric depth | Everything else. Beauty comes from fewer things |
+| "A house or a room" | Global illumination, window light, 24 to 35 mm, straight vertical lines, eye height | Curtain moving, dust in a beam, day to evening | Shake, bloom, extreme lens |
+| "Nature, forest, mountain" | Terrain, scattered plants in groups, sky light, far things paler | Wind, slow cloud shadow, birds far away | Studio light, equal spacing |
+| "Pour, splash, drink" | Liquid at detail 128 or more, thin glass, bright back light | Drops on the glass, slow motion | Fog, dark ground, many props |
+| "Fire, explosion" | Fire simulation, warm lamp that flickers, smoke, late sound | One wave through the air, light shake after the hit | A second explosion |
+| "A character walks or speaks" | Ready rigged person, recorded walk, feet fixed to the ground | Seen from behind, hands, shadow | Close-up of the face if it is not good enough |
+| "Put this 3D thing in my clip" | Camera tracking, same light direction, shadow catcher, same grain | Lens distortion from the clip | A clip with zoom or strong blur |
+
+All concepts with when, when not and how: [scene](references/blender-concepts.md) and [film, layers, editing, AI](references/blender-concepts-video.md). Look up the ones on your list. Do not read them as a to-do list.
+
+## Tested blocks
+
+[blocks.py](scripts/blocks.py) for Blender 5.3. Each block has a test that measures something and not only that it ran.
+
+| Block | What it gives | What the test measured |
+|---|---|---|
+| `scatter` | Copies on a surface | 235 copies, another seed another picture |
+| `limb` | Bones whose tip follows a target | 0.17 mm away from it |
+| `rigid`, `cloth` | Falling and stacking, covering | Four boxes stand still, no cloth point inside the ball |
+| `fluid` | Liquid, smoke, fire | Surface and flame exist, at detail 32. Smoke alone not tested |
+| `camera`, `three_point` | Fits any subject in tall, wide and square | Fills 70% in all three, key side brighter |
+| `dolly_zoom`, `on_path`, `shake` | Camera moves | Subject keeps its size, stays in the middle |
+| `track` | Camera from a clip | 0.33 pixels error on a clip we made, not on real footage |
+| `object_mask`, light layers | Change one object after the render | Mask clean, layers add up to the same picture |
+| `loudness` | One value for each frame from a sound | All beats found within one frame |
+| `pbr` | Real materials | Plain values. Picture maps and triplanar not tested |
+
+```bash
+blender -b --factory-startup -P scripts/blocks.py -- --test all        # seconds, tiny pictures
+blender street.blend -b -P scripts/check_scene.py -- --subject Cup     # before each long render
+python scripts/render_shots.py film.json --test                        # three small pictures for each shot
+python scripts/render_shots.py film.json                               # run it again after a stop, it goes on
+python scripts/check_film.py render/film.mp4 --seconds 10 --size 1080x1920 --cuts 3.0,6.5
+```
+
+A finished street in eight steps with rain, fog, wet ground and a grade is in [blender-steps.md](../cinematic-3d/references/blender-steps.md). A film with several shots, cars and people is in [action-film.md](../cinematic-3d/references/action-film.md).
+
+## Rules that saved us time
+
+- Everything depends on the frame number or a seed. Then one broken picture can be made again alone.
+- One Blender at a time on one graphics card. `render_shots.py` refuses a second.
+- Never render straight to MP4. Single pictures survive a crash.
+- `check_scene.py` finds missing files, a hidden subject and unbaked physics. It cannot see that a scene is boring.
+- Ask before a render that takes longer than a few minutes.
+- Say which parts are simulated, bought, downloaded or made by AI.
+
+## Needs
+
+Blender 5.3, Python 3.10 or newer, FFmpeg, `pip install opencv-python numpy`. No account and no key.

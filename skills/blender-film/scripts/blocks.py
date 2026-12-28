@@ -1,0 +1,324 @@
+"""Building blocks for films in Blender 5.3, each with its own quick test.
+
+    blender -b --factory-startup -P blocks.py -- --test all          # every block, tiny pictures, about a minute
+    blender -b --factory-startup -P blocks.py -- --test cloth,ik     # only these
+
+In your own script:  import sys; sys.path.append('<skill>/scripts'); import blocks as B
+Units are metres. Everything depends on the frame number or a seed, so each picture can be drawn alone."""
+import bpy, math, os, random, sys, tempfile, time
+from mathutils import Vector
+from bpy_extras.object_utils import world_to_camera_view
+
+D = bpy.data
+
+
+# ---------- small helpers ----------
+def empty_scene(fps=24, frames=48, size=(320, 180)):
+    bpy.ops.wm.read_factory_settings(use_empty=True); s = bpy.context.scene
+    s.render.fps, s.frame_start, s.frame_end = fps, 1, frames; s.render.resolution_x, s.render.resolution_y = size
+    s.world = D.worlds.new('sky'); s.render.engine = 'BLENDER_EEVEE'; return s
+
+
+def link(o):
+    bpy.context.scene.collection.objects.link(o); return o
+
+
+def shape(kind, at=(0, 0, 0), size=1.0, mat=None, name=None, **kw):
+    add = getattr(bpy.ops.mesh, f'primitive_{kind}_add'); add(location=at, **({'radius': size / 2} if kind in ('uv_sphere', 'ico_sphere', 'cylinder', 'cone') and 'radius1' not in kw and kind != 'cone' else {'size': size} if kind in ('cube', 'plane', 'grid') else {}), **kw)
+    o = bpy.context.object; o.name = name or kind
+    if mat: o.data.materials.append(mat)
+    return o
+
+
+def shaped(o):
+    """The mesh as it is on this frame, with all modifiers, in world space."""
+    e = o.evaluated_get(bpy.context.evaluated_depsgraph_get()); m = e.to_mesh(); pts = [e.matrix_world @ v.co for v in m.vertices]; e.to_mesh_clear(); return pts
+
+
+def curves_of(o):
+    """The F-curves of an object. Since Blender 5 an action has layers, strips and slots."""
+    a = o.animation_data; return [f for l in a.action.layers for st in l.strips for f in st.channelbag(a.action_slot).fcurves] if a and a.action else []
+
+
+def picture(path):
+    s = bpy.context.scene; s.render.filepath = path; s.render.image_settings.file_format = 'PNG'; bpy.ops.render.render(write_still=True)
+    i = D.images.load(path, check_existing=False); import numpy as np; w, h = i.size; a = np.empty(w * h * 4, dtype=np.float32); i.pixels.foreach_get(a); D.images.remove(i); return a.reshape(h, w, 4)[::-1]
+
+
+# ---------- materials ----------
+def pbr(name, color=(.5, .5, .5), rough=.5, metal=0.0, coat=0.0, aniso=0.0, sss=0.0, maps=None, scale=1.0, triplanar=False):
+    """maps: {'color': file, 'rough': file, 'normal': file, 'height': file}. Only the colour picture is colour, the rest is data."""
+    m = D.materials.new(name); t = m.node_tree; b = next(n for n in t.nodes if n.type == 'BSDF_PRINCIPLED'); i = b.inputs
+    i['Base Color'].default_value = (*color, 1); i['Roughness'].default_value = rough; i['Metallic'].default_value = metal; i['Coat Weight'].default_value = coat; i['Anisotropic'].default_value = aniso; i['Subsurface Weight'].default_value = sss
+    if maps:
+        co = t.nodes.new('ShaderNodeTexCoord'); mp = t.nodes.new('ShaderNodeMapping'); mp.inputs['Scale'].default_value = (scale,) * 3; t.links.new(co.outputs['Object' if triplanar else 'UV'], mp.inputs[0])
+        for k, f in maps.items():
+            x = t.nodes.new('ShaderNodeTexImage'); x.image = D.images.load(f, check_existing=True); x.projection = 'BOX' if triplanar else 'FLAT'; x.projection_blend = .3; t.links.new(mp.outputs[0], x.inputs[0])
+            if k != 'color': x.image.colorspace_settings.name = 'Non-Color'
+            if k == 'color': t.links.new(x.outputs[0], i['Base Color'])
+            elif k == 'rough': t.links.new(x.outputs[0], i['Roughness'])
+            elif k == 'normal': n = t.nodes.new('ShaderNodeNormalMap'); t.links.new(x.outputs[0], n.inputs['Color']); t.links.new(n.outputs[0], i['Normal'])
+            elif k == 'height': n = t.nodes.new('ShaderNodeDisplacement'); n.inputs['Scale'].default_value = .02; t.links.new(x.outputs[0], n.inputs['Height']); t.links.new(n.outputs[0], next(o for o in t.nodes if o.type == 'OUTPUT_MATERIAL').inputs['Displacement']); m.displacement_method = 'BOTH'
+    return m
+
+
+# ---------- light and camera chosen from the subject ----------
+def bounds(objs):
+    p = [q for o in objs for q in shaped(o)]; lo, hi = Vector(map(min, zip(*p))), Vector(map(max, zip(*p))); return (lo + hi) / 2, (hi - lo).length / 2
+
+
+def three_point(objs, power=1.0, warm=True):
+    """Key, fill and rim, sized and placed from the subject. Power grows with the square of the distance."""
+    c, r = bounds(objs); out = []
+    for name, d, k, size, col in (('key', (-1.4, -1.6, 1.5), 1, 1.2, (1, .93, .84) if warm else (1, 1, 1)), ('fill', (1.8, -1.3, .5), .22, 2.4, (.85, .92, 1)), ('rim', (.9, 1.8, 1.5), .9, .8, (1, 1, 1))):
+        l = D.lights.new(name, 'AREA'); l.shape = 'DISK'; l.size = r * size; l.color = col; v = Vector(d) * r * 2; l.energy = 26 * power * k * v.length_squared; o = link(D.objects.new(name, l)); o.location = c + v; o.rotation_euler = (-v).to_track_quat('-Z', 'Y').to_euler(); out.append(o)
+    return out
+
+
+def camera(objs, angle=25, height=12, lens=50, fill=.7, thirds=0, name='camera'):
+    """Stands where the subject fills `fill` of the picture. thirds: -1 puts it on the left third, 1 on the right, 0 in the middle."""
+    s = bpy.context.scene; c, r = bounds(objs); d = D.cameras.new(name); d.lens = lens; o = link(D.objects.new(name, d)); s.camera = o; a, h = math.radians(angle), math.radians(height)
+    v = Vector((math.sin(a) * math.cos(h), -math.cos(a) * math.cos(h), math.sin(h))); o.rotation_euler = (-v).to_track_quat('-Z', 'Y').to_euler(); pts = [q for x in objs for q in shaped(x)]; near, far = r * .5, r * 200
+    d.shift_x = 0; w, hh = s.render.resolution_x, s.render.resolution_y; d.clip_end = max(1000, far * 2)
+    for _ in range(40):
+        dist = (near * far) ** .5; o.location = c + v * dist; bpy.context.view_layer.update(); q = [world_to_camera_view(s, o, p) for p in pts]; big = max(max(abs(p.x - .5) for p in q), max(abs(p.y - .5) for p in q)) * 2 if all(p.z > 0 for p in q) else 9
+        near, far = (dist, far) if big > fill else (near, dist)
+    d.shift_x = -thirds / 6 * min(1, w / hh) if w < hh else -thirds / 6; d.dof.use_dof = True; d.dof.focus_distance = (o.location - c).length; d.dof.aperture_fstop = 4; bpy.context.view_layer.update(); return o
+
+
+def dolly_zoom(cam, target, f0, f1, lens0, lens1):
+    """The subject keeps its size while the background grows or shrinks."""
+    way = (cam.location - target).normalized(); d0 = (cam.location - target).length
+    for f in range(f0, f1 + 1):
+        k = (f - f0) / (f1 - f0); k = k * k * (3 - 2 * k); lens = lens0 + (lens1 - lens0) * k; cam.data.lens = lens; cam.location = target + way * d0 * lens / lens0; cam.data.dof.focus_distance = d0 * lens / lens0
+        cam.data.keyframe_insert('lens', frame=f); cam.keyframe_insert('location', frame=f); cam.data.keyframe_insert('dof.focus_distance', frame=f)
+
+
+def on_path(o, points, f0, f1, look=None):
+    """Tracking shot or orbit: o travels along a smooth curve and looks at an object."""
+    c = D.curves.new('path', 'CURVE'); c.dimensions = '3D'; c.use_path = True; sp = c.splines.new('NURBS'); sp.points.add(len(points) - 1); sp.use_endpoint_u = True; sp.order_u = 4
+    for p, q in zip(sp.points, points): p.co = (*q, 1)
+    path = link(D.objects.new('path', c)); o.location = (0, 0, 0); k = o.constraints.new('FOLLOW_PATH'); k.target = path; k.use_fixed_location = True
+    for f, v in ((f0, 0.0), (f1, 1.0)): k.offset_factor = v; k.keyframe_insert('offset_factor', frame=f)
+    if look: t = o.constraints.new('TRACK_TO'); t.target = look; t.track_axis, t.up_axis = 'TRACK_NEGATIVE_Z', 'UP_Y'
+    return path
+
+
+def shake(cam, amount=.006, speed=1.0, seed=1):
+    """Hand held camera: the picture drifts a little by slow noise. It moves the lens shift, so Track To and paths still work."""
+    d, r = cam.data, random.Random(seed)
+    for k in ('shift_x', 'shift_y'): d.keyframe_insert(k, frame=1)
+    for f in curves_of(d):
+        if f.data_path.startswith('shift'): n = f.modifiers.new('NOISE'); n.strength = amount * 2; n.scale = 14 / speed; n.phase = r.random() * 100
+
+
+# ---------- geometry nodes ----------
+def scatter(ground, thing, per_m2=20, seed=1, small=.6, big=1.3, upright=True):
+    """Copies on a surface. They are instances, so thousands cost little memory."""
+    g = D.node_groups.new('scatter', 'GeometryNodeTree'); g.interface.new_socket('Geometry', in_out='INPUT', socket_type='NodeSocketGeometry'); g.interface.new_socket('Geometry', in_out='OUTPUT', socket_type='NodeSocketGeometry'); N, L = g.nodes, g.links
+    a, z, p, i, ob, j = (N.new(x) for x in ('NodeGroupInput', 'NodeGroupOutput', 'GeometryNodeDistributePointsOnFaces', 'GeometryNodeInstanceOnPoints', 'GeometryNodeObjectInfo', 'GeometryNodeJoinGeometry')); p.distribute_method = 'POISSON'
+    p.inputs['Density Max'].default_value = per_m2; p.inputs['Distance Min'].default_value = .5 / math.sqrt(per_m2); p.inputs['Seed'].default_value = seed; ob.inputs['Object'].default_value = thing; ob.inputs['As Instance'].default_value = True
+    s, r = N.new('FunctionNodeRandomValue'), N.new('FunctionNodeRandomValue'); s.data_type = 'FLOAT'; r.data_type = 'FLOAT_VECTOR'
+    fl = [x for x in s.inputs if x.type == 'VALUE']; fl[0].default_value, fl[1].default_value = small, big; ve = [x for x in r.inputs if x.type == 'VECTOR']; ve[0].default_value = (0, 0, 0); ve[1].default_value = (0, 0, math.tau) if upright else (math.tau,) * 3
+    for n, q in ((s, 7), (r, 13)): n.inputs['Seed'].default_value = seed + q
+    L.new(a.outputs[0], p.inputs['Mesh']); L.new(p.outputs['Points'], i.inputs['Points']); L.new(ob.outputs['Geometry'], i.inputs['Instance']); L.new(next(x for x in r.outputs if x.type == 'VECTOR'), i.inputs['Rotation']); L.new(next(x for x in s.outputs if x.type == 'VALUE'), i.inputs['Scale']); L.new(a.outputs[0], j.inputs[0]); L.new(i.outputs[0], j.inputs[0]); L.new(j.outputs[0], z.inputs[0])
+    m = ground.modifiers.new('scatter', 'NODES'); m.node_group = g; thing.hide_render = True; thing.hide_set(True); return m
+
+
+def copies(o):
+    return sum(1 for i in bpy.context.evaluated_depsgraph_get().object_instances if i.is_instance and i.parent and i.parent.original == o)
+
+
+# ---------- bones ----------
+def limb(points, target, pole=None, name='limb'):
+    """A chain of bones through the points, whose tip follows `target`. Bend the chain a little, or IK cannot tell the direction."""
+    a = D.armatures.new(name); o = link(D.objects.new(name, a)); bpy.context.view_layer.objects.active = o; bpy.ops.object.mode_set(mode='EDIT'); last = None
+    for n, (p, q) in enumerate(zip(points, points[1:])):
+        b = a.edit_bones.new(f'{name}.{n}'); b.head, b.tail, b.parent, b.use_connect = p, q, last, bool(last); last = b
+    tip = last.name; bpy.ops.object.mode_set(mode='POSE'); k = o.pose.bones[tip].constraints.new('IK'); k.target = target; k.chain_count = len(points) - 1; k.pole_target = pole; bpy.ops.object.mode_set(mode='OBJECT'); return o
+
+
+def tip(rig):
+    return rig.matrix_world @ rig.evaluated_get(bpy.context.evaluated_depsgraph_get()).pose.bones[-1].tail
+
+
+# ---------- physics. Always walk through the frames once in order, or save the cache ----------
+def rigid(o, still=False, mass=1.0, bounce=.1, friction=.6, form='CONVEX_HULL'):
+    s = bpy.context.scene
+    if not s.rigidbody_world: bpy.ops.rigidbody.world_add()
+    s.rigidbody_world.substeps_per_frame = 20; s.rigidbody_world.solver_iterations = 20; s.rigidbody_world.point_cache.frame_end = s.frame_end
+    bpy.ops.object.select_all(action='DESELECT'); o.select_set(True); bpy.context.view_layer.objects.active = o; bpy.ops.rigidbody.object_add(type='PASSIVE' if still else 'ACTIVE'); b = o.rigid_body; b.mass, b.restitution, b.friction, b.collision_shape = mass, bounce, friction, form; b.use_margin = True; b.collision_margin = .001; return b
+
+
+def cloth(o, on=(), pin=None, stiff=15, weight=.3, quality=8):
+    m = o.modifiers.new('cloth', 'CLOTH'); s = m.settings; s.quality, s.mass = quality, weight; s.tension_stiffness = s.compression_stiffness = stiff; s.bending_stiffness = .5; m.point_cache.frame_end = bpy.context.scene.frame_end; m.collision_settings.distance_min = .01
+    if pin: s.vertex_group_mass = pin
+    for c in on: k = c.modifiers.new('hit', 'COLLISION'); c.collision.thickness_outer = .01
+    return m
+
+
+def run(to=None):
+    s = bpy.context.scene
+    for f in range(s.frame_start, (to or s.frame_end) + 1): s.frame_set(f)
+
+
+def fluid(kind, source, box, folder, detail=32, frames=24):
+    """kind: LIQUID, SMOKE, FIRE. box is the domain: a cube around everything. Saves its cache in `folder` and must be baked."""
+    d = box.modifiers.new('fluid', 'FLUID'); d.fluid_type = 'DOMAIN'; s = d.domain_settings; s.domain_type = 'LIQUID' if kind == 'LIQUID' else 'GAS'; s.resolution_max = detail; s.cache_directory = folder; s.cache_type = 'ALL'; s.cache_frame_start, s.cache_frame_end = 1, frames
+    if kind == 'LIQUID': s.use_mesh = True
+    f = source.modifiers.new('fluid', 'FLUID'); f.fluid_type = 'FLOW'; w = f.flow_settings; w.flow_type = kind; w.flow_behavior = 'GEOMETRY' if kind == 'LIQUID' else 'INFLOW'
+    bpy.ops.object.select_all(action='DESELECT'); box.select_set(True); bpy.context.view_layer.objects.active = box; bpy.ops.fluid.bake_all(); return s
+
+
+# ---------- picture layers ----------
+def comp():
+    """An empty compositor. Returns nodes, links, the render layers node and a function that sets the final picture."""
+    s = bpy.context.scene; g = D.node_groups.new('comp', 'CompositorNodeTree'); g.interface.new_socket('Image', in_out='OUTPUT', socket_type='NodeSocketColor'); s.compositing_node_group = g; s.render.use_compositing = True
+    r, z = g.nodes.new('CompositorNodeRLayers'), g.nodes.new('NodeGroupOutput'); r.scene = s; return g.nodes, g.links, r, lambda out: g.links.new(out, z.inputs[0])
+
+
+def object_mask(names):
+    """Cryptomatte: a clean mask for objects by name, also through blur and hair. Render samples must be more than a few."""
+    v = bpy.context.view_layer; v.use_pass_cryptomatte_object = True; N, L, r, end = comp(); c = N.new('CompositorNodeCryptomatteV2'); c.source = 'RENDER'; c.scene = bpy.context.scene; c.layer_name = v.name + '.CryptoObject'; c.matte_id = ','.join(names); return N, L, r, c, end
+
+
+# ---------- film that follows a sound ----------
+def loudness(wav, fps, frames, low=20, high=250):
+    """One number from 0 to 1 per frame for a part of the sound. 20 to 250 Hz is the bass."""
+    import numpy as np, wave
+    w = wave.open(wav); sr, n, ch = w.getframerate(), w.getnframes(), w.getnchannels(); a = np.frombuffer(w.readframes(n), dtype=np.int16).reshape(-1, ch).mean(1) / 32768; out = []
+    for f in range(frames): x = a[int(f / fps * sr):int(f / fps * sr) + 2048]; x = np.pad(x, (0, 2048 - len(x))); q = np.abs(np.fft.rfft(x * np.hanning(2048))); k = np.fft.rfftfreq(2048, 1 / sr); out.append(q[(k >= low) & (k < high)].sum())
+    m = max(max(out), 1e-9); y, last = [], 0
+    for v in out: last = max(v / m, last * .82); y.append(float(last))
+    return y
+
+
+# ---------- camera tracking ----------
+def track(clip_file, frames, focal=None, sensor=36):
+    """Finds the camera of a filmed clip. Returns the error in pixels: under 0.5 is good, over 1 needs other points."""
+    s = bpy.context.scene; clip = D.movieclips.load(clip_file); w = bpy.context.window; area = w.screen.areas[0]; old = area.type; area.type = 'CLIP_EDITOR'; area.spaces.active.clip = clip; area.spaces.active.mode = 'TRACKING'; region = next(r for r in area.regions if r.type == 'WINDOW')
+    cam = clip.tracking.camera; cam.sensor_width = sensor
+    if focal: cam.focal_length = focal
+    with bpy.context.temp_override(window=w, area=area, region=region):
+        s.frame_set(1); bpy.ops.clip.detect_features(placement='FRAME', margin=12, threshold=.05, min_distance=24); st = clip.tracking.settings; bpy.ops.clip.select_all(action='SELECT')
+        for t in clip.tracking.tracks: t.motion_model = 'Loc'; t.correlation_min = .8
+        bpy.ops.clip.track_markers(backwards=False, sequence=True); clip.tracking.settings.use_keyframe_selection = True
+        st.refine_intrinsics_focal_length = not focal; bpy.ops.clip.solve_camera()
+        for limit in (3, 1.5, .8):                                    # throw away the worst points and solve again
+            if len(clip.tracking.tracks) < 12: break
+            bpy.ops.clip.clean_tracks(frames=8, error=limit, action='DELETE_TRACK'); bpy.ops.clip.solve_camera()
+        good = clip.tracking.reconstruction; err = good.average_error if good.is_valid else 99
+    area.type = old; return clip, err
+
+
+# ================= tests =================
+T = {}
+def test(f): T[f.__name__[2:]] = f; return f
+TMP = os.path.join(tempfile.gettempdir(), 'blender-blocks'); os.makedirs(TMP, exist_ok=True)
+
+
+@test
+def t_scatter():
+    empty_scene(); g = shape('plane', size=4); s = shape('ico_sphere', size=.1, name='stone'); scatter(g, s, 20, seed=3); a = copies(g); assert 60 < a < 400, a; D.node_groups['scatter'].nodes['Distribute Points on Faces'].inputs['Seed'].default_value = 4; return f'{a} copies on 16 m2, another seed gives {copies(g)}'
+
+
+@test
+def t_ik():
+    s = empty_scene(); t = link(D.objects.new('hand', None)); t.location = (0, 0, 2); t.keyframe_insert('location', frame=1); t.location = (1, -.2, 1); t.keyframe_insert('location', frame=24); r = limb([(0, 0, 0), (0, -.1, 1), (0, 0, 2)], t); s.frame_set(24); bpy.context.view_layer.update(); e = (tip(r) - t.matrix_world.translation).length; assert e < .01, e; return f'the tip is {e * 1000:.2f} mm from its target'
+
+
+@test
+def t_rigid():
+    s = empty_scene(frames=60); g = shape('cube', (0, 0, -.5), 1); g.scale = (10, 10, 1); bpy.ops.object.transform_apply(location=False, scale=True); rigid(g, True, form='BOX'); b = [shape('cube', (random.Random(i).uniform(-.15, .15), 0, .6 + i * 1.15), 1, name=f'box{i}') for i in range(4)]
+    for o in b: rigid(o)
+    run(); z = [o.matrix_world.translation.z for o in b]; before = z[:]; s.frame_set(59); m = max(abs(o.matrix_world.translation.z - q) for o, q in zip(b, before)); assert all(q > .45 for q in z) and m < .01, (z, m); return f'4 boxes stand at {", ".join(f"{q:.2f}" for q in z)} m, last movement {m * 1000:.1f} mm'
+
+
+@test
+def t_cloth():
+    s = empty_scene(frames=40); b = shape('uv_sphere', (0, 0, 1), 1.2); c = shape('grid', (0, 0, 1.9), 3, x_subdivisions=36, y_subdivisions=36); cloth(c, [b]); run(); p = shaped(c); inside = sum((q - Vector((0, 0, 1))).length < .59 for q in p); low = min(q.z for q in p); assert low < 1.2 and inside == 0, (low, inside); return f'edge hangs down to {low:.2f} m, points inside the ball: {inside}'
+
+
+@test
+def t_liquid():
+    empty_scene(frames=16); box = shape('cube', (0, 0, 1), 2, name='box'); f = shape('cube', (0, 0, 1.4), .8); s = fluid('LIQUID', f, box, os.path.join(TMP, 'liquid'), 32, 16); f.hide_render = True; bpy.context.scene.frame_set(16); p = shaped(box); assert len(p) > 200, len(p); return f'surface of {len(p)} points, lowest {min(q.z for q in p):.2f} m, top {max(q.z for q in p):.2f} m'
+
+
+@test
+def t_fire():
+    empty_scene(frames=12); box = shape('cube', (0, 0, 1), 2, name='box'); f = shape('uv_sphere', (0, 0, .4), .5); fluid('FIRE', f, box, os.path.join(TMP, 'fire'), 32, 12); bpy.context.scene.frame_set(12); d = box.evaluated_get(bpy.context.evaluated_depsgraph_get()).modifiers['fluid'].domain_settings; n = max(d.flame_grid); assert n > 0, n; return f'flame up to {n:.2f}'
+
+
+@test
+def t_camera():
+    s = empty_scene(size=(180, 320)); o = shape('cube', (3, 2, 1), 1.4); out = []
+    for size in ((180, 320), (320, 180), (200, 200)):
+        s.render.resolution_x, s.render.resolution_y = size; c = camera([o], fill=.7); q = [world_to_camera_view(s, c, p) for p in shaped(o)]; big = max(max(abs(p.x - .5), abs(p.y - .5)) for p in q) * 2; assert abs(big - .7) < .02, big; out.append(f'{big:.2f}')
+    s.render.resolution_x, s.render.resolution_y = 320, 180; c = camera([o], fill=.4, thirds=1); x = world_to_camera_view(s, c, bounds([o])[0]).x; assert abs(x - .667) < .03, x; return f'fills {", ".join(out)} in tall, wide and square. Right third at {x:.2f}'
+
+
+@test
+def t_dolly():
+    s = empty_scene(); o = shape('cube', (0, 0, 0), 1); c = camera([o], angle=0, height=0, lens=30, fill=.4); dolly_zoom(c, Vector((0, 0, 0)), 1, 24, 30, 80); r = []
+    for f in (1, 12, 24): s.frame_set(f); a, b = (world_to_camera_view(s, c, Vector((x, 0, 0))).x for x in (-.5, .5)); r.append(b - a)
+    assert max(r) - min(r) < .003, r; return f'width of the subject stays at {r[0]:.3f}, {r[1]:.3f}, {r[2]:.3f} of the picture'
+
+
+@test
+def t_path():
+    s = empty_scene(); o = shape('cube', (0, 0, 0), 1); c = camera([o]); on_path(c, [(6 * math.sin(a), -6 * math.cos(a), 2) for a in (-1, -.4, .3, 1)], 1, 48, o); shake(c); w = []
+    for f in (1, 24, 48): s.frame_set(f); q = world_to_camera_view(s, c, Vector((0, 0, 0))); w.append(max(abs(q.x - .5), abs(q.y - .5)))
+    assert .001 < max(w) < .03, w; return f'subject never more than {max(w) * 100:.1f}% from the middle, with hand shake'
+
+
+@test
+def t_light():
+    s = empty_scene(); o = shape('uv_sphere', (0, 0, 0), 1, pbr('clay', (.6, .6, .6), .8)); camera([o], angle=0); three_point([o]); a = picture(os.path.join(TMP, 'light.png')); h, w = a.shape[:2]; l, r = a[h // 2, int(w * .40), :3].mean(), a[h // 2, int(w * .60), :3].mean(); assert .25 < l < .97 and l > r, (l, r); return f'key side {l:.2f}, shadow side {r:.2f} of full brightness'
+
+
+@test
+def t_bounce():
+    s = empty_scene(size=(160, 90)); shape('plane', (0, 0, 0), 6, pbr('white', (.8, .8, .8), 1)); shape('cube', (-1.6, 0, 1), 2, pbr('red', (.8, .03, .02), 1)); l = link(D.objects.new('sun', D.lights.new('sun', 'SUN'))); l.rotation_euler = (0, .9, 0); l.data.energy = 3; c = link(D.objects.new('c', D.cameras.new('c'))); c.location = (1, -5, 4); c.rotation_euler = (Vector((-.2, 0, 0)) - c.location).to_track_quat('-Z', 'Y').to_euler(); s.camera = c; s.render.engine = 'CYCLES'; s.cycles.samples = 48; out = {}
+    p = world_to_camera_view(s, c, Vector((-.42, 0, 0))) if bpy.context.view_layer.update() is None else None
+    for n in (0, 4): s.cycles.max_bounces = n; a = picture(os.path.join(TMP, f'bounce{n}.png')); y, x = int((1 - p.y) * 90), int(p.x * 160); q = a[y - 2:y + 3, x - 1:x + 4, :3].mean((0, 1)); out[n] = q[0] / max(q[2], 1e-3)
+    assert out[4] > out[0] * 1.05, out; return f'red to blue on the white floor beside the red block: {out[0]:.2f} without and {out[4]:.2f} with bounced light'
+
+
+@test
+def t_mask():
+    s = empty_scene(); a = shape('uv_sphere', (-.8, 0, 0), 1, pbr('a', (.5, .5, .5)), 'ball'); b = shape('cube', (.8, 0, 0), 1, pbr('b', (.5, .5, .5)), 'box'); camera([a, b], angle=0); three_point([a, b]); s.eevee.taa_render_samples = 16; N, L, r, c, end = object_mask(['ball']); end(c.outputs['Matte']); p = picture(os.path.join(TMP, 'mask.png')); h, w = p.shape[:2]; l, q = p[:, :w // 2, 0].mean(), p[:, w // 2:, 0].mean(); assert l > .08 and q < .005, (l, q); return f'mask covers {l:.0%} of the left half and {q:.1%} of the right half'
+
+
+@test
+def t_passes():
+    s = empty_scene(); o = shape('uv_sphere', (0, 0, 0), 1, pbr('p', (.7, .2, .1), .3)); camera([o]); three_point([o]); s.render.engine = 'CYCLES'; s.cycles.samples = 16; v = bpy.context.view_layer; flags = [f'use_pass_{k}_{x}' for k in ('diffuse', 'glossy') for x in ('direct', 'indirect', 'color')]
+    for f in flags + ['use_pass_environment']: setattr(v, f, True)
+    s.view_settings.view_transform = 'Standard'; whole = picture(os.path.join(TMP, 'whole.png')); N, L, r, end = comp(); parts = []
+    def mix(op, x, y): n = N.new('ShaderNodeMix'); n.data_type, n.blend_type, n.clamp_result = 'RGBA', op, False; f = [i for i in n.inputs if i.type == 'VALUE'][0]; f.default_value = 1; q = [i for i in n.inputs if i.type == 'RGBA']; L.new(x, q[0]); L.new(y, q[1]); return next(i for i in n.outputs if i.type == 'RGBA')
+    for k in ('Diffuse', 'Glossy'): parts.append(mix('MULTIPLY', mix('ADD', r.outputs[f'{k} Direct'], r.outputs[f'{k} Indirect']), r.outputs[f'{k} Color']))
+    end(mix('ADD', mix('ADD', *parts), r.outputs['Environment'])); again = picture(os.path.join(TMP, 'again.png')); e = abs(whole[..., :3] - again[..., :3]).mean(); assert e < .02, e; return f'light parts put together again differ by {e:.4f} from the finished picture'
+
+
+@test
+def t_sound():
+    import numpy as np, wave; f = os.path.join(TMP, 'beat.wav'); sr = 48000; t = np.arange(sr * 2) / sr; y = sum(np.where((t >= b) & (t < b + .15), np.sin(2 * np.pi * 60 * t), 0) for b in (0, .5, 1, 1.5)); w = wave.open(f, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((y * 30000).astype(np.int16).tobytes()); w.close()
+    v = loudness(f, 24, 48); up = [i for i in range(1, 48) if v[i] > v[i - 1] + .1 and v[i] > .5]; assert all(any(abs(i - k) <= 1 for i in up) for k in (12, 24, 36)), up; return f'beats at 0.5, 1 and 1.5 s found on frames {up}'
+
+
+@test
+def t_tracking():
+    s = empty_scene(frames=30, size=(640, 360)); r = random.Random(5); mats = [pbr(f'm{i}', c, 1) for i, c in enumerate([(.9, .9, .9), (.02, .02, .02), (.8, .1, .1), (.1, .3, .8)])]; shape('plane', (0, 6, 0), 40, pbr('floor', (.35, .35, .35), 1))
+    for i in range(130): q = shape('cube', (r.uniform(-4, 4), r.uniform(-1, 9), r.uniform(0, 2.6)), r.uniform(.12, .3), mats[i % 4]); q.rotation_euler = [r.random() * 3 for _ in range(3)]
+    s.world.node_tree.nodes['Background'].inputs[0].default_value = (1, 1, 1, 1); s.eevee.taa_render_samples = 8; c = link(D.objects.new('c', D.cameras.new('c'))); s.camera = c; c.data.lens = 35; folder = os.path.join(TMP, 'clip'); os.makedirs(folder, exist_ok=True)
+    for f, x in ((1, -1.4), (30, 1.4)): c.location = (x, -6, 1.6 + x * .1); c.rotation_euler = (math.radians(86), 0, x * .06); c.keyframe_insert('location', frame=f); c.keyframe_insert('rotation_euler', frame=f)
+    s.render.image_settings.file_format = 'PNG'; s.render.filepath = os.path.join(folder, 'f_'); bpy.ops.render.render(animation=True); clip, e = track(os.path.join(folder, 'f_0001.png'), 30, 35); n = len(clip.tracking.tracks); assert e < .6, (e, n); return f'{n} points followed over 30 frames, error {e:.2f} pixels'
+
+
+if __name__ == '__main__':
+    argv = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []; want = argv[argv.index('--test') + 1] if '--test' in argv else 'all'; bad = 0
+    for n in (T if want == 'all' else want.split(',')):
+        t = time.time()
+        try: r = 'ok    ' + T[n]()
+        except Exception as e: bad += 1; r = f'FAILED {type(e).__name__}: {e} (line {e.__traceback__.tb_next.tb_lineno if e.__traceback__.tb_next else "?"})'
+        print(f'TEST {n:9s} {r}  [{time.time() - t:.1f} s]', flush=True)
+    print(f'TEST done, {bad} failed'); sys.exit(1 if bad else 0)

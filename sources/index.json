@@ -3600,6 +3600,89 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0074",
+   "title": "Two concept lists for 3D films with a brief",
+   "credit": "Lists shared by the owner of this repo. Checked against Blender 5.3.1",
+   "url": "https://docs.blender.org/manual/en/5.3/",
+   "type": "list",
+   "version": "Blender 5.3.1",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "156 concepts in ten groups and 50 more, each with when, when not and how",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/references/blender-concepts.md",
+      "skills/blender-film/references/blender-concepts-video.md"
+     ]
+    },
+    {
+     "item": "From a plain wish to a plan in eight steps",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/SKILL.md"
+     ]
+    },
+    {
+     "item": "Geometry nodes, IK, rigid body, cloth, liquid, fire, camera, light, bounced light, cryptomatte, light passes, sound values and camera tracking, each with a measuring test",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/blocks.py"
+     ]
+    },
+    {
+     "item": "Scene check before a render",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/check_scene.py"
+     ]
+    },
+    {
+     "item": "Render queue with checkpoints and recovery",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/render_shots.py"
+     ]
+    },
+    {
+     "item": "Film check: black, flicker, jumps, length, sound",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/check_film.py"
+     ]
+    },
+    {
+     "item": "Camera tracking on real footage. Tested only on a clip made in Blender",
+     "status": "unverified",
+     "used_in": [
+      "skills/blender-film/scripts/blocks.py"
+     ]
+    },
+    {
+     "item": "Material picture maps, triplanar and smoke alone: in the blocks, not tested",
+     "status": "unverified",
+     "used_in": [
+      "skills/blender-film/scripts/blocks.py"
+     ]
+    },
+    {
+     "item": "Full character rigs, faces, lip sync, hair and destruction: explained, not built",
+     "status": "unverified",
+     "used_in": [
+      "skills/blender-film/references/blender-concepts.md"
+     ]
+    },
+    {
+     "item": "Frame interpolation with RIFE and making 3D from pictures: read about, not run",
+     "status": "unverified",
+     "used_in": [
+      "skills/blender-film/references/blender-concepts-video.md"
+     ]
+    }
+   ]
   }
  ]
 }

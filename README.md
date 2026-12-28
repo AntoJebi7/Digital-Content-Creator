@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="272 styles: 25 promo videos and edits, 51 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 22 skills, 12 business types, 193 moving previews, 60 credited sources, 509 linked resources, 41 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="272 styles: 25 promo videos and edits, 51 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 23 skills, 12 business types, 193 moving previews, 61 credited sources, 510 linked resources, 41 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -317,6 +317,7 @@ Hotel systems, sales, billing, support, stock and reports. Most screens have two
 | A screenshot, explained | Spotlight Tour, Magnifier, Raised Parts, Big Detail, Drawing Sheet, Colour Blocks, Card Stack, Before and After | [screenshot styles](skills/screenshot-styles/SKILL.md) |
 | One strong shot or scene change | Crash Zoom, Pointer Tour, Lifted Parts, Dealt Cards, Broken Scale, Circle Opening and 27 more | [shot moves](skills/shot-moves/SKILL.md) |
 | Things that fall, stack, topple or swing with real weight | Letters Find Their Place, Domino Row, Parcels Pile Up, Swinging Sign | [physics scenes](skills/physics-scenes/SKILL.md) |
+| "A cinematic rainy street", "a realistic product film": say what, the skill decides how | Plan, tested Blender blocks, scene check, render that goes on after a stop | [Blender film](skills/blender-film/SKILL.md) |
 | A 3D scene that looks filmed, made in code | Night lamp on a wet floor, Softbox studio, plus a kit of light, air and surface effects and a Blender scene in eight steps | [cinematic 3D](skills/cinematic-3d/SKILL.md) |
 | A presentation | Clear White, Light and Dark, Night Stage, Swiss Column, Magazine Serif, Colour Band, Soft Tint, Board Report, Big Words, Technical Sheet | [slide deck](skills/slide-deck/SKILL.md) |
 | A popular app on screen | WhatsApp, Instagram, Instagram messages, Telegram, Messenger, Gmail, ChatGPT, Google Maps, Uber, Spotify, LinkedIn, X, Slack, TikTok, YouTube, Microsoft Teams, Airbnb, Google Calendar, Threads, Netflix, Notion, Trello, Uber Eats, DoorDash, Facebook, Amazon, Booking.com, PayPal, Discord, Apple Music, Snapchat, Pinterest, Reddit, any website in a browser. iPhone, Android, tablet, Windows or Mac | [app screens](skills/app-screens/SKILL.md) |
