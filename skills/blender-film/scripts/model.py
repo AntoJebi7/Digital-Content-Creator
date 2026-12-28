@@ -34,7 +34,7 @@ def box(objs):
     P = [o.matrix_world @ Vector(c) for o in objs if o.type == 'MESH' for c in o.bound_box]; return Vector(map(min, zip(*P))), Vector(map(max, zip(*P)))
 def pictures(objs): return {n.image for o in objs for m in o.material_slots if m.material and m.material.node_tree for n in m.material.node_tree.nodes if n.type == 'TEX_IMAGE' and n.image}
 def inside_out(bm):
-    """Parts whose faces look inward or in both directions. Works on a welded copy, because seams split a skin into pieces."""
+    """Faces that look the wrong way, part by part: turning exactly these makes the part right. Works on a welded copy, because seams split a skin into pieces."""
     c = bm.copy(); c.faces.ensure_lookup_table(); tag = c.faces.layers.int.new('from'); L = []; seen = set()
     for i, f in enumerate(c.faces): f[tag] = i
     size = max((max(v.co[k] for v in c.verts) - min(v.co[k] for v in c.verts) for k in range(3)), default=0) if c.verts else 0; bmesh.ops.remove_doubles(c, verts=c.verts, dist=1e-5 * size)
@@ -47,7 +47,10 @@ def inside_out(bm):
                 for g in e.link_faces:
                     if g not in seen: seen.add(g); st.append(g)
         E = {e for x in part for e in x.edges}; edge = sum(len(e.link_faces) == 1 for e in E) / len(E); mixed = sum(len(e.link_faces) == 2 and not e.is_contiguous for e in E); m = sum((x.calc_center_median() for x in part), Vector()) / len(part); v = sum((x.calc_center_median() - m).dot(x.normal) * x.calc_area() for x in part)
-        if mixed or edge < .15 and len(part) > 3 and v < 0: L.append(([x[tag] for x in part], bool(mixed)))
+        if mixed or edge < .15 and len(part) > 3 and v < 0:                               # let Blender agree on one side, then flip only what differs. A skin that cannot agree (a strip with a twist) stays
+            old = {x: x.normal.copy() for x in part}; bmesh.ops.recalc_face_normals(c, faces=part); turned = [x for x in part if x.normal.dot(old[x]) < 0]
+            if edge >= .15 and sum(x.calc_area() for x in turned) > .5 * sum(x.calc_area() for x in part): k = set(turned); turned = [x for x in part if x not in k]
+            if turned: L.append(([x[tag] for x in turned], False))
     c.free(); return L
 def inspect(objs, name=None):
     M = [o for o in objs if o.type == 'MESH']; assert M, 'no mesh in this file'; lo, hi = box(M); d = hi - lo; R = {'objects': len(M), 'triangles': 0, 'size_m': [round(x, 3) for x in d], 'bottom_m': round(lo.z, 3), 'skeleton': any(o.type == 'ARMATURE' for o in objs), 'movements': [a.name for a in bpy.data.actions]}; P = []

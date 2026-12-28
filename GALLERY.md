@@ -173,6 +173,29 @@ change on its beat.
 </td>
 <td width="33%" valign="top">
 
+<a href="showcase/promo-ui-motion-live.webp"><img src="showcase/promo-ui-motion-live.webp" width="100%" alt="Living Interface"></a>
+
+**Living Interface**<br>A real looking interface is used from start to result: a natural pointer or finger, every state of every button, pages that flow into each other.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a Living Interface film for
+[product], [seconds] seconds,
+[ratio]. Show one task from start to
+result: [task]. Use the real layout,
+words and colours of the product.
+Steps: [three to five actions]. End
+on [result] and [link].
+```
+
+<b>Good for:</b> software, apps, shops, dashboards, feature clips, app ads.<br><b>Sizes:</b> any size, 16:9, 9:16, 1:1.<br><b>Credit:</b> <a href="https://github.com/AntoJebi7/Digital-Content-Creator">The owner of this repo</a> (S-0086). Our own films, engine and sample brands.
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="showcase/promo-laptop-live.webp"><img src="showcase/promo-laptop-live.webp" width="100%" alt="White Laptop"></a>
 
 **White Laptop**<br>A plain laptop opens and the camera goes into the real product on its screen.
@@ -193,6 +216,8 @@ logo and [link]. Size [ratio].
 </details>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/promo-window-live.webp"><img src="showcase/promo-window-live.webp" width="100%" alt="Clean Window"></a>
@@ -214,8 +239,6 @@ line under each step. Size [ratio].
 </details>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/promo-angle-live.webp"><img src="showcase/promo-angle-live.webp" width="100%" alt="Tilted Screen"></a>
@@ -258,6 +281,8 @@ show [task]. White background. Size
 </details>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/promo-split-live.webp"><img src="showcase/promo-split-live.webp" width="100%" alt="Big Words"></a>
@@ -279,8 +304,6 @@ words or fewer: [benefits]. Size
 </details>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/cam-screenshots-live.webp"><img src="showcase/cam-screenshots-live.webp" width="100%" alt="Screenshots to Film"></a>
@@ -324,6 +347,8 @@ screen. Headline: [headline]. Size
 </details>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/cam-recording-live.webp"><img src="showcase/cam-recording-live.webp" width="100%" alt="Recording, Closer"></a>
@@ -345,8 +370,6 @@ details]. Headline: [headline]. Size
 </details>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/guided-demo-live.webp"><img src="showcase/guided-demo-live.webp" width="100%" alt="Guided Demo"></a>
@@ -387,6 +410,8 @@ the other.
 </details>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/film-drafts-live.webp"><img src="showcase/film-drafts-live.webp" width="100%" alt="Film and Drafts"></a>
@@ -410,8 +435,6 @@ of the film.
 </details>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/moving-storyboard-live.webp"><img src="showcase/moving-storyboard-live.webp" width="100%" alt="Moving Storyboard"></a>
@@ -456,6 +479,8 @@ for the landing.
 </details>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/physics-dominoes-live.webp"><img src="showcase/physics-dominoes-live.webp" width="100%" alt="Domino Row"></a>
@@ -478,8 +503,6 @@ domino.
 </details>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="showcase/physics-parcels-live.webp"><img src="showcase/physics-parcels-live.webp" width="100%" alt="Parcels Pile Up"></a>

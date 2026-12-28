@@ -63,11 +63,20 @@ def cuts_self(v, f):
     return [(a, b) for a, b in tree(v, f).overlap(tree(v, f)) if a < b and not F[a] & F[b]]
 
 
+CLEAN = set()
+
+
+def print_of(o):
+    """Short fingerprint of a form: points, faces, pictures, modifiers."""
+    m = o.data; v = np.empty(len(m.vertices) * 3, np.float32); m.vertices.foreach_get('co', v); f = np.empty(len(m.loops), np.int32); m.loops.foreach_get('vertex_index', f)
+    return hash((v.tobytes(), f.tobytes(), len(m.polygons), len(m.uv_layers), m.users == 1, tuple(round(x, 4) for x in o.dimensions), tuple((q.type, q.show_render) for q in o.modifiers)))
+
+
 # ---------- 1 to 15: form ----------
 def q_mesh(A):
-    for o in seen():
+    def form(o):
         me = o.data; bm = bmesh.new(); bm.from_mesh(me); n = o.name; keys = bool(me.shape_keys); one = me.users == 1 and not keys; size = size_of(o)
-        if not len(bm.verts): bm.free(); continue
+        if not len(bm.verts): bm.free(); return
 
         def mend(work, me=me):
             b = bmesh.new(); b.from_mesh(me); work(b); b.to_mesh(me); b.free(); me.update()
@@ -112,18 +121,28 @@ def q_mesh(A):
         if 3 < len(me.polygons) < 60000:
             v, f = shape(o); q = cuts_self(v, f) if len(f) < 60000 else []
             if q: found(7, n, f'{len(q)} pairs of faces cross inside one object', 'parts pushed through each other or a bad bend', 'fine for hidden joins. Otherwise join by Boolean or move', 'NOTE')
-        m = o.matrix_world; z = m.to_scale()
+    known = set()                                                                 # 400 trees from three forms are three forms to check
+    for o in seen():
+        k = (o.data.name, bool(o.modifiers) and o.name)
+        if k not in known:
+            known.add(k); sign = (k, print_of(o)); i = len(L)
+            if sign not in CLEAN: form(o); len(L) == i and CLEAN.add(sign)       # unchanged since it was found clean: nothing new to see
+        n = o.name; m = o.matrix_world; z = m.to_scale()
         if any(x != x or abs(x) > 1e6 for r in m for x in r): found(14, n, 'has no valid place', 'a broken driver or physics', 'reset the transform')
         elif min(map(abs, z)) < 1e-5: found(14, n, 'has size 0 in one direction', 'scale 0', 'set the scale')
         elif m.determinant() < 0: found(14, n, 'mirrored by a negative scale', 'scaled by -1', 'apply the scale and turn the faces', do=plain(o) and (lambda o=o: apply_scale(o)))
         elif max(z) / min(z) > 1.02: found(15, n, 'scale ' + ' x '.join(f'{x:.2f}' for x in z), 'stretched as an object', 'apply the scale. Needed for physics, bevels and pictures on it', 'REPAIR' if o.rigid_body else 'NOTE', do=plain(o) and (lambda o=o: apply_scale(o)))
-    M = [o for o in seen() if len(o.data.polygons) < 60000][:150]; B = {o: world.foot(o) for o in M}
+    M = [o for o in seen() if len(o.data.polygons) < 60000][:150]; B = {o: world.foot(o) for o in M}; kept = {}
+
+    def solid(o):                                                                 # each form is built once, not once for every neighbour
+        if o not in kept: v, f = shape(o); kept[o] = (some(v, 300), tree(v, f))
+        return kept[o]
     for i, a in enumerate(M):
         for b in M[i + 1:]:
             if any(B[a][0][k] > B[b][1][k] + .002 or B[b][0][k] > B[a][1][k] + .002 for k in range(3)): continue
             if hit := world.same_plane(a, b):
                 found(9, f'{a.name}, {b.name}', 'share a surface and will flicker', 'both lie in exactly the same place', 'move one by 2 mm or delete the hidden one' + (', needed only when the camera looks from below' if hit == 'below' else ''), 'NOTE' if hit == 'below' else 'REPAIR')
-            elif not family(a, b) and not (a.rigid_body and b.rigid_body) and max(depth(some(shape(a)[0], 300), tree(*shape(b))), depth(some(shape(b)[0], 300), tree(*shape(a)))) > .02 * min(size_of(a), size_of(b)): found(8, f'{a.name}, {b.name}', 'stand inside each other', 'placed without looking at the size', 'move one, unless it is meant, such as a post in the ground', 'NOTE')
+            elif not family(a, b) and not (a.rigid_body and b.rigid_body) and max(depth(solid(a)[0], solid(b)[1]), depth(solid(b)[0], solid(a)[1])) > .02 * min(size_of(a), size_of(b)): found(8, f'{a.name}, {b.name}', 'stand inside each other', 'placed without looking at the size', 'move one, unless it is meant, such as a post in the ground', 'NOTE')
 
 
 def family(a, b):
@@ -716,7 +735,8 @@ def ask(argv):
     A = p.parse_args(argv); S = scene(); pick = lambda t: [bpy.data.objects[n] for n in t.split(',') if n]
     if A.test: return A
     x = [int(v) for v in A.frames.split('-')] if A.frames else [S.frame_start, S.frame_end]; A.span = list(range(x[0], x[-1] + 1)); A.cut = [int(v) for v in A.cuts.split(',') if v] + [m.frame for m in S.timeline_markers if m.camera]
-    A.ground = pick(A.ground) or [o for o in seen() if re.search(r'ground|terrain|floor|road|path|street|pavement|sidewalk|lawn|(?<![a-z])(grass|land|sand|snow|deck)(?![a-z])', o.name, re.I) and not world.air(o)]; A.moving = pick(A.moving) or travellers(A.span); A.stairs = pick(A.stairs) or [o for o in seen() if re.search(r'stair|steps', o.name, re.I)]
+    A.moving = pick(A.moving) or travellers(A.span)                              # first who moves: the floor inside a car is no ground
+    A.ground = pick(A.ground) or [o for o in seen() if re.search(r'ground|terrain|floor|road|path|street|pavement|sidewalk|lawn|(?<![a-z])(grass|land|sand|snow|deck)(?![a-z])', o.name, re.I) and not world.air(o) and not any(o == q or o in q.children_recursive for q in A.moving)]; A.stairs = pick(A.stairs) or [o for o in seen() if re.search(r'stair|steps', o.name, re.I)]
     pt = lambda t: tuple(float(v) for v in t.split(',')); A.walk = [tuple(map(pt, w.split('>'))) for w in A.walk.split(';') if w]; A.door = [pt(d) for d in A.door.split(';') if d]; return A
 
 

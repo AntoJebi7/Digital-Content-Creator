@@ -95,6 +95,8 @@ ffmpeg -version | head -1; node --version
 ```
 Every still and film ends with a fit check for cut-off, overlapping or covered words. Fix what it lists. See [safe-areas.md](references/safe-areas.md).
 
+Interfaces that are used on screen (buttons, forms, menus, charts, pages that flow into each other) are built with `kit/ui` and rendered with the same `kit/render.mjs`. The guide is [ui-motion](../promo-video/references/ui-motion.md).
+
 Chrome or Chromium must exist for explainer renders (`kit/render.mjs` looks in the usual places and `$CHROME_PATH`).
 
 ## Adding a style later

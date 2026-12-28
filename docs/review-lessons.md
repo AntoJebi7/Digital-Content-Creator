@@ -119,6 +119,10 @@ Every correction a client or user makes is written here the same day: what was w
 | A repair against dots also took the rain rings and made puddles dull | A repair is only done when the picture still has everything it should have. Each layer fades by its own size | Before and after side by side, not only the number |
 | Blood drops hung as round balls | Drops fly in curves, get long and lie flat | `motion.hangs` |
 | A car was still rolling when the shot ended | Braking takes twice as long as the same way at full speed. Plan the stop first, then the start | `drive` says `stops: True` |
+| New words came while the old ones were still there, so two sentences lay on each other for a moment | Old words leave first. New ones wait until their place is free, also inside a box that still grows | Look at pictures from the middle of a change, not only at the resting screens |
+| Words disappeared under their own button while it moved | What is lifted takes everything on it along. What leaves stays above the thing it belonged to | `ui.mjs check` |
+| A carried card, a menu entry or a loader flew in from a wrong place | New things in an open box only fade in. They do not repeat the entrance of the box | `ui.mjs check` finds jumps |
+| Every test was green and a real downloaded car still stopped the check | Test each tool also on real files from outside: turned main parts, floors inside, pictures with fine structure | One full film from start to end before saying it works |
 
 ## Adding a lesson
 

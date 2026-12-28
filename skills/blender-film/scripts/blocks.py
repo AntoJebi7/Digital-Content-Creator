@@ -68,7 +68,7 @@ def texel(o, n):
     i = next((l.from_node for l in n.inputs['Color'].links if l.from_node.type == 'TEX_IMAGE' and l.from_node.image), None)
     if not i or not i.image.size[0] or o.type != 'MESH' or not o.data.uv_layers.active: return None
     me = o.data; uv = me.uv_layers.active.data; A = B = 0.0; k = next((float(l.from_node.inputs['Scale'].default_value[0]) for l in i.inputs['Vector'].links if l.from_node.type == 'MAPPING'), 1.0); z = o.matrix_world.to_scale()
-    for p in me.polygons[::max(1, len(me.polygons) // 400)]: q = [uv[j].uv for j in p.loop_indices]; B += abs(sum(q[a].x * q[a - 1].y - q[a - 1].x * q[a].y for a in range(len(q)))) / 2; A += p.area * abs(z.x * z.y * z.z) ** (2 / 3)
+    for p in me.polygons[:][::max(1, len(me.polygons) // 400)]: q = [uv[j].uv for j in p.loop_indices]; B += abs(sum(q[a].x * q[a - 1].y - q[a - 1].x * q[a].y for a in range(len(q)))) / 2; A += p.area * abs(z.x * z.y * z.z) ** (2 / 3)
     return 4 * math.sqrt(A / B) / i.image.size[0] / max(abs(k), 1e-6) if B > 1e-12 else None
 
 
@@ -373,6 +373,10 @@ def track(clip_file, frames, focal=None, sensor=36, auto=True):
 # ================= tests =================
 T = {}
 def test(f): T[f.__name__[2:]] = f; return f
+@test
+def t_texel():                                                                 # a plane of 2 m with a 64 pixel picture: four pixels are 12.5 cm, whatever the number of faces
+    bpy.ops.mesh.primitive_grid_add(size=2, x_subdivisions=40, y_subdivisions=40); o = bpy.context.object; m = D.materials.new('texel'); m.use_nodes = True; t = m.node_tree; i = t.nodes.new('ShaderNodeTexImage'); i.image = D.images.new('texel', 64, 64); n = t.nodes.new('ShaderNodeNormalMap'); t.links.new(i.outputs[0], n.inputs['Color'])
+    t.links.new(n.outputs[0], next(q for q in t.nodes if q.type == 'BSDF_PRINCIPLED').inputs['Normal']); o.data.materials.append(m); x = texel(o, n); assert x and abs(x - .125) < .002, x; assert abs(finest(m, o) - .125) < .002, finest(m, o); return f'{x * 100:.1f} cm for four pixels'
 TMP = os.path.join(tempfile.gettempdir(), 'blender-blocks'); os.makedirs(TMP, exist_ok=True)
 
 

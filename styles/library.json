@@ -2016,6 +2016,35 @@
    "credit_note": "Our own film, engine and sample brand"
   },
   {
+   "id": "promo-ui-motion",
+   "name": "Living Interface",
+   "kind": "promo",
+   "skill": "promo-video",
+   "source": "S-0086",
+   "ready": true,
+   "look": "A real looking interface is used from start to result: a natural pointer or finger, every state of every button, pages that flow into each other.",
+   "suits": [
+    "software",
+    "apps",
+    "shops",
+    "dashboards",
+    "feature clips",
+    "app ads"
+   ],
+   "not_for": [
+    "products without a screen",
+    "stories about people"
+   ],
+   "formats": [
+    "any size",
+    "16:9",
+    "9:16",
+    "1:1"
+   ],
+   "prompt": "Make a Living Interface film for [product], [seconds] seconds, [ratio]. Show one task from start to result: [task]. Use the real layout, words and colours of the product. Steps: [three to five actions]. End on [result] and [link].",
+   "credit_note": "Our own films, engine and sample brands"
+  },
+  {
    "id": "promo-laptop",
    "name": "White Laptop",
    "kind": "promo",

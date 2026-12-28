@@ -125,6 +125,7 @@ def t_physics():
 
 def t_place():
     def land(): new(); return box('ground', (20, 20, .2), (0, 0, -.1))
+    land(); c = box('van', (2, 1, 1), (0, 0, .6)); f = box('InteriorFloor', (1, .5, .1)); f.parent = c; [(setattr(c, 'location', (x, 0, .6)), c.keyframe_insert('location', frame=t)) for t, x in ((1, 0), (24, 4))]; A = qa.ask([]); say([o.name for o in A.ground] == ['ground'], f'place: the floor inside a car is no ground, ground is {[o.name for o in A.ground]}')
     g = land(); box('crate', (1, 1, 1), (3, 0, .5)); A = args(ground=[g], span=[1], walk=[((-5, 0), (8, 0))], door=[(-3, 3)]); quiet('place', A)
     g = land(); box('crate', (1, 1, 1), (3, 0, 1.4)); expect('place', args(ground=[g], span=[1]), [61], [61], 'floats')
     g = land(); box('crate', (1, 1, 1), (3, 0, -.2)); expect('place', args(ground=[g], span=[1]), [62], [62], 'too deep')

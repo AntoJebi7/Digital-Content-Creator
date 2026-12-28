@@ -152,6 +152,28 @@
    "instead": "words, stills and music with FFmpeg"
   },
   {
+   "name": "living interfaces",
+   "for": "screens that are used: states of buttons and fields, drag and drop, menus, charts, pages that flow into each other, pointer, keys and finger, with a check for every click",
+   "engine": "browser, FFmpeg",
+   "files": [
+    "skills/video-studio/kit/ui/motion.js",
+    "skills/video-studio/kit/ui/parts.js",
+    "skills/video-studio/kit/ui/ui.mjs",
+    "skills/promo-video/references/ui-motion.md"
+   ],
+   "needs": [
+    "node",
+    "chrome",
+    "ffmpeg"
+   ],
+   "state": "proven",
+   "test": "node skills/video-studio/kit/ui/ui.mjs test",
+   "proof": [
+    "showcase/promo-ui-motion-live.webp"
+   ],
+   "instead": "screen-rebuild or app-screens"
+  },
+  {
    "name": "camera and type moves",
    "for": "51 moves for screens and words",
    "engine": "browser, FFmpeg",

@@ -1,0 +1,11 @@
+// A help page: a search that suggests while somebody types, arrow keys, an answer that unfolds, words that get marked.
+const Q = ['Change my delivery address', 'Change my password', 'Charge my card again', 'Return an order'], A = { Return: ['How do I return an order?', 'Open Orders, choose the parcel and press Return. We send the label by email. Money comes back within five days.'], Change: ['Can I change my delivery address?', 'Yes, until the parcel leaves us. Open Orders, choose the parcel and press Address.'], Pay: ['Which cards do you take?', 'All common cards, bank transfer and gift cards.'] };
+UI.run({ state: { hits: [], mark: null, open: null, found: false }, view: (s, L) => {
+  const c = UI.parts(L, { accent: [196, 62, 28] }), tall = L.kind === 'tall', w = L.kind === 'wide' ? 1100 : 900, q = (s.v.find || '').toLowerCase();
+  return c.page(c.el({ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', paddingTop: c.px(tall ? 520 : s.found ? 90 : 190) }, c.el({ width: c.px(w), display: 'flex', flexDirection: 'column', gap: c.px(34), position: 'relative' }, c.text('How can we help?', 62, { key: 'title' }) + c.el({ position: 'relative', zIndex: 20 }, c.field({ key: 'find', hint: 'Ask a question', icon: 'search', size: 34 }, s)
+    + c.menu({ key: 'hits', open: s.hits.length > 0, items: s.hits.map((i) => ({ id: String(i), name: Q[i], html: `<span style="color:${c.rgb(c.dim)}">${Q[i].slice(0, q.length)}</span>${Q[i].slice(q.length)}` })), mark: s.mark, top: c.px(108), size: 32 }, s)) + c.col(Object.entries(A).map(([k, [t, b]]) => c.fold({ key: k, title: t, open: s.open === k, body: b }, s)).join(''), { gap: c.px(16) }))));
+} }, (f) => {
+  const look = (s, v) => { s.hits = Q.map((_, i) => i).filter((i) => Q[i].toLowerCase().startsWith(v.toLowerCase())); };
+  f.wait(.5).type('find', 'cha', { change: look, each: .13 }).wait(.3).type('find', 'nge my d', { change: look }).wait(.25).press('Down', (s) => { s.mark = '0'; }, { dur: .15 }).wait(.4);
+  f.press('Enter', (s) => { s.v.find = Q[0]; s.hits = []; s.mark = null; s.found = true; s.open = 'Change'; }, { dur: .5 }).wait(1.5).click('Return', (s) => { s.open = 'Return'; }, { dur: .5 }).wait(1.2).select('find').end(.9);
+});

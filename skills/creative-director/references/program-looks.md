@@ -16,7 +16,7 @@
 | **Photoshop style** | A picture put together cleanly: cut out, new ground, light that fits | Clean edges, same light direction, real shadow, retouch that nobody sees | [poster-generator](../../poster-generator/SKILL.md), [social-design](../../social-design/SKILL.md) | Changing a real person's face or body |
 | **Illustrator style** | Flat clean drawings, logos, icons | Few colours, even lines, exact curves as SVG | [logo-design](../../logo-design/SKILL.md), [animate](../../animate/SKILL.md) | Clip art |
 | **Canva style** | A neat post that was quick to make, with their own words | Clear order, one picture, brand colours, sizes for each app | social-design | The template everyone knows |
-| **Figma style**, "UI animation" | An app screen that moves by itself: buttons react, cards change into pages | Real screen, natural pointer, states that change smoothly | [screen-rebuild](../../screen-rebuild/SKILL.md), sleek | Invented functions |
+| **Figma style**, "UI animation" | An app screen that moves by itself: buttons react, cards change into pages | Real screen, natural pointer, states that change smoothly | [ui-motion](../../promo-video/references/ui-motion.md), with [screen-rebuild](../../screen-rebuild/SKILL.md) for the exact look of a real screen | Invented functions |
 | **Keynote style**, "Apple style" | Very calm, one thing on the screen, large short words | White or black, one object, one line, one number, much time | promo-video keynote | Many small texts |
 
 ## How to be sure

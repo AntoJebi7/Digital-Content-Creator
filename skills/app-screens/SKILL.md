@@ -21,7 +21,7 @@ A copied screen fails in two ways. It looks slightly wrong, or it behaves wrongl
    ```
    This saves the current version, its date, the official store pictures and a written design guide when there is one. Open every picture. For a website or desktop app, open the real page with [screen-capture](../screen-capture/SKILL.md) and take pictures at the size you need.
 2. **Read the rules of that app** in [app-rules.md](references/app-rules.md). They say what happens first, what follows and what never happens.
-3. **Write the job file** with the user's own words, names and prices. Start from a file in [examples](examples).
+3. **Write the job file** with the user's own words, names and prices. Start from a file in [examples](examples). When the product is invented or needs drag and drop, forms or several pages, use [ui-motion](../promo-video/references/ui-motion.md).
 4. **Draw stills first** and put them beside the store pictures from step 1. Compare the header, spacing, colours, icons, text sizes and bottom bar. Fix what differs.
 5. **Render**, then watch the whole film once.
    ```

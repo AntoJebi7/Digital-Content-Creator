@@ -32,6 +32,7 @@ Use it when there is a screenshot and no recording. With a recording use `my-scr
    node ../app-screens/scripts/screen.mjs examples/booking.json --stills 1,3,5
    node ../app-screens/scripts/screen.mjs examples/booking.json --format 9:16
    ```
+   For drag and drop, menus, pages that flow into each other or a finger, use the page in [ui-motion](../promo-video/references/ui-motion.md) instead.
 7. **Check** the first frame, one frame in each step and the last frame, which must match the screenshot.
 
 ## Rules

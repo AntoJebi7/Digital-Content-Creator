@@ -6186,6 +6186,148 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0086",
+   "title": "What was missing for interface films, 70 points",
+   "credit": "The owner of this repo",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "review",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "Component library with states: rest, hover, pressed, focus, locked, loading, success, error",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/ui/parts.js",
+      "skills/promo-video/examples/ui-motion/launch.js",
+      "skills/promo-video/examples/ui-motion/form.js"
+     ]
+    },
+    {
+     "item": "Dropdown, modal, drawer, tooltip, tabs, accordion, carousel, toast, form check",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/ui/parts.js",
+      "skills/promo-video/examples/ui-motion/form.js",
+      "skills/promo-video/examples/ui-motion/board.js",
+      "skills/promo-video/examples/ui-motion/help.js",
+      "skills/promo-video/examples/ui-motion/swipe.js"
+     ]
+    },
+    {
+     "item": "Drag and drop",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/ui/motion.js",
+      "skills/promo-video/examples/ui-motion/board.js",
+      "skills/promo-video/examples/ui-motion/dashboard.js"
+     ]
+    },
+    {
+     "item": "Shared elements, FLIP, reflow and component to component change",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/ui/motion.js",
+      "skills/promo-video/examples/ui-motion/shop.js",
+      "skills/promo-video/examples/ui-motion/resize.js"
+     ]
+    },
+    {
+     "item": "Nested navigation, kept state and kept scroll position",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/examples/ui-motion/nested.js",
+      "skills/promo-video/examples/ui-motion/shop.js"
+     ]
+    },
+    {
+     "item": "Natural pointer, dwell, keys, focus ring, touch, swipe, marked text, suggestions",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/ui/motion.js",
+      "skills/promo-video/examples/ui-motion/help.js",
+      "skills/promo-video/examples/ui-motion/swipe.js"
+     ]
+    },
+    {
+     "item": "Live numbers, several lines, area, donut, axis, filter, widgets that change places, plan over time",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/ui/parts.js",
+      "skills/promo-video/examples/ui-motion/dashboard.js",
+      "skills/promo-video/examples/ui-motion/launch.js"
+     ]
+    },
+    {
+     "item": "Design and motion tokens",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/ui/parts.js",
+      "skills/promo-video/references/ui-motion.md"
+     ]
+    },
+    {
+     "item": "Shape into shape and gradients that change",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/ui/parts.js",
+      "skills/promo-video/examples/ui-motion/launch.js"
+     ]
+    },
+    {
+     "item": "Checks for targets, states, overlap, contrast, fonts, jumps, same picture for the same second",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/ui/ui.mjs"
+     ]
+    },
+    {
+     "item": "Picture comparison between versions",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/ui/ui.mjs"
+     ]
+    },
+    {
+     "item": "Version without travel",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/ui/motion.js",
+      "skills/video-studio/kit/ui/ui.mjs"
+     ]
+    },
+    {
+     "item": "Layouts for 9:16, 16:9 and 1:1 with safe zones",
+     "status": "verified",
+     "used_in": [
+      "skills/video-studio/kit/ui/motion.js",
+      "skills/promo-video/references/ui-motion.md"
+     ]
+    },
+    {
+     "item": "Ten rules and the choice between real product, idea and advert",
+     "status": "verified",
+     "used_in": [
+      "skills/promo-video/references/ui-motion.md"
+     ]
+    },
+    {
+     "item": "Other browsers than Chrome",
+     "status": "unverified",
+     "used_in": [
+      "skills/promo-video/references/ui-motion.md"
+     ]
+    },
+    {
+     "item": "Mask transitions",
+     "status": "unverified",
+     "used_in": [
+      "skills/promo-video/references/ui-motion.md"
+     ]
+    }
+   ]
   }
  ]
 }

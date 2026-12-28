@@ -53,6 +53,10 @@ Simplify what is on screen. Show the three or four things that matter and not th
 
 No cuts: a cursor becomes a box, the box a button, the button a card, the card the logo, with edge light, real depth and motion blur. For launches and app ads that should feel quick. Read [sleek-ui](references/sleek-ui.md) and start from the sample in [sleek](sleek/film.js). It works in any size.
 
+## Living Interface, the one that is used
+
+Somebody uses the product: fills in a form, drags a card, opens a page. Every button has all its states, pages flow into each other and the pointer moves like a hand. Read [ui-motion](references/ui-motion.md) and copy one of nine films in [examples/ui-motion](examples/ui-motion). For real products show only what they can do.
+
 ## Four looks for recordings
 
 | Style | What you see | Best for |

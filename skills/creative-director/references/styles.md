@@ -10,8 +10,8 @@ To recognise a wish, not templates. Choose one, then make it for this subject. *
 | 4 | Kinetic Typography | Speech, slogans, songs | Words act out their meaning on the stressed syllable | 3 to 4 | video-studio, [effects.md](../../film-craft/references/effects.md) | 25 | Too fast to read |
 | 5 | Bold Typography Animation | Sales, events | One to four huge words, hard cuts, two colours | 4 | shot-moves | 14, 25 | Shouting from start to end |
 | 6 | Fluid Motion Graphics | Music, drinks, beauty | Soft forms that flow and join | 3 | SVG, shader | 25 | Blobs without a reason |
-| 7 | Smooth UI Animation | App details | Buttons, lists and panels with true timing | 2 | [screen-rebuild](../../screen-rebuild/SKILL.md) | 2 | Buttons that the app does not have |
-| 8 | Premium SaaS Animation | Business software | One real task from start to result | 3 | promo-video | 2 | Boxes floating over a gradient |
+| 7 | Smooth UI Animation | App details | Buttons, lists and panels with true timing | 2 | [ui-motion](../../promo-video/references/ui-motion.md), [screen-rebuild](../../screen-rebuild/SKILL.md) | 2 | Buttons that the app does not have |
+| 8 | Premium SaaS Animation | Business software | One real task from start to result | 3 | [ui-motion](../../promo-video/references/ui-motion.md) | 2 | Boxes floating over a gradient |
 | 9 | Apple-Style Product Presentation | Devices, apps | Product large, one word for each picture, exact light | 2 | promo-video, blender-film | 1 | Copying instead of learning |
 | 10 | Cinematic Brand Film | Who we are | People, place, light, a voice with something to say | 2 | video-use, blender-film | 3 | Could belong to a rival |
 | 11 | Luxury Commercial | Watch, perfume, hotel | Slow light over material, real sounds, nearly no words | 1 | blender-film, cinematic-3d | 5 | Gold and slow motion on everything |
