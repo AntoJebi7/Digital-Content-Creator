@@ -14,6 +14,8 @@ Ideas and numbers come from the [free guides of Etheron Club](https://etheronclu
 
 ## Words behind a person
 
+Tested tool: `scripts/behind.py`, see [word-led-films.md](word-led-films.md).
+
 | Does | Build | Use when | Source |
 |---|---|---|---|
 | Lets hair cover the word | Order: graded room, word, person. Highest matte row is the head line. Put the word's top just under it | Hook with one or two words | [same-footage-a-new-story] |

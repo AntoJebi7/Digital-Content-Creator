@@ -21,7 +21,7 @@
 | Time Remapping | Fast, slow, still, back | The same curve with other values | Tested as ramp |
 | Frame Interpolation | 25 to 50 or 60 | `edit.py smooth`. Look at hands, wheels and edges | Tested on simple movement |
 | Slow Motion Synthesis | No fast recording exists | Up to about 4 times. More looks like jelly | Tested on simple movement |
-| Background Removal | Person or product without a green wall | rembg for pictures. For video check each edge | Knowledge |
+| Background Removal | Person or product without a green wall | rembg for pictures. For film `behind.py --alpha` in [film-craft](../../film-craft/references/word-led-films.md) | Tested on two talking clips |
 | Object Removal | Small mark on a still wall | `edit.py remove`. Moving things need an AI tool or a new shot | Tested for a plain wall |
 | Rotoscoping | Hair and hands in front of graphics | Mask on key frames, move it between. Costs time | Knowledge |
 | Green Screen Keying | Filmed on green | `edit.py key`, then match light and grain | Tested |
@@ -30,7 +30,7 @@
 | Split-Screen Composition | Compare, two speakers | Equal framing, change one side at a time | Here |
 | Multi-Layer Compositing | Graphics behind a person | Back, person, front as own files with alpha | Alpha tested |
 | 2.5D Parallax | One photo must live | Layers and slow camera, less than 5% shift | Here |
-| Depth-Based Animation | Words behind mountains or people | Depth picture as a mask | Knowledge |
+| Depth-Based Animation | Words behind mountains or people | People: `behind.py` in film-craft. Mountains: depth picture as a mask | People tested |
 | Camera Projection | A photo as a place | Blender | Knowledge |
 | Match-Move Tracking | 3D in a clip | `blender-film` block `track` | Tested on a made clip |
 | Seamless Loop Creation | Web background | Same first and last state, or crossfade of the last half second | Here |

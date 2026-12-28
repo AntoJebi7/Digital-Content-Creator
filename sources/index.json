@@ -1873,12 +1873,12 @@
   },
   {
    "id": "S-0005",
-   "title": "Workflow guides: Kinetic Type, Motion as Code, Five Skills",
+   "title": "Workflow guides: Kinetic Type, Motion as Code, Five Skills, Level 5, Ink-Cel Shorts",
    "credit": "Visionary Clown (@visionaryclown.tv). Motion as Code builds on pdoom-video by mexicat, MIT. We took ideas only, no code and no files",
    "url": "https://instagram.com/visionaryclown.tv",
    "type": "PDF guides and a starter kit",
    "added": "2026-12-22",
-   "state": "in-progress",
+   "state": "done",
    "items": [
     {
      "item": "Kinetic type: spoken words as objects in depth, on red cards",
@@ -1924,9 +1924,34 @@
      ]
     },
     {
-     "item": "Level 5 Workflow and Ink Cel Shorts guides, matting, After Effects export",
+     "item": "Level 5: cue table, one hit per key word, storyboard before the render, one frame around all scenes",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/word-led-films.md"
+     ]
+    },
+    {
+     "item": "Kinetic type: person cut out of film so words stand behind them. Own tool with an openly licensed model",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/scripts/behind.py",
+      "skills/film-craft/references/word-led-films.md"
+     ]
+    },
+    {
+     "item": "Ink-Cel Shorts: steps for a drawn story short. The maker's MIT skill is linked, not installed or run",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/word-led-films.md"
+     ]
+    },
+    {
+     "item": "Kinetic type: After Effects export from the same data",
      "status": "unverified",
-     "why_not_used": "Not worked through yet"
+     "used_in": [
+      "skills/film-craft/references/word-led-films.md"
+     ],
+     "why_not_used": "After Effects is not on our computer, so it is written down as knowledge and not offered as a working export"
     }
    ]
   },

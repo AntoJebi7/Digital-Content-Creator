@@ -109,6 +109,8 @@ Every correction a client or user makes is written here the same day: what was w
 | A quick test beside a running Blender render made 50 of its pictures black, without a clear error | One Blender render at a time on one graphics card. Check every picture afterwards with [check_frames.py](../skills/cinematic-3d/blender/check_frames.py) | The script finds nothing |
 | Friends in a last fight looked like bodyguards of the main person | Equal people stand in one row, same size, and each gets the same time for their own strike | Cover the names. Nobody looks like the boss |
 | Effects were added because they exist, so the picture looked like a game | Name the reason in the scene for each effect and leave out the rest. See [fourteen words](../skills/cinematic-3d/references/fourteen-words.md) | The same still with the effect off. If nobody sees a difference, it goes |
+| A word behind a person shone faintly through their hair | The mask is often only partly solid in thick hair. Make it solid where the colour differs from the wall and keep only the thin outline soft | Zoom three times into hair and shoulders on a still |
+| A word behind a person could not be read | The head hid the middle letters. Move it above the head or choose a longer word | Someone who does not know the word reads it aloud |
 
 ## Adding a lesson
 

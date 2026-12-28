@@ -55,7 +55,8 @@ The scripts measure. They do not know whether a film is good. Say that to the us
 | "Can I post this?" | [publish.md](references/publish.md) |
 | "Something looks or sounds wrong" | [fault-finder.md](references/fault-finder.md) |
 | "Shorten the pauses", "cut my talking video", "repair this AI clip" | [cutting-recipes.md](references/cutting-recipes.md) |
-| "Words behind me", "put it on a phone or laptop", "change the brand colour" | [picture-recipes.md](references/picture-recipes.md), `scripts/picture.py` |
+| "Words behind me", "a story from my voice", "I want an After Effects file" | [word-led-films.md](references/word-led-films.md), `scripts/behind.py` |
+| "Put it on a phone or laptop", "change the brand colour" | [picture-recipes.md](references/picture-recipes.md), `scripts/picture.py` |
 | "A fresh opening, list, counter or ending" | [motion-recipes.md](references/motion-recipes.md) |
 | "Show me a guide for this kind of video" | [etheron-guides.md](references/etheron-guides.md), 205 links |
 | "Give me the prompts" | [prompts.md](references/prompts.md) |

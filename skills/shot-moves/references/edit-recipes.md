@@ -35,7 +35,7 @@ node ../scripts/shots.mjs ../examples/edit-moves.json --move subject-flash
 
 ## Real footage in these edits
 
-A cut-out is a transparent PNG with the same size as the shot. Make it with rembg and BiRefNet, both MIT. Check hair and fingers at full size. For moving footage cut the person out on every frame of the flash. Four to seven frames are enough. Outside the flash the normal clip plays, so no other frames need a cut-out. Put the title between the background and the cut-out and it stands behind the person.
+A cut-out is a transparent PNG with the same size as the shot. Make it with rembg and BiRefNet, both MIT. Check hair and fingers at full size. For moving footage cut the person out on every frame of the flash, for example with `behind.py --alpha` in film-craft. Four to seven frames are enough. Outside the flash the normal clip plays, so no other frames need a cut-out. Put the title between the background and the cut-out and it stands behind the person.
 
 ## The eleven films
 

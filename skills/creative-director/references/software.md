@@ -15,7 +15,7 @@ If the user owns the program and wants to go on there, give them good files: see
 | Text Animators | Letters one after another | Offset by letter, word or line |
 | Shape Layers | Vector movement | SVG or Canvas |
 | Track Mattes | A picture inside letters | `mask`, `clip-path`, alpha in FFmpeg |
-| Rotoscoping | Person in front of words | Masks by hand on key frames, rembg on pictures |
+| Rotoscoping | Person in front of words | `behind.py` in [film-craft](../../film-craft/references/word-led-films.md), masks by hand where it fails |
 | Motion Tracking | Word sticks to a thing | OpenCV points, Blender |
 | Puppet Pins | Bend a drawing | Mesh warp in Canvas, bones in Blender |
 | 3D Camera Tracking | 3D text in footage | `track` in blender-film |
