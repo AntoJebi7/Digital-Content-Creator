@@ -81,27 +81,33 @@ def find_wheels(car):
     """Parts called wheel, tyre or tire that touch the ground, not the steering wheel and not the spare one. A whole axle in one part is fine."""
     import re
     like = lambda o: re.search(r'wheel|tyre|tire', o.name, re.I) and not re.search(r'steer|spare|well|arch|house', o.name, re.I); L = [o for o in car.children_recursive if like(o) and not (o.parent and o.parent != car and like(o.parent)) and any(x.type == 'MESH' for x in [o, *o.children_recursive])]; lo, hi = whole(car); L = [o for o in L if whole(o)[0].z < lo.z + .08 * (hi.z - lo.z)]; return L
-def drive(car, way, start, end, speed=8.0, wheels=None, front='-Y', stop=True, name='drive'):
+def drive(car, way, start, end, speed=8.0, wheels=None, front='-Y', stop=True, name='drive', arrive=False):
     """Follows the road: the wheels turn exactly as far as the car rolls, the front ones steer, the body follows the slope, it brakes at the end.
-    car: the object everything hangs on. wheels: single objects or whole axles, found by name when not given. front: where the nose points in the model."""
+    car: the object everything hangs on. wheels: single objects or whole axles, found by name when not given. front: where the nose points in the model.
+    arrive=True shows the last stretch: the car comes into the picture on the road and stops at its end."""
     s = bpy.context.scene; fps = s.render.fps; L = np.array(way['line'] if isinstance(way, dict) else way); d = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(L, axis=0), axis=1))]); at = lambda x: Vector([np.interp(x, d, L[:, k]) for k in range(3)]); bpy.context.view_layer.update(); wheels = find_wheels(car) if wheels is None else list(wheels)
     for o in [car, *wheels]: o.animation_data_clear()
+    for o in [car, *wheels]:                                                     # driven before: back to the pose it had then, or a steered wheel becomes the new straight on
+        if 'before_drive' in o: z = o.scale.copy(); o.matrix_basis = Matrix([o['before_drive'][k:k + 4] for k in (0, 4, 8, 12)]); o.scale = z
     for w in wheels:
         if w.parent != car: m = w.matrix_world.copy(); w.parent = car; w.matrix_parent_inverse = car.matrix_world.inverted(); w.matrix_world = m
+    for o in [car, *wheels]: o['before_drive'] = [x for r_ in o.matrix_basis for x in r_]
     bpy.context.view_layer.update(); hub = {w: sum(whole(w), Vector()) / 2 for w in wheels}; W0 = car.matrix_world.copy(); face = {'-Y': -math.pi / 2, 'Y': math.pi / 2, 'X': 0, '-X': math.pi}[front]; f = Vector((math.cos(face), math.sin(face), 0)); w0 = {w: (W0.inverted() @ w.matrix_world).copy() for w in wheels}; own = {w: W0.inverted() @ hub[w] for w in wheels}; along = {w: (hub[w] - W0.translation).dot(f) for w in wheels}; rad = {w: (whole(w)[1].z - whole(w)[0].z) / 2 for w in wheels}; low = min([whole(w)[0].z for w in wheels] or [min(foot(o)[0].z for o in [car, *car.children_recursive] if o.type == 'MESH')]) - W0.translation.z
     if len(wheels) > 1:
         X_, Y_ = (max(h[k] for h in hub.values()) - min(h[k] for h in hub.values()) for k in (0, 1)); long = max(along.values()) - min(along.values()); assert long > .5 * max(X_, Y_) and long > 2 * min(rad.values()), f"front='{front}' cannot be right: the axles lie {'Y' if Y_ > X_ else 'X'} apart. Look at the model from the side"
     fa, ba = (max(along.values()), min(along.values())) if wheels else (max((c - W0.translation).dot(f) for o in [car, *car.children_recursive] if o.type == 'MESH' for c in foot(o)) * .6,) * 2
     if not wheels: ba = -fa
-    base = fa - ba; lift = .031; n = end - start + 1; run = min((n - 1) / fps * speed, d[-1] - base - .3); T = np.arange(n) / fps; v = np.full(n, speed)
-    if stop: brake = min(run * .6, speed ** 2 / 5); x = .8; X = []
-    else: brake = 0; x = .8; X = []
+    base = fa - ba; lift = .031; n = end - start + 1; free = d[-1] - base - .3; run = min((n - 1) / fps * speed, free)
+    x = .8; X = []; brake = 0
+    if stop:                                                                     # 2.5 m/s2 is a calm stop. Braking needs twice the time of the same way at full speed, so the way gets shorter
+        sec = max(.2, (n - 1) / fps - .6); brake = min(speed ** 2 / 5, speed * sec * .4); run = min(speed * sec - brake, free); brake = min(brake, run * .6)
+    off = max(0.0, free - run) if arrive else 0.0
     for i in range(n):
         X.append(min(x, run)); left = run - x; sp = speed if left > brake else math.sqrt(max(0, 2 * (speed ** 2 / (2 * brake)) * left)) if brake else speed; x += max(sp, .02) / fps
     for o in [car, *wheels]: o.rotation_mode = 'QUATERNION'
     Z0 = Matrix.Rotation(-face, 4, 'Z') @ W0.to_3x3().to_4x4(); last = {}; turned = {w: 0.0 for w in wheels}; was = {}
     for i in range(n):
-        B, A = at(X[i]), at(X[i] + base); u = (A - B).normalized(); r = u.cross(Vector((0, 0, 1))).normalized(); up = r.cross(u); R = Matrix((u, -r, up)).transposed().to_4x4(); M = Matrix.Translation(B + up * (lift - low) - u * ba) @ R @ Z0; l, q, z = M.decompose(); q = -q if car in last and last[car].dot(q) < 0 else q; last[car] = q; car.matrix_world = M; car.rotation_quaternion = car.rotation_quaternion if car.parent else q; ahead = at(X[i] + base + 1.0) - at(X[i] + base); steer = u.xy.angle_signed(ahead.xy, 0) if ahead.length > 1e-6 else 0; steer = max(-.6, min(.6, -steer))
+        B, A = at(off + X[i]), at(off + X[i] + base); u = (A - B).normalized(); r = u.cross(Vector((0, 0, 1))).normalized(); up = r.cross(u); R = Matrix((u, -r, up)).transposed().to_4x4(); M = Matrix.Translation(B + up * (lift - low) - u * ba) @ R @ Z0; l, q, z = M.decompose(); q = -q if car in last and last[car].dot(q) < 0 else q; last[car] = q; car.matrix_world = M; car.rotation_quaternion = car.rotation_quaternion if car.parent else q; ahead = at(off + X[i] + base + 1.0) - at(off + X[i] + base); steer = u.xy.angle_signed(ahead.xy, 0) if ahead.length > 1e-6 else 0; steer = max(-.6, min(.6, -steer))
         for c in ('location', 'rotation_quaternion'): car.keyframe_insert(c, frame=start + i)
         for w in wheels:
             ax = (Vector((0, 0, 1)).cross(f)).normalized(); I = W0.to_3x3().inverted(); c = M @ own[w]; turned[w] += (c - was.get(w, c)).dot(u) / rad[w]; was[w] = c; roll = Matrix.Rotation(turned[w], 4, (I @ ax).normalized()); st = Matrix.Rotation(steer if along[w] > (fa + ba) / 2 else 0, 4, (I @ Vector((0, 0, 1))).normalized()); m = w0[w]; p = Matrix.Translation(own[w]); local = p @ st @ roll @ p.inverted() @ m; lm = local if w.parent == car else None; assert lm is not None, f'{w.name} must hang on {car.name}'; b = w.matrix_parent_inverse.inverted() @ local; l, q, z = b.decompose(); q = -q if w in last and last[w].dot(q) < 0 else q; last[w] = q; w.location, w.rotation_quaternion = l, q
@@ -110,6 +116,9 @@ def drive(car, way, start, end, speed=8.0, wheels=None, front='-Y', stop=True, n
 
 
 # ---------- checks ----------
+PLANT = re.compile(r'(?<![a-z])(tree|fir|pine|birch|oak|palm|bush|hedge|shrub|plant|grass|fern|leaf|leaves|ivy|flower|reed)s?(?![a-z])', re.I)
+
+
 def check(ground, moving=(), frames=(1,), ignore=(), doors=()):
     """The whole scene: floating, buried, cutting into each other, same surface twice, wrong size, driving through things.
     doors: points people or cars must be able to reach, checked against the road."""
@@ -128,6 +137,8 @@ def check(ground, moving=(), frames=(1,), ignore=(), doors=()):
         for b in still[i + 1:]:
             if tops(a) is tops(b) or not near(a, b): continue
             if a.data == b.data and (a.matrix_world.translation - b.matrix_world.translation).length < 1e-3: bad.append(f'{a.name} lies exactly on {b.name}: flicker'); continue
+            if PLANT.search(a.name) and PLANT.search(b.name):                    # branches of neighbours touch in every wood, trunks do not
+                if (a.matrix_world.translation - b.matrix_world.translation).xy.length > .12 * max(B[a][1].x - B[a][0].x, B[b][1].x - B[b][0].x): continue
             n = model.overlap(a, b)
             if n > min(8, .5 * min(len(a.data.polygons), len(b.data.polygons))): bad.append(f'{a.name} cuts into {b.name}')
             elif same_plane(a, b) is True: bad.append(f'{a.name} and {b.name} share a surface: flicker')
@@ -213,6 +224,7 @@ def test(out):
     bpy.context.view_layer.update(); a = check([ter], [], (1,), ignore=[body.name] + [w.name for w in W], doors=[(28, 6)]); assert any('no road' in x for x in a), a; print('ok     a house without a road is noticed')
     r = road(ter, (-48, -6), (28, 1), 4.5, keep=[house], clear=T, park=(7, 8)); print('road:', {k: v for k, v in r.items() if k not in ('road', 'line')}, flush=True); assert not r['problems']; line = np.array(r['line'])[:, :2]; bpy.context.view_layer.update(); live = [o for o in T if not o.hide_render]; settle(live, ter); near = min(np.hypot(*(line - np.array(o.location.xy)).T).min() for o in live); assert near > 2.25 + .6; g2 = ch.Ground(ter); above = min(z - g2.z(x, y) for x, y, z in r['line']); assert above > 0, above; print(f"ok     road goes round the hill, {r['trees_gone']} trees gone, nearest tree {near:.1f} m from its middle, ground never above it")
     d = drive(body, r, 1, 260, 11, W); assert d['stops']; print('drive:', d); slip = []; h = []
+    place = lambda f: (s.frame_set(f), body.matrix_world.translation.copy())[1]; drive(body, r, 1, 100, 11, W, arrive=True); end = Vector(r['line'][-1]); left = (place(100) - end).length; still_ = (place(100) - place(97)).length; quick = (place(10) - place(9)).length * 24; assert left < 4.5 and still_ < .05 and quick > 9, (left, still_, quick); print(f'ok     arrives: {quick:.0f} m/s at first, then stands {left:.1f} m from the end of the road'); drive(body, r, 1, 260, 11, W)
     ground = ch.Ground([ter, r['road']])
     for f in range(1, 261, 10):
         s.frame_set(f)

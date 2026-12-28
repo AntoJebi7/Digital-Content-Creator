@@ -118,6 +118,7 @@ Every correction a client or user makes is written here the same day: what was w
 | White dots on wet ground, dotted skin, torn wheels | Details smaller than a pixel fade, more samples for soft light, more blur steps for wheels | `qa.py` 82 and 94, then the still at full size |
 | A repair against dots also took the rain rings and made puddles dull | A repair is only done when the picture still has everything it should have. Each layer fades by its own size | Before and after side by side, not only the number |
 | Blood drops hung as round balls | Drops fly in curves, get long and lie flat | `motion.hangs` |
+| A car was still rolling when the shot ended | Braking takes twice as long as the same way at full speed. Plan the stop first, then the start | `drive` says `stops: True` |
 
 ## Adding a lesson
 

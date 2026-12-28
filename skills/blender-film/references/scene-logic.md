@@ -32,7 +32,7 @@ Sizes: door 2 to 2.1 m, storey 2.7 to 3 m, step 17 cm high and 29 cm deep, one l
 import world, character as ch
 r = world.road(terrain, start=(-48, -6), end=(28, 1), width=4.5, keep=[house], clear=trees, park=(7, 8))
 world.settle(trees, terrain)
-world.drive(car, r, 1, 260, speed=11, front='-Y')
+world.drive(car, r, 1, 260, speed=11, front='-Y')            # arrive=True for a short shot: only the last stretch, then it stops at the house
 print(r['problems'], world.check(ground=[terrain, r['road']], moving=[car], frames=range(1, 260, 10), doors=[(28, 6)]))
 world.look('look', frames=(60, 260))
 ```
