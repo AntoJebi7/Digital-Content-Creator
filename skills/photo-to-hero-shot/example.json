@@ -1,0 +1,12 @@
+{
+  "seconds": 20,
+  "ratio": "9:16",
+  "place": "a small corner cafe at dusk",
+  "ground": "wet grey cobblestones",
+  "behind": ["a red brick house front", "two tall windows with warm light"],
+  "subject": "a round marble table with a white cup of coffee",
+  "small": ["a folded newspaper", "a brass lamp", "two sugar cubes"],
+  "pieces": "bricks, cobblestones, window panes and coffee beans",
+  "light": "warm lamp light against a blue evening sky",
+  "framing": "eye level, the table in the lower third"
+}

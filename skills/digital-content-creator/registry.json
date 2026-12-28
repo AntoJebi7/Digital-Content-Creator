@@ -615,6 +615,24 @@
    "needs": [],
    "state": "implemented",
    "instead": "Blender, free footage, drawn"
+  },
+  {
+   "name": "photo to hero shot",
+   "for": "prompt, cost, check and exact ending for one AI take that builds a photo. Not tried with Muse itself",
+   "engine": "FFmpeg, Python, an AI video service",
+   "files": [
+    "skills/photo-to-hero-shot/SKILL.md",
+    "skills/photo-to-hero-shot/scripts/hero.py"
+   ],
+   "needs": [
+    "python",
+    "ffmpeg",
+    "opencv",
+    "numpy"
+   ],
+   "state": "implemented",
+   "test": "python skills/photo-to-hero-shot/scripts/hero.py --test",
+   "instead": "blender-film or physics-scenes"
   }
  ]
 }

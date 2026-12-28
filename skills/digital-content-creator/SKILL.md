@@ -37,6 +37,7 @@ Ask only what nobody can guess and what changes the result: the logo file, a pri
 | An app or a chat on the screen | [app-screens](../app-screens/SKILL.md), [screen-rebuild](../screen-rebuild/SKILL.md) |
 | A post, carousel, thumbnail, poster | [social-design](../social-design/SKILL.md), [poster-generator](../poster-generator/SKILL.md) |
 | A logo or a whole brand | [logo-design](../logo-design/SKILL.md), [brand-identity](../brand-identity/SKILL.md) |
+| A spectacular reel from one strong photo, made by an AI service | [photo-to-hero-shot](../photo-to-hero-shot/SKILL.md). One option among several: read there when to offer it and when not |
 | Slides | [slide-deck](../slide-deck/SKILL.md) |
 | Voice, music, effects | [sound-and-assets](../sound-and-assets/SKILL.md) |
 | Only a link or a business name was given | First [brand-from-link](../brand-from-link/SKILL.md) |

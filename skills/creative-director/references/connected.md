@@ -50,6 +50,7 @@ Two house rules stay: the voice is ElevenLabs or the user's own recording, also 
 | Image Editing and Restyling | One thing must change | Compare with the original |
 | Reference-Based Video Generation | Person, product or place must stay | Clear pictures from several sides |
 | Start/End Frame Generation | Exact join between two shots | Both pictures with the same light and size |
+| One flying take that builds a photo | One strong photo and a short reel. Prompt and check: [photo-to-hero-shot](../../photo-to-hero-shot/SKILL.md) | Hidden cuts, an ending that is only similar |
 | Multi-Shot Video Generation | Short scene, rough version | Cuts are the model's. Single shots give more control |
 | Storyboard-to-Video Generation | Agreed stills | One still, one clip |
 | AI Character Generation | A person who does not exist | Say that they are made |

@@ -6086,6 +6086,40 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0089",
+   "title": "Reference photo to FPV hero shot, prompt card",
+   "credit": "aravindh_sundarraj. Written new here, the card itself is not in this repo",
+   "url": "https://dev.meta.ai/docs/muse-video",
+   "type": "prompt",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "One flying take that builds the scene of a photo and ends on it",
+     "status": "unverified",
+     "used_in": [
+      "skills/photo-to-hero-shot/SKILL.md",
+      "skills/photo-to-hero-shot/scripts/hero.py"
+     ]
+    },
+    {
+     "item": "Order of building: ground, large shapes, subject, small things, light",
+     "status": "unverified",
+     "used_in": [
+      "skills/photo-to-hero-shot/SKILL.md",
+      "skills/photo-to-hero-shot/scripts/hero.py"
+     ]
+    },
+    {
+     "item": "Muse Video limits, price and prompt advice from Meta's own pages",
+     "status": "verified",
+     "used_in": [
+      "skills/photo-to-hero-shot/SKILL.md"
+     ]
+    }
+   ]
   }
  ]
 }
