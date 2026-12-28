@@ -1,0 +1,6 @@
+{
+ "name": "physics-scenes-kit",
+ "private": true,
+ "description": "The two free engines behind the physics scenes. Rapier: Apache 2.0. three.js: MIT.",
+ "dependencies": { "@dimforge/rapier3d-compat": "0.21.0", "esbuild": "0.28.2", "opentype.js": "1.3.4", "three": "0.188.0" }
+}

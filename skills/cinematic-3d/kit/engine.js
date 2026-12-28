@@ -3,7 +3,8 @@
 import * as THREE from 'three';
 import { AIR } from './air.js';
 const Q = new URLSearchParams(location.search), S = +(Q.get('s') || window.SCALE || 1);
-export const W = Math.round(1920 * S), H = Math.round(1080 * S);
+const B = window.SIZE || [1920, 1080];   // any size: set window.SIZE = [w, h] before this script
+export const W = Math.round(B[0] * S), H = Math.round(B[1] * S);
 export const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), mix = (a, b, k) => a + (b - a) * k, seg = (t, a, b) => cl((t - a) / (b - a)), smooth = (x) => { x = cl(x); return x * x * x * (x * (x * 6 - 15) + 10); }, ease = (t, a, b) => smooth(seg(t, a, b)), out3 = (t, a, b) => 1 - (1 - seg(t, a, b)) ** 3;
 export function rnd(seed) { let s = seed >>> 0; return () => { s = (s + 0x6D2B79F5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 const cv = document.getElementById('c'); cv.width = W; cv.height = H;

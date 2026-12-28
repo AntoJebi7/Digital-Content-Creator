@@ -14,7 +14,7 @@ node <skill>/kit/still.mjs night,studio 1,3                           # stills i
 node <skill>/../video-studio/kit/render.mjs look-night.html night.mp4 --fps 30 --no-audio
 ```
 
-Needs Node, Chrome, FFmpeg, `npm i -g playwright` and a graphics card. Copy `example/scene.js` into the project and change it. The kit is tested on three 0.188. A frame at 1080p took 1 to 2 seconds on a GTX 1650, so agree on stills before the film.
+Needs Node, Chrome, FFmpeg, `npm i -g playwright` and a graphics card. Copy `example/scene.js` into the project and change it. The kit is tested on three 0.188. A frame at 1080p took 1 to 2 seconds on a GTX 1650, so agree on stills before the film. For another size set `window.SIZE = [1080, 1920]` in the page before the script and frame the camera again for it.
 
 ## three.js or Blender?
 

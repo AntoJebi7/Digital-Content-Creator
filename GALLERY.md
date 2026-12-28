@@ -434,6 +434,94 @@ Show it to me and wait for my yes.
 </details>
 
 </td>
+<td width="33%" valign="top">
+
+<a href="showcase/physics-letters-live.webp"><img src="showcase/physics-letters-live.webp" width="100%" alt="Letters Find Their Place"></a>
+
+**Letters Find Their Place**<br>Solid letters lie in a heap, rise and land as one word.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a film in the Letters Find
+Their Place style (physics-letters)
+with the word [word] and the line
+[line]. White studio, my colour
+[colour], size [size], with a sound
+for the landing.
+```
+
+<b>Good for:</b> brand films, team news, openers.<br><b>Sizes:</b> 16:9, 9:16, 1:1, 4:5.<br><b>Credit:</b> <a href="https://github.com/pmndrs/react-three-rapier">Poimandres and contributors, MIT</a> (S-0047).
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/physics-dominoes-live.webp"><img src="showcase/physics-dominoes-live.webp" width="100%" alt="Domino Row"></a>
+
+**Domino Row**<br>A small push runs along a white row and brings down the big one in your colour.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a film in the Domino Row style
+(physics-dominoes). First line
+[line], last line [line]. White
+studio, my colour [colour], size
+[size], with a sound for every
+domino.
+```
+
+<b>Good for:</b> cause and effect, automation, campaign starts.<br><b>Sizes:</b> 16:9, 9:16, 1:1, 4:5.<br><b>Credit:</b> <a href="https://github.com/pmndrs/react-three-rapier">Poimandres and contributors, MIT</a> (S-0047).
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="showcase/physics-parcels-live.webp"><img src="showcase/physics-parcels-live.webp" width="100%" alt="Parcels Pile Up"></a>
+
+**Parcels Pile Up**<br>Boxes drop into a heap and the last one, in your colour, lands on top.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a film in the Parcels Pile Up
+style (physics-parcels). First line
+[line], last line [line]. White
+studio, my colour [colour], size
+[size], with a sound for every box.
+```
+
+<b>Good for:</b> delivery, shops, orders and stock.<br><b>Sizes:</b> 16:9, 9:16, 1:1, 4:5.<br><b>Credit:</b> <a href="https://github.com/pmndrs/react-three-rapier">Poimandres and contributors, MIT</a> (S-0047).
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="showcase/physics-sign-live.webp"><img src="showcase/physics-sign-live.webp" width="100%" alt="Swinging Sign"></a>
+
+**Swinging Sign**<br>A sign on two cords swings to rest with one word on it.
+
+<details><summary>Copy the prompt</summary>
+
+```text
+Make a film in the Swinging Sign
+style (physics-sign) with [Open] on
+the sign and the line [line] below.
+White studio, my colour [colour],
+size [size].
+```
+
+<b>Good for:</b> openings, sales, dates.<br><b>Sizes:</b> 16:9, 9:16, 1:1, 4:5.<br><b>Credit:</b> <a href="https://github.com/pmndrs/react-three-rapier">Poimandres and contributors, MIT</a> (S-0047).
+
+</details>
+
+</td>
 </tr>
 </table>
 

@@ -2725,6 +2725,97 @@
    ]
   },
   {
+   "id": "S-0047",
+   "title": "React Three Rapier",
+   "credit": "Poimandres and contributors, MIT",
+   "url": "https://github.com/pmndrs/react-three-rapier",
+   "type": "GitHub repo",
+   "version": "ae5c3fe",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Bodies with simple shapes: box, ball, cylinder",
+     "status": "verified",
+     "used_in": [
+      "skills/physics-scenes/kit/physics.js"
+     ]
+    },
+    {
+     "item": "Compound shapes from several hulls, for letters with holes",
+     "status": "verified",
+     "used_in": [
+      "skills/physics-scenes/kit/physics.js"
+     ]
+    },
+    {
+     "item": "Pushes, spins and forces on single things",
+     "status": "verified",
+     "used_in": [
+      "skills/physics-scenes/kit/physics.js",
+      "skills/physics-scenes/examples/scenes.js"
+     ]
+    },
+    {
+     "item": "Collision events, used for a sound on every hit",
+     "status": "verified",
+     "used_in": [
+      "skills/physics-scenes/kit/physics.js",
+      "skills/physics-scenes/scripts/hits.py"
+     ]
+    },
+    {
+     "item": "Fixed time step, so two runs are equal",
+     "status": "verified",
+     "used_in": [
+      "skills/physics-scenes/kit/physics.js",
+      "skills/physics-scenes/scripts/check.mjs"
+     ]
+    },
+    {
+     "item": "Rope joint, tested with the sign",
+     "status": "verified",
+     "used_in": [
+      "skills/physics-scenes/examples/scenes.js"
+     ]
+    },
+    {
+     "item": "Hinge and ball joints: in the kit, not used in a finished scene yet",
+     "status": "unverified",
+     "used_in": [
+      "skills/physics-scenes/kit/physics.js"
+     ]
+    },
+    {
+     "item": "Attractors from the addons: explained as an impulse on every step, not rendered",
+     "status": "unverified",
+     "used_in": [
+      "skills/physics-scenes/SKILL.md"
+     ]
+    },
+    {
+     "item": "React components, hooks, interpolation and drawing on demand",
+     "status": "verified",
+     "why_not_used": "For live React pages. Films use the engine directly and store the movement"
+    },
+    {
+     "item": "Instanced bodies",
+     "status": "verified",
+     "why_not_used": "Scenes with under 100 things are fast enough with single meshes"
+    },
+    {
+     "item": "Sensors, contact force events, collision groups, snapshots and the debug view",
+     "status": "verified",
+     "why_not_used": "Not needed for the four scenes"
+    },
+    {
+     "item": "Triangle mesh shapes, fixed, spring and sliding joints",
+     "status": "verified",
+     "why_not_used": "Several hulls are calmer for moving things. The joints had no use in the four scenes"
+    }
+   ]
+  },
+  {
    "id": "S-0049",
    "title": "Open guides and skills for presentations",
    "credit": "hugohe3, zarazhangrui, Gabberflast, brycewang-stanford and others",

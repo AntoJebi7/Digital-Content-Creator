@@ -5495,6 +5495,104 @@
     "4:5"
    ],
    "prompt": "Before you design anything make a moving storyboard of my film: one plain black and white draft per part, Arial type, one simple move each and the real words and timing. Show it to me and wait for my yes."
+  },
+  {
+   "id": "physics-letters",
+   "name": "Letters Find Their Place",
+   "kind": "promo",
+   "skill": "physics-scenes",
+   "source": "S-0047",
+   "ready": true,
+   "look": "Solid letters lie in a heap, rise and land as one word.",
+   "suits": [
+    "brand films",
+    "team news",
+    "openers"
+   ],
+   "not_for": [
+    "long names",
+    "sad or legal topics"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:5"
+   ],
+   "prompt": "Make a film in the Letters Find Their Place style (physics-letters) with the word [word] and the line [line]. White studio, my colour [colour], size [size], with a sound for the landing."
+  },
+  {
+   "id": "physics-dominoes",
+   "name": "Domino Row",
+   "kind": "promo",
+   "skill": "physics-scenes",
+   "source": "S-0047",
+   "ready": true,
+   "look": "A small push runs along a white row and brings down the big one in your colour.",
+   "suits": [
+    "cause and effect",
+    "automation",
+    "campaign starts"
+   ],
+   "not_for": [
+    "steps in any order"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:5"
+   ],
+   "prompt": "Make a film in the Domino Row style (physics-dominoes). First line [line], last line [line]. White studio, my colour [colour], size [size], with a sound for every domino."
+  },
+  {
+   "id": "physics-parcels",
+   "name": "Parcels Pile Up",
+   "kind": "promo",
+   "skill": "physics-scenes",
+   "source": "S-0047",
+   "ready": true,
+   "look": "Boxes drop into a heap and the last one, in your colour, lands on top.",
+   "suits": [
+    "delivery",
+    "shops",
+    "orders and stock"
+   ],
+   "not_for": [
+    "one single product",
+    "fragile goods"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:5"
+   ],
+   "prompt": "Make a film in the Parcels Pile Up style (physics-parcels). First line [line], last line [line]. White studio, my colour [colour], size [size], with a sound for every box."
+  },
+  {
+   "id": "physics-sign",
+   "name": "Swinging Sign",
+   "kind": "promo",
+   "skill": "physics-scenes",
+   "source": "S-0047",
+   "ready": true,
+   "look": "A sign on two cords swings to rest with one word on it.",
+   "suits": [
+    "openings",
+    "sales",
+    "dates"
+   ],
+   "not_for": [
+    "long texts"
+   ],
+   "formats": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:5"
+   ],
+   "prompt": "Make a film in the Swinging Sign style (physics-sign) with [Open] on the sign and the line [line] below. White studio, my colour [colour], size [size]."
   }
  ]
 }
