@@ -53,6 +53,11 @@ The scripts measure. They do not know whether a film is good. Say that to the us
 | "More effects", "motion graphics", "3D" | [effects.md](references/effects.md) |
 | "Use AI video" | [ai-footage.md](references/ai-footage.md) |
 | "Can I post this?" | [publish.md](references/publish.md) |
+| "Something looks or sounds wrong" | [fault-finder.md](references/fault-finder.md) |
+| "Shorten the pauses", "cut my talking video", "repair this AI clip" | [cutting-recipes.md](references/cutting-recipes.md) |
+| "Words behind me", "put it on a phone or laptop", "change the brand colour" | [picture-recipes.md](references/picture-recipes.md), `scripts/picture.py` |
+| "A fresh opening, list, counter or ending" | [motion-recipes.md](references/motion-recipes.md) |
+| "Show me a guide for this kind of video" | [etheron-guides.md](references/etheron-guides.md), 205 links |
 | "Give me the prompts" | [prompts.md](references/prompts.md) |
 
 The scripts need Python 3.10 or newer. `check_film.py` and `gate.py` also need FFmpeg and `pip install numpy`, `check_words.py` needs `pip install numpy pillow`. No account and no key.

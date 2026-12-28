@@ -122,6 +122,1756 @@
    ]
   },
   {
+   "id": "S-0003",
+   "title": "205 free guides on editing with Claude",
+   "credit": "Etheron Club (@etheron.studio). No licence is stated, so we retell ideas in our own words and copy no text, pictures or files",
+   "url": "https://etheronclub.com/g/",
+   "type": "PDF guides",
+   "added": "2026-12-22",
+   "state": "done",
+   "items": [
+    {
+     "item": "Swap a letter for a person, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A night sky, one card at a time",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Delegate the rest, the plum room",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Captions that sound like you, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A voice-over, turned into a story",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Learn editing in order, the coast cut",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A neon line around a raw clip",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Eight scenes on cream paper",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "One hook, five headlines",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A jazz icon from seven AI pictures",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A ten-second story on a book page",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A motion film without After Effects",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The luxury look, words behind the mic",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A reel with a 3D mascot",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A podcast clip, rebuilt in your look",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "One line per look",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A podcast answer, told in scenes",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Copy any edit onto your own footage",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Talking head to a 28-second reel",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Podcast clip with an X-ray hook",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Stop editing alone",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Open a photo and show the idea inside, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Original, edited and the timeline",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Delegate the rest, the terracotta room",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Your face beats your logo",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A talking-head list that flies in",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A mascot that walks out of the post",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Learn editing in order, the old town cut",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Six scenes from one voiceover",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A founder reel with a robot editor",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A story told in retro rooms",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "An 8-second promo in plum and marigold",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A hiring reel that starts as a prompt",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Every graphic, redrawn in your look",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A keyboard, made only of code",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A podcast clip in lime and purple",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A narrated ad on an editing monitor",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Same edit, clean and recoloured",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A talking head with depth",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Copy an edit scene by scene",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Storyboard to 3D motion ad",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A photo story where every cut has a reason, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Three reasons, eight AI clips",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A raw VSL, edited by Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The three-panel edit, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Learn editing in order",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The focus-routine reel, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The cleanest captions, made in code",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Claude edited this, the mustard room",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "One take, stamped and posted",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "It needs something, a reel on the monitor",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A rooftop podcast in four clips",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A night promo in navy and cherry",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A launch film in golden hour",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A reel inside a reel",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Swap the colour, keep her red",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Voice-over vlog to finished reel",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A 3D ad, built by Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Re-edit a talking head from the reel itself",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "App promos on a midnight laptop",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Faceless videos on a laptop",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "One sentence, a scene for every phrase",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The fitness-habits reel, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A podcast take in flash cards",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The storyboard podcast reel, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "One mascot, five worlds, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A raw clip that blooms into a lounge",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The three-app travel reel, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Rooms that tell the time",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The liquid-gold reel, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "An app launch film, made in code",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Four stories, one drop",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A founder intro from one AI clip",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Raw vs edit, perfectionism cut live",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "B-roll on every word",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A company history, cut on every hit",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Copy an edit onto a new speaker",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "An invoice app ad, timed to a voice",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Show the story he is telling",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Recolour the graphics, keep the room",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Talking-head reels on a laptop",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Five reels a week, zero burnout",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Turn four sentences into a moving app ad, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "An edit that builds itself on screen",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A coffee shop ad in six looks",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A restaurant ad from four AI takes",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A scent reel with words behind her",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Put your reel on a monitor, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Turn your best reels into one flex reel, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Seven reels from one raw take",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Edit videos like mine, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A before-after that sells the edit",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A glowing desk, built in code",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Four edits in one frame",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A luxury watch, made only of code",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A talking reel, edited on the monitor",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A true invention story in 14 stills",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Turn a talk into motion",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A food-waste app ad in tomato and lime",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Rebuild an edit with your own mark",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Real estate tours on a laptop",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Storyboard a viral edit",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A talking head on a portrait monitor",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Crawl, walk, run, the old town cut",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A whole edit suite on one screen",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The raw-to-result reel, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The editor-screen reel, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A collage explainer in black and white",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Every sound gets a picture",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "One template, twenty stories",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Two AI people, one big idea",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A mafia story told like a documentary",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "An invention story on a tablet",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "An evening promo in cocoa and sky blue",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The After Effects look, in code",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Three editing mistakes, shown live",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Rebuild an ad from its before-after",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Rebuild an edit from an edited source",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Six skills, cut to a real song",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A fitness app ad in electric blue",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Raw talking head to a scroll-stopping reel",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Re-edit a reel beat for beat",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Same footage, a new story",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Turn a short story into a moving magazine page, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Crawl, walk, run, the forest cut",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Cook up a poster for every line, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The Swiss minimal edit, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Raw home tour to cinematic listing reel",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A brand story with real paper physics",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "She was never filmed",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Claude edited this, the cobalt room",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Three reels, one spotlight",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A podcast that never happened",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Pick your guitar back up, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A podcast edit, from sketch to timeline",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "An app film by lamplight",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Walk a new city like a local, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Rebuild an edit, voice and all",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Six animations, one line each",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A home-search app ad, teal and gold",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Podcast clips on a laptop at night",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A market explained in scenes",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Same edit, your look",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "One voice, a graphic on every line",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Crawl, walk, run, the snow cut",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Turn your voiceover into posters, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Delegate the rest, the slate room",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A motion explainer on an ivory card",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "One color, from the poster to the room",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Every tip gets its own scene",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Claude edited this, the terracotta room",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Stop overwatering your houseplants, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A wave, then four looks",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A silent studio reel, told in words",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A launch film for a midnight desk",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A product film on a grey day",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Graphics that explain every line",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Words that move around him",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Redraw a graphics-heavy edit",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Rebuild a viral reel from the source",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Recolour when the room matches",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Remake a podcast reel from the full episode",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Restyle an edit in your brand colour",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Less effects, more feeling",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The language-lesson reel, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Crawl, walk, run, the desert cut",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The deep-focus reel, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The neon-stage podcast reel, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The cooking poster reel, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "An app ad on two screens",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A runway story told in photos",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The before-after reel, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Seven AI clips, one talking head",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A hiring reel from one waving clip",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A perfume ad, bottle and all",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A video essay in 28 scenes",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A doodle next to every frame",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "One take, two eras",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A true story in old paintings",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The four-reel compilation, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A sketch that becomes the app",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Raw podcast clip to a cinematic reel",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A talking head, designed",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "One story, one picture per line",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The first second, fixed",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A silent ad on a laptop",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Crawl, walk, run, the coast cut",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Raw, script and edit on one screen",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Delegate the rest, the teal room",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/sound-and-assets/references/speech-and-levels.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Speak a new language out loud, with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "The poster reel, made with Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Make your journey impossible to forget",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Claude edited this, the sage room",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A hiring reel with a 3D robot",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A motion reel on a curved monitor",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A podcast trailer from eight AI clips",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A teal and coral promo, built by Claude",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A daylight promo in forest and blush",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Five features, told as a group chat",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "A pendulum that writes the words",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/motion-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Two reels on one desk",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Talking head to a reel that shows it",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/cutting-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Rebuild a reel from 4K, with sound",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "One prompt, a wall of edits",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    },
+    {
+     "item": "Raw take to a data reel",
+     "status": "verified",
+     "used_in": [
+      "skills/film-craft/references/picture-recipes.md",
+      "skills/film-craft/references/fault-finder.md",
+      "skills/film-craft/references/etheron-guides.md"
+     ]
+    }
+   ]
+  },
+  {
    "id": "S-0005",
    "title": "Workflow guides: Kinetic Type, Motion as Code, Five Skills",
    "credit": "Visionary Clown (@visionaryclown.tv). Motion as Code builds on pdoom-video by mexicat, MIT. We took ideas only, no code and no files",

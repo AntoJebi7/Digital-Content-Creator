@@ -132,6 +132,7 @@ Audio synthesis calculates a sound from tones and noise. No file, no licence and
 | Effects for real footage | `find_sound.py`, recorded sounds first | The library here |
 | Music with real instruments | `find_music.py` | [music.md](references/music.md) for making one |
 | Voice | ElevenLabs, see [sources.md](references/sources.md#voice) | The user's own recording, or captions with music. Never a computer voice |
+| Shorter pauses, a margin for every word, safe peaks | `speech.py` | [speech-and-levels.md](references/speech-and-levels.md) |
 | Footage, photos, icons, fonts | [sources.md](references/sources.md#pictures-and-footage) | Draw it in code |
 
 Before a paid voice or sound tool starts, compare its remaining credits with what the whole script needs. If it is not enough, switch before starting, so the voice never changes halfway. For a voice that means the user's own recording or no voice at all. Tell the user which source was used.
