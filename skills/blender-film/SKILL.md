@@ -25,7 +25,7 @@ Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md).
 2. **Plan.** A shot list: name, seconds, camera from and to, subject, purpose. Then a list of techniques. **Each technique needs a reason that can be seen in this scene.** Without a reason it goes out. Three to seven are normal for a shot.
 3. **Build.** Grey boxes first, real sizes in metres, the final camera. Look at one still. Then materials and light.
 4. **Cinematic effects.** One at a time, weak, with a still before and after. If nobody sees the difference, remove it.
-5. **Optimize.** Copies as instances, hide what the shot does not see, lowest samples you cannot tell apart. [faster-scenes.md](../cinematic-3d/references/faster-scenes.md)
+5. **Optimize.** Copies as instances, hide what the shot does not see: [faster-scenes.md](../cinematic-3d/references/faster-scenes.md). Then `tune.py` finds the fastest settings on this computer that still look the same: [adaptive-rendering.md](references/adaptive-rendering.md)
 6. **Simulate.** Low detail until the movement is right, then bake, then render.
 7. **Render.** `render_shots.py`, first with `--test`. Tell the user the expected time before the full render, when it is more than a few minutes.
 8. **Validate.** `check_scene.py` before, `check_film.py` after. Then look at the stills yourself.
@@ -67,12 +67,13 @@ All concepts with when, when not and how: [scene](references/blender-concepts.md
 ```bash
 blender -b --factory-startup -P scripts/blocks.py -- --test all        # seconds, tiny pictures
 blender street.blend -b -P scripts/check_scene.py -- --subject Cup     # before each long render
+blender street.blend -b -P scripts/tune.py -- --minutes 30             # writes a faster copy and a comparison
 python scripts/render_shots.py film.json --test                        # three small pictures for each shot
 python scripts/render_shots.py film.json                               # run it again after a stop, it goes on
 python scripts/check_film.py render/film.mp4 --seconds 10 --size 1080x1920 --cuts 3.0,6.5
 ```
 
-A finished street in eight steps with rain, fog, wet ground and a grade is in [blender-steps.md](../cinematic-3d/references/blender-steps.md). A film with several shots, cars and people is in [action-film.md](../cinematic-3d/references/action-film.md).
+A finished rainy courtyard in eight steps with fog, wet ground and a grade is in [blender-steps.md](../cinematic-3d/references/blender-steps.md). A film with several shots, cars and people is in [action-film.md](../cinematic-3d/references/action-film.md).
 
 ## Rules that saved us time
 

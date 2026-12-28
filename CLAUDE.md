@@ -13,6 +13,12 @@ Nothing dated and nothing sloppy leaves this repo. No coloured stripe on the edg
 2. If they name none, start white: a white ground, real product screens, one accent colour from the brand and top-grade motion. For promos that means the white films in [promo-video](skills/promo-video/SKILL.md). Offer darker, coloured or illustrated styles when the user asks or the brand needs them.
 3. For every other kind of job keep only the styles whose `suits` fit the job and whose `not_for` does not, then vary between them. Do not use the same style for every video.
 
+## Plain words are enough
+Start every video job with [creative-director](skills/creative-director/SKILL.md). Its 25 rules are mandatory. The user says the result they want. Choose the style, the techniques and the tools alone, without asking for technical terms. Program names such as After Effects or DaVinci Resolve are knowledge, not requirements. Never say a program or service was used when it was not.
+
+## Connected services
+At the start of a job see which services are connected in this session, such as Higgsfield, Runway, Luma, InVideo or ElevenLabs, and what their tools really offer. Use one when it makes the film better, also several together. Agree on a credit limit before anything paid, log each result with `ledger.py` and fall back to another service or to local tools. Rules and all steps: [connected services](skills/creative-director/references/connected.md).
+
 ## Promo videos come first
 Promos made from recordings and screenshots are the main job here. Order: brand, capture, shot list, stills, film, checks. Use [promo-video](skills/promo-video/SKILL.md).
 
@@ -32,7 +38,7 @@ Rebuild the screen exactly with [screen-rebuild](skills/screen-rebuild/SKILL.md)
 When the user gives a website, social page, business name or files, run [brand-from-link](skills/brand-from-link/SKILL.md) first. Use the real logo, colours, fonts and facts it finds. It works without Firecrawl or Apify.
 
 ## Understood the first time
-Every film goes through [film-craft](skills/film-craft/SKILL.md): understand the project, one purpose for each shot, a hook made for this subject, enough time to read and the gate before posting. A visual without a purpose is removed. Never offer a tool or source that needs a sign-up as the only way: people who use this repo have no accounts. ElevenLabs for the voice is the one exception.
+Every film goes through [film-craft](skills/film-craft/SKILL.md): understand the project, one purpose for each shot, a hook made for this subject, enough time to read and the gate before posting. A visual without a purpose is removed. Never offer a tool or source that needs a sign-up as the only way: many people who use this repo have no accounts. A service the user has connected may be used fully, but always name the free way too. ElevenLabs for the voice is the one exception.
 
 ## Making a video
 1. Settle these before building. Ask once, in one short message, and skip whatever the user already said:

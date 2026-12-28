@@ -130,6 +130,7 @@ A 45–60s piece has 10–15 scenes; split the drawing across agents once the st
 | [grammar/FRAME.md](grammar/FRAME.md) | what a single key frame must hold, in any style | steps 2–3 |
 | [styles/](styles/README.md) | the styles: `STYLE.md` (rules + frame checklist), `kit.js`, `sample.png`, `demo/`; the STYLE hooks contract | steps 0, 2, building |
 | [new-style.md](new-style.md) | making a new style from the user's references | step 2 |
+| [references/painted.md](references/painted.md) | painted or historic looks: how strokes, outlines and light are made and kept calm | step 2 |
 | `kit/core.js` | RNG, easing, geometry, the hand-drawn line (wobble, ink, paint, hatch, pencil, stipple, grain), cameras, time helpers | building |
 | `kit/morph.js` | the renderer: eras, push-ins, zoom bumps, shape-morph bridges, overlays — draws through the style's STYLE hooks | building |
 | `kit/board.js` | the storyboard renderer | steps 2–3 |

@@ -9,7 +9,9 @@ Checked on 22 December 2026. **We start with what this repo already does.** Open
 | A promo from recordings or screenshots | [promo-video](../skills/promo-video/SKILL.md) | [huashu-motion](https://github.com/alchaincyf/huashu-motion), [HyperFrames](https://github.com/heygen-com/hyperframes) |
 | Cut real footage and add captions | [video-use](../skills/video-use/SKILL.md) | [ghost-editor](https://github.com/kurbaitaev/ghost-editor) |
 | Long video into Shorts | [video-use](../skills/video-use/SKILL.md), one clip at a time | [claude-shorts](https://github.com/AgriciDaniel/claude-shorts) |
-| Trim, join, resize, convert | FFmpeg directly | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
+| Know what After Effects, Premiere Pro, Resolve and others do, without having them | [software guide](../skills/creative-director/references/software.md) | The program itself, if the user has it |
+| AI pictures and video from a connected account | [connected services](../skills/creative-director/references/connected.md) | Higgsfield, Runway, Luma, InVideo |
+| Trim, join, resize, convert | FFmpeg directly, `edit.py` in [creative-director](../skills/creative-director/SKILL.md) | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
 | Words from speech, with times | The local transcriber in [video-use](../skills/video-use/SKILL.md) | [Whisper](https://github.com/openai/whisper) |
 | Moving type, charts, diagrams | [video-studio](../skills/video-studio/SKILL.md), [animate](../skills/animate/SKILL.md) | [motion-skills](https://github.com/iart-ai/motion-skills), [motion-graphics](https://github.com/Barty-Bart/motion-graphics) |
 | Real 3D | Tilted screens in [promo-video](../skills/promo-video/SKILL.md) | [threejs-skills](https://github.com/CloudAI-X/threejs-skills) |

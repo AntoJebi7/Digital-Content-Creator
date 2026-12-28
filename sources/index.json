@@ -3683,6 +3683,251 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0075",
+   "title": "huashu-art-motion, art styles that move",
+   "credit": "alchaincyf (MIT)",
+   "url": "https://github.com/alchaincyf/huashu-art-motion",
+   "type": "GitHub repo",
+   "version": "1.3.2, commit c55891b",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "Learn the hand of a style and not one picture, with a test on new scenes",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/references/painted.md"
+     ]
+    },
+    {
+     "item": "Scene and paint as two jobs: colour, number of the thing, direction of the stroke",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/references/painted.md"
+     ]
+    },
+    {
+     "item": "Overview of looks, what moves in them and what they suit",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/references/painted.md"
+     ]
+    },
+    {
+     "item": "Camera as punctuation: three questions before a move, not three pushes in a row",
+     "status": "verified",
+     "used_in": [
+      "skills/animate/references/painted.md"
+     ]
+    },
+    {
+     "item": "Its renderer, clip templates and quality scripts",
+     "status": "unverified",
+     "why_not_used": "Not run. Our own engine does this job"
+    },
+    {
+     "item": "Sample films, characters and pictures",
+     "status": "unverified",
+     "why_not_used": "Not copied. Some show characters or styles of others"
+    },
+    {
+     "item": "Style cards one by one, voice and picture services",
+     "status": "unverified",
+     "why_not_used": "We read the index and the method guides, not every card"
+    }
+   ]
+  },
+  {
+   "id": "S-0076",
+   "title": "Creative director specification",
+   "credit": "List shared by the owner of this repo",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "list",
+   "version": "2026-12-28",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "Plain words into decisions, feedback and reading a reference",
+     "status": "verified",
+     "used_in": [
+      "skills/creative-director/references/language.md",
+      "skills/creative-director/scripts/look.py"
+     ]
+    },
+    {
+     "item": "40 style families with strength, tool and what goes wrong",
+     "status": "verified",
+     "used_in": [
+      "skills/creative-director/references/styles.md"
+     ]
+    },
+    {
+     "item": "110 techniques for footage, graphics, sound, sizes and control, each with its state",
+     "status": "verified",
+     "used_in": [
+      "skills/creative-director/references/techniques.md"
+     ]
+    },
+    {
+     "item": "20 rules",
+     "status": "verified",
+     "used_in": [
+      "skills/creative-director/SKILL.md",
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "item": "16 editing moves with a measuring test on made clips",
+     "status": "verified",
+     "used_in": [
+      "skills/creative-director/scripts/edit.py"
+     ]
+    },
+    {
+     "item": "The moves on real client footage",
+     "status": "unverified",
+     "used_in": [
+      "skills/creative-director/scripts/edit.py"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0077",
+   "title": "What the big programs do",
+   "credit": "List shared by the owner of this repo",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "list",
+   "version": "2026-12-28",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "Adobe, Blackmagic, Apple, VFX, 3D and other editors: technique, use and our own way",
+     "status": "verified",
+     "used_in": [
+      "skills/creative-director/references/software.md"
+     ]
+    },
+    {
+     "item": "EDL and FCPXML, ProRes 4444 with alpha, DNxHR",
+     "status": "verified",
+     "used_in": [
+      "skills/creative-director/scripts/edit.py"
+     ]
+    },
+    {
+     "item": "Opening the EDL and FCPXML in Premiere Pro, Resolve or Final Cut Pro",
+     "status": "unverified",
+     "used_in": [
+      "skills/creative-director/references/software.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0078",
+   "title": "Five rules for editing without the big programs",
+   "credit": "List shared by the owner of this repo",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "list",
+   "version": "2026-12-28",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "Concepts and not programs, own choice, alternatives, intent, no faked integration",
+     "status": "verified",
+     "used_in": [
+      "skills/creative-director/SKILL.md",
+      "CLAUDE.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0079",
+   "title": "Connected services for pictures, video and editing",
+   "credit": "List shared by the owner of this repo. Pages of Higgsfield, Runway, Luma and InVideo",
+   "url": "https://higgsfield.ai/mcp",
+   "type": "list",
+   "version": "2026-12-28",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "78 abilities with when and how, five rules",
+     "status": "verified",
+     "used_in": [
+      "skills/creative-director/references/connected.md",
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "item": "Higgsfield model list, read live",
+     "status": "verified",
+     "used_in": [
+      "skills/creative-director/references/connected.md"
+     ]
+    },
+    {
+     "item": "Log for limit, cost, rights and origin",
+     "status": "verified",
+     "used_in": [
+      "skills/creative-director/scripts/ledger.py"
+     ]
+    },
+    {
+     "item": "Runway, Luma and InVideo: public pages only, not connected",
+     "status": "unverified",
+     "used_in": [
+      "skills/creative-director/references/connected.md"
+     ]
+    },
+    {
+     "item": "Making pictures or video with any of them: nothing was generated",
+     "status": "unverified",
+     "used_in": [
+      "skills/creative-director/references/connected.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0080",
+   "title": "Hardware-aware adaptive rendering",
+   "credit": "List shared by the owner of this repo. Blender manual",
+   "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/sampling.html",
+   "type": "list",
+   "version": "2026-12-28",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "Reads the computer and the scene, tries changes, keeps only what looks the same",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/tune.py"
+     ]
+    },
+    {
+     "item": "33 concepts with their state and five rules",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/references/adaptive-rendering.md"
+     ]
+    },
+    {
+     "item": "AMD, Intel and Apple cards, Linux and Mac, several cards",
+     "status": "unverified",
+     "used_in": [
+      "skills/blender-film/references/adaptive-rendering.md"
+     ]
+    }
+   ]
   }
  ]
 }
