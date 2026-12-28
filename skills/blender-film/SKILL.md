@@ -1,6 +1,6 @@
 ---
 name: blender-film
-description: Turns a plain wish into a finished 3D film made in Blender. The user only says what they want to see, such as a rainy street at night, a product turning in soft light, boxes that fall over, a house on a hill or a beautiful ten second video. The skill plans the shots, chooses the techniques that this scene needs, builds it with tested blocks for scattering, bones, cloth, liquid, fire, falling things, camera, light and masks, checks the scene before the render and the film after it, and continues after a crash. Also explains more than 200 3D and film concepts with when to use each one and when not. Use when the user wants a 3D scene, 3D animation, simulation or a realistic film that is not a recording, or asks which 3D technique fits.
+description: Turns a plain wish into a finished 3D film made in Blender. The user only says what they want to see, such as a rainy street at night, a product turning in soft light, boxes that fall over, a zombie on a road, a car driving to a house in the forest or a beautiful ten second video. The skill plans the shots, chooses the techniques that this scene needs, finds free models with their licence, repairs them, makes figures walk with their feet on the ground, builds roads that reach the house, uses tested blocks for cloth, liquid, fire, camera and light, checks the scene before the render and the film after it, and continues after a crash. Also explains more than 200 3D and film concepts with when to use each one and when not. Use when the user wants a 3D scene, 3D animation, simulation or a realistic film that is not a recording, or asks which 3D technique fits.
 ---
 
 # Blender film
@@ -23,12 +23,12 @@ Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md).
 
 1. **Understand.** Write three lines: what the viewer sees, what they feel, what has changed at the end. Note the place, time of day and weather, even if the user did not say them.
 2. **Plan.** A shot list: name, seconds, camera from and to, subject, purpose. Then a list of techniques. **Each technique needs a reason that can be seen in this scene.** Without a reason it goes out. Three to seven are normal for a shot.
-3. **Build.** Grey boxes first, real sizes in metres, the final camera. Look at one still. Then materials and light.
+3. **Build.** Ask of every thing who uses it and how it is reached: [scene-logic.md](references/scene-logic.md). Search free models before building your own: [assets.md](references/assets.md). Grey boxes first, real sizes in metres, the final camera. Look at one still. Then materials and light.
 4. **Cinematic effects.** One at a time, weak, with a still before and after. If nobody sees the difference, remove it.
 5. **Optimize.** Copies as instances, hide what the shot does not see: [faster-scenes.md](../cinematic-3d/references/faster-scenes.md). Then `tune.py` finds the fastest settings on this computer that still look the same: [adaptive-rendering.md](references/adaptive-rendering.md)
 6. **Simulate.** Low detail until the movement is right, then bake, then render.
 7. **Render.** `render_shots.py`, first with `--test`. Tell the user the expected time before the full render, when it is more than a few minutes.
-8. **Validate.** `check_scene.py` before, `check_film.py` after. Then look at the stills yourself.
+8. **Validate.** `world.py --look` for the whole scene from six sides, `character.check` for everyone who walks, `check_scene.py` before, `check_film.py` after. Then look at the stills yourself.
 
 ## From a wish to techniques
 
@@ -39,10 +39,11 @@ Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md).
 | "A 3D physics simulation" | Rigid bodies, true sizes, baked, quiet camera, a sound on each hit | Slow motion at the hit, dust | Depth of field that hides the action, more than one trick |
 | "A beautiful ten second video" | One place, one light idea, one movement, a clear end picture | Three shots: wide, close, result. Atmospheric depth | Everything else. Beauty comes from fewer things |
 | "A house or a room" | Global illumination, window light, 24 to 35 mm, straight vertical lines, eye height | Curtain moving, dust in a beam, day to evening | Shake, bloom, extreme lens |
+| "A car drives to a house in the forest" | Road to the door, level ground, no trees on it, a place to park, wheels that roll | Dust, headlights, a light in the window | A car that slides over grass |
 | "Nature, forest, mountain" | Terrain, scattered plants in groups, sky light, far things paler | Wind, slow cloud shadow, birds far away | Studio light, equal spacing |
 | "Pour, splash, drink" | Liquid at detail 128 or more, thin glass, bright back light | Drops on the glass, slow motion | Fog, dark ground, many props |
 | "Fire, explosion" | Fire simulation, warm lamp that flickers, smoke, late sound | One wave through the air, light shake after the hit | A second explosion |
-| "A character walks or speaks" | Ready rigged person, recorded walk, feet fixed to the ground | Seen from behind, hands, shadow | Close-up of the face if it is not good enough |
+| "A character walks or speaks", "a zombie on the road" | Ready rigged person, recorded walk, feet fixed to the ground: [characters.md](references/characters.md) | Seen from behind, hands, shadow | Close-up of the face if it is not good enough |
 | "Put this 3D thing in my clip" | Camera tracking, same light direction, shadow catcher, same grain | Lens distortion from the clip | A clip with zoom or strong blur |
 
 All concepts with when, when not and how: [scene](references/blender-concepts.md) and [film, layers, editing, AI](references/blender-concepts-video.md). Look up the ones on your list. Do not read them as a to-do list.
@@ -63,6 +64,9 @@ All concepts with when, when not and how: [scene](references/blender-concepts.md
 | `object_mask`, light layers | Change one object after the render | Mask clean, layers add up to the same picture |
 | `loudness` | One value for each frame from a sound | All beats found within one frame |
 | `pbr` | Real materials | Plain values. Picture maps and triplanar not tested |
+| [assets.py](scripts/assets.py), [model.py](scripts/model.py) | Free models with licence proof, import, repair | A real model broken in six ways, all six repaired |
+| [character.py](scripts/character.py) | Rig, retargeting, walking on any ground | On stairs a foot slid 39 cm before and 0 after |
+| [world.py](scripts/world.py) | Road, driving, check of the whole scene | Wheels at most 1.5 cm from the road, four planted faults found |
 
 ```bash
 blender -b --factory-startup -P scripts/blocks.py -- --test all        # seconds, tiny pictures

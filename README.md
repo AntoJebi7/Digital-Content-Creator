@@ -1,7 +1,7 @@
 # Digital Content Creator
 
 <!-- numbers: written by scripts/build-gallery.py -->
-<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="272 styles: 25 promo videos and edits, 51 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 24 skills, 12 business types, 193 moving previews, 67 credited sources, 528 linked resources, 41 bundled fonts, 200 app guides"></picture></a>
+<a href="GALLERY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/numbers-dark.svg"><img src="docs/numbers-light.svg" width="100%" alt="272 styles: 25 promo videos and edits, 51 camera moves, 12 screens and recordings, 40 app screens, 15 whatsapp messages, 15 business software, 10 presentations, 10 animated explainers, 12 logo designs and intros, 12 social sets, 30 posters, 40 holiday posters. 12 categories, 24 skills, 12 business types, 193 moving previews, 69 credited sources, 534 linked resources, 41 bundled fonts, 200 app guides"></picture></a>
 
 **[See every style moving](GALLERY.md)**
 <!-- end of numbers -->
@@ -29,7 +29,7 @@ Each part does what it is best at. Claude decides which ones your film needs.
 |---|---|---|
 | **Claude** | The director. Understands plain words, reads a reference video, picks one of 40 style families, plans every shot, writes the code and reviews the result | Claude Code or another agent |
 | **Browser, SVG, three.js** | Sharp type, app screens, charts, logos and camera moves, exact to the frame | Nothing extra |
-| **Blender** | Real light, rooms, cloth, liquid, fire and falling things. Checks the scene before the render, tunes it to your computer and goes on after a crash | Blender, free |
+| **Blender** | Real light, rooms, cloth, liquid, fire and falling things. Figures that walk on the ground, cars that roll on a road. Checks the scene before the render, tunes it to your computer and goes on after a crash | Blender, free |
 | **FFmpeg and Python** | Steady shots, slow motion, wide into tall with the face kept in view, green screen, matched colours, clean voices | Free |
 | **ElevenLabs** | A natural voice and exact word times for captions | Your account, optional |
 | **Higgsfield, Runway, Luma, InVideo** | Shots nobody could film: people, places, movement from a picture. Claude looks at what is connected, asks before it spends credits and logs every result | Your account, optional |
@@ -346,6 +346,7 @@ Hotel systems, sales, billing, support, stock and reports. Most screens have two
 | One strong shot or scene change | Crash Zoom, Pointer Tour, Lifted Parts, Dealt Cards, Broken Scale, Circle Opening and 27 more | [shot moves](skills/shot-moves/SKILL.md) |
 | Things that fall, stack, topple or swing with real weight | Letters Find Their Place, Domino Row, Parcels Pile Up, Swinging Sign | [physics scenes](skills/physics-scenes/SKILL.md) |
 | "Make it beautiful", "make it premium", "like this reel" | 40 style families, plain words into decisions, a reference reader, 16 tested editing moves | [creative director](skills/creative-director/SKILL.md) |
+| "A zombie walks down the road", "a car drives to a house in the forest" | Free models with licence proof, feet that stand on slopes and stairs, a road that reaches the door, a check from six sides | [characters](skills/blender-film/references/characters.md), [scene logic](skills/blender-film/references/scene-logic.md) |
 | "A cinematic rainy street", "a realistic product film": say what, the skill decides how | Plan, tested Blender blocks, scene check, render that goes on after a stop | [Blender film](skills/blender-film/SKILL.md) |
 | A 3D scene that looks filmed, made in code | Night lamp on a wet floor, Softbox studio, plus a kit of light, air and surface effects and a Blender scene in eight steps | [cinematic 3D](skills/cinematic-3d/SKILL.md) |
 | A presentation | Clear White, Light and Dark, Night Stage, Swiss Column, Magazine Serif, Colour Band, Soft Tint, Board Report, Big Words, Technical Sheet | [slide deck](skills/slide-deck/SKILL.md) |

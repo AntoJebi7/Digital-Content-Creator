@@ -3928,6 +3928,101 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0081",
+   "title": "3D models, characters and foot contact",
+   "credit": "List shared by the owner of this repo. Test figures: Khronos glTF sample models",
+   "url": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+   "type": "list",
+   "version": "2026-12-28",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "115 concepts, each with its state",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/references/characters.md",
+      "skills/blender-film/references/assets.md"
+     ]
+    },
+    {
+     "item": "Feet on the ground on slopes, bumps and stairs, measured before and after",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/character.py"
+     ]
+    },
+    {
+     "item": "Rig, weights, retargeting, joining, looping, smoothing",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/character.py"
+     ]
+    },
+    {
+     "item": "Search in three libraries, download from Poly Haven, licence proof",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/assets.py"
+     ]
+    },
+    {
+     "item": "Import, inspection and repair of models",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/model.py"
+     ]
+    },
+    {
+     "item": "Mixamo and BVH files, faces, fingers, ragdoll",
+     "status": "unverified",
+     "used_in": [
+      "skills/blender-film/references/characters.md"
+     ]
+    },
+    {
+     "item": "High stairs with the two sample figures: still fail the check",
+     "status": "unverified",
+     "used_in": [
+      "skills/blender-film/references/characters.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-0082",
+   "title": "Five rules for assets and scene logic",
+   "credit": "List shared by the owner of this repo",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "list",
+   "version": "2026-12-28",
+   "added": "2026-12-28",
+   "state": "done",
+   "items": [
+    {
+     "item": "Five rules and what a scene needs so that people can use it",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/references/scene-logic.md"
+     ]
+    },
+    {
+     "item": "Road to the house, car that rolls, check of the whole scene, pictures from six sides",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/scripts/world.py"
+     ]
+    },
+    {
+     "item": "Real car models, bridges, rooms, traffic",
+     "status": "unverified",
+     "used_in": [
+      "skills/blender-film/references/scene-logic.md"
+     ]
+    }
+   ]
   }
  ]
 }
