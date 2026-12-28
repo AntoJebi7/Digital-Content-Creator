@@ -38,6 +38,7 @@ Two house rules stay: the voice is ElevenLabs or the user's own recording, also 
 | Dynamic Provider Selection | The table above, then the cheapest one that is good enough |
 | Cross-Provider Tool Orchestration | Files in the project folder are the link between services, not their web addresses |
 | MCP Error Recovery | Signed out: ask to sign in. Wrong input: correct. Busy: wait longer each time. Never send a paid job twice before looking at its state |
+| Service busy or plan too small | Read the plan and ask for the price before promising a shot. Busy: try once more later, then take the free way and tell the user. A connected service is not always a usable one |
 
 ## Making pictures and video
 
