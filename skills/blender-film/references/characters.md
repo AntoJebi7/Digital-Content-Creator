@@ -24,11 +24,11 @@ print(ch.check(rig, ground, 1, 120))                                            
 
 | Figure | Ground | Sliding before | after | Sinking before | after |
 |---|---|---|---|---|---|
-| Made person, 1.75 m | Slope of 20% | 4.4 cm | 0.1 cm | 5.6 cm | 0.4 cm |
-| Made person | Bumps | 3.3 cm | 0.1 cm | 1.8 cm | 0.4 cm |
-| Made person | Stairs, 16 cm | 39 cm | 0 | 27 cm | 0.8 cm |
+| Made person, 1.75 m | Slope of 20% | 4.4 cm | 0.1 cm | 5.5 cm | 0.4 cm |
+| Made person | Bumps | 3.3 cm | 0.2 cm | 1.8 cm | 0.4 cm |
+| Made person | Stairs, 16 cm | 39 cm | 0 | 16 cm | 0.5 cm |
 
-Before is the same walk moved along the path at the right speed without foot correction. Two sample models from the [Khronos collection](https://github.com/KhronosGroup/glTF-Sample-Assets) were tried too: Cesium Man (Cesium, CC BY 4.0) and Fox (tomkranis, @AsoboStudio and @scurest, CC BY 4.0), neither is part of this repo. Both walk well on bumps. **On high stairs both still fail the check**: the knee folds too far and a leg cuts into the edge of a step. For stairs use a recorded climb.
+Before is the same walk moved along the path at the right speed without foot correction. Two sample models from the [Khronos collection](https://github.com/KhronosGroup/glTF-Sample-Assets) were tried too: Cesium Man (Cesium, CC BY 4.0) and Fox (tomkranis, @AsoboStudio and @scurest, CC BY 4.0), neither is part of this repo. Both walk well on bumps. **Stairs depend on the length of the leg.** Cesium Man passes when a step is 15% of his leg, which is 13 cm for a grown person. At 18% and more a foot slides 3 to 4 cm. The fox does not pass on any stairs: use a recorded climb for animals.
 
 ## Rig and skeleton
 
@@ -59,7 +59,7 @@ Before is the same walk moved along the path at the right speed without foot cor
 | Concept | How | State |
 |---|---|---|
 | Mixamo Animation Integration | FBX from the user, then `retarget` or directly `walk` | Not tested with a Mixamo file |
-| Motion Capture Integration | Import BVH or FBX, `smooth`, then `retarget` | Smoothing tested, BVH not |
+| Motion Capture Integration | Import BVH or FBX, `smooth`, then `retarget`. A figure that lies on its back after the import is refused: import it again with other axes | Tested with a BVH written by Blender, not with a studio recording |
 | Animation Retargeting | `retarget(from_rig, to_rig, first, last)` | Tested on two figures of different size |
 | Skeleton Retargeting | The same, over the shared names | Tested |
 | Rest Pose Alignment | Limbs are lined up before the turn is copied | Tested |

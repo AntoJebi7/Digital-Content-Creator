@@ -60,13 +60,13 @@ All concepts with when, when not and how: [scene](references/blender-concepts.md
 | `fluid` | Liquid, smoke, fire | Surface and flame exist, at detail 32. Smoke alone not tested |
 | `camera`, `three_point` | Fits any subject in tall, wide and square | Fills 70% in all three, key side brighter |
 | `dolly_zoom`, `on_path`, `shake` | Camera moves | Subject keeps its size, stays in the middle |
-| `track` | Camera from a clip | 0.33 pixels error on a clip we made, not on real footage |
+| `track` | Camera from a clip | 0.35 pixels error on a clip we made, the same in 12 runs, not on real footage |
 | `object_mask`, light layers | Change one object after the render | Mask clean, layers add up to the same picture |
 | `loudness` | One value for each frame from a sound | All beats found within one frame |
 | `pbr` | Real materials | Plain values. Picture maps and triplanar not tested |
 | [assets.py](scripts/assets.py), [model.py](scripts/model.py) | Free models with licence proof, import, repair | A real model broken in six ways, all six repaired |
 | [character.py](scripts/character.py) | Rig, retargeting, walking on any ground | On stairs a foot slid 39 cm before and 0 after |
-| [world.py](scripts/world.py) | Road, driving, check of the whole scene | Wheels at most 1.5 cm from the road, four planted faults found |
+| [world.py](scripts/world.py) | Road, driving, check of the whole scene | Wheels at most 1.5 cm from the road, also with two real vehicles, four planted faults found |
 
 ```bash
 blender -b --factory-startup -P scripts/blocks.py -- --test all        # seconds, tiny pictures

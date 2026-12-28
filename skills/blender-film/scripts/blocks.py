@@ -194,7 +194,23 @@ def loudness(wav, fps, frames, low=20, high=250):
 
 
 # ---------- camera tracking ----------
-def track(clip_file, frames, focal=None, sensor=36):
+def solve(clip, frames, auto=True):
+    """Blender looks for the best two pictures to start from. Now and then it finds none: then try fixed pairs and keep the best."""
+    st, ob, rec = clip.tracking.settings, clip.tracking.objects[0], clip.tracking.reconstruction; st.use_keyframe_selection = auto
+    if auto:
+        try:
+            bpy.ops.clip.solve_camera()
+            if rec.is_valid and rec.average_error < 2: return rec.average_error
+        except RuntimeError: pass
+    st.use_keyframe_selection = False; best = None
+    def pair(q):
+        ob.keyframe_a, ob.keyframe_b = q
+        try: bpy.ops.clip.solve_camera(); return rec.average_error if rec.is_valid else 99
+        except RuntimeError: return 99
+    P = [(max(1, round(frames * a)), max(2, round(frames * b))) for a, b in ((.03, 1), (.03, .6), (.2, .8), (.4, 1), (.03, .35))]; e, best = min((pair(q), q) for q in P)
+    if e >= 99: raise RuntimeError('no camera found: the clip needs a camera that moves sideways and enough still points')
+    return pair(best)
+def track(clip_file, frames, focal=None, sensor=36, auto=True):
     """Finds the camera of a filmed clip. Returns the error in pixels: under 0.5 is good, over 1 needs other points."""
     s = bpy.context.scene; clip = D.movieclips.load(clip_file); w = bpy.context.window; area = w.screen.areas[0]; old = area.type; area.type = 'CLIP_EDITOR'; area.spaces.active.clip = clip; area.spaces.active.mode = 'TRACKING'; region = next(r for r in area.regions if r.type == 'WINDOW')
     cam = clip.tracking.camera; cam.sensor_width = sensor
@@ -202,11 +218,13 @@ def track(clip_file, frames, focal=None, sensor=36):
     with bpy.context.temp_override(window=w, area=area, region=region):
         s.frame_set(1); bpy.ops.clip.detect_features(placement='FRAME', margin=12, threshold=.05, min_distance=24); st = clip.tracking.settings; bpy.ops.clip.select_all(action='SELECT')
         for t in clip.tracking.tracks: t.motion_model = 'Loc'; t.correlation_min = .8
-        bpy.ops.clip.track_markers(backwards=False, sequence=True); clip.tracking.settings.use_keyframe_selection = True
-        st.refine_intrinsics_focal_length = not focal; bpy.ops.clip.solve_camera()
+        bpy.ops.clip.track_markers(backwards=False, sequence=True)
+        bpy.ops.clip.clean_tracks(frames=max(8, frames // 3), error=0, action='DELETE_TRACK')      # short ones only disturb
+        st.refine_intrinsics_focal_length = not focal; solve(clip, frames, auto)
         for limit in (3, 1.5, .8):                                    # throw away the worst points and solve again
-            if len(clip.tracking.tracks) < 12: break
-            bpy.ops.clip.clean_tracks(frames=8, error=limit, action='DELETE_TRACK'); bpy.ops.clip.solve_camera()
+            K = clip.tracking.tracks; stay = sum(t.has_bundle and t.average_error <= limit for t in K)
+            if stay < max(12, .5 * len(K)): break                     # a poor solution must not delete the good points
+            bpy.ops.clip.clean_tracks(frames=8, error=limit, action='DELETE_TRACK'); solve(clip, frames, auto)
         good = clip.tracking.reconstruction; err = good.average_error if good.is_valid else 99
     area.type = old; return clip, err
 
@@ -311,7 +329,7 @@ def t_tracking():
     for i in range(130): q = shape('cube', (r.uniform(-4, 4), r.uniform(-1, 9), r.uniform(0, 2.6)), r.uniform(.12, .3), mats[i % 4]); q.rotation_euler = [r.random() * 3 for _ in range(3)]
     s.world.node_tree.nodes['Background'].inputs[0].default_value = (1, 1, 1, 1); s.eevee.taa_render_samples = 8; c = link(D.objects.new('c', D.cameras.new('c'))); s.camera = c; c.data.lens = 35; folder = os.path.join(TMP, 'clip'); os.makedirs(folder, exist_ok=True)
     for f, x in ((1, -1.4), (30, 1.4)): c.location = (x, -6, 1.6 + x * .1); c.rotation_euler = (math.radians(86), 0, x * .06); c.keyframe_insert('location', frame=f); c.keyframe_insert('rotation_euler', frame=f)
-    s.render.image_settings.file_format = 'PNG'; s.render.filepath = os.path.join(folder, 'f_'); bpy.ops.render.render(animation=True); clip, e = track(os.path.join(folder, 'f_0001.png'), 30, 35); n = len(clip.tracking.tracks); assert e < .6, (e, n); return f'{n} points followed over 30 frames, error {e:.2f} pixels'
+    s.render.image_settings.file_format = 'PNG'; s.render.filepath = os.path.join(folder, 'f_'); bpy.ops.render.render(animation=True); clip, e = track(os.path.join(folder, 'f_0001.png'), 30, 35); n = len(clip.tracking.tracks); assert e < .6, (e, n); clip2, e2 = track(os.path.join(folder, 'f_0001.png'), 30, 35, auto=False); assert e2 < .6, f'fixed pairs: {e2}'; return f'{n} points followed over 30 frames, error {e:.2f} pixels, {e2:.2f} with fixed start pictures'
 
 
 if __name__ == '__main__':

@@ -81,6 +81,17 @@ Start one step lower than your first idea. Text needs its reading time at every 
 
 What it means: a tall film for Instagram, clean and expensive, movement that flows, strength 3 and not 5. Then: look at the clip and the brand, choose *Sleek Instagram Motion Graphics*, one typeface in two sizes, colours from the brand, things that change into one another, soft clicks and a calm beat, first picture strong without sound, three stills to check, render, check, deliver at 1080x1920 with safe areas. Ask nothing except what is missing, such as the logo file.
 
+The same as steps:
+
+1. Understand the requested premium social-media aesthetic.
+2. Analyse the provided content and brand.
+3. Select an appropriate visual direction.
+4. Choose suitable typography, motion graphics, transitions and sound.
+5. Determine the editing intensity and pacing.
+6. Use the appropriate production tools.
+7. Preview, inspect and refine the result.
+8. Deliver a polished video.
+
 ## Scripts
 
 ```bash

@@ -30,14 +30,14 @@ Sizes: door 2 to 2.1 m, storey 2.7 to 3 m, step 17 cm high and 29 cm deep, one l
 import world, character as ch
 r = world.road(terrain, start=(-48, -6), end=(28, 1), width=4.5, keep=[house], clear=trees, park=(7, 8))
 world.settle(trees, terrain)
-world.drive(car, r, 1, 260, speed=11, wheels=[w1, w2, w3, w4], front='-Y')
+world.drive(car, r, 1, 260, speed=11, front='-Y')
 print(r['problems'], world.check(ground=[terrain, r['road']], moving=[car], frames=range(1, 260, 10), doors=[(28, 6)]))
 world.look('look', frames=(60, 260))
 ```
 
-`road` looks for a way that is not steep and goes round what must stay, makes the bends soft enough for a car, levels the ground, takes trees off the road and says when it could not. `drive` turns each wheel as far as it really rolls, steers, follows the slope and brakes. `check` finds what floats, sinks, cuts, flickers, has a wrong size or is driven through. `look` draws the scene from above, four sides and the camera.
+`road` looks for a way that is not steep and goes round what must stay, makes the bends soft enough for a car, levels the ground, takes trees off the road and says when it could not. `drive` finds the wheels and their hubs, turns each one as far as it really rolls, steers, follows the slope and brakes. `check` finds what floats, sinks, cuts, flickers, has a wrong size or is driven through. `look` draws the scene from above, four sides and the camera.
 
-**Tested** with a forest of 260 simple trees, a hill, a house and a car made of boxes: 91 m of road, steepest part 10%, tightest bend 9.4 m, 13 trees taken away, wheels never more than 1.5 cm from the road, no slipping above 0.8%. A floating chair of 9 m, a second house inside the first and a tree on the road were found. **Not tested:** real car models, crossings, bridges, traffic, rooms.
+**Tested** with a forest of 260 simple trees, a hill, a house and a car made of boxes: 91 m of road, steepest part 10%, tightest bend 9.4 m, 13 trees taken away, wheels never more than 1.5 cm from the road, no slipping above 0.8%. A floating chair of 9 m, a second house inside the first and a tree on the road were found. **Two real models** from the [Khronos collection](https://github.com/KhronosGroup/glTF-Sample-Assets) drove round a bend as well: CarConcept (Darmstadt Graphics Group, CC BY 4.0) with four wheels and Cesium Milk Truck (Cesium, CC BY 4.0) with two axles. Wheels at most 1 cm from the road, at most 0.4% slip. Try your own with `world.py -- --cars folder`. A wrong `front` is refused, but whether nose or tail goes first you must see in a still. **Not tested:** cars without single wheels, crossings, bridges, traffic, rooms.
 
 ## Faults and who finds them
 

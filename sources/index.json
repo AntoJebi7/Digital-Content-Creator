@@ -3976,14 +3976,14 @@
      ]
     },
     {
-     "item": "Mixamo and BVH files, faces, fingers, ragdoll",
+     "item": "Mixamo files, faces, fingers, ragdoll",
      "status": "unverified",
      "used_in": [
       "skills/blender-film/references/characters.md"
      ]
     },
     {
-     "item": "High stairs with the two sample figures: still fail the check",
+     "item": "Animals on stairs and people on very high steps: still fail the check",
      "status": "unverified",
      "used_in": [
       "skills/blender-film/references/characters.md"
@@ -4016,7 +4016,7 @@
      ]
     },
     {
-     "item": "Real car models, bridges, rooms, traffic",
+     "item": "Cars without single wheels, bridges, rooms, traffic",
      "status": "unverified",
      "used_in": [
       "skills/blender-film/references/scene-logic.md"

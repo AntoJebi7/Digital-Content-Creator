@@ -22,7 +22,7 @@ def meshes(rig): return [o for o in bpy.context.scene.objects if o.type == 'MESH
 def skeleton(rig):
     """Finds legs, arms, hips and head by shape, so names do not matter. Two legs: human. Four: animal."""
     if 'skeleton' in rig: return json.loads(rig['skeleton'])
-    B = rig.data.bones; W = rig.matrix_world; at = {b.name: W @ b.head_local for b in B}; z = [p.z for p in at.values()]; lo, hi = min(z), max(z); H = hi - lo; mid = float(np.median([p.x for p in at.values()])); side = lambda n: 0 if abs(at[n].x - mid) < .015 * H else 1 if at[n].x > mid else -1; legs, arms = [], []
+    B = rig.data.bones; W = rig.matrix_world; at = {b.name: W @ b.head_local for b in B}; z = [p.z for p in at.values()]; lo, hi = min(z), max(z); H = hi - lo; wide = max(max(p[i] for p in at.values()) - min(p[i] for p in at.values()) for i in (0, 1)); assert H > .35 * wide, 'the figure lies down: import it again with other axes (axis_forward, axis_up), or turn it upright'; mid = float(np.median([p.x for p in at.values()])); side = lambda n: 0 if abs(at[n].x - mid) < .015 * H else 1 if at[n].x > mid else -1; legs, arms = [], []
     for b in B:
         if b.children and any(side(c.name) for c in b.children) or not side(b.name): continue
         c = [b]
@@ -90,6 +90,9 @@ class Ground:
     def at(self, x, y, below=None):
         h = self.t.ray_cast(Vector((x, y, self.top if below is None else below)), -UP)
         return (h[0].z, h[1] if h[1].z > 0 else -h[1]) if h[0] else (None, UP)
+    def deep(self, p):
+        """How far a point is inside the ground, by the shortest way out: a toe that touches the front of a step is not as deep as the step is high."""
+        d = self.z(p[0], p[1], -1e9) - p[2]; return min(d, self.t.find_nearest(Vector(p))[3]) if d > 0 else 0.0
     def z(self, x, y, other=0.0): h = self.at(x, y)[0]; return other if h is None else h
 def soles(rig, k, high=.02):
     """The lowest points of each foot, tied to the bone that moves them. From the mesh, or from the joints when there is none."""
@@ -173,7 +176,7 @@ def walk(rig, path, ground, start, end, speed=None, cycle=None, zombie=False, na
         for j, Sj in enumerate(S):
             A_ = np.array([[tuple(M(i) @ (poses[i][m] @ v)) for v, m in Sj] for i in range(n)]); q = A_.mean(1); low = A_[:, :, 2].min(1) - base; low = low - np.percentile(low, 5); t = (A_[1:, :, 2] + A_[:-1, :, 2]).argmin(1); step = (A_[1:] - A_[:-1])[np.arange(n - 1), t, :2]; sp = np.hypot(*step.T); ok_ = (sp < .55 * c['speed'] * rate) & (low[1:] < .07 * leg) & (low[:-1] < .07 * leg); on = np.append(ok_, False) | np.insert(ok_, 0, False); R = [r for r in runs(on) if r[1] - r[0] >= 2]; off = np.zeros((n, 2)); foot = max((poses[0][m] @ v - poses[0][m2] @ v2).length for v, m in HULL[j] for v2, m2 in HULL[j]) * W0.to_scale().x if len(Sj) > 1 else .1 * leg; known = np.zeros(n, bool)
             for r0, r1 in R:
-                spot = q[r0:r1 + 1, :2].mean(0); h = place[(r0 + r1) // 2][3] + c['face']; e = np.array([math.cos(h), math.sin(h)]); best = min((v for v in np.linspace(-.5, .5, 11) * foot), key=lambda v: (round(np.ptp([g.z(*(spot + e * (v + u * foot))) for u in (-.5, -.25, 0, .25, .5)]) / (.04 * leg)), abs(v))); spot = spot + e * best; roll = np.concatenate([np.zeros((1, 2)), -np.cumsum(step[r0:r1], 0)]); off[r0:r1 + 1] = roll - roll.mean(0) + spot - q[r0:r1 + 1, :2].mean(0); known[r0:r1 + 1] = True
+                spot = q[r0:r1 + 1, :2].mean(0); h = place[(r0 + r1) // 2][3] + c['face']; e = np.array([math.cos(h), math.sin(h)]); best = min((v for v in np.linspace(-.5, .5, 11) * foot), key=lambda v: (round(np.ptp([g.z(*(spot + e * (v + u * foot))) for u in (-.6, -.3, 0, .3, .6, .75)]) / (.04 * leg)), abs(v))); spot = spot + e * best; roll = np.concatenate([np.zeros((1, 2)), -np.cumsum(step[r0:r1], 0)]); off[r0:r1 + 1] = roll - roll.mean(0) + spot - q[r0:r1 + 1, :2].mean(0); known[r0:r1 + 1] = True
             ix = np.flatnonzero(known)
             if len(ix):
                 off[:ix[0]] = off[ix[0]]; off[ix[-1]:] = off[ix[-1]]
@@ -201,13 +204,13 @@ def walk(rig, path, ground, start, end, speed=None, cycle=None, zombie=False, na
                 m = M(i); c0 = m @ balls(poses[i], Sj); pts = [c0 + tilt[i] @ (m @ (poses[i][b_] @ v) - c0) + Vector((*off[i], Hs[i] - base[i])) for v, b_ in HULL[j]]; low_pts.append(pts); lift[i] = max(max(g.z(p.x, p.y, -1e9) - p.z for p in pts) + (0 if known[i] else .025 * leg), 0)
             need = lift.copy(); free_ = np.array([min(p.z - g.z(p.x, p.y, -1e9) for p in q) for q in low_pts]); lift = np.maximum(need, soft(np.array([need[max(0, i - 2):i + 3].max() for i in range(n)]), 1)); lift[known] = need[known]; room.append(np.where(known, 0, np.maximum(0, free_ + lift - .03 * leg))); F.append([(tilt[i], Vector((*off[i], Hs[i] - base[i] + lift[i]))) for i in range(n)])
         # hips go down until every leg reaches
-        drop = np.zeros(n); up = np.zeros(n)
+        drop = np.zeros(n); up = np.zeros(n); most = np.full(n, 9e9)
         for i in range(n):
             m = M(i); cap = 9e9
             for l, Fj, Sj in zip(k['legs'], F, S):
-                hip = Mt(i) @ poses[i][l[0]].to_translation(); an = m @ poses[i][l[2]].to_translation(); c0 = m @ balls(poses[i], Sj); t = c0 + Fj[i][0] @ (an - c0) + Fj[i][1]; L = (Mt(i) @ poses[i][l[1]].to_translation() - hip).length + (an - m @ poses[i][l[1]].to_translation()).length; flat = min(L * .985, max((an - hip).length, L * .9)); h2 = (t - hip).xy.length; cap = min(cap, t.z + math.sqrt(max(0, flat * flat - h2 * h2)) - hip.z); fold = L * .5; up[i] = max(up[i], t.z + math.sqrt(max(0, fold * fold - h2 * h2)) - hip.z)
-            drop[i] = min(cap, up[i])
-        r = max(2, w); drop = np.minimum(drop, soft(np.array([drop[max(0, i - 2 * r):i + 2 * r + 1].min() for i in range(n)]), r)); short = 0
+                hip = Mt(i) @ poses[i][l[0]].to_translation(); an = m @ poses[i][l[2]].to_translation(); c0 = m @ balls(poses[i], Sj); t = c0 + Fj[i][0] @ (an - c0) + Fj[i][1]; L = (Mt(i) @ poses[i][l[1]].to_translation() - hip).length + (an - m @ poses[i][l[1]].to_translation()).length; flat = min(L * .985, max((an - hip).length, L * .9)); h2 = (t - hip).xy.length; cap = min(cap, t.z + math.sqrt(max(0, flat * flat - h2 * h2)) - hip.z); most[i] = min(most[i], t.z + math.sqrt(max(0, (L * .985) ** 2 - h2 * h2)) - hip.z); fold = L * .6; up[i] = max(up[i], t.z + math.sqrt(max(0, fold * fold - h2 * h2)) - hip.z)
+            drop[i] = min(cap, 0)
+        r = max(2, w); low_ = lambda x: soft(np.array([x[max(0, i - 2 * r):i + 2 * r + 1].min() for i in range(n)]), r); drop = np.minimum(drop, low_(drop)); rise = soft(np.array([up[max(0, i - r):i + r + 1].max() for i in range(n)]), r); drop = np.minimum(np.maximum(drop, rise), np.maximum(drop, low_(np.minimum(most, .4 * leg)))); drop = soft(drop, 1); short = 0
         ease_ = []
         for l, Fj, Sj, ro in zip(k['legs'], F, S, room):
             e = np.zeros(n)
@@ -344,7 +347,7 @@ def check(rig, ground, first, last, step=1):
         for o, E, r in edges:
             e = o.evaluated_get(dg); m = e.to_mesh(); co = np.empty(len(m.vertices) * 3, np.float32); m.vertices.foreach_get('co', co); co = co.reshape(-1, 3)
             if len(co) == len(o.data.vertices): d = np.linalg.norm(co[E[:, 0]] - co[E[:, 1]], axis=1); u = r > np.median(r) * .3; stretch = max(stretch, float(np.percentile(d[u] / r[u], 99.5)))
-            e.to_mesh_clear(); M = np.array(o.matrix_world); co = co @ M[:3, :3].T + M[:3, 3]; z = co[co[:, 2] < co[:, 2].min() + .25 * leg]; z = z[::max(1, len(z) // 400)]; w = min(w, min((float(c[2]) - g.z(float(c[0]), float(c[1]), -1e9) for c in z), default=0))
+            e.to_mesh_clear(); M = np.array(o.matrix_world); co = co @ M[:3, :3].T + M[:3, 3]; z = co[co[:, 2] < co[:, 2].min() + .25 * leg]; z = z[::max(1, len(z) // 400)]; w = min(w, -max((g.deep([float(q) for q in c]) for c in z), default=0))
         deep.append(-w); head.append(tuple(W @ P[k['hips']].to_translation()))
     slide = 0; steps = 0
     for q, h in zip(L, low):
@@ -412,6 +415,9 @@ def test(folder=None):
         bpy.context.scene.frame_set(f)
         for u, v in (('thigh_r', 'shin_r'), ('shin_r', 'foot_r'), ('arm_l', 'forearm_l')): S.append(math.degrees((A.pose.bones[v].head - A.pose.bones[u].head).angle(B.pose.bones[v].head - B.pose.bones[u].head)))
     say('retarget', max(S) < 3 and .55 < m['size'] < .65, f"{len(m['matched'])} parts, limbs differ by at most {max(S):.1f} degrees, size {m['size']}")
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:   # a BVH file, as motion capture libraries give it, on another figure and then on bumps
+        o, r = person(); gait(r); p = os.path.join(d, 'walk.bvh'); bpy.ops.export_anim.bvh(filepath=p, frame_start=1, frame_end=28); fresh(); bpy.ops.import_anim.bvh(filepath=p, axis_forward='Y', axis_up='Z'); A = bpy.context.object; bpy.context.view_layer.update(); o = body(); B = rig_human(o); m = retarget(A, B, 1, 28); g = terrain('rough'); bpy.context.view_layer.update(); walk(B, path, g, 1, 72); b = check(B, g, 1, 72); say('BVH file to figure to ground', len(m['matched']) >= 15 and not b['problems'], f"{len(m['matched'])} parts, slides {b['slide_m']} m, sinks {b['deepest_m']} m {b['problems']}")
     for f in sorted(os.listdir(folder)) if folder else []:
         if not f.lower().endswith(('.glb', '.fbx')): continue
         for kind in ('rough', 'stairs'):
