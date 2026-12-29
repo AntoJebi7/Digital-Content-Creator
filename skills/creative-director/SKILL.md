@@ -62,7 +62,7 @@ Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md).
 | Real light, rooms, cloth, liquid | Blender | [blender-film](../blender-film/SKILL.md) |
 | Quick 3D, live pages | three.js | [cinematic-3d](../cinematic-3d/SKILL.md), [physics-scenes](../physics-scenes/SKILL.md) |
 | A real looking person or place that nobody filmed | An AI video tool, only if the user has one connected. Labelled | [ai-footage.md](../film-craft/references/ai-footage.md) |
-| A showreel, a best-of or the first post of a new account | Finished films as clips on 3D planes in the browser, cut to a measured song | [showreel.md](../film-craft/references/showreel.md) |
+| A showreel, a best-of or the first post of a new account | Flat, large type with films inside cards, windows and letters, cut to a measured song | [showreel.md](../film-craft/references/showreel.md) |
 | Several needs at once, or a service is connected | Look first what is there, then combine | [connected.md](references/connected.md) |
 | Voice | ElevenLabs or the user's own recording | [sound-and-assets](../sound-and-assets/SKILL.md) |
 

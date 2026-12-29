@@ -61,7 +61,7 @@ The scripts measure. They do not know whether a film is good. Say that to the us
 | "Like an old map", "like stained glass", any look by name | [look-atlas.md](references/look-atlas.md), 86 looks |
 | "Words behind me", "a story from my voice", "I want an After Effects file" | [word-led-films.md](references/word-led-films.md), `scripts/behind.py` |
 | "Put it on a phone or laptop", "change the brand colour" | [picture-recipes.md](references/picture-recipes.md), `scripts/picture.py` |
-| "Make me a showreel", "best of my work", "first post for my page" | [showreel.md](references/showreel.md): a story with one hero from the logo, cut to a measured song |
+| "Make me a showreel", "best of my work", "first post for my page" | [showreel.md](references/showreel.md): flat, large words lead, films live inside them, with a real intro and outro |
 | "A fresh opening, list, counter or ending" | [motion-recipes.md](references/motion-recipes.md) |
 | "Show me a guide for this kind of video" | [etheron-guides.md](references/etheron-guides.md), 205 links |
 | "Give me the prompts" | [prompts.md](references/prompts.md) |

@@ -127,7 +127,14 @@ Every correction a client or user makes is written here the same day: what was w
 | A film with grain became 65 MB | Keep one master and make a second, smaller file for posting | Look at the file size before handing over |
 | A zoom jumped back for one frame when the next move began | The next move starts with the value the last one ended with | `check_film.py` calls it a stray frame. Look at eight frames in a row there |
 | Words inside a clip lay behind the headline | Blur and darken the upper part of such clips or take another second | Sheet of the whole film, four pictures a second |
-| The name was missing in the first seconds, where a copy would start | Name and logo in every scene, inside the middle 3:4 | Look at the first frame and at one still from each scene |
+| A name badge on every shot looked like a plaster | The name belongs to the design: on a pointer and large in intro and outro, not as a small header line | Cover the badge with a finger. If the picture gets better, it was a badge |
+| Thick 3D letters in a reel looked bad | Text stays flat, large and straight to the viewer. Depth is for objects and pictures | Look for a side face on any letter |
+| Music and effects fought, nobody knew what to listen to | The song leads, few effects in its key, 11 to 20 dB under it in loud parts | Measure effects against the song for each part |
+| Plain bold words on a still page were called basic | Letters pass through several faces, the camera flies and ends straight | Watch without sound: does the camera ever move? |
+| A name or a word alone on black looked empty | Give each scene its own ground, dark and calm behind the words | Is there something to look at besides the word? |
+| The thumbnail was a wall of small pictures | One strong picture, two words | Look at it 180 pixels wide |
+| Nobody understood the intro, because the title was tiny | The title fills the picture for at least one second and a half | Show the first six seconds on a phone and ask what the film is |
+| A showreel of full screen clips with headlines was called basic and dated | Flat, large words lead, clips live inside objects. Real intro, real outro. See [showreel](../skills/film-craft/references/showreel.md) | Put stills beside the user's example at the same size before rendering |
 
 ## Adding a lesson
 
