@@ -125,6 +125,9 @@ Every correction a client or user makes is written here the same day: what was w
 | Every test was green and a real downloaded car still stopped the check | Test each tool also on real files from outside: turned main parts, floors inside, pictures with fine structure | One full film from start to end before saying it works |
 | Words were clear of the product at the start of the shot and touched it at the end | Place words for the whole camera move. Compare the first and last picture of each shot | Stills at the start and end of every shot with words |
 | A film with grain became 65 MB | Keep one master and make a second, smaller file for posting | Look at the file size before handing over |
+| A zoom jumped back for one frame when the next move began | The next move starts with the value the last one ended with | `check_film.py` calls it a stray frame. Look at eight frames in a row there |
+| Words inside a clip lay behind the headline | Blur and darken the upper part of such clips or take another second | Sheet of the whole film, four pictures a second |
+| The name was missing in the first seconds, where a copy would start | Name and logo in every scene, inside the middle 3:4 | Look at the first frame and at one still from each scene |
 
 ## Adding a lesson
 
