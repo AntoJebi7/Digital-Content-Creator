@@ -6328,6 +6328,59 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0090",
+   "title": "Word list for photorealism and brief for a vehicle film cut on a song",
+   "credit": "The owner of this repo",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "prompt",
+   "added": "2026-12-31",
+   "state": "done",
+   "items": [
+    {
+     "item": "Word list: modelling, materials, textures, light, camera, render, finishing",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/references/photoreal-vehicle.md"
+     ]
+    },
+    {
+     "item": "Order of work for a photoreal vehicle, from cleaning to the final check",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/references/photoreal-vehicle.md"
+     ]
+    },
+    {
+     "item": "Cuts and events on the beat, muffled song before the reveal",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/references/photoreal-vehicle.md"
+     ]
+    },
+    {
+     "item": "Grey model that turns real by distance from the car",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/references/photoreal-vehicle.md"
+     ]
+    },
+    {
+     "item": "Forest road, wet street with leaves in the wind, glitch in the edit",
+     "status": "verified",
+     "used_in": [
+      "skills/blender-film/references/photoreal-vehicle.md"
+     ]
+    },
+    {
+     "item": "Lamp profiles, thin film, adaptive displacement and EXR grading",
+     "status": "unverified",
+     "used_in": [
+      "skills/blender-film/references/photoreal-vehicle.md"
+     ]
+    }
+   ]
   }
  ]
 }

@@ -135,6 +135,9 @@ Every correction a client or user makes is written here the same day: what was w
 | The thumbnail was a wall of small pictures | One strong picture, two words | Look at it 180 pixels wide |
 | Nobody understood the intro, because the title was tiny | The title fills the picture for at least one second and a half | Show the first six seconds on a phone and ask what the film is |
 | A showreel of full screen clips with headlines was called basic and dated | Flat, large words lead, clips live inside objects. Real intro, real outro. See [showreel](../skills/film-craft/references/showreel.md) | Put stills beside the user's example at the same size before rendering |
+| A number plate looked stuck on, then bent | Small, dark, bolted, almost flat and in capitals like real ones | Hold a photo of a real plate beside the still |
+| A closing name in glowing red was not professional | The ending uses the real logo and grows out of something in the last scene | Would the maker of the logo accept this picture? |
+| Single frames were right, the film had errors in between | Test the first, middle and last picture of every moving shot, not only the storyboard still | Contact sheet of each shot before the long render |
 
 ## Adding a lesson
 
