@@ -49,6 +49,8 @@ Before any job read the shared rules in [CLAUDE.md](../../CLAUDE.md).
 | "A character walks or speaks", "a zombie on the road" | Ready rigged person, recorded walk, feet fixed to the ground: [characters.md](references/characters.md) | Seen from behind, hands, shadow | Close-up of the face if it is not good enough |
 | "Put this 3D thing in my clip" | Camera tracking, same light direction, shadow catcher, same grain | Lens distortion from the clip | A clip with zoom or strong blur |
 
+"Give me prompts for this": [blender-realistic-video.md](../../docs/prompts/blender-realistic-video.md), a sheet to fill in, three main prompts and short ones for repairs.
+
 All concepts with when, when not and how: [scene](references/blender-concepts.md) and [film, layers, editing, AI](references/blender-concepts-video.md). Look up the ones on your list. Do not read them as a to-do list.
 
 ## Checked without being asked

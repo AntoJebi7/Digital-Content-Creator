@@ -43,7 +43,30 @@ True size, bevels, a real sky picture as light, roughness with flaws, Cycles, Ag
 | 16 or 32 bit EXR | Room for grading | When the grade is strong. For mild work PNG is fine |
 | Glare, grain, vignette, lens colour edges | One camera filmed it | Each so weak that you only notice it when it is switched off |
 
+## From what the user sees to the repair
+
+| They say | Look here first |
+|---|---|
+| Looks like plastic | Roughness has no variation, no flaws, wrong IOR |
+| Looks like a toy | Scale is wrong or the blur behind it is too strong |
+| Looks flat | No edge light, weak main light |
+| It floats | Contact shadow, height above the ground |
+| Too sharp, computer made | Bevels with weighted normals |
+| The ground repeats | Anti-tiling |
+| White dots, shimmer | Clamp, more samples, a moving pattern smaller than a pixel |
+| Surfaces flash | Two faces in the same place |
+| Black patches | Normals |
+| Moves like a robot | Easing, weight, parts that follow a little later |
+| Highlights burnt | AgX, lower exposure |
+| Empty behind it | Three layers of depth with haze |
+
+**When they name one fault, change only that.** Camera, light and other materials stay as they are. Show the new still. For "make it more real" put the still beside a real photo, list the five things that look most fake in order and repair them one by one.
+
+The same work as prompts to fill in: [blender-realistic-video.md](../../../docs/prompts/blender-realistic-video.md).
+
 ## Order of work
+
+0. **Look at the computer.** Blender version, card, its memory, free disk space. Time one picture and tell the total before building something it cannot carry.
 
 1. **Clean the model.** Keep an untouched copy. Fix flipped and double faces, surfaces that lie in each other and missing pictures. Each wheel is its own part with its origin in the hub. **Brake calipers do not turn.** One control moves everything.
 2. **Materials.** Tyres dark grey and rough, never black. Carbon with a fine weave under coat. Lamps with lens, reflector and light inside. Then dust, brake dust and smudges.

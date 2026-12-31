@@ -2,6 +2,8 @@
 
 Written for this repo. They work in any AI tool. Paste one, add the project's facts and go on to the next. They have not been compared in a test, so improve them when a job shows a weakness. Prompts for AI pictures and footage are in [ai-footage.md](ai-footage.md).
 
+For a realistic film made in Blender there is a set of its own: [blender-realistic-video.md](../../../docs/prompts/blender-realistic-video.md).
+
 **1. Understand**
 
 ```text

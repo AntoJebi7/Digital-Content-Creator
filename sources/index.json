@@ -6381,6 +6381,54 @@
      ]
     }
    ]
+  },
+  {
+   "id": "S-0091",
+   "title": "Reusable prompt templates for realistic Blender videos",
+   "credit": "The owner of this repo",
+   "url": "https://github.com/AntoJebi7/Digital-Content-Creator",
+   "type": "prompt",
+   "added": "2026-12-31",
+   "state": "done",
+   "items": [
+    {
+     "item": "Project sheet with placeholders and beat formulas",
+     "status": "verified",
+     "used_in": [
+      "docs/prompts/blender-realistic-video.md"
+     ]
+    },
+    {
+     "item": "Three main prompts: quality, story with song, working rules",
+     "status": "verified",
+     "used_in": [
+      "docs/prompts/blender-realistic-video.md"
+     ]
+    },
+    {
+     "item": "Short prompts for repairs, resume and final check",
+     "status": "verified",
+     "used_in": [
+      "docs/prompts/blender-realistic-video.md",
+      "skills/blender-film/references/photoreal-vehicle.md"
+     ]
+    },
+    {
+     "item": "What you see and what to ask for",
+     "status": "verified",
+     "used_in": [
+      "docs/prompts/blender-realistic-video.md",
+      "skills/blender-film/references/photoreal-vehicle.md"
+     ]
+    },
+    {
+     "item": "Word list for model, material, light, camera, animation and render",
+     "status": "verified",
+     "used_in": [
+      "docs/prompts/blender-realistic-video.md"
+     ]
+    }
+   ]
   }
  ]
 }
